@@ -385,8 +385,19 @@ function classifyRequestOutcome(event) {
     if (label.indexOf("valid") !== 0) return null; // neither "valid" nor "invalid" - unrecognized shape
 
     const codes = d.expectedResponseCodes;
-    if (!Array.isArray(codes)) return null; // malformed trace entry - no response-code info at all
-    const accepted = codes.indexOf(200) !== -1 || codes.indexOf(201) !== -1;
+    // Duck-typed array-like check rather than Array.isArray: confirmed by a real `provengo
+    // ensemble` run (2026-11-08, Rhino engine) that Array.isArray throws ("Cannot find default
+    // value for object") on expectedResponseCodes as deserialized from a persisted samples.json
+    // under Rhino, even though the identical check passes fine in a plain Node vm sandbox - the
+    // same class of Rhino-wrapped-value quirk extractLoanOrHoldCreateParams's own comment above
+    // already documents for userId/bookId (hence that function's parseInt-over-isInteger choice).
+    // typeof codes !== "object" rules out a string (which also has a numeric .length) being
+    // mistaken for an array-like; null/undefined are excluded by the codes && guard.
+    if (!codes || typeof codes !== "object" || typeof codes.length !== "number") return null; // malformed trace entry - no response-code info at all
+    let accepted = false;
+    for (let i = 0; i < codes.length; i++) {
+        if (codes[i] === 200 || codes[i] === 201) { accepted = true; break; }
+    }
     return action + (accepted ? ":ACCEPTED" : ":REJECTED_BY_RULE");
 }
 
