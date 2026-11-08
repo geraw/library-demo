@@ -294,3 +294,205 @@ function coverageBreakdown(ensemble, weights) {
 function combinedCoverageFunction(ensemble) {
     return coverageBreakdown(ensemble, COVERAGE_WEIGHTS).combined;
 }
+
+//////////////////////////////////////////////////////////////////////////
+// Request Outcome-Class Coverage (2026-11-08) - a redesigned Parameter Coverage metric,
+// replacing the advisor-rejected loan/hold-ID-pair approach above (parameterCoverageFunction /
+// parameterCoverageDetails, KEPT UNCHANGED below for backward compatibility and old-vs-new
+// comparison - this does not remove or alter them).
+//
+// MOTIVATION (see PARAMETER_COVERAGE_REDESIGN.md for the full investigation): the old metric can
+// reach 100% while NEVER triggering a single business-rule rejection (a cap conflict, a
+// nonexistent-foreign-key reference) or a single malformed-request rejection (missing/null/zero/
+// negative/wrong-type field) - e.g. loan pairs (1,2),(2,3),(3,4),(4,1) all exercise the identical
+// happy-path branch of add_loan (sut.py:244-270). It measures numeric ID diversity, which does
+// not correspond to behavioral diversity in this SUT: the business-rule-relevant axis is WHICH
+// CODE BRANCH a request exercised (accepted / rejected by a business rule / rejected for being
+// malformed), not which specific user/book numbers happened to be involved.
+//
+// DESIGN: for every create/delete REST event in the ensemble, classify it into one of
+// ACTIONS x OUTCOME_CLASSES = 8 x 3 = 24 fixed, statically-enumerated units, using ONLY two
+// fields every such event already carries (no new instrumentation, no change to lib_stories.js/
+// interfaces.library.js/dal.js/sut.py was needed for this):
+//
+// 1. data.model.name (set by every requestOneOfDirect-built variant in interfaces.library.js,
+//    e.g. "createLoan (invalid - userId is zero): 3/7" or "deleteBook (valid): 5") - its leading
+//    "<action> (" segment identifies WHICH action was attempted, and the parenthesized segment's
+//    "valid"/"invalid" prefix identifies whether the REQUEST SHAPE itself was well-formed.
+// 2. data.expectedResponseCodes - already enforced to match the SUT's real live response during
+//    `provengo sample` generation (Provengo's REST actuator fails the run on a mismatch; this
+//    project's own prior investigation (RESEARCH_SUMMARY.md, Phase 9A) established that
+//    `provengo sample` makes real live HTTP calls and the model's EventSets - e.g. AnyBookAdded,
+//    interfaces.library.js:212 - already rely on hasExpectedCode() as their success signal). So
+//    for any event that made it into a successfully-generated trace, expectedResponseCodes IS a
+//    verified, not merely-intended, record of the real outcome class.
+//
+// A shape-valid request (data.model.name's label starts with "valid") is further split by its
+// actual expectedResponseCodes: ACCEPTED if it includes 200/201, REJECTED_BY_RULE otherwise (a
+// well-formed request the SUT still rejected: a cap conflict, "Loan already exists", a
+// nonexistent-user/book reference, a 404 not-found, an already-deleted entity, etc. - sut.py's
+// own referential-existence checks, 258-260/340-342, and cap checks, 263-265, are exactly the
+// code this class targets). A shape-invalid request (label starts with "invalid") is always
+// REJECTED_MALFORMED, collapsing the model's finer missing/wrong-type/null/zero/negative/empty
+// labels into one class deliberately - see PARAMETER_COVERAGE_REDESIGN.md Phase 2/7 for why a
+// finer-grained per-reason split was considered and deferred (larger, harder-to-explain universe
+// with per-action-type reachability bookkeeping, for a resolution increase not yet shown to be
+// necessary).
+//
+// ACTIONS is exactly the SUT's 8 mutating endpoints that interfaces.library.js fuzzes with both
+// a valid and an invalid-shape variant family (createBook, createUser, createLoan, createHold,
+// deleteBook, deleteUser, deleteLoan, deleteHold) - read-only actions (readBookDetail, readLoans)
+// are deliberately EXCLUDED from the universe: their search/read endpoints always return 2xx for
+// any well-formed id (sut.py's search/get routes have no business-rule rejection branch distinct
+// from the malformed-id branch), so a REJECTED_BY_RULE cell for them would be a universe slot the
+// SUT cannot ever produce - exactly the "do not invent coverage units the model cannot exercise"
+// requirement. This was verified from sut.py's actual route bodies, not assumed.
+//////////////////////////////////////////////////////////////////////////
+
+const OUTCOME_ACTIONS = [
+    "createBook", "createUser", "createLoan", "createHold",
+    "deleteBook", "deleteUser", "deleteLoan", "deleteHold"
+];
+const OUTCOME_CLASSES = ["ACCEPTED", "REJECTED_BY_RULE", "REJECTED_MALFORMED"];
+const OUTCOME_UNIVERSE_SIZE = OUTCOME_ACTIONS.length * OUTCOME_CLASSES.length; // 24
+
+/**
+ * Classifies a single event into an "action:OUTCOME_CLASS" unit string, or null if the event
+ * isn't a recognized create/delete action event (reads, internal markers, malformed/missing
+ * fields - handled explicitly rather than throwing, per the "handle missing or malformed trace
+ * entries appropriately" requirement) or its action isn't in OUTCOME_ACTIONS.
+ *
+ * @param {Event} event
+ * @returns {string|null}
+ */
+function classifyRequestOutcome(event) {
+    const d = event && event.data;
+    const name = d && d.model && typeof d.model.name === "string" ? d.model.name : null;
+    if (!name) return null;
+
+    const parenIdx = name.indexOf(" (");
+    if (parenIdx === -1) return null;
+    const action = name.substring(0, parenIdx);
+    if (OUTCOME_ACTIONS.indexOf(action) === -1) return null;
+
+    const closeParenIdx = name.indexOf(")", parenIdx);
+    if (closeParenIdx === -1) return null;
+    const label = name.substring(parenIdx + 2, closeParenIdx);
+
+    if (label.indexOf("invalid") === 0) {
+        return action + ":REJECTED_MALFORMED";
+    }
+    if (label.indexOf("valid") !== 0) return null; // neither "valid" nor "invalid" - unrecognized shape
+
+    const codes = d.expectedResponseCodes;
+    if (!Array.isArray(codes)) return null; // malformed trace entry - no response-code info at all
+    const accepted = codes.indexOf(200) !== -1 || codes.indexOf(201) !== -1;
+    return action + (accepted ? ":ACCEPTED" : ":REJECTED_BY_RULE");
+}
+
+/**
+ * Distinct request-outcome units hit anywhere in the ensemble - a Set, so reaching the same unit
+ * many times (e.g. 10 ACCEPTED createLoan calls) only counts once, same non-double-counting
+ * principle as distinctStateFeaturesHit/parameterCoverageDetails above.
+ *
+ * @param {Event[][]} ensemble Test suite to be measured.
+ * @returns {Set<string>}
+ */
+function requestOutcomeCoverageDetails(ensemble) {
+    const hit = new Set();
+    for (let test of ensemble) {
+        for (let event of test) {
+            const unit = classifyRequestOutcome(event);
+            if (unit !== null) hit.add(unit);
+        }
+    }
+    return hit;
+}
+
+/**
+ * Request Outcome-Class Coverage, 0-100: the fraction of the fixed 24-unit
+ * (action x {ACCEPTED, REJECTED_BY_RULE, REJECTED_MALFORMED}) universe actually exercised by
+ * this ensemble. Deterministic (pure function of trace data) and monotonic (adding a trace can
+ * only add units to the Set, never remove one - so adding a trace can never lower this score).
+ *
+ * @param {Event[][]} ensemble Test suite to be ranked.
+ * @returns Request Outcome-Class coverage, 0-100.
+ */
+function requestOutcomeCoverageFunction(ensemble) {
+    return (requestOutcomeCoverageDetails(ensemble).size / OUTCOME_UNIVERSE_SIZE) * 100;
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Combined coverage V2 (2026-11-08) - State Coverage (unchanged) + the NEW Request Outcome-Class
+// Coverage above, as a two-way weighted split. This is a SEPARATE function from
+// combinedCoverageFunction/coverageBreakdown above (which still uses the OLD loan/hold-pair
+// parameterCoverageDetails, entirely unchanged) - both remain independently runnable so the old
+// and new designs can be compared on identical trace data (see PARAMETER_COVERAGE_REDESIGN.md
+// Phase 6). Nothing here modifies COVERAGE_WEIGHTS, coverageBreakdown, or combinedCoverageFunction.
+//
+// NOTE - flagged explicitly per this task's own authorization boundary, NOT silently decided:
+// the old combined function's weights object has a 3-way shape ({state, parameter:{loan,hold}})
+// because the old Parameter Coverage had two independently-weightable sub-components (loan,
+// hold). The new Parameter Coverage is a single unified score (no loan/hold split), so its
+// weights object is necessarily a simpler 2-way shape ({state, parameter}). This is a STRUCTURAL
+// consequence of the redesign, not an arbitrary choice, but the actual numeric split (provisional
+// default 0.50/0.50 below, mirroring the old default's overall state-vs-everything-else split) is
+// exactly the kind of decision this task reserves for an explicit advisor/user discussion - it is
+// NOT adopted as a final production value here, and does not touch the old COVERAGE_WEIGHTS.
+//////////////////////////////////////////////////////////////////////////
+
+const COVERAGE_WEIGHTS_V2 = {
+    state: 0.50,
+    parameter: 0.50
+};
+
+function validateCoverageWeightsV2(weights) {
+    if (!weights || typeof weights !== "object") {
+        throw new Error("combinedCoverageFunctionV2: weights must be an object");
+    }
+    const state = weights.state;
+    if (typeof state !== "number" || isNaN(state) || state < 0 || state > 1) {
+        throw new Error("combinedCoverageFunctionV2: weight 'state' must be a number in [0,1], got " + state);
+    }
+    const parameter = weights.parameter;
+    if (typeof parameter !== "number" || isNaN(parameter) || parameter < 0 || parameter > 1) {
+        throw new Error("combinedCoverageFunctionV2: weight 'parameter' must be a number in [0,1], got " + parameter);
+    }
+    if (Math.abs(state + parameter - 1) > 1e-9) {
+        throw new Error("combinedCoverageFunctionV2: weights.state + weights.parameter must sum to 1, got " + (state + parameter));
+    }
+}
+
+/**
+ * The two coverage components (each 0-1) plus the V2 combined score (0-100). Mirrors
+ * coverageBreakdown's shape/intent exactly, but for the new unified Parameter Coverage.
+ *
+ * @param {Event[][]} ensemble Test suite to be measured.
+ * @param {{state:number, parameter:number}} [weights] Defaults to COVERAGE_WEIGHTS_V2.
+ * @returns {{state:number, parameter:number, combined:number}} state/parameter in [0,1];
+ *   combined in [0,100].
+ */
+function coverageBreakdownV2(ensemble, weights) {
+    weights = weights || COVERAGE_WEIGHTS_V2;
+    validateCoverageWeightsV2(weights);
+
+    const state = distinctStateFeaturesHit(ensemble) / STATE_FEATURES.length;
+    const parameter = requestOutcomeCoverageDetails(ensemble).size / OUTCOME_UNIVERSE_SIZE;
+
+    return {
+        state: state,
+        parameter: parameter,
+        combined: 100 * (weights.state * state + weights.parameter * parameter)
+    };
+}
+
+/**
+ * Ranking-function-shaped entry point for
+ * `provengo ensemble --ranking-function=combinedCoverageFunctionV2`.
+ *
+ * @param {Event[][]} ensemble Test suite to be ranked.
+ * @returns Combined coverage (V2), 0-100.
+ */
+function combinedCoverageFunctionV2(ensemble) {
+    return coverageBreakdownV2(ensemble, COVERAGE_WEIGHTS_V2).combined;
+}
