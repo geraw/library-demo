@@ -150,47 +150,117 @@ function classifyCtdStringValue(raw) {
     return raw === "" ? "EMPTY" : "VALID";
 }
 
-// NOT YET ADAPTED to single-event-actions: classifyCtdCombination/ctdExtractRawValues/
-// CTD_ACTION_SPEC below still assume the old data.model.name + body/path-tail shape, which no
-// longer exists, so CTD Parameter Coverage silently reads 0 until this section is redesigned.
+// Adapted to single-event-actions (see interfaces.library.js): action identity comes from HTTP
+// verb + URL path (data.model no longer exists), and every action's logical ids live in
+// data.parameters uniformly - title/name are the one exception, carried only in data.body.
+//
+// DELETED is new: a deleted entity's id is numerically identical to a currently-valid one (same
+// small logical id), so it cannot be told apart from VALID by value alone. The only signal is the
+// rejecting story's own data.parameters.description text ("... no longer exists" vs "... does not
+// exist") - written by the specific interface function called (tryTo*WithDeleted* vs
+// tryTo*WithNonexistent*) at construction time, not derived from the SUT's actual response. This
+// keeps classification an event-local, single-event decision (no cross-trace history needed) and
+// keeps classifying the submitted request's intent, not its outcome - same as every other class.
 
-// Per-action factor spec: where to read submitted value(s) from (JSON body for create actions;
-// trailing URL path segments for delete actions), and which classifier applies, in field order.
+// Library-specific: maps (HTTP verb, URL path shape) to an action name. No data.model to read
+// anymore, so this replaces the old model.name-prefix lookup entirely.
+var CTD_ACTION_ROUTES = [
+    { method: "POST", path: /^\/books$/, action: "createBook" },
+    { method: "POST", path: /^\/users$/, action: "createUser" },
+    { method: "POST", path: /^\/loans$/, action: "createLoan" },
+    { method: "POST", path: /^\/holds$/, action: "createHold" },
+    { method: "DELETE", path: /^\/books\/[^/]+$/, action: "deleteBook" },
+    { method: "DELETE", path: /^\/users\/[^/]+$/, action: "deleteUser" },
+    { method: "DELETE", path: /^\/holds\/[^/]+$/, action: "deleteHold" },
+    { method: "DELETE", path: /^\/loans\/[^/]+\/[^/]+$/, action: "deleteLoan" }
+];
+
+// Per-action factor spec: where to read each field's submitted value from, which generic
+// classifier applies, and (for id fields) the description pattern that means "this field
+// specifically refers to a deleted entity" - library-specific, since the wording is this
+// project's own. deleteLoan is "joint": its (userId, bookId) stand for one loan relationship, not
+// two independently-classifiable fields - confirmed from tryToDeleteNonexistingLoanAndExpectError/
+// tryToDeleteDeletedLoanAndExpectError, which always send both ids the same way (both plain, or
+// both RTV-resolved) - no generator produces "one side deleted, the other fine" for a loan delete.
 var CTD_ACTION_SPEC = {
-    createBook: { kind: "body", fields: ["title"], classifiers: [classifyCtdStringValue] },
-    createUser: { kind: "body", fields: ["name"], classifiers: [classifyCtdStringValue] },
-    createLoan: { kind: "body", fields: ["userId", "bookId"], classifiers: [classifyCtdIdValue, classifyCtdIdValue] },
-    createHold: { kind: "body", fields: ["userId", "bookId"], classifiers: [classifyCtdIdValue, classifyCtdIdValue] },
-    deleteBook: { kind: "pathTail", count: 1, classifiers: [classifyCtdIdValue] },
-    deleteUser: { kind: "pathTail", count: 1, classifiers: [classifyCtdIdValue] },
-    deleteHold: { kind: "pathTail", count: 1, classifiers: [classifyCtdIdValue] },
-    deleteLoan: { kind: "pathTail", count: 2, classifiers: [classifyCtdIdValue, classifyCtdIdValue] }
+    createBook: { fields: [{ name: "title", source: "body", classifier: classifyCtdStringValue }] },
+    createUser: { fields: [{ name: "name", source: "body", classifier: classifyCtdStringValue }] },
+    createLoan: {
+        fields: [
+            { name: "userId", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the reader no longer exists/ },
+            { name: "bookId", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the book no longer exists/ }
+        ]
+    },
+    createHold: {
+        fields: [
+            { name: "userId", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the reader no longer exists/ },
+            { name: "bookId", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the book no longer exists/ }
+        ]
+    },
+    deleteBook: { fields: [{ name: "id", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the book no longer exists/ }] },
+    deleteUser: { fields: [{ name: "id", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the reader no longer exists/ }] },
+    deleteHold: { fields: [{ name: "id", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the hold no longer exists/ }] },
+    deleteLoan: { joint: true, deletedPattern: /the loan no longer exists/, nonexistentPattern: /the loan does not exist/ }
 };
 
 /**
- * Reads the raw submitted value(s) for an action's factors off the event - data.body (parsed) for
- * create actions, or trailing URL path segment(s) for delete actions. Returns null if the event
- * doesn't carry what this spec needs.
+ * Reads one field's raw submitted value per its spec entry's declared source: data.parameters
+ * (every single-event action's logical ids, and description) or data.body (JSON-parsed - title/
+ * name are not carried in parameters). Returns undefined if the event doesn't carry it.
  *
  * @param {Event} event
- * @param {{kind:string, fields?:string[], count?:number}} spec
+ * @param {{name:string, source:string}} fieldSpec
+ * @returns {*}
+ */
+function ctdExtractFieldValue(event, fieldSpec) {
+    const d = event && event.data;
+    if (!d) return undefined;
+    if (fieldSpec.source === "parameters") {
+        return d.parameters ? d.parameters[fieldSpec.name] : undefined;
+    }
+    if (typeof d.body !== "string") return undefined;
+    let parsed;
+    try { parsed = JSON.parse(d.body); } catch (e) { return undefined; }
+    return parsed && typeof parsed === "object" ? parsed[fieldSpec.name] : undefined;
+}
+
+/**
+ * Reads the raw submitted value(s) for a (non-joint) action's fields off the event, in field
+ * order. Returns null for a joint spec - those are classified directly from description text, not
+ * via per-field raw values.
+ *
+ * @param {Event} event
+ * @param {Object} spec One CTD_ACTION_SPEC entry.
  * @returns {Array<*>|null}
  */
 function ctdExtractRawValues(event, spec) {
     const d = event && event.data;
-    if (!d) return null;
-    if (spec.kind === "body") {
-        if (typeof d.body !== "string") return null;
-        let parsed;
-        try { parsed = JSON.parse(d.body); } catch (e) { return null; }
-        if (!parsed || typeof parsed !== "object") return null;
-        return spec.fields.map(function (f) { return parsed[f]; });
+    if (!d || spec.joint) return null;
+    return spec.fields.map(function (f) { return ctdExtractFieldValue(event, f); });
+}
+
+/**
+ * Identifies the action an event performs from its HTTP verb + URL path, per CTD_ACTION_ROUTES.
+ * Returns null for anything else (reads, unrecognized routes, or malformed/missing method/url).
+ *
+ * @param {Event} event
+ * @returns {string|null}
+ */
+function ctdIdentifyAction(event) {
+    const d = event && event.data;
+    if (!d || typeof d.method !== "string" || typeof d.url !== "string") return null;
+    let path;
+    try { path = "/" + d.url.split("://")[1].split("/").slice(1).join("/").split("?")[0]; }
+    catch (e) { return null; }
+    // Indexed directly (not via an intermediate per-iteration const) - Rhino caches that
+    // intermediate binding's first value across the whole loop instead of re-reading it on every
+    // iteration, so every event would otherwise be tested only against CTD_ACTION_ROUTES[0].
+    for (let i = 0; i < CTD_ACTION_ROUTES.length; i++) {
+        if (d.method === CTD_ACTION_ROUTES[i].method && CTD_ACTION_ROUTES[i].path.test(path)) {
+            return CTD_ACTION_ROUTES[i].action;
+        }
     }
-    // pathTail
-    if (typeof d.url !== "string") return null;
-    const segments = d.url.split("/").filter(function (s) { return s.length > 0; });
-    if (segments.length < spec.count) return null;
-    return segments.slice(segments.length - spec.count);
+    return null;
 }
 
 /**
@@ -201,59 +271,58 @@ function ctdExtractRawValues(event, spec) {
  * @returns {string|null}
  */
 function classifyCtdCombination(event) {
-    const d = event && event.data;
-    const name = d && d.model && typeof d.model.name === "string" ? d.model.name : null;
-    if (!name) return null;
-
-    const parenIdx = name.indexOf(" (");
-    if (parenIdx === -1) return null;
-    const action = name.substring(0, parenIdx);
+    const action = ctdIdentifyAction(event);
+    if (!action) return null;
     const spec = CTD_ACTION_SPEC[action];
     if (!spec) return null;
+    const d = event.data;
+    const description = (d.parameters && typeof d.parameters.description === "string") ? d.parameters.description : "";
+
+    if (spec.joint) {
+        let cls = "VALID";
+        if (spec.deletedPattern.test(description)) cls = "DELETED";
+        else if (spec.nonexistentPattern.test(description)) cls = "VALID_NONEXISTENT";
+        return action + ":" + cls;
+    }
 
     const raws = ctdExtractRawValues(event, spec);
     if (raws === null) return null;
 
-    const classes = raws.map(function (v, i) { return spec.classifiers[i](v); });
+    const classes = raws.map(function (v, i) {
+        const fieldSpec = spec.fields[i];
+        let cls = fieldSpec.classifier(v);
+        if (cls === "VALID" && fieldSpec.deletedPattern && fieldSpec.deletedPattern.test(description)) {
+            cls = "DELETED";
+        }
+        return cls;
+    });
     return action + ":" + classes.join(",");
 }
 
-// The feasible-combination universe for each action, enumerated directly rather than computed as
-// a cross-product of classes, since not every combination is reachable by the test generators.
+// The feasible-combination universe for each action, enumerated directly from the actual
+// generator functions in interfaces.library.js (tryTo*WithNonexistent*/tryTo*WithDeleted* pairs),
+// not a cross-product of theoretical classes - MISSING/NULL/WRONG_TYPE/OUT_OF_RANGE classes are
+// unreachable now that the fuzzing/variant layer is gone (classifyCtdIdValue/classifyCtdStringValue
+// still produce them if given such a value - no generator does, so they stay generic/unused).
 var CTD_FEASIBLE_COMBINATIONS_BY_ACTION = {
-    createBook: ["VALID", "MISSING", "WRONG_TYPE", "NULL", "EMPTY"],
-    createUser: ["VALID", "MISSING", "WRONG_TYPE", "NULL", "EMPTY"],
-    // (userId, bookId); includes combinations where one or both ids are VALID_NONEXISTENT.
+    createBook: ["VALID"],
+    createUser: ["VALID"],
+    // (userId, bookId); DELETED,DELETED and DELETED,VALID_NONEXISTENT are not feasible - no
+    // generator (tryToCreateLoanWithDeletedUserAndBookAndExpectError etc.) produces them.
     createLoan: [
-        "VALID,VALID", "VALID,MISSING", "MISSING,VALID", "MISSING,MISSING",
-        "WRONG_TYPE,VALID", "VALID,WRONG_TYPE", "WRONG_TYPE,WRONG_TYPE",
-        "NULL,VALID", "VALID,NULL", "OUT_OF_RANGE,VALID", "VALID,OUT_OF_RANGE",
-        "VALID_NONEXISTENT,VALID", "VALID_NONEXISTENT,MISSING", "VALID_NONEXISTENT,WRONG_TYPE",
-        "VALID_NONEXISTENT,NULL", "VALID_NONEXISTENT,OUT_OF_RANGE",
-        "VALID,VALID_NONEXISTENT", "MISSING,VALID_NONEXISTENT", "WRONG_TYPE,VALID_NONEXISTENT",
-        "NULL,VALID_NONEXISTENT", "OUT_OF_RANGE,VALID_NONEXISTENT",
-        "VALID_NONEXISTENT,VALID_NONEXISTENT"
+        "VALID,VALID", "VALID,VALID_NONEXISTENT", "VALID_NONEXISTENT,VALID", "VALID_NONEXISTENT,VALID_NONEXISTENT",
+        "DELETED,VALID", "VALID,DELETED"
     ],
     // (userId, bookId); structurally identical to createLoan.
     createHold: [
-        "VALID,VALID", "VALID,MISSING", "MISSING,VALID", "MISSING,MISSING",
-        "WRONG_TYPE,VALID", "VALID,WRONG_TYPE", "WRONG_TYPE,WRONG_TYPE",
-        "NULL,VALID", "VALID,NULL", "OUT_OF_RANGE,VALID", "VALID,OUT_OF_RANGE",
-        "VALID_NONEXISTENT,VALID", "VALID_NONEXISTENT,MISSING", "VALID_NONEXISTENT,WRONG_TYPE",
-        "VALID_NONEXISTENT,NULL", "VALID_NONEXISTENT,OUT_OF_RANGE",
-        "VALID,VALID_NONEXISTENT", "MISSING,VALID_NONEXISTENT", "WRONG_TYPE,VALID_NONEXISTENT",
-        "NULL,VALID_NONEXISTENT", "OUT_OF_RANGE,VALID_NONEXISTENT",
-        "VALID_NONEXISTENT,VALID_NONEXISTENT"
+        "VALID,VALID", "VALID,VALID_NONEXISTENT", "VALID_NONEXISTENT,VALID", "VALID_NONEXISTENT,VALID_NONEXISTENT",
+        "DELETED,VALID", "VALID,DELETED"
     ],
-    // Single path id; MISSING/NULL/EMPTY aren't feasible for a URL path segment.
-    deleteBook: ["VALID", "WRONG_TYPE", "OUT_OF_RANGE", "VALID_NONEXISTENT"],
-    deleteUser: ["VALID", "WRONG_TYPE", "OUT_OF_RANGE", "VALID_NONEXISTENT"],
-    deleteHold: ["VALID", "WRONG_TYPE", "OUT_OF_RANGE", "VALID_NONEXISTENT"],
-    // (userId, bookId) as URL path parameters; no single-field-nonexistent combinations here.
-    deleteLoan: [
-        "VALID,VALID", "WRONG_TYPE,VALID", "VALID,WRONG_TYPE",
-        "OUT_OF_RANGE,VALID", "VALID,OUT_OF_RANGE", "VALID_NONEXISTENT,VALID_NONEXISTENT"
-    ]
+    deleteBook: ["VALID", "VALID_NONEXISTENT", "DELETED"],
+    deleteUser: ["VALID", "VALID_NONEXISTENT", "DELETED"],
+    deleteHold: ["VALID", "VALID_NONEXISTENT", "DELETED"],
+    // Joint relationship class - see CTD_ACTION_SPEC.deleteLoan's comment.
+    deleteLoan: ["VALID", "VALID_NONEXISTENT", "DELETED"]
 };
 
 var CTD_UNIVERSE = (function () {
@@ -270,7 +339,7 @@ var CTD_UNIVERSE = (function () {
     return units;
 })();
 var CTD_UNIVERSE_SET = new Set(CTD_UNIVERSE);
-var CTD_UNIVERSE_SIZE = CTD_UNIVERSE.length; // 72
+var CTD_UNIVERSE_SIZE = CTD_UNIVERSE.length; // 26
 
 /**
  * Distinct feasible CTD combinations hit (Set - repeats count once), plus any classified
@@ -299,7 +368,7 @@ function ctdParameterCoverageDetails(ensemble) {
 }
 
 /**
- * CTD Parameter Coverage, 0-100: fraction of the fixed 72-unit feasible-combination universe
+ * CTD Parameter Coverage, 0-100: fraction of the fixed 26-unit feasible-combination universe
  * attempted by this ensemble (accepted or rejected). Deterministic, monotonic, 0 for an empty
  * ensemble.
  *
@@ -323,16 +392,17 @@ function ctdParameterCoverageBreakdown(ensemble) {
     const details = ctdParameterCoverageDetails(ensemble);
     const actions = Object.keys(CTD_FEASIBLE_COMBINATIONS_BY_ACTION);
     const perAction = {};
+    // Indexed directly (not via an intermediate per-iteration const) - same Rhino caching issue
+    // as ctdIdentifyAction above: an intermediate const bound to actions[i]/the combos array
+    // would keep its first value for the whole loop instead of being re-read per iteration.
     for (let i = 0; i < actions.length; i++) {
-        const action = actions[i];
-        const combos = CTD_FEASIBLE_COMBINATIONS_BY_ACTION[action];
         const hitCombos = [];
         const missingCombos = [];
-        for (let j = 0; j < combos.length; j++) {
-            const unit = action + ":" + combos[j];
-            (details.hit.has(unit) ? hitCombos : missingCombos).push(combos[j]);
+        for (let j = 0; j < CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]].length; j++) {
+            const unit = actions[i] + ":" + CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]][j];
+            (details.hit.has(unit) ? hitCombos : missingCombos).push(CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]][j]);
         }
-        perAction[action] = { hit: hitCombos, missing: missingCombos, universeSize: combos.length };
+        perAction[actions[i]] = { hit: hitCombos, missing: missingCombos, universeSize: CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]].length };
     }
     return {
         unitsHit: details.hit.size,

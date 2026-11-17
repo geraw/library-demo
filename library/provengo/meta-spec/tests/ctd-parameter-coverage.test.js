@@ -1,8 +1,9 @@
 // Standalone edge-case test harness for library/provengo/meta-spec/ensemble-code.js's CTD
-// Parameter Coverage design (classifyCtdIdValue / classifyCtdStringValue / classifyCtdCombination /
-// ctdParameterCoverageDetails / ctdParameterCoverageFunction / ctdParameterCoverageBreakdown, and
-// coverageBreakdownV3/combinedCoverageFunctionV3's repointed parameter term) - run via plain Node
-// (not the Provengo CLI), mirrors the other *.test.js harnesses in this directory.
+// Parameter Coverage design, redesigned for the single-event-actions event shape (classifyCtdIdValue
+// / classifyCtdStringValue / ctdIdentifyAction / ctdExtractFieldValue / ctdExtractRawValues /
+// classifyCtdCombination / ctdParameterCoverageDetails / ctdParameterCoverageFunction /
+// ctdParameterCoverageBreakdown, and coverageBreakdownV3/combinedCoverageFunctionV3's parameter
+// term) - run via plain Node (not the Provengo CLI), mirrors the other *.test.js harnesses here.
 // Run with: node ctd-parameter-coverage.test.js
 const fs = require("fs");
 const vm = require("vm");
@@ -27,67 +28,54 @@ function assertNull(actual, label) {
   assertTrue(actual === null, label + " (got " + JSON.stringify(actual) + ")");
 }
 
-// Builds a create-action event exactly as buildRestEvent/requestOneOfDirect really produce it:
-// data.model.name carries "<action> (<label>): <id>", data.body carries the submitted JSON body
-// as a STRING (interfaces.library.js:62 - data.body = JSON.stringify(options.body)).
-function bodyEvent(action, label, bodyObj, expectedResponseCodes) {
-  return {
-    name: "POST",
-    data: {
-      lib: "REST",
-      model: { name: action + " (" + label + "): 1", valid: label.indexOf("valid") === 0 && label.indexOf("invalid") !== 0 },
-      body: JSON.stringify(bodyObj),
-      expectedResponseCodes: expectedResponseCodes
-    }
-  };
+// Builds a real single-event-actions REST event exactly as interfaces.library.js actually
+// produces it (verified against a live `provengo sample` run on this branch): data.method/url
+// carry the verb and full URL (an "@{...}" RTV template or a literal id in the path), data.
+// parameters carries the logical ids/description for BOTH create and delete alike, data.body
+// (JSON string) carries only title/name - never ids.
+function restEvent(method, url, parameters, body, codes) {
+  const data = { lib: "REST", method: method, url: url, parameters: parameters, expectedResponseCodes: codes };
+  if (body !== undefined) data.body = JSON.stringify(body);
+  return { name: method, data: data };
 }
 
-// Builds a delete-action event exactly as deleteBook/deleteUser/deleteHold/deleteLoan really
-// produce it: data.url carries the full path (base URL + resource path), the id(s) as trailing
-// path segments - either an RTV template ("@{BOOK3}") or a literal invalid/nonexistent token.
-function pathEvent(action, label, url, expectedResponseCodes) {
-  return {
-    name: "DELETE",
-    data: {
-      lib: "REST",
-      model: { name: action + " (" + label + "): 1", valid: label === "valid" },
-      url: "http://localhost:23242" + url,
-      expectedResponseCodes: expectedResponseCodes
-    }
-  };
-}
+const BASE = "http://localhost:23242";
 
 // ---------------------------------------------------------------------------------------------
 // 1. Equivalent requests with different concrete IDs produce the same coverage item (symmetry).
 // ---------------------------------------------------------------------------------------------
 {
-  const e1 = bodyEvent("createLoan", "valid-standard", { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201]);
-  const e2 = bodyEvent("createLoan", "valid-standard", { userId: "@{USER3}", bookId: "@{BOOK4}" }, [201]);
-  assertEqual(sandbox.classifyCtdCombination(e1), "createLoan:VALID,VALID", "T1a: createLoan with USER1/BOOK1 classifies to createLoan:VALID,VALID");
-  assertEqual(sandbox.classifyCtdCombination(e1), sandbox.classifyCtdCombination(e2), "T1b: USER1/BOOK1 and USER3/BOOK4 (different concrete ids, same symmetry class) classify identically");
+  const e1 = restEvent("POST", BASE + "/loans", { description: "Create: Loan 1/1", userId: 1, bookId: 1 }, { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201]);
+  const e2 = restEvent("POST", BASE + "/loans", { description: "Create: Loan 3/4", userId: 3, bookId: 4 }, { userId: "@{USER3}", bookId: "@{BOOK4}" }, [201]);
+  assertEqual(sandbox.classifyCtdCombination(e1), "createLoan:VALID,VALID", "T1a: createLoan with ids 1/1 classifies to createLoan:VALID,VALID");
+  assertEqual(sandbox.classifyCtdCombination(e1), sandbox.classifyCtdCombination(e2), "T1b: ids 1/1 and 3/4 (different concrete ids, same symmetry class) classify identically");
 
-  const h1 = pathEvent("deleteBook", "valid", "/books/@{BOOK1}", [200]);
-  const h2 = pathEvent("deleteBook", "valid", "/books/@{BOOK4}", [200]);
-  assertEqual(sandbox.classifyCtdCombination(h1), sandbox.classifyCtdCombination(h2), "T1c: deleteBook with BOOK1 vs BOOK4 (different concrete ids) classify identically");
+  const h1 = restEvent("DELETE", BASE + "/books/@{BOOK1}", { description: "Delete: Book 1", id: 1 }, undefined, [200]);
+  const h2 = restEvent("DELETE", BASE + "/books/@{BOOK4}", { description: "Delete: Book 4", id: 4 }, undefined, [200]);
+  assertEqual(sandbox.classifyCtdCombination(h1), sandbox.classifyCtdCombination(h2), "T1c: deleteBook with id 1 vs id 4 (different concrete ids) classify identically");
 }
 
 // ---------------------------------------------------------------------------------------------
 // 2. Meaningfully different parameter combinations produce different items.
 // ---------------------------------------------------------------------------------------------
 {
-  const valid = bodyEvent("createLoan", "valid-standard", { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201]);
-  const missingBook = bodyEvent("createLoan", "invalid - missing bookId", { userId: "@{USER1}" }, [400]);
-  const zeroUser = bodyEvent("createLoan", "invalid - userId is zero", { userId: 0, bookId: "@{BOOK1}" }, [400]);
+  const valid = restEvent("POST", BASE + "/loans", { description: "Create: Loan 1/1", userId: 1, bookId: 1 }, { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201]);
+  const nonexistentBook = restEvent("POST", BASE + "/loans",
+    { description: "Verify: create Loan 1/1000000002 is rejected because the book does not exist", userId: 1, bookId: 1000000002 },
+    { userId: "@{USER1}", bookId: 1000000002 }, [400]);
+  const deletedBook = restEvent("POST", BASE + "/loans",
+    { description: "Verify: create Loan 1/1 is rejected because the book no longer exists", userId: 1, bookId: 1 },
+    { userId: "@{USER1}", bookId: "@{BOOK1}" }, [400]);
   assertEqual(sandbox.classifyCtdCombination(valid), "createLoan:VALID,VALID", "T2a: a fully valid createLoan classifies to VALID,VALID");
-  assertEqual(sandbox.classifyCtdCombination(missingBook), "createLoan:VALID,MISSING", "T2b: missing bookId classifies to VALID,MISSING");
-  assertEqual(sandbox.classifyCtdCombination(zeroUser), "createLoan:OUT_OF_RANGE,VALID", "T2c: userId=0 classifies to OUT_OF_RANGE,VALID");
-  assertTrue(sandbox.classifyCtdCombination(valid) !== sandbox.classifyCtdCombination(missingBook) &&
-    sandbox.classifyCtdCombination(missingBook) !== sandbox.classifyCtdCombination(zeroUser),
+  assertEqual(sandbox.classifyCtdCombination(nonexistentBook), "createLoan:VALID,VALID_NONEXISTENT", "T2b: a never-created bookId classifies to VALID,VALID_NONEXISTENT");
+  assertEqual(sandbox.classifyCtdCombination(deletedBook), "createLoan:VALID,DELETED", "T2c: a deleted bookId (same numeric id as a valid one) classifies to VALID,DELETED");
+  assertTrue(sandbox.classifyCtdCombination(valid) !== sandbox.classifyCtdCombination(nonexistentBook) &&
+    sandbox.classifyCtdCombination(nonexistentBook) !== sandbox.classifyCtdCombination(deletedBook),
     "T2d: three behaviorally different combinations all classify to three different units");
 }
 
 // ---------------------------------------------------------------------------------------------
-// 3. Valid and invalid parameter classes are distinguished.
+// 3. Generic value classifiers (unchanged - no concrete failing case required a change here).
 // ---------------------------------------------------------------------------------------------
 {
   assertEqual(sandbox.classifyCtdIdValue("@{USER1}"), "VALID", "T3a: an RTV template is VALID");
@@ -99,31 +87,40 @@ function pathEvent(action, label, url, expectedResponseCodes) {
   assertEqual(sandbox.classifyCtdIdValue({ val: 1 }), "WRONG_TYPE", "T3g: a plain object is WRONG_TYPE");
   assertEqual(sandbox.classifyCtdIdValue("bad-user-id"), "WRONG_TYPE", "T3h: a non-numeric, non-template string is WRONG_TYPE");
   assertEqual(sandbox.classifyCtdIdValue(1000000000), "VALID_NONEXISTENT", "T3i: a generateMissingId-scale number (>= 1e6) is VALID_NONEXISTENT");
-  assertEqual(sandbox.classifyCtdIdValue(999999), "VALID", "T3j: the SUT's own real id ceiling (999999, sut.py's _ID_MAX) is still VALID, not VALID_NONEXISTENT");
+  assertEqual(sandbox.classifyCtdIdValue(999999), "VALID", "T3j: the SUT's own real id ceiling (999999) is still VALID, not VALID_NONEXISTENT");
   assertEqual(sandbox.classifyCtdStringValue(""), "EMPTY", "T3k: an empty string is EMPTY (string classifier)");
   assertEqual(sandbox.classifyCtdStringValue("My Book"), "VALID", "T3l: a non-empty string is VALID");
   assertEqual(sandbox.classifyCtdStringValue(12345), "WRONG_TYPE", "T3m: a number where a string is expected is WRONG_TYPE");
+  assertEqual(sandbox.classifyCtdIdValue(1000000), "VALID_NONEXISTENT", "T3n: the threshold value itself (1000000) is VALID_NONEXISTENT, not VALID");
 }
 
 // ---------------------------------------------------------------------------------------------
-// 4. A request with two invalid fields is classified using BOTH submitted fields, regardless of
-//    the SUT's short-circuit validation (sut.py validates userId then bookId, returning on the
-//    first failure - the response alone could never prove bookId was also invalid).
+// 4. DELETED vs VALID_NONEXISTENT with an IDENTICAL numeric id - the core new distinction. The id
+//    value alone (1) cannot tell these apart; only the event's own description text can.
 // ---------------------------------------------------------------------------------------------
 {
-  // Mirrors interfaces.library.js:529's real "multiple wrong types" variant exactly: both fields
-  // wrong type, but expectedResponseCodes is just [400] - a single generic rejection code, the
-  // same code a SINGLE-field failure would also carry. The classifier must not need more than this.
-  const dualInvalid = bodyEvent("createLoan", "invalid - multiple wrong types", { userId: true, bookId: false }, [400]);
-  assertEqual(sandbox.classifyCtdCombination(dualInvalid), "createLoan:WRONG_TYPE,WRONG_TYPE",
-    "T4: a request with BOTH userId and bookId wrong-typed classifies as WRONG_TYPE,WRONG_TYPE from the submitted body alone - not inferred from (and not contradicted by) the SUT's single-field-only rejection response");
+  const sameId = 1;
+  const validDelete = restEvent("DELETE", BASE + "/books/@{BOOK1}", { description: "Delete: Book 1", id: sameId }, undefined, [200]);
+  const deletedAgain = restEvent("DELETE", BASE + "/books/@{BOOK1}",
+    { description: "Verify: delete Book 1 is rejected because the book no longer exists", id: sameId }, undefined, [404]);
+  const businessBlocked = restEvent("DELETE", BASE + "/books/@{BOOK1}",
+    { description: "Verify: delete Book 1 is rejected because the book is on loan or on hold", id: sameId }, undefined, [400]);
+  assertEqual(sandbox.classifyCtdCombination(validDelete), "deleteBook:VALID", "T4a: a successful delete (id=1) classifies to VALID");
+  assertEqual(sandbox.classifyCtdCombination(deletedAgain), "deleteBook:DELETED", "T4b: the SAME id=1, now already deleted, classifies to DELETED - not VALID, purely from the description text");
+  assertEqual(sandbox.classifyCtdCombination(businessBlocked), "deleteBook:VALID",
+    "T4c: id=1 rejected for a business reason (not deleted/nonexistent) stays VALID - a business rejection shares the successful-case's class, same design philosophy as before");
+
+  // A never-created id (large, distinct value) must NOT also match a deletedPattern by accident.
+  const nonexistent = restEvent("DELETE", BASE + "/books/1000000003",
+    { description: "Verify: delete Book 1000000003 is rejected because the book does not exist", id: 1000000003 }, undefined, [404]);
+  assertEqual(sandbox.classifyCtdCombination(nonexistent), "deleteBook:VALID_NONEXISTENT", "T4d: a never-created (large) id classifies to VALID_NONEXISTENT, distinct from DELETED");
 }
 
 // ---------------------------------------------------------------------------------------------
 // 5. Duplicate occurrences do not increase distinct-combination coverage (no repetition bonus).
 // ---------------------------------------------------------------------------------------------
 {
-  const e = bodyEvent("createLoan", "valid-standard", { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201]);
+  const e = restEvent("POST", BASE + "/loans", { description: "Create: Loan 1/1", userId: 1, bookId: 1 }, { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201]);
   const once = sandbox.ctdParameterCoverageFunction([[e]]);
   const fiveTimes = sandbox.ctdParameterCoverageFunction([[e, e, e, e, e]]);
   const acrossTraces = sandbox.ctdParameterCoverageFunction([[e], [e], [e]]);
@@ -133,78 +130,88 @@ function pathEvent(action, label, url, expectedResponseCodes) {
 }
 
 // ---------------------------------------------------------------------------------------------
-// 6. Impossible combinations are excluded from the universe (not counted, not in the denominator).
+// 6. Infeasible combinations: no generator produces DELETED,DELETED or DELETED,VALID_NONEXISTENT
+//    for createLoan/createHold (verified against interfaces.library.js: no
+//    tryToCreateLoanWithDeletedUserAndBookAndExpectError exists). The classifier still reports
+//    them as real, well-defined combinations, but they must stay outside the declared universe.
 // ---------------------------------------------------------------------------------------------
 {
-  // No real generator ever makes BOTH userId and bookId OUT_OF_RANGE simultaneously (verified
-  // against interfaces.library.js's own invalid-case lists) - construct it directly to confirm the
-  // classifier still reports it (it IS a real, well-defined combination), but that it is tracked
-  // as "outside the declared universe" and never counted towards the score.
-  const impossible = bodyEvent("createLoan", "invalid - synthetic-both-out-of-range", { userId: 0, bookId: -1 }, [400]);
-  const details = sandbox.ctdParameterCoverageDetails([[impossible]]);
-  assertTrue(details.outsideUniverse.has("createLoan:OUT_OF_RANGE,OUT_OF_RANGE"), "T6a: a combination no real variant generator constructs is recorded as outsideUniverse");
-  assertTrue(!details.hit.has("createLoan:OUT_OF_RANGE,OUT_OF_RANGE"), "T6b: that same combination is NOT counted as a hit");
-  assertEqual(sandbox.ctdParameterCoverageFunction([[impossible]]), 0, "T6c: an ensemble containing only an outside-universe combination scores 0, not a phantom positive score");
-  assertTrue(sandbox.CTD_UNIVERSE.indexOf("createLoan:OUT_OF_RANGE,OUT_OF_RANGE") === -1, "T6d: the declared universe itself does not list this combination");
-  assertEqual(sandbox.CTD_UNIVERSE_SIZE, 72, "T6e: the total declared universe size is exactly 72 (5+5+22+22+4+4+4+6), matching the documented enumeration");
+  const bothDeleted = restEvent("POST", BASE + "/loans",
+    { description: "Verify: create Loan 1/1 is rejected because the reader no longer exists and the book no longer exists", userId: 1, bookId: 1 },
+    { userId: "@{USER1}", bookId: "@{BOOK1}" }, [400]);
+  const details = sandbox.ctdParameterCoverageDetails([[bothDeleted]]);
+  assertEqual(sandbox.classifyCtdCombination(bothDeleted), "createLoan:DELETED,DELETED", "T6a: DELETED,DELETED is a real, well-defined combination the classifier can produce");
+  assertTrue(details.outsideUniverse.has("createLoan:DELETED,DELETED"), "T6b: but no generator produces it, so it is recorded as outsideUniverse");
+  assertTrue(!details.hit.has("createLoan:DELETED,DELETED"), "T6c: and it is NOT counted as a hit");
+  assertEqual(sandbox.ctdParameterCoverageFunction([[bothDeleted]]), 0, "T6d: an ensemble containing only an outside-universe combination scores 0, not a phantom positive score");
+  assertTrue(sandbox.CTD_UNIVERSE.indexOf("createLoan:DELETED,DELETED") === -1, "T6e: the declared universe itself does not list DELETED,DELETED");
+  assertEqual(sandbox.CTD_UNIVERSE_SIZE, 26, "T6f: the total declared universe size is exactly 26 (1+1+6+6+3+3+3+3), derived from the actual generator functions, not assumed");
 }
 
 // ---------------------------------------------------------------------------------------------
-// 7. The score stays within 0-100, including for an empty ensemble.
+// 7. The score stays within 0-100, including for an empty ensemble, and hitting all 26 declared
+//    units scores exactly 100.
 // ---------------------------------------------------------------------------------------------
 {
   assertEqual(sandbox.ctdParameterCoverageFunction([[]]), 0, "T7a: an empty ensemble (no events) scores 0");
   assertEqual(sandbox.ctdParameterCoverageFunction([]), 0, "T7b: an ensemble with zero traces scores 0");
 
-  // Build one event per declared universe unit (every action/combination at least once) -> 100.
-  const allUnitEvents = [];
-  const actions = Object.keys(sandbox.CTD_FEASIBLE_COMBINATIONS_BY_ACTION);
-  const isPathAction = { deleteBook: true, deleteUser: true, deleteHold: true, deleteLoan: true };
-  function rawForClass(cls) {
-    if (cls === "MISSING") return undefined;
-    if (cls === "NULL") return null;
-    if (cls === "WRONG_TYPE") return true;
-    if (cls === "OUT_OF_RANGE") return 0;
-    if (cls === "VALID_NONEXISTENT") return 1000000005;
-    if (cls === "VALID") return "@{USER1}";
-    if (cls === "EMPTY") return "";
-    return "unexpected-class:" + cls;
+  // One event per declared universe unit, built directly from each action's real wire shape.
+  function idRawForClass(cls, n) {
+    if (cls === "VALID") return n;
+    if (cls === "VALID_NONEXISTENT") return 1000000000 + n;
+    if (cls === "DELETED") return n; // same numeric range as VALID - see §4
+    throw new Error("unexpected id class " + cls);
   }
-  for (const action of actions) {
+  function descriptionForField(entityWord, cls) {
+    if (cls === "DELETED") return "the " + entityWord + " no longer exists";
+    if (cls === "VALID_NONEXISTENT") return "the " + entityWord + " does not exist";
+    return "ok";
+  }
+  const allUnitEvents = [];
+  const pairActions = { createLoan: ["reader", "book"], createHold: ["reader", "book"] };
+  const singleIdActions = { deleteBook: "book", deleteUser: "reader", deleteHold: "hold" };
+  for (const action of Object.keys(sandbox.CTD_FEASIBLE_COMBINATIONS_BY_ACTION)) {
     for (const combo of sandbox.CTD_FEASIBLE_COMBINATIONS_BY_ACTION[action]) {
-      const classes = combo.split(",");
-      if (isPathAction[action]) {
-        const segs = classes.map(function (c) {
-          const v = rawForClass(c);
-          return v === undefined ? "MISSING_PLACEHOLDER" : String(v);
-        });
-        allUnitEvents.push(pathEvent(action, "universe-fill", "/x/" + segs.join("/"), [200]));
-      } else {
-        const fieldNames = action === "createBook" ? ["title"] : action === "createUser" ? ["name"] : ["userId", "bookId"];
-        const body = {};
-        classes.forEach(function (c, i) {
-          const v = rawForClass(c);
-          if (v !== undefined) body[fieldNames[i]] = v;
-        });
-        allUnitEvents.push(bodyEvent(action, "universe-fill", body, [201]));
+      if (action === "createBook") { allUnitEvents.push(restEvent("POST", BASE + "/books", { description: "Create: Book 1", id: 1 }, { title: "Book title 1" }, [201])); continue; }
+      if (action === "createUser") { allUnitEvents.push(restEvent("POST", BASE + "/users", { description: "Create: User 1", id: 1 }, { name: "User name 1" }, [201])); continue; }
+      if (pairActions[action]) {
+        const classes = combo.split(",");
+        const words = pairActions[action];
+        const desc = classes.map(function (c, i) { return descriptionForField(words[i], c); }).join(" and ");
+        const url = action === "createLoan" ? "/loans" : "/holds";
+        allUnitEvents.push(restEvent("POST", BASE + url, { description: "Verify/Create: " + desc, userId: idRawForClass(classes[0], 1), bookId: idRawForClass(classes[1], 1) },
+          { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201]));
+        continue;
       }
+      if (singleIdActions[action]) {
+        const word = singleIdActions[action];
+        const desc = descriptionForField(word, combo);
+        const urlBase = action === "deleteBook" ? "/books" : action === "deleteUser" ? "/users" : "/holds";
+        allUnitEvents.push(restEvent("DELETE", BASE + urlBase + "/@{X1}", { description: "Verify: " + desc, id: idRawForClass(combo, 1) }, undefined, [200]));
+        continue;
+      }
+      // deleteLoan: joint class, driven entirely by description text.
+      const jointDesc = combo === "DELETED" ? "the loan no longer exists" : combo === "VALID_NONEXISTENT" ? "the loan does not exist" : "ok";
+      allUnitEvents.push(restEvent("DELETE", BASE + "/loans/@{USER1}/@{BOOK1}", { description: "Verify: " + jointDesc, userId: 1, bookId: 1 }, undefined, [200]));
     }
   }
   const fullEnsemble = [allUnitEvents];
   const breakdown = sandbox.ctdParameterCoverageBreakdown(fullEnsemble);
-  assertEqual(breakdown.unitsHit, 72, "T7c: a synthetic ensemble built from one event per declared universe unit hits all 72 units");
+  assertEqual(breakdown.unitsHit, 26, "T7c: a synthetic ensemble built from one event per declared universe unit hits all 26 units");
   assertEqual(sandbox.ctdParameterCoverageFunction(fullEnsemble), 100, "T7d: that same ensemble scores exactly 100");
   assertTrue(sandbox.ctdParameterCoverageFunction(fullEnsemble) <= 100, "T7e: score never exceeds 100 even on a maximal ensemble");
+  assertEqual(breakdown.outsideUniverse.length, 0, "T7f: the universe-filling ensemble produces zero outside-universe classifications");
 }
 
 // ---------------------------------------------------------------------------------------------
 // 8. The combined ranking actually uses the new CTD Parameter Coverage implementation.
 // ---------------------------------------------------------------------------------------------
 {
-  const oneUnit = [[bodyEvent("createLoan", "valid-standard", { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201])]];
+  const oneUnit = [[restEvent("POST", BASE + "/loans", { description: "Create: Loan 1/1", userId: 1, bookId: 1 }, { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201])]];
   const twoUnits = [[
-    bodyEvent("createLoan", "valid-standard", { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201]),
-    bodyEvent("createLoan", "invalid - missing bookId", { userId: "@{USER1}" }, [400])
+    restEvent("POST", BASE + "/loans", { description: "Create: Loan 1/1", userId: 1, bookId: 1 }, { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201]),
+    restEvent("POST", BASE + "/loans", { description: "Verify: create Loan 1/1000000002 is rejected because the book does not exist", userId: 1, bookId: 1000000002 }, { userId: "@{USER1}", bookId: 1000000002 }, [400])
   ]];
   const b1 = sandbox.coverageBreakdownV3(oneUnit);
   const b2 = sandbox.coverageBreakdownV3(twoUnits);
@@ -212,41 +219,49 @@ function pathEvent(action, label, url, expectedResponseCodes) {
   assertEqual(sandbox.combinedCoverageFunctionV3(oneUnit), b1.combined, "T8b: combinedCoverageFunctionV3 matches coverageBreakdownV3(...).combined exactly");
   assertTrue(b2.parameter > b1.parameter, "T8c: hitting one more CTD unit strictly increases the parameter sub-score");
   assertTrue(sandbox.combinedCoverageFunctionV3(twoUnits) > sandbox.combinedCoverageFunctionV3(oneUnit),
-    "T8d: the ACTIVE combined ranking function (combinedCoverageFunctionV3) is strictly higher when more CTD combinations are hit, with identical State Coverage (0 markers in both) - proving the combined output is actually driven by the new design, not left unchanged");
-
-  // Sanity: every earlier Parameter Coverage design was removed - CTD is the only one left.
-  assertEqual(typeof sandbox.rawParameterScoreNormalized, "undefined", "T8e: the old raw-variant active design (rawParameterScoreNormalized) no longer exists");
-  assertEqual(typeof sandbox.parameterVariantCoverageFunction, "undefined", "T8f: the equivalence-class design (parameterVariantCoverageFunction) no longer exists");
-  assertEqual(typeof sandbox.parameterCoverageFunction, "undefined", "T8g: the original ID-pair design (parameterCoverageFunction) no longer exists");
-  assertEqual(typeof sandbox.requestOutcomeCoverageFunction, "undefined", "T8h: the V2 outcome-class design (requestOutcomeCoverageFunction) no longer exists");
+    "T8d: the ACTIVE combined ranking function (combinedCoverageFunctionV3) is strictly higher when more CTD combinations are hit, with identical State Coverage (0 markers in both)");
 }
 
 // ---------------------------------------------------------------------------------------------
-// Path-based (delete) actions: extraction from URL path segments, including the 2-segment case.
+// 9. Action identification from verb+URL path (replacing the old data.model.name lookup), and the
+//    deleteLoan joint (two-path-segment) action specifically.
 // ---------------------------------------------------------------------------------------------
 {
-  const validDelete = pathEvent("deleteBook", "valid", "/books/@{BOOK1}", [200]);
-  const badId = pathEvent("deleteBook", "invalid - bad-id", "/books/bad-id", [400]);
-  const zeroId = pathEvent("deleteBook", "invalid - zero", "/books/0", [400]);
-  const nonexistent = pathEvent("deleteBook", "valid-business-reject", "/books/1000000007", [404]);
-  assertEqual(sandbox.classifyCtdCombination(validDelete), "deleteBook:VALID", "T9a: deleteBook with an RTV-templated existing id classifies to deleteBook:VALID");
-  assertEqual(sandbox.classifyCtdCombination(badId), "deleteBook:WRONG_TYPE", "T9b: deleteBook /books/bad-id classifies to deleteBook:WRONG_TYPE");
-  assertEqual(sandbox.classifyCtdCombination(zeroId), "deleteBook:OUT_OF_RANGE", "T9c: deleteBook /books/0 classifies to deleteBook:OUT_OF_RANGE");
-  assertEqual(sandbox.classifyCtdCombination(nonexistent), "deleteBook:VALID_NONEXISTENT", "T9d: deleteBook with a generateMissingId-scale literal path id classifies to deleteBook:VALID_NONEXISTENT");
+  const validDelete = restEvent("DELETE", BASE + "/books/@{BOOK1}", { description: "Delete: Book 1", id: 1 }, undefined, [200]);
+  assertEqual(sandbox.classifyCtdCombination(validDelete), "deleteBook:VALID", "T9a: DELETE /books/@{BOOK1} identifies as deleteBook");
 
-  const deleteLoanValid = pathEvent("deleteLoan", "valid", "/loans/@{USER1}/@{BOOK1}", [200]);
-  const deleteLoanBadBook = pathEvent("deleteLoan", "invalid - bad-book-id", "/loans/1/bad-book-id", [400]);
-  assertEqual(sandbox.classifyCtdCombination(deleteLoanValid), "deleteLoan:VALID,VALID", "T9e: deleteLoan with two existing path ids classifies to deleteLoan:VALID,VALID");
-  assertEqual(sandbox.classifyCtdCombination(deleteLoanBadBook), "deleteLoan:VALID,WRONG_TYPE", "T9f: deleteLoan with a bad bookId path segment classifies to deleteLoan:VALID,WRONG_TYPE (userId segment unaffected)");
+  const deleteLoanValid = restEvent("DELETE", BASE + "/loans/@{USER1}/@{BOOK1}", { description: "Delete: Loan 1/1", userId: 1, bookId: 1 }, undefined, [200]);
+  const deleteLoanDeleted = restEvent("DELETE", BASE + "/loans/@{USER1}/@{BOOK1}",
+    { description: "Verify: delete Loan 1/1 is rejected because the loan no longer exists", userId: 1, bookId: 1 }, undefined, [404]);
+  const deleteLoanNonexistent = restEvent("DELETE", BASE + "/loans/1000000001/1000000002",
+    { description: "Verify: delete Loan 1000000001/1000000002 is rejected because the loan does not exist", userId: 1000000001, bookId: 1000000002 }, undefined, [404]);
+  assertEqual(sandbox.classifyCtdCombination(deleteLoanValid), "deleteLoan:VALID", "T9b: a successful deleteLoan classifies to the single joint class VALID");
+  assertEqual(sandbox.classifyCtdCombination(deleteLoanDeleted), "deleteLoan:DELETED", "T9c: deleteLoan 'no longer exists' classifies to the joint DELETED class (not per-field)");
+  assertEqual(sandbox.classifyCtdCombination(deleteLoanNonexistent), "deleteLoan:VALID_NONEXISTENT", "T9d: deleteLoan 'does not exist' classifies to the joint VALID_NONEXISTENT class");
+
+  // GET is never a CTD action, regardless of path.
+  assertNull(sandbox.classifyCtdCombination(restEvent("GET", BASE + "/books/@{BOOK1}", { description: "Verify: Book 1 exists", id: 1 }, undefined, [200])), "T9e: a GET read never classifies, even on a path that otherwise matches a delete route");
 }
 
 // ---------------------------------------------------------------------------------------------
-// Unrecognized / malformed events are ignored (return null), not thrown or miscounted.
+// 10. Missing or malformed event metadata is handled safely - null, never a thrown error.
 // ---------------------------------------------------------------------------------------------
 {
-  assertNull(sandbox.classifyCtdCombination({ data: { lib: "REST" } }), "T10a: an event with no model.name classifies to null");
-  assertNull(sandbox.classifyCtdCombination(bodyEvent("readBookDetail", "valid-standard", { id: 1 }, [200])), "T10b: a read action (not in CTD_ACTION_SPEC) classifies to null");
-  assertNull(sandbox.classifyCtdCombination({ data: { lib: "Ctrl", verb: "marker", value: "LOAN_BLOCKED_VIA_USER_ONLY" } }), "T10c: a State Coverage marker event classifies to null - CTD Parameter Coverage never reads marker events");
+  assertNull(sandbox.classifyCtdCombination({ data: { lib: "REST" } }), "T10a: an event with no method/url classifies to null");
+  assertNull(sandbox.classifyCtdCombination({ data: { lib: "REST", method: "POST" } }), "T10b: a method with no url classifies to null");
+  assertNull(sandbox.classifyCtdCombination({ data: { lib: "REST", method: 123, url: BASE + "/books" } }), "T10c: a non-string method classifies to null, not a thrown error");
+  assertNull(sandbox.classifyCtdCombination({ data: { lib: "REST", method: "POST", url: 12345 } }), "T10d: a non-string url classifies to null, not a thrown error");
+  assertNull(sandbox.classifyCtdCombination(null), "T10e: a null event classifies to null");
+  assertNull(sandbox.classifyCtdCombination({}), "T10f: an event with no data at all classifies to null");
+  assertNull(sandbox.classifyCtdCombination({ data: { lib: "Ctrl", verb: "marker", value: "LOAN_BLOCKED" } }), "T10g: a State Coverage marker event classifies to null - CTD Parameter Coverage never reads marker events");
+  // A create event with no parameters at all (description missing): classifier must not throw,
+  // and with no description text no DELETED override can ever apply.
+  const noParams = restEvent("POST", BASE + "/loans", undefined, { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201]);
+  assertTrue(typeof sandbox.classifyCtdCombination(noParams) === "string" || sandbox.classifyCtdCombination(noParams) === null,
+    "T10h: a create event with no parameters object does not throw");
+  // A malformed (non-JSON) body for a string-field action must not throw.
+  const badBody = { name: "POST", data: { lib: "REST", method: "POST", url: BASE + "/books", parameters: { description: "Create: Book 1", id: 1 }, body: "{not json", expectedResponseCodes: [201] } };
+  assertEqual(sandbox.classifyCtdCombination(badBody), "createBook:MISSING", "T10i: unparseable body yields MISSING for the string field, not a thrown error");
 }
 
 console.log("\n" + pass + " passed, " + fail + " failed");

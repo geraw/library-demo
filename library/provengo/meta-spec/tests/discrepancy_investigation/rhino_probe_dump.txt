@@ -1,0 +1,61 @@
+probe invoked
+trace#1 event count (via for-of): 80
+trace#2 event count (via for-of): 76
+trace#3 event count (via for-of): 80
+trace#4 event count (via for-of): 71
+trace#5 event count (via for-of): 80
+ensemble trace count (via for-of): 5
+total events (via for-of): 387
+typeof e0: object
+e0.data.lib: REST
+e0.data.verb: undefined
+JSON.stringify(e0.data): {"headers":{"api_key":"special-key","Content-Type":"application/json"},"expectedResponseCodes":[404],"lib":"REST","method":"DELETE","parameters":{"description":"Verify: delete User 1000000001 is rejected because the reader does not exist","id":1000000001},"url":"http://localhost:23242/users/1000000001"}
+--- sampleEvent (first event anywhere with data.parameters or data.body) ---
+typeof sampleEvent.data: object
+sampleEvent.data.constructor.name THREW: TypeError: Cannot read property "name" from undefined
+sampleEvent.data.method: DELETE
+sampleEvent.data.url: http://localhost:23242/users/1000000001
+typeof sampleEvent.data.parameters: object
+JSON.stringify(sampleEvent.data.parameters): {"description":"Verify: delete User 1000000001 is rejected because the reader does not exist","id":1000000001}
+typeof sampleEvent.data.body: undefined
+sampleEvent.data.body raw: undefined
+sampleEvent.data.parameters keys via for-in: description=Verify: delete User 1000000001 is rejected because the reader does not exist(string), id=1000000001(number)
+JSON.parse(sampleEvent.data.body) THREW: SyntaxError: Unexpected token: u
+coverageBreakdownV3(ensemble): {"state":1,"parameter":0.038461538461538464,"combined":51.92307692307693}
+ctdParameterCoverageBreakdown unitsHit: 1 / universeSize: 26
+outsideUniverse: []
+Object.keys(perAction).length: 1
+Object.keys(perAction): ["createBook"]
+FULL JSON.stringify(perAction): {"createBook":{"hit":["VALID","VALID","VALID","VALID","VALID","VALID","VALID","VALID"],"missing":[],"universeSize":1}}
+Object.keys(CTD_FEASIBLE_COMBINATIONS_BY_ACTION): ["createBook","createUser","createLoan","createHold","deleteBook","deleteUser","deleteHold","deleteLoan"]
+CTD_ACTION_ROUTES.length: 8
+  createBook: hit=["VALID","VALID","VALID","VALID","VALID","VALID","VALID","VALID"] missing=[]
+--- direct action probes ---: below
+createUser data.method/url: POST http://localhost:23242/users
+createUser ctdIdentifyAction(ev): null
+createUser classifyCtdCombination(ev): null
+createUser JSON.stringify(ev.data.parameters): {"description":"Create: User 1","id":1}
+createLoan data.method/url: POST http://localhost:23242/loans
+createLoan ctdIdentifyAction(ev): null
+createLoan classifyCtdCombination(ev): null
+createLoan JSON.stringify(ev.data.parameters): {"description":"Verify: create Loan 1000000001/1000000002 is rejected because neither the reader nor the book exists","userId":1000000001,"bookId":1000000002}
+createHold data.method/url: POST http://localhost:23242/holds
+createHold ctdIdentifyAction(ev): null
+createHold classifyCtdCombination(ev): null
+createHold JSON.stringify(ev.data.parameters): {"description":"Verify: create Hold for User 1000000001 and Book 1000000002 is rejected because neither the reader nor the book exists","userId":1000000001,"bookId":1000000002}
+deleteBook data.method/url: DELETE http://localhost:23242/books/1000000001
+deleteBook ctdIdentifyAction(ev): null
+deleteBook classifyCtdCombination(ev): null
+deleteBook JSON.stringify(ev.data.parameters): {"description":"Verify: delete Book 1000000001 is rejected because the book does not exist","id":1000000001}
+deleteUser data.method/url: DELETE http://localhost:23242/users/1000000001
+deleteUser ctdIdentifyAction(ev): null
+deleteUser classifyCtdCombination(ev): null
+deleteUser JSON.stringify(ev.data.parameters): {"description":"Verify: delete User 1000000001 is rejected because the reader does not exist","id":1000000001}
+deleteHold data.method/url: DELETE http://localhost:23242/holds/1000000001
+deleteHold ctdIdentifyAction(ev): null
+deleteHold classifyCtdCombination(ev): null
+deleteHold JSON.stringify(ev.data.parameters): {"description":"Verify: delete Hold 1000000001 is rejected because the hold does not exist","id":1000000001}
+deleteLoan data.method/url: DELETE http://localhost:23242/loans/1000000001/1000000002
+deleteLoan ctdIdentifyAction(ev): null
+deleteLoan classifyCtdCombination(ev): null
+deleteLoan JSON.stringify(ev.data.parameters): {"description":"Verify: delete Loan 1000000001/1000000002 is rejected because the loan does not exist","userId":1000000001,"bookId":1000000002}
