@@ -8,7 +8,7 @@
 // HOLD_CREATABLE is excluded because it has no restricting condition and cannot discriminate
 // between scenarios.
 const STATE_FEATURES = [
-    "LOAN_BLOCKED_VIA_USER_ONLY", "LOAN_BLOCKED_VIA_BOOK_ONLY", "LOAN_BLOCKED_VIA_BOTH",
+    "LOAN_BLOCKED",
     "BOOK_LOANED_WITH_ACTIVE_HOLD", "LOAN_AND_HOLD_SAME_PAIR",
     "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS", "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
 ];
@@ -208,10 +208,13 @@ var CTD_FEASIBLE_COMBINATIONS_BY_ACTION = {
 var CTD_UNIVERSE = (function () {
     const units = [];
     const actions = Object.keys(CTD_FEASIBLE_COMBINATIONS_BY_ACTION);
+    // Indexed directly (not via an intermediate per-iteration const) - Rhino does not give that
+    // intermediate binding a fresh value per outer-loop iteration when read by a nested loop,
+    // silently rebuilding the whole universe from only the first action's combos.
     for (let i = 0; i < actions.length; i++) {
-        const action = actions[i];
-        const combos = CTD_FEASIBLE_COMBINATIONS_BY_ACTION[action];
-        for (let j = 0; j < combos.length; j++) units.push(action + ":" + combos[j]);
+        for (let j = 0; j < CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]].length; j++) {
+            units.push(actions[i] + ":" + CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]][j]);
+        }
     }
     return units;
 })();
@@ -229,14 +232,18 @@ var CTD_UNIVERSE_SIZE = CTD_UNIVERSE.length; // 72
 function ctdParameterCoverageDetails(ensemble) {
     const hit = new Set();
     const outsideUniverse = new Set();
-    for (let test of ensemble) {
-        for (let event of test) {
-            const combo = classifyCtdCombination(event);
-            if (combo === null) continue;
-            if (CTD_UNIVERSE_SET.has(combo)) hit.add(combo);
-            else outsideUniverse.add(combo);
-        }
+    // classification+recording is factored into its own function, called once per event, rather
+    // than using an intermediate `const combo = ...` declared directly in the loop body - Rhino
+    // does not give that kind of per-iteration binding a fresh value on every pass through a
+    // nested loop (same root cause as the CTD_UNIVERSE fix above), silently classifying every
+    // event in the ensemble as if it were the very first one.
+    function classifyAndRecord(event) {
+        var combo = classifyCtdCombination(event);
+        if (combo === null) return;
+        if (CTD_UNIVERSE_SET.has(combo)) hit.add(combo);
+        else outsideUniverse.add(combo);
     }
+    for (let test of ensemble) for (let event of test) classifyAndRecord(event);
     return { hit: hit, outsideUniverse: outsideUniverse };
 }
 
@@ -341,4 +348,198 @@ function coverageBreakdownV3(ensemble, weights) {
  */
 function combinedCoverageFunctionV3(ensemble) {
     return coverageBreakdownV3(ensemble, COVERAGE_WEIGHTS_V3).combined;
+}
+
+// ============================================================
+// Pilot Ranking Functions (screening study, 2026-11)
+// ============================================================
+// Seven candidate ranking functions chosen by the ranking-function screening pilot and its
+// robustness follow-up (see meta-spec/tests/ranking_function_screening/). Each reuses
+// distinctStateFeaturesHit/STATE_FEATURES and ctdParameterCoverageDetails/CTD_UNIVERSE_SIZE
+// above unmodified - no new State/CTD classification logic. combinedCoverageFunctionV3 above
+// remains the default production ranking function; these are additional, independently
+// selectable candidates for `provengo ensemble --ranking-function=<name>`.
+//
+// None of these are claimed to detect more bugs - that evaluation is a separate, later step
+// (see the pilot/robustness reports). This section only makes the seven selected candidates
+// usable by a real Provengo run.
+
+/**
+ * Per-trace state-feature set - same marker-matching rule as distinctStateFeaturesHit, but kept
+ * per trace rather than unioned across the ensemble, so pilotObservationRecord can count how many
+ * of the ensemble's traces independently reach each feature (at most once per trace, regardless
+ * of how many times that trace's marker fires - mirrors markStateFeatureOnce's own per-trace
+ * dedup in lib_stories.js).
+ *
+ * @param {Event[]} trace
+ * @returns {Set<string>}
+ */
+function pilotStateFeaturesHitByTrace(trace) {
+    const hit = new Set();
+    for (let event of trace)
+        if (event.data && event.data.lib === "Ctrl" && event.data.verb === "marker" && STATE_FEATURES.indexOf(event.data.value) !== -1)
+            hit.add(event.data.value);
+    return hit;
+}
+
+/**
+ * Builds the {state, ctd, perFeatureTraceCount} observation record the seven pilot ranking
+ * functions below are defined over. Reuses ctdParameterCoverageDetails and the per-trace state
+ * reconstruction above - no new classification logic.
+ *
+ * @param {Event[][]} ensemble
+ * @returns {{state:number, ctd:number, perFeatureTraceCount:Object<string,number>, size:number}}
+ *   state/ctd in [0,1]; perFeatureTraceCount[f] is how many of the ensemble's traces reach
+ *   feature f (0..ensemble.length); size is the ensemble's trace count.
+ */
+function pilotObservationRecord(ensemble) {
+    const stateUnion = new Set();
+    const perFeatureTraceCount = {};
+    // Per-trace processing is factored into its own function, called once per trace, rather
+    // than using an intermediate `const traceFeatures = ...` read by a nested forEach - same
+    // Rhino per-iteration-binding issue as ctdParameterCoverageDetails above: left as a loop-body
+    // local, it silently reprocesses only the first trace's feature set on every iteration.
+    function recordTrace(trace) {
+        const traceFeatures = pilotStateFeaturesHitByTrace(trace);
+        traceFeatures.forEach(function (f) {
+            stateUnion.add(f);
+            perFeatureTraceCount[f] = (perFeatureTraceCount[f] || 0) + 1;
+        });
+    }
+    for (let trace of ensemble) recordTrace(trace);
+    const ctdHit = ctdParameterCoverageDetails(ensemble).hit;
+    return {
+        state: stateUnion.size / STATE_FEATURES.length,
+        ctd: ctdHit.size / CTD_UNIVERSE_SIZE,
+        perFeatureTraceCount: perFeatureTraceCount,
+        size: ensemble.length
+    };
+}
+
+function pilotFeatureCount(record, feature) {
+    return record.perFeatureTraceCount[feature] || 0;
+}
+
+// MIN-k state term: each feature's credit saturates at k distinct traces reaching it. Bounded in
+// [0,1] for any k>=1 regardless of record.size, since min(count,k) <= k always.
+function pilotMinKState(record, k) {
+    let sum = 0;
+    for (let i = 0; i < STATE_FEATURES.length; i++) {
+        sum += Math.min(pilotFeatureCount(record, STATE_FEATURES[i]), k) / k;
+    }
+    return sum / STATE_FEATURES.length;
+}
+
+// Importance-weighted presence: feature counts only as hit/not-hit, weighted by a SUBJECTIVE
+// importance profile (not empirically validated against bug-detection data).
+// `f`/`w` use `var`, not `const`/`let` - see pilotHybridFrequencyImportance's comment below for why.
+function pilotImportanceWeightedPresence(record, weights) {
+    let num = 0, den = 0;
+    for (let i = 0; i < STATE_FEATURES.length; i++) {
+        var f = STATE_FEATURES[i], w = weights[f];
+        den += w;
+        if (pilotFeatureCount(record, f) >= 1) num += w;
+    }
+    return num / den;
+}
+
+// Per-feature trace-frequency normalized to [0,1] by the ENSEMBLE'S ACTUAL trace count (not a
+// hardcoded constant), so this stays bounded for any `provengo ensemble --size=N`, not only the
+// N=5 the pilot study happened to use throughout.
+function pilotLinearFreq(count, size) { return size > 0 ? count / size : 0; }
+function pilotLogFreq(count, size) { return size > 0 ? Math.log(1 + count) / Math.log(1 + size) : 0; }
+
+// Hybrid state term: full per-feature trace-frequency (not just presence), weighted by a
+// subjective importance profile and damped by freqFn.
+// `f`/`w` are declared with `var`, not `const`/`let` - a `const`/`let` declared directly in a
+// loop body here does not reliably get a fresh value per iteration under Rhino once read inside
+// a function call (same root cause as the two fixes above); `var` has no per-iteration binding to
+// get stuck, so it is not affected.
+function pilotHybridFrequencyImportance(record, weights, freqFn) {
+    let num = 0, den = 0;
+    for (let i = 0; i < STATE_FEATURES.length; i++) {
+        var f = STATE_FEATURES[i], w = weights[f];
+        den += w;
+        num += w * freqFn(pilotFeatureCount(record, f), record.size);
+    }
+    return num / den;
+}
+
+// Subjective state-importance profiles (judgment calls, not derived from bug-detection evidence -
+// see the pilot report for the full rationale and the two profiles not carried into production,
+// A/C/D, which were excluded as redundant with each other and with the WS/NL family).
+var PILOT_PROFILE_B = {
+    LOAN_BLOCKED: 2, BOOK_LOANED_WITH_ACTIVE_HOLD: 1, LOAN_AND_HOLD_SAME_PAIR: 2,
+    BOOK_WITH_MULTIPLE_ACTIVE_HOLDS: 1, USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS: 4
+};
+var PILOT_PROFILE_A = {
+    LOAN_BLOCKED: 1, BOOK_LOANED_WITH_ACTIVE_HOLD: 3, LOAN_AND_HOLD_SAME_PAIR: 3,
+    BOOK_WITH_MULTIPLE_ACTIVE_HOLDS: 3, USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS: 1
+};
+
+/**
+ * Balanced 50/50 State+CTD. Mirrors combinedCoverageFunctionV3's weights; kept as an
+ * independently-selectable, differently-named candidate for the pilot's own comparisons.
+ * `provengo ensemble --ranking-function=ws1BalancedRankingFunction`.
+ */
+function ws1BalancedRankingFunction(ensemble) {
+    const r = pilotObservationRecord(ensemble);
+    return 100 * (0.5 * r.state + 0.5 * r.ctd);
+}
+
+/** MIN-2 state redundancy + CTD, 50/50. `--ranking-function=mink2RankingFunction`. */
+function mink2RankingFunction(ensemble) {
+    const r = pilotObservationRecord(ensemble);
+    return 100 * (0.5 * pilotMinKState(r, 2) + 0.5 * r.ctd);
+}
+
+/** MIN-3 state redundancy + CTD, 50/50. `--ranking-function=mink3RankingFunction`. */
+function mink3RankingFunction(ensemble) {
+    const r = pilotObservationRecord(ensemble);
+    return 100 * (0.5 * pilotMinKState(r, 3) + 0.5 * r.ctd);
+}
+
+/**
+ * MIN-5 state redundancy (unanimous) + CTD, 50/50. `--ranking-function=mink5RankingFunction`.
+ * Validated at ensemble size 5 (this repo's production default); below size 5 the k=5 threshold
+ * cannot saturate (min(count,5) is capped at the ensemble's own trace count), so it degrades
+ * toward plain per-feature frequency - see the robustness report's documented ceiling effect.
+ */
+function mink5RankingFunction(ensemble) {
+    const r = pilotObservationRecord(ensemble);
+    return 100 * (0.5 * pilotMinKState(r, 5) + 0.5 * r.ctd);
+}
+
+/**
+ * Cross-entity importance profile (Profile B) + CTD, 70/30. `--ranking-function=iw2ProfileBRankingFunction`.
+ * Flagged in the robustness report as the least-robust of the seven: its independence from the
+ * balanced baseline did not replicate within single independent trace pools, only across a mix
+ * of pools with different characteristics. Kept because no alternative importance profile tested
+ * was any less redundant with the baseline.
+ */
+function iw2ProfileBRankingFunction(ensemble) {
+    const r = pilotObservationRecord(ensemble);
+    return 100 * (0.7 * pilotImportanceWeightedPresence(r, PILOT_PROFILE_B) + 0.3 * r.ctd);
+}
+
+/**
+ * Profile B importance + linear per-feature frequency + CTD, 60/40.
+ * `--ranking-function=hy2ProfileBLinearRankingFunction`. The most robustly independent of all
+ * 20 pilot candidates relative to the balanced baseline, confirmed across ensemble sizes 3-5 and
+ * all 4 independent trace pools tested.
+ */
+function hy2ProfileBLinearRankingFunction(ensemble) {
+    const r = pilotObservationRecord(ensemble);
+    return 100 * (0.6 * pilotHybridFrequencyImportance(r, PILOT_PROFILE_B, pilotLinearFreq) + 0.4 * r.ctd);
+}
+
+/**
+ * Profile A importance + log-dampened per-feature frequency + CTD, 50/50.
+ * `--ranking-function=hy3ProfileALogRankingFunction`. Second most robustly independent candidate;
+ * uses diminishing returns per extra trace reaching a feature, a different damping mechanism
+ * than hy2ProfileBLinearRankingFunction's linear credit.
+ */
+function hy3ProfileALogRankingFunction(ensemble) {
+    const r = pilotObservationRecord(ensemble);
+    return 100 * (0.5 * pilotHybridFrequencyImportance(r, PILOT_PROFILE_A, pilotLogFreq) + 0.5 * r.ctd);
 }

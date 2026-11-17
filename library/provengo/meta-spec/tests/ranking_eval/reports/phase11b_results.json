@@ -1,0 +1,1289 @@
+{
+  "label": "PHASE 11B - INDEPENDENT REPLICATION (fresh trace pools, frozen ranking, frozen mutant set + 1 new family M5)",
+  "planned_pool_count": 5,
+  "completed_pool_count": 5,
+  "pools_loaded": [
+    "phase11b_fresh_pool1.json",
+    "phase11b_fresh_pool2.json",
+    "phase11b_fresh_pool3.json",
+    "phase11b_fresh_pool4.json",
+    "phase11b_fresh_pool5.json"
+  ],
+  "config": {
+    "CORE_FEATURES": [
+      "MULTI_USER_BOOK_RELATIONS",
+      "USER_WITH_TWO_BOOKS",
+      "HOLD_WITHOUT_LOAN",
+      "LOAN_BLOCKED_VIA_USER_ONLY",
+      "LOAN_BLOCKED_VIA_BOOK_ONLY",
+      "BOOK_LOANED_WITH_ACTIVE_HOLD",
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+    ],
+    "SECONDARY_FEATURE": "LOAN_BLOCKED_VIA_BOTH",
+    "PRODUCTION_FEATURES": [
+      "BOOK_DELETE_ELIGIBLE",
+      "USER_DELETE_ELIGIBLE",
+      "LOAN_CREATABLE",
+      "HOLD_WITHOUT_LOAN",
+      "MULTI_USER_BOOK_RELATIONS",
+      "USER_WITH_TWO_BOOKS"
+    ],
+    "MUTANTS": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5"
+    ],
+    "FAMILIES": {
+      "F1_loan_exclusivity": [
+        "M1"
+      ],
+      "F2_deletion_guard": [
+        "M2",
+        "M3"
+      ],
+      "F3_hold_multiplicity": [
+        "M4"
+      ],
+      "F4_referential_integrity": [
+        "M5"
+      ]
+    },
+    "random_seed": 42,
+    "random_draws_per_pool": 2000,
+    "tiebreak_rule_primary": "lowest sum(trace_index)"
+  },
+  "pools": {
+    "phase11b_fresh_pool1.json": {
+      "pool": "phase11b_fresh_pool1.json",
+      "pool_size": 10,
+      "per_feature_counts_in_pool": {
+        "MULTI_USER_BOOK_RELATIONS": 1,
+        "USER_WITH_TWO_BOOKS": 4,
+        "HOLD_WITHOUT_LOAN": 5,
+        "LOAN_BLOCKED_VIA_USER_ONLY": 6,
+        "LOAN_BLOCKED_VIA_BOOK_ONLY": 5,
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": 5,
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+      },
+      "rare_or_absent_core_features": [
+        "MULTI_USER_BOOK_RELATIONS",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+      ],
+      "methods": {
+        "A_lex_min": {
+          "trace_ids": [
+            "phase11b_fresh_pool1.json#0",
+            "phase11b_fresh_pool1.json#1",
+            "phase11b_fresh_pool1.json#4",
+            "phase11b_fresh_pool1.json#6",
+            "phase11b_fresh_pool1.json#7"
+          ],
+          "score": [
+            1,
+            1,
+            2,
+            3,
+            3,
+            4,
+            4,
+            0
+          ],
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 1,
+            "USER_WITH_TWO_BOOKS": 3,
+            "HOLD_WITHOUT_LOAN": 3,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 4,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 2,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 4,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+          },
+          "B_value": 0,
+          "breadth": 7,
+          "total_repeated": 18,
+          "D_mutant": 3,
+          "mutants_detected": [
+            "M1",
+            "M3",
+            "M4"
+          ],
+          "D_family": 3,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity"
+          ]
+        },
+        "B_breadth": {
+          "trace_ids": [
+            "phase11b_fresh_pool1.json#0",
+            "phase11b_fresh_pool1.json#1",
+            "phase11b_fresh_pool1.json#2",
+            "phase11b_fresh_pool1.json#3",
+            "phase11b_fresh_pool1.json#7"
+          ],
+          "score": 7,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 1,
+            "USER_WITH_TWO_BOOKS": 1,
+            "HOLD_WITHOUT_LOAN": 2,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 3,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 4,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 3,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+          },
+          "B_value": 0,
+          "breadth": 7,
+          "total_repeated": 15,
+          "D_mutant": 3,
+          "mutants_detected": [
+            "M1",
+            "M4",
+            "M5"
+          ],
+          "D_family": 3,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F3_hold_multiplicity",
+            "F4_referential_integrity"
+          ]
+        },
+        "C_total_repeated": {
+          "trace_ids": [
+            "phase11b_fresh_pool1.json#0",
+            "phase11b_fresh_pool1.json#1",
+            "phase11b_fresh_pool1.json#4",
+            "phase11b_fresh_pool1.json#6",
+            "phase11b_fresh_pool1.json#7"
+          ],
+          "score": 18,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 1,
+            "USER_WITH_TWO_BOOKS": 3,
+            "HOLD_WITHOUT_LOAN": 3,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 4,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 2,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 4,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+          },
+          "B_value": 0,
+          "breadth": 7,
+          "total_repeated": 18,
+          "D_mutant": 3,
+          "mutants_detected": [
+            "M1",
+            "M3",
+            "M4"
+          ],
+          "D_family": 3,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity"
+          ]
+        },
+        "E_production": {
+          "trace_ids": [
+            "phase11b_fresh_pool1.json#0",
+            "phase11b_fresh_pool1.json#1",
+            "phase11b_fresh_pool1.json#2",
+            "phase11b_fresh_pool1.json#3",
+            "phase11b_fresh_pool1.json#7"
+          ],
+          "score": 100.0,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 1,
+            "USER_WITH_TWO_BOOKS": 1,
+            "HOLD_WITHOUT_LOAN": 2,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 3,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 4,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 3,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+          },
+          "B_value": 0,
+          "breadth": 7,
+          "total_repeated": 15,
+          "D_mutant": 3,
+          "mutants_detected": [
+            "M1",
+            "M4",
+            "M5"
+          ],
+          "D_family": 3,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F3_hold_multiplicity",
+            "F4_referential_integrity"
+          ]
+        },
+        "D_random": {
+          "draws": 2000,
+          "seed": 42,
+          "mean_D_mutant": 2.269,
+          "stdev_D_mutant": 0.7454119666332168,
+          "min_D_mutant": 0,
+          "max_D_mutant": 4,
+          "mean_D_family": 2.269,
+          "stdev_D_family": 0.7454119666332168,
+          "min_D_family": 0,
+          "max_D_family": 4
+        }
+      },
+      "ties_at_top": {
+        "A": 2,
+        "B": 52,
+        "C": 3,
+        "E": 121
+      },
+      "sensitivity_alt_tiebreak": {
+        "A_same_as_primary": false,
+        "B_same_as_primary": false,
+        "C_same_as_primary": false,
+        "E_same_as_primary": false
+      },
+      "sensitivity_B_value_mattered": false
+    },
+    "phase11b_fresh_pool2.json": {
+      "pool": "phase11b_fresh_pool2.json",
+      "pool_size": 10,
+      "per_feature_counts_in_pool": {
+        "MULTI_USER_BOOK_RELATIONS": 1,
+        "USER_WITH_TWO_BOOKS": 4,
+        "HOLD_WITHOUT_LOAN": 6,
+        "LOAN_BLOCKED_VIA_USER_ONLY": 4,
+        "LOAN_BLOCKED_VIA_BOOK_ONLY": 5,
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": 4,
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+      },
+      "rare_or_absent_core_features": [
+        "MULTI_USER_BOOK_RELATIONS"
+      ],
+      "methods": {
+        "A_lex_min": {
+          "trace_ids": [
+            "phase11b_fresh_pool2.json#3",
+            "phase11b_fresh_pool2.json#6",
+            "phase11b_fresh_pool2.json#7",
+            "phase11b_fresh_pool2.json#8",
+            "phase11b_fresh_pool2.json#9"
+          ],
+          "score": [
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            5,
+            0
+          ],
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 1,
+            "USER_WITH_TWO_BOOKS": 3,
+            "HOLD_WITHOUT_LOAN": 5,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 2,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 3,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 2,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+          },
+          "B_value": 0,
+          "breadth": 7,
+          "total_repeated": 18,
+          "D_mutant": 4,
+          "mutants_detected": [
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ],
+          "D_family": 3,
+          "families_detected": [
+            "F2_deletion_guard",
+            "F3_hold_multiplicity",
+            "F4_referential_integrity"
+          ]
+        },
+        "B_breadth": {
+          "trace_ids": [
+            "phase11b_fresh_pool2.json#0",
+            "phase11b_fresh_pool2.json#1",
+            "phase11b_fresh_pool2.json#2",
+            "phase11b_fresh_pool2.json#3",
+            "phase11b_fresh_pool2.json#9"
+          ],
+          "score": 7,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 1,
+            "USER_WITH_TWO_BOOKS": 1,
+            "HOLD_WITHOUT_LOAN": 2,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 1,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 2,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 3,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+          },
+          "B_value": 0,
+          "breadth": 7,
+          "total_repeated": 12,
+          "D_mutant": 5,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ],
+          "D_family": 4,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity",
+            "F4_referential_integrity"
+          ]
+        },
+        "C_total_repeated": {
+          "trace_ids": [
+            "phase11b_fresh_pool2.json#3",
+            "phase11b_fresh_pool2.json#6",
+            "phase11b_fresh_pool2.json#7",
+            "phase11b_fresh_pool2.json#8",
+            "phase11b_fresh_pool2.json#9"
+          ],
+          "score": 18,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 1,
+            "USER_WITH_TWO_BOOKS": 3,
+            "HOLD_WITHOUT_LOAN": 5,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 2,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 3,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 2,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+          },
+          "B_value": 0,
+          "breadth": 7,
+          "total_repeated": 18,
+          "D_mutant": 4,
+          "mutants_detected": [
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ],
+          "D_family": 3,
+          "families_detected": [
+            "F2_deletion_guard",
+            "F3_hold_multiplicity",
+            "F4_referential_integrity"
+          ]
+        },
+        "E_production": {
+          "trace_ids": [
+            "phase11b_fresh_pool2.json#0",
+            "phase11b_fresh_pool2.json#1",
+            "phase11b_fresh_pool2.json#2",
+            "phase11b_fresh_pool2.json#3",
+            "phase11b_fresh_pool2.json#9"
+          ],
+          "score": 100.0,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 1,
+            "USER_WITH_TWO_BOOKS": 1,
+            "HOLD_WITHOUT_LOAN": 2,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 1,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 2,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 3,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+          },
+          "B_value": 0,
+          "breadth": 7,
+          "total_repeated": 12,
+          "D_mutant": 5,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ],
+          "D_family": 4,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity",
+            "F4_referential_integrity"
+          ]
+        },
+        "D_random": {
+          "draws": 2000,
+          "seed": 42,
+          "mean_D_mutant": 3.569,
+          "stdev_D_mutant": 0.9535402456110597,
+          "min_D_mutant": 1,
+          "max_D_mutant": 5,
+          "mean_D_family": 3.1835,
+          "stdev_D_family": 0.7272054386485294,
+          "min_D_family": 1,
+          "max_D_family": 4
+        }
+      },
+      "ties_at_top": {
+        "A": 1,
+        "B": 115,
+        "C": 1,
+        "E": 126
+      },
+      "sensitivity_alt_tiebreak": {
+        "A_same_as_primary": true,
+        "B_same_as_primary": false,
+        "C_same_as_primary": true,
+        "E_same_as_primary": false
+      },
+      "sensitivity_B_value_mattered": false
+    },
+    "phase11b_fresh_pool3.json": {
+      "pool": "phase11b_fresh_pool3.json",
+      "pool_size": 10,
+      "per_feature_counts_in_pool": {
+        "MULTI_USER_BOOK_RELATIONS": 3,
+        "USER_WITH_TWO_BOOKS": 3,
+        "HOLD_WITHOUT_LOAN": 8,
+        "LOAN_BLOCKED_VIA_USER_ONLY": 3,
+        "LOAN_BLOCKED_VIA_BOOK_ONLY": 7,
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": 4,
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3
+      },
+      "rare_or_absent_core_features": [],
+      "methods": {
+        "A_lex_min": {
+          "trace_ids": [
+            "phase11b_fresh_pool3.json#0",
+            "phase11b_fresh_pool3.json#3",
+            "phase11b_fresh_pool3.json#5",
+            "phase11b_fresh_pool3.json#8",
+            "phase11b_fresh_pool3.json#9"
+          ],
+          "score": [
+            2,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            0
+          ],
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 2,
+            "USER_WITH_TWO_BOOKS": 3,
+            "HOLD_WITHOUT_LOAN": 4,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 3,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 4,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 2,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+          },
+          "B_value": 0,
+          "breadth": 7,
+          "total_repeated": 20,
+          "D_mutant": 4,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M3",
+            "M4"
+          ],
+          "D_family": 3,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity"
+          ]
+        },
+        "B_breadth": {
+          "trace_ids": [
+            "phase11b_fresh_pool3.json#0",
+            "phase11b_fresh_pool3.json#1",
+            "phase11b_fresh_pool3.json#2",
+            "phase11b_fresh_pool3.json#3",
+            "phase11b_fresh_pool3.json#5"
+          ],
+          "score": 7,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 1,
+            "USER_WITH_TWO_BOOKS": 1,
+            "HOLD_WITHOUT_LOAN": 5,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 1,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 3,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 2,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+          },
+          "B_value": 0,
+          "breadth": 7,
+          "total_repeated": 14,
+          "D_mutant": 4,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M4",
+            "M5"
+          ],
+          "D_family": 4,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity",
+            "F4_referential_integrity"
+          ]
+        },
+        "C_total_repeated": {
+          "trace_ids": [
+            "phase11b_fresh_pool3.json#0",
+            "phase11b_fresh_pool3.json#1",
+            "phase11b_fresh_pool3.json#3",
+            "phase11b_fresh_pool3.json#8",
+            "phase11b_fresh_pool3.json#9"
+          ],
+          "score": 20,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 2,
+            "USER_WITH_TWO_BOOKS": 2,
+            "HOLD_WITHOUT_LOAN": 4,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 2,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 5,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 3,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+          },
+          "B_value": 0,
+          "breadth": 7,
+          "total_repeated": 20,
+          "D_mutant": 3,
+          "mutants_detected": [
+            "M1",
+            "M3",
+            "M4"
+          ],
+          "D_family": 3,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity"
+          ]
+        },
+        "E_production": {
+          "trace_ids": [
+            "phase11b_fresh_pool3.json#0",
+            "phase11b_fresh_pool3.json#1",
+            "phase11b_fresh_pool3.json#2",
+            "phase11b_fresh_pool3.json#3",
+            "phase11b_fresh_pool3.json#8"
+          ],
+          "score": 100.0,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 2,
+            "USER_WITH_TWO_BOOKS": 1,
+            "HOLD_WITHOUT_LOAN": 5,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 1,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 4,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 2,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+          },
+          "B_value": 0,
+          "breadth": 7,
+          "total_repeated": 17,
+          "D_mutant": 5,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ],
+          "D_family": 4,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity",
+            "F4_referential_integrity"
+          ]
+        },
+        "D_random": {
+          "draws": 2000,
+          "seed": 42,
+          "mean_D_mutant": 3.735,
+          "stdev_D_mutant": 1.0501309442160058,
+          "min_D_mutant": 1,
+          "max_D_mutant": 5,
+          "mean_D_family": 3.3775,
+          "stdev_D_family": 0.765502286084111,
+          "min_D_family": 1,
+          "max_D_family": 4
+        }
+      },
+      "ties_at_top": {
+        "A": 2,
+        "B": 191,
+        "C": 4,
+        "E": 196
+      },
+      "sensitivity_alt_tiebreak": {
+        "A_same_as_primary": false,
+        "B_same_as_primary": false,
+        "C_same_as_primary": false,
+        "E_same_as_primary": false
+      },
+      "sensitivity_B_value_mattered": false
+    },
+    "phase11b_fresh_pool4.json": {
+      "pool": "phase11b_fresh_pool4.json",
+      "pool_size": 10,
+      "per_feature_counts_in_pool": {
+        "MULTI_USER_BOOK_RELATIONS": 0,
+        "USER_WITH_TWO_BOOKS": 2,
+        "HOLD_WITHOUT_LOAN": 6,
+        "LOAN_BLOCKED_VIA_USER_ONLY": 3,
+        "LOAN_BLOCKED_VIA_BOOK_ONLY": 9,
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": 7,
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+      },
+      "rare_or_absent_core_features": [
+        "MULTI_USER_BOOK_RELATIONS"
+      ],
+      "methods": {
+        "A_lex_min": {
+          "trace_ids": [
+            "phase11b_fresh_pool4.json#0",
+            "phase11b_fresh_pool4.json#1",
+            "phase11b_fresh_pool4.json#2",
+            "phase11b_fresh_pool4.json#3",
+            "phase11b_fresh_pool4.json#8"
+          ],
+          "score": [
+            0,
+            2,
+            2,
+            3,
+            3,
+            4,
+            5,
+            0
+          ],
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 0,
+            "USER_WITH_TWO_BOOKS": 2,
+            "HOLD_WITHOUT_LOAN": 3,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 3,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 5,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 4,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+          },
+          "B_value": 0,
+          "breadth": 6,
+          "total_repeated": 19,
+          "D_mutant": 4,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M3",
+            "M4"
+          ],
+          "D_family": 3,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity"
+          ]
+        },
+        "B_breadth": {
+          "trace_ids": [
+            "phase11b_fresh_pool4.json#0",
+            "phase11b_fresh_pool4.json#1",
+            "phase11b_fresh_pool4.json#2",
+            "phase11b_fresh_pool4.json#3",
+            "phase11b_fresh_pool4.json#4"
+          ],
+          "score": 6,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 0,
+            "USER_WITH_TWO_BOOKS": 1,
+            "HOLD_WITHOUT_LOAN": 2,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 2,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 4,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 3,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+          },
+          "B_value": 0,
+          "breadth": 6,
+          "total_repeated": 14,
+          "D_mutant": 3,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M4"
+          ],
+          "D_family": 3,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity"
+          ]
+        },
+        "C_total_repeated": {
+          "trace_ids": [
+            "phase11b_fresh_pool4.json#0",
+            "phase11b_fresh_pool4.json#1",
+            "phase11b_fresh_pool4.json#2",
+            "phase11b_fresh_pool4.json#3",
+            "phase11b_fresh_pool4.json#8"
+          ],
+          "score": 19,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 0,
+            "USER_WITH_TWO_BOOKS": 2,
+            "HOLD_WITHOUT_LOAN": 3,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 3,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 5,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 4,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+          },
+          "B_value": 0,
+          "breadth": 6,
+          "total_repeated": 19,
+          "D_mutant": 4,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M3",
+            "M4"
+          ],
+          "D_family": 3,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity"
+          ]
+        },
+        "E_production": {
+          "trace_ids": [
+            "phase11b_fresh_pool4.json#0",
+            "phase11b_fresh_pool4.json#1",
+            "phase11b_fresh_pool4.json#2",
+            "phase11b_fresh_pool4.json#3",
+            "phase11b_fresh_pool4.json#4"
+          ],
+          "score": 83.33333333333334,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 0,
+            "USER_WITH_TWO_BOOKS": 1,
+            "HOLD_WITHOUT_LOAN": 2,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 2,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 4,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 3,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+          },
+          "B_value": 0,
+          "breadth": 6,
+          "total_repeated": 14,
+          "D_mutant": 3,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M4"
+          ],
+          "D_family": 3,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity"
+          ]
+        },
+        "D_random": {
+          "draws": 2000,
+          "seed": 42,
+          "mean_D_mutant": 2.7915,
+          "stdev_D_mutant": 0.9262978732567618,
+          "min_D_mutant": 0,
+          "max_D_mutant": 4,
+          "mean_D_family": 2.4435,
+          "stdev_D_family": 0.6370304152864289,
+          "min_D_family": 0,
+          "max_D_family": 3
+        }
+      },
+      "ties_at_top": {
+        "A": 1,
+        "B": 146,
+        "C": 10,
+        "E": 196
+      },
+      "sensitivity_alt_tiebreak": {
+        "A_same_as_primary": true,
+        "B_same_as_primary": false,
+        "C_same_as_primary": false,
+        "E_same_as_primary": false
+      },
+      "sensitivity_B_value_mattered": false
+    },
+    "phase11b_fresh_pool5.json": {
+      "pool": "phase11b_fresh_pool5.json",
+      "pool_size": 10,
+      "per_feature_counts_in_pool": {
+        "MULTI_USER_BOOK_RELATIONS": 2,
+        "USER_WITH_TWO_BOOKS": 3,
+        "HOLD_WITHOUT_LOAN": 6,
+        "LOAN_BLOCKED_VIA_USER_ONLY": 6,
+        "LOAN_BLOCKED_VIA_BOOK_ONLY": 7,
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": 8,
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+      },
+      "rare_or_absent_core_features": [],
+      "methods": {
+        "A_lex_min": {
+          "trace_ids": [
+            "phase11b_fresh_pool5.json#0",
+            "phase11b_fresh_pool5.json#1",
+            "phase11b_fresh_pool5.json#2",
+            "phase11b_fresh_pool5.json#7",
+            "phase11b_fresh_pool5.json#8"
+          ],
+          "score": [
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            2
+          ],
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 2,
+            "USER_WITH_TWO_BOOKS": 3,
+            "HOLD_WITHOUT_LOAN": 3,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 3,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 4,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 4,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+          },
+          "B_value": 2,
+          "breadth": 7,
+          "total_repeated": 21,
+          "D_mutant": 5,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ],
+          "D_family": 4,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity",
+            "F4_referential_integrity"
+          ]
+        },
+        "B_breadth": {
+          "trace_ids": [
+            "phase11b_fresh_pool5.json#0",
+            "phase11b_fresh_pool5.json#1",
+            "phase11b_fresh_pool5.json#2",
+            "phase11b_fresh_pool5.json#3",
+            "phase11b_fresh_pool5.json#4"
+          ],
+          "score": 7,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 1,
+            "USER_WITH_TWO_BOOKS": 2,
+            "HOLD_WITHOUT_LOAN": 4,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 3,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 4,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 4,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+          },
+          "B_value": 1,
+          "breadth": 7,
+          "total_repeated": 19,
+          "D_mutant": 5,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ],
+          "D_family": 4,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity",
+            "F4_referential_integrity"
+          ]
+        },
+        "C_total_repeated": {
+          "trace_ids": [
+            "phase11b_fresh_pool5.json#0",
+            "phase11b_fresh_pool5.json#1",
+            "phase11b_fresh_pool5.json#3",
+            "phase11b_fresh_pool5.json#6",
+            "phase11b_fresh_pool5.json#7"
+          ],
+          "score": 24,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 2,
+            "USER_WITH_TWO_BOOKS": 2,
+            "HOLD_WITHOUT_LOAN": 5,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 4,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 5,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 5,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+          },
+          "B_value": 2,
+          "breadth": 7,
+          "total_repeated": 24,
+          "D_mutant": 5,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ],
+          "D_family": 4,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity",
+            "F4_referential_integrity"
+          ]
+        },
+        "E_production": {
+          "trace_ids": [
+            "phase11b_fresh_pool5.json#0",
+            "phase11b_fresh_pool5.json#1",
+            "phase11b_fresh_pool5.json#2",
+            "phase11b_fresh_pool5.json#3",
+            "phase11b_fresh_pool5.json#4"
+          ],
+          "score": 100.0,
+          "core_counts": {
+            "MULTI_USER_BOOK_RELATIONS": 1,
+            "USER_WITH_TWO_BOOKS": 2,
+            "HOLD_WITHOUT_LOAN": 4,
+            "LOAN_BLOCKED_VIA_USER_ONLY": 3,
+            "LOAN_BLOCKED_VIA_BOOK_ONLY": 4,
+            "BOOK_LOANED_WITH_ACTIVE_HOLD": 4,
+            "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+          },
+          "B_value": 1,
+          "breadth": 7,
+          "total_repeated": 19,
+          "D_mutant": 5,
+          "mutants_detected": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ],
+          "D_family": 4,
+          "families_detected": [
+            "F1_loan_exclusivity",
+            "F2_deletion_guard",
+            "F3_hold_multiplicity",
+            "F4_referential_integrity"
+          ]
+        },
+        "D_random": {
+          "draws": 2000,
+          "seed": 42,
+          "mean_D_mutant": 3.5825,
+          "stdev_D_mutant": 1.170979824762152,
+          "min_D_mutant": 1,
+          "max_D_mutant": 5,
+          "mean_D_family": 3.0865,
+          "stdev_D_family": 0.8820531446573954,
+          "min_D_family": 1,
+          "max_D_family": 4
+        }
+      },
+      "ties_at_top": {
+        "A": 1,
+        "B": 146,
+        "C": 1,
+        "E": 196
+      },
+      "sensitivity_alt_tiebreak": {
+        "A_same_as_primary": true,
+        "B_same_as_primary": false,
+        "C_same_as_primary": true,
+        "E_same_as_primary": false
+      },
+      "sensitivity_B_value_mattered": false
+    }
+  },
+  "aggregate": {
+    "A_lex_min": {
+      "mean_D_mutant": 4,
+      "values_D_mutant": [
+        3,
+        4,
+        4,
+        4,
+        5
+      ],
+      "mean_D_family": 3.2,
+      "values_D_family": [
+        3,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    "B_breadth": {
+      "mean_D_mutant": 4,
+      "values_D_mutant": [
+        3,
+        5,
+        4,
+        3,
+        5
+      ],
+      "mean_D_family": 3.6,
+      "values_D_family": [
+        3,
+        4,
+        4,
+        3,
+        4
+      ]
+    },
+    "C_total_repeated": {
+      "mean_D_mutant": 3.8,
+      "values_D_mutant": [
+        3,
+        4,
+        3,
+        4,
+        5
+      ],
+      "mean_D_family": 3.2,
+      "values_D_family": [
+        3,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    "E_production": {
+      "mean_D_mutant": 4.2,
+      "values_D_mutant": [
+        3,
+        5,
+        5,
+        3,
+        5
+      ],
+      "mean_D_family": 3.6,
+      "values_D_family": [
+        3,
+        4,
+        4,
+        3,
+        4
+      ]
+    },
+    "D_random_mean_of_pool_means_D_mutant": 3.1894,
+    "D_random_mean_of_pool_means_D_family": 2.872,
+    "D_random_per_pool_D_mutant": [
+      2.269,
+      3.569,
+      3.735,
+      2.7915,
+      3.5825
+    ],
+    "D_random_per_pool_D_family": [
+      2.269,
+      3.1835,
+      3.3775,
+      2.4435,
+      3.0865
+    ]
+  },
+  "comparison_A_vs_baselines": {
+    "A_vs_B_mutant": {
+      "A_wins": 1,
+      "ties": 3,
+      "A_losses": 1
+    },
+    "A_vs_C_mutant": {
+      "A_wins": 1,
+      "ties": 4,
+      "A_losses": 0
+    },
+    "A_vs_D_mutant": {
+      "A_wins": 5,
+      "ties": 0,
+      "A_losses": 0
+    },
+    "A_vs_E_mutant": {
+      "A_wins": 1,
+      "ties": 2,
+      "A_losses": 2
+    },
+    "A_vs_B_family": {
+      "A_wins": 0,
+      "ties": 3,
+      "A_losses": 2
+    },
+    "A_vs_C_family": {
+      "A_wins": 0,
+      "ties": 5,
+      "A_losses": 0
+    },
+    "A_vs_D_family": {
+      "A_wins": 3,
+      "ties": 0,
+      "A_losses": 2
+    },
+    "A_vs_E_family": {
+      "A_wins": 0,
+      "ties": 3,
+      "A_losses": 2
+    }
+  },
+  "sensitivity_exclude_M1": [
+    {
+      "pool": "phase11b_fresh_pool1.json",
+      "A_lex_min": {
+        "D_mutant_no_M1": 2,
+        "D_family_no_M1": 2
+      },
+      "B_breadth": {
+        "D_mutant_no_M1": 2,
+        "D_family_no_M1": 2
+      },
+      "C_total_repeated": {
+        "D_mutant_no_M1": 2,
+        "D_family_no_M1": 2
+      },
+      "E_production": {
+        "D_mutant_no_M1": 2,
+        "D_family_no_M1": 2
+      }
+    },
+    {
+      "pool": "phase11b_fresh_pool2.json",
+      "A_lex_min": {
+        "D_mutant_no_M1": 4,
+        "D_family_no_M1": 3
+      },
+      "B_breadth": {
+        "D_mutant_no_M1": 4,
+        "D_family_no_M1": 3
+      },
+      "C_total_repeated": {
+        "D_mutant_no_M1": 4,
+        "D_family_no_M1": 3
+      },
+      "E_production": {
+        "D_mutant_no_M1": 4,
+        "D_family_no_M1": 3
+      }
+    },
+    {
+      "pool": "phase11b_fresh_pool3.json",
+      "A_lex_min": {
+        "D_mutant_no_M1": 3,
+        "D_family_no_M1": 2
+      },
+      "B_breadth": {
+        "D_mutant_no_M1": 3,
+        "D_family_no_M1": 3
+      },
+      "C_total_repeated": {
+        "D_mutant_no_M1": 2,
+        "D_family_no_M1": 2
+      },
+      "E_production": {
+        "D_mutant_no_M1": 4,
+        "D_family_no_M1": 3
+      }
+    },
+    {
+      "pool": "phase11b_fresh_pool4.json",
+      "A_lex_min": {
+        "D_mutant_no_M1": 3,
+        "D_family_no_M1": 2
+      },
+      "B_breadth": {
+        "D_mutant_no_M1": 2,
+        "D_family_no_M1": 2
+      },
+      "C_total_repeated": {
+        "D_mutant_no_M1": 3,
+        "D_family_no_M1": 2
+      },
+      "E_production": {
+        "D_mutant_no_M1": 2,
+        "D_family_no_M1": 2
+      }
+    },
+    {
+      "pool": "phase11b_fresh_pool5.json",
+      "A_lex_min": {
+        "D_mutant_no_M1": 4,
+        "D_family_no_M1": 3
+      },
+      "B_breadth": {
+        "D_mutant_no_M1": 4,
+        "D_family_no_M1": 3
+      },
+      "C_total_repeated": {
+        "D_mutant_no_M1": 4,
+        "D_family_no_M1": 3
+      },
+      "E_production": {
+        "D_mutant_no_M1": 4,
+        "D_family_no_M1": 3
+      }
+    }
+  ],
+  "comparison_A_vs_baselines_M1_excluded": {
+    "A_vs_B_mutant": {
+      "A_wins": 1,
+      "ties": 4,
+      "A_losses": 0
+    },
+    "A_vs_C_mutant": {
+      "A_wins": 1,
+      "ties": 4,
+      "A_losses": 0
+    },
+    "A_vs_E_mutant": {
+      "A_wins": 1,
+      "ties": 3,
+      "A_losses": 1
+    },
+    "A_vs_B_family": {
+      "A_wins": 0,
+      "ties": 4,
+      "A_losses": 1
+    },
+    "A_vs_C_family": {
+      "A_wins": 0,
+      "ties": 5,
+      "A_losses": 0
+    },
+    "A_vs_E_family": {
+      "A_wins": 0,
+      "ties": 4,
+      "A_losses": 1
+    },
+    "A_mean_D_mutant_no_M1": 3.2,
+    "B_mean_D_mutant_no_M1": 3,
+    "C_mean_D_mutant_no_M1": 3,
+    "E_mean_D_mutant_no_M1": 3.2
+  }
+}

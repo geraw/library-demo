@@ -1,0 +1,666 @@
+{
+  "q1": [
+    {
+      "pool": "phase11b_fresh_pool1.json",
+      "class": "identical_ensemble",
+      "A_traces": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "C_traces": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "intersection_size": 5,
+      "A_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ],
+      "C_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ]
+    },
+    {
+      "pool": "phase11b_fresh_pool2.json",
+      "class": "identical_ensemble",
+      "A_traces": [
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "C_traces": [
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "intersection_size": 5,
+      "A_families": [
+        "F2_deletion_guard",
+        "F3_hold_multiplicity",
+        "F4_referential_integrity"
+      ],
+      "C_families": [
+        "F2_deletion_guard",
+        "F3_hold_multiplicity",
+        "F4_referential_integrity"
+      ]
+    },
+    {
+      "pool": "phase11b_fresh_pool3.json",
+      "class": "different_ensemble_identical_detection",
+      "A_traces": [
+        0,
+        3,
+        5,
+        8,
+        9
+      ],
+      "C_traces": [
+        0,
+        1,
+        3,
+        8,
+        9
+      ],
+      "intersection_size": 4,
+      "A_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ],
+      "C_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ]
+    },
+    {
+      "pool": "phase11b_fresh_pool4.json",
+      "class": "identical_ensemble",
+      "A_traces": [
+        0,
+        1,
+        2,
+        3,
+        8
+      ],
+      "C_traces": [
+        0,
+        1,
+        2,
+        3,
+        8
+      ],
+      "intersection_size": 5,
+      "A_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ],
+      "C_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ]
+    },
+    {
+      "pool": "phase11b_fresh_pool5.json",
+      "class": "different_ensemble_identical_detection",
+      "A_traces": [
+        0,
+        1,
+        2,
+        7,
+        8
+      ],
+      "C_traces": [
+        0,
+        1,
+        3,
+        6,
+        7
+      ],
+      "intersection_size": 3,
+      "A_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity",
+        "F4_referential_integrity"
+      ],
+      "C_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity",
+        "F4_referential_integrity"
+      ]
+    },
+    {
+      "pool": "phase4_2_run1.json",
+      "class": "identical_ensemble",
+      "A_traces": [
+        0,
+        3,
+        4,
+        6,
+        9
+      ],
+      "C_traces": [
+        0,
+        3,
+        4,
+        6,
+        9
+      ],
+      "intersection_size": 5,
+      "A_families": [
+        "F1_loan_exclusivity",
+        "F3_hold_multiplicity"
+      ],
+      "C_families": [
+        "F1_loan_exclusivity",
+        "F3_hold_multiplicity"
+      ]
+    },
+    {
+      "pool": "phase4_2_run2.json",
+      "class": "different_ensemble_identical_detection",
+      "A_traces": [
+        1,
+        2,
+        3,
+        5,
+        9
+      ],
+      "C_traces": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "intersection_size": 4,
+      "A_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ],
+      "C_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ]
+    },
+    {
+      "pool": "phase4_2_run3.json",
+      "class": "identical_ensemble",
+      "A_traces": [
+        1,
+        3,
+        4,
+        5,
+        8
+      ],
+      "C_traces": [
+        1,
+        3,
+        4,
+        5,
+        8
+      ],
+      "intersection_size": 5,
+      "A_families": [
+        "F1_loan_exclusivity",
+        "F3_hold_multiplicity"
+      ],
+      "C_families": [
+        "F1_loan_exclusivity",
+        "F3_hold_multiplicity"
+      ]
+    },
+    {
+      "pool": "phase4_fix_run1.json",
+      "class": "different_ensemble_identical_detection",
+      "A_traces": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "C_traces": [
+        0,
+        2,
+        3,
+        6,
+        7
+      ],
+      "intersection_size": 4,
+      "A_families": [
+        "F1_loan_exclusivity",
+        "F3_hold_multiplicity"
+      ],
+      "C_families": [
+        "F1_loan_exclusivity",
+        "F3_hold_multiplicity"
+      ]
+    },
+    {
+      "pool": "phase4_fix_run2.json",
+      "class": "different_ensemble_identical_detection",
+      "A_traces": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "C_traces": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "intersection_size": 4,
+      "A_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ],
+      "C_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ]
+    },
+    {
+      "pool": "phase4_fix_run3.json",
+      "class": "different_ensemble_identical_detection",
+      "A_traces": [
+        2,
+        4,
+        6,
+        7,
+        9
+      ],
+      "C_traces": [
+        2,
+        3,
+        4,
+        6,
+        9
+      ],
+      "intersection_size": 4,
+      "A_families": [
+        "F1_loan_exclusivity"
+      ],
+      "C_families": [
+        "F1_loan_exclusivity"
+      ]
+    },
+    {
+      "pool": "phase4_full_run1.json",
+      "class": "identical_ensemble",
+      "A_traces": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "C_traces": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "intersection_size": 5,
+      "A_families": [
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ],
+      "C_families": [
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ]
+    },
+    {
+      "pool": "phase4_full_run2.json",
+      "class": "different_ensemble_identical_detection",
+      "A_traces": [
+        1,
+        2,
+        5,
+        7,
+        8
+      ],
+      "C_traces": [
+        1,
+        3,
+        4,
+        5,
+        8
+      ],
+      "intersection_size": 3,
+      "A_families": [
+        "F1_loan_exclusivity",
+        "F3_hold_multiplicity"
+      ],
+      "C_families": [
+        "F1_loan_exclusivity",
+        "F3_hold_multiplicity"
+      ]
+    },
+    {
+      "pool": "phase4_full_run3.json",
+      "class": "different_ensemble_identical_detection",
+      "A_traces": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "C_traces": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "intersection_size": 3,
+      "A_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ],
+      "C_families": [
+        "F1_loan_exclusivity",
+        "F2_deletion_guard",
+        "F3_hold_multiplicity"
+      ]
+    }
+  ],
+  "q2": [
+    {
+      "pool": "phase11b_fresh_pool1.json",
+      "n_families": 4,
+      "ceiling": 4,
+      "achieved": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "E": 3
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "A_at_ceiling": false
+    },
+    {
+      "pool": "phase11b_fresh_pool2.json",
+      "n_families": 4,
+      "ceiling": 4,
+      "achieved": {
+        "A": 3,
+        "B": 4,
+        "C": 3,
+        "E": 4
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "A_at_ceiling": false
+    },
+    {
+      "pool": "phase11b_fresh_pool3.json",
+      "n_families": 4,
+      "ceiling": 4,
+      "achieved": {
+        "A": 3,
+        "B": 4,
+        "C": 3,
+        "E": 4
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "A_at_ceiling": false
+    },
+    {
+      "pool": "phase11b_fresh_pool4.json",
+      "n_families": 4,
+      "ceiling": 3,
+      "achieved": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "E": 3
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "A_at_ceiling": true
+    },
+    {
+      "pool": "phase11b_fresh_pool5.json",
+      "n_families": 4,
+      "ceiling": 4,
+      "achieved": {
+        "A": 4,
+        "B": 4,
+        "C": 4,
+        "E": 4
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "A_at_ceiling": true
+    },
+    {
+      "pool": "phase4_2_run1.json",
+      "n_families": 3,
+      "ceiling": 3,
+      "achieved": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "E": 2
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "A_at_ceiling": false
+    },
+    {
+      "pool": "phase4_2_run2.json",
+      "n_families": 3,
+      "ceiling": 3,
+      "achieved": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "E": 3
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "A_at_ceiling": true
+    },
+    {
+      "pool": "phase4_2_run3.json",
+      "n_families": 3,
+      "ceiling": 2,
+      "achieved": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "E": 1
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "A_at_ceiling": true
+    },
+    {
+      "pool": "phase4_fix_run1.json",
+      "n_families": 3,
+      "ceiling": 2,
+      "achieved": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "E": 2
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "A_at_ceiling": true
+    },
+    {
+      "pool": "phase4_fix_run2.json",
+      "n_families": 3,
+      "ceiling": 3,
+      "achieved": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "E": 3
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "A_at_ceiling": true
+    },
+    {
+      "pool": "phase4_fix_run3.json",
+      "n_families": 3,
+      "ceiling": 1,
+      "achieved": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "E": 1
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "A_at_ceiling": true
+    },
+    {
+      "pool": "phase4_full_run1.json",
+      "n_families": 3,
+      "ceiling": 3,
+      "achieved": {
+        "A": 2,
+        "B": 3,
+        "C": 2,
+        "E": 3
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "A_at_ceiling": false
+    },
+    {
+      "pool": "phase4_full_run2.json",
+      "n_families": 3,
+      "ceiling": 2,
+      "achieved": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "E": 1
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "A_at_ceiling": true
+    },
+    {
+      "pool": "phase4_full_run3.json",
+      "n_families": 3,
+      "ceiling": 3,
+      "achieved": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "E": 3
+      },
+      "ceiling_example_ensemble": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "A_at_ceiling": true
+    }
+  ]
+}

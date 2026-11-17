@@ -1,0 +1,111 @@
+{
+  "version": "phase14b-1.0",
+  "content_hash_note": "Compute with: python -c \"import hashlib;print(hashlib.sha256(open('canonical_feature_specs.json','rb').read()).hexdigest())\" after this file stops changing. Not pre-computed here since this file may still be edited by the user after review.",
+  "frozen_date": "2026-11-07",
+  "naming_policy": "Stage A (Phase 14) names are canonical. Phase 14B's own task-prompt text used slightly different spellings for 3 features; those are recorded as aliases, not separate features.",
+  "suspicious_features": [
+    {"name": "LOAN_BLOCKED_VIA_USER_ONLY", "status": "retained_unchanged", "instrumented_in": "lib_stories.js (pre-existing, Phase 4)"},
+    {"name": "LOAN_BLOCKED_VIA_BOOK_ONLY", "status": "retained_unchanged", "instrumented_in": "lib_stories.js (pre-existing, Phase 4)"},
+    {"name": "LOAN_BLOCKED_VIA_BOTH", "status": "retained_unchanged", "instrumented_in": "lib_stories.js (pre-existing, Phase 4)"},
+    {"name": "BOOK_LOANED_WITH_ACTIVE_HOLD", "status": "retained_unchanged", "instrumented_in": "lib_stories.js (pre-existing, Phase 4)"},
+    {"name": "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS", "status": "retained_unchanged", "instrumented_in": "lib_stories.js (pre-existing, Phase 4)"},
+    {
+      "name": "USER_TWO_BOOKS_VIA_HOLDS_ONLY",
+      "status": "new_split_from_USER_WITH_TWO_BOOKS",
+      "predicate": "exists two active holds for the same user on two distinct books",
+      "instrumented_in": "phase14b_markers.js",
+      "reachability": "EMPIRICALLY_OBSERVED (9/30 diagnostic traces)"
+    },
+    {
+      "name": "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+      "status": "new_split_from_USER_WITH_TWO_BOOKS",
+      "predicate": "a user's single active loan's book differs from the book of at least one of that user's active holds",
+      "instrumented_in": "phase14b_markers.js",
+      "reachability": "EMPIRICALLY_OBSERVED (12/30 diagnostic traces)"
+    },
+    {
+      "name": "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+      "aliases": ["BOOK_DELETE_BLOCKED_HOLD_ONLY (Phase 14B task text)"],
+      "status": "new",
+      "predicate": "a book has an active hold and no active loan",
+      "instrumented_in": "phase14b_markers.js",
+      "reachability": "EMPIRICALLY_OBSERVED (23/30 diagnostic traces)",
+      "implications": "HOLD_WITHOUT_LOAN (basic baseline) implies this feature one-directionally, not conversely - see dependency_matrix."
+    },
+    {
+      "name": "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+      "aliases": ["BOOK_DELETE_BLOCKED_LOAN_ONLY (Phase 14B task text)"],
+      "status": "new",
+      "predicate": "a book has an active loan and no active hold",
+      "instrumented_in": "phase14b_markers.js",
+      "reachability": "EMPIRICALLY_OBSERVED (14/30 diagnostic traces)",
+      "caveat": "Likely frequent/weakly discriminating - flagged in Phase 14 Stage A, same reasoning that excluded HOLD_CREATABLE from the basic baseline."
+    },
+    {
+      "name": "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+      "aliases": ["USER_DELETE_BLOCKED_HOLD_ONLY (Phase 14B task text)"],
+      "status": "new",
+      "predicate": "a user has an active hold and no active loan",
+      "instrumented_in": "phase14b_markers.js",
+      "reachability": "EMPIRICALLY_OBSERVED (21/30 diagnostic traces)"
+    },
+    {
+      "name": "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+      "aliases": ["USER_DELETE_BLOCKED_LOAN_ONLY (Phase 14B task text)"],
+      "status": "new",
+      "predicate": "a user has an active loan and no active hold",
+      "instrumented_in": "phase14b_markers.js",
+      "reachability": "EMPIRICALLY_OBSERVED (13/30 diagnostic traces, 1 marker miss attributed to the known end-of-trace truncation effect, not a logic error - see phase14b_implementation_report.md)",
+      "caveat": "Likely frequent/weakly discriminating, same reasoning as BOOK_DELETE_BLOCKED_BY_LOAN_ONLY."
+    },
+    {
+      "name": "LOAN_AND_HOLD_SAME_PAIR",
+      "status": "new",
+      "predicate": "the same (user, book) pair is connected by both an active loan and an active hold simultaneously",
+      "instrumented_in": "phase14b_markers.js",
+      "reachability": "EMPIRICALLY_OBSERVED (12/30 diagnostic traces - more frequent than Stage A's rarity guess)"
+    },
+    {
+      "name": "ALL_BOOKS_ON_LOAN",
+      "status": "new",
+      "predicate": "every book in the model's full, never-shrunk population (|Book.All| == NUMBER_OF_BOOKS) has an active loan",
+      "resolution_of_ambiguity": "Stage A flagged this as ambiguous. Resolved by requiring the full original book population to still exist (no book ever deleted in the trace), not merely 'every currently-existing book is loaned' - the latter is trivially satisfiable by deleting books down to a small remaining set, which would not reflect genuine full-catalog saturation.",
+      "instrumented_in": "phase14b_markers.js",
+      "reachability": "LOGICALLY_REACHABLE (proof: create 4 users U1-U4, 4 books B1-B4, loan B1->U1, B2->U2, B3->U3, B4->U4 - each loan satisfies both the per-user and per-book loan caps in sut.py; no book ever deleted). NOT_OBSERVED_WITHIN_BUDGET empirically (0/30 diagnostic traces, max-length 80) - consistent with Stage A's prediction that this is a genuinely rare, hard-to-hit state requiring all 4 users and all 4 books to cooperate with zero prior conflicts, not evidence of unreachability."
+    }
+  ],
+  "dropped_as_redundant": [
+    {
+      "name": "BOOK_DELETE_BLOCKED_BOTH",
+      "reason": "PROVEN LOGICALLY EQUIVALENT to the already-retained BOOK_LOANED_WITH_ACTIVE_HOLD. Both predicates are exactly 'exists a book b such that hasLoanForBook(b) AND hasHoldForBook(b)' - BOOK_LOANED_WITH_ACTIVE_HOLD's own lib_stories.js implementation (markBookLoanedWithActiveHoldViaLoan/ViaHold) already computes precisely this. Not instrumented separately."
+    },
+    {
+      "name": "USER_DELETE_BLOCKED_BOTH",
+      "reason": "PROVEN LOGICALLY EQUIVALENT to (LOAN_AND_HOLD_SAME_PAIR OR USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS). Given the per-user loan cap (at most one active loan per user), 'user has a loan and a hold' decomposes exhaustively into exactly two disjoint sub-cases: the hold is on the SAME book as the loan (= LOAN_AND_HOLD_SAME_PAIR) or on a DIFFERENT book (= USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS). The OR of those two already-instrumented features is therefore logically identical to USER_DELETE_BLOCKED_BOTH; adding a third marker for it would not change any Set-based coverage score. Not instrumented separately."
+    }
+  ],
+  "revised_suspicious_feature_count": 13,
+  "basic_baseline_features": [
+    {"name": "BOOK_DELETE_ELIGIBLE", "status": "retained_unchanged"},
+    {"name": "USER_DELETE_ELIGIBLE", "status": "retained_unchanged"},
+    {"name": "LOAN_CREATABLE", "status": "retained_unchanged"},
+    {"name": "HOLD_WITHOUT_LOAN", "status": "demoted_from_suspicious_in_stage_A"},
+    {"name": "MULTI_USER_BOOK_RELATIONS", "status": "demoted_from_suspicious_in_stage_A"}
+  ],
+  "basic_baseline_resolution": "Phase 14B task Section 12 asked whether HOLD_CREATABLE belongs in the baseline 'if confirmed as part of the canonical Stage A baseline'. Resolved: NO. Stage A's baseline was explicitly 3 eligibility predicates + 2 demoted features (5 total), and explicitly excluded HOLD_CREATABLE - re-confirmed directly from dal.js:240-242 (UserBook.CanCreateHold is unconditionally 'e.type===\"user-book\"', true for every pair the instant it exists, so it cannot discriminate between scenarios) and ensemble-code.js's own comment making the same point about the production ranking. Not silently added back.",
+  "dependency_matrix": [
+    {"relation": "implication", "from": "HOLD_WITHOUT_LOAN", "to": "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY", "direction": "one-way", "counterexample_for_converse": "A book b has a hold from user u, u separately has an active loan on a DIFFERENT book c. hasLoanForBook(b)=false, hasHoldForBook(b)=true -> BOOK_DELETE_BLOCKED_BY_HOLD_ONLY true for b. But HOLD_WITHOUT_LOAN requires hasLoanForUser(u)=false for that same hold, which is false here (u has a loan on c) - so HOLD_WITHOUT_LOAN is false unless some OTHER hold in the system independently qualifies."},
+    {"relation": "implication", "from": "HOLD_WITHOUT_LOAN", "to": "USER_DELETE_BLOCKED_BY_HOLD_ONLY", "direction": "one-way", "counterexample_for_converse": "Symmetric to the book case: a user u's hold is on book b, b separately has an active loan from a different user. USER_DELETE_BLOCKED_BY_HOLD_ONLY true for u; HOLD_WITHOUT_LOAN false for that hold."},
+    {"relation": "or_equivalence_not_mutual_exclusion", "features": ["USER_TWO_BOOKS_VIA_HOLDS_ONLY", "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"], "note": "OR(these two) == USER_WITH_TWO_BOOKS exactly (proof: the per-user loan cap means any same-user/different-book relation PAIR is either hold+hold or loan+hold, never loan+loan, so any qualifying pair for the original predicate falls under exactly one of these two per-kind checks). They are NOT mutually exclusive in general, contrary to Phase 14 Stage A's claim: a user with one active loan (book A) and two active holds (books B, C, both != A) satisfies BOTH predicates simultaneously (the hold/hold pair B,C qualifies the first; the loan/hold pair A,B or A,C qualifies the second). This 3-relationship state is reachable (no guard prevents it) and was independently confirmed present in the diagnostic trace pool. Corrected from Stage A's report."},
+    {"relation": "equivalence", "features": ["BOOK_DELETE_BLOCKED_BOTH", "BOOK_LOANED_WITH_ACTIVE_HOLD"], "note": "See dropped_as_redundant."},
+    {"relation": "equivalence", "features": ["USER_DELETE_BLOCKED_BOTH", "OR(LOAN_AND_HOLD_SAME_PAIR, USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS)"], "note": "See dropped_as_redundant."},
+    {"relation": "no_established_relationship", "features": ["ALL_BOOKS_ON_LOAN", "all other suspicious/basic features"], "note": "Independent global-saturation condition; not implied by, nor implying, any other feature in either set."}
+  ],
+  "common_selection_rule": "See common_selection.py - a single generic sorted-tuple lexicographic (MIN-oriented) rule parameterized by an arbitrary feature list, applied identically to the suspicious (13) and basic (5) feature sets with NO feature-specific secondary bonus (unlike the historical ranking_eval/ranking_core.py, which carves out LOAN_BLOCKED_VIA_BOTH as a special secondary tiebreak B(E) only available to the suspicious side). Tie-broken by the same deterministic, mutation-blind sum-of-trace_index rule used throughout this research program.",
+  "historical_artifacts_unchanged": [
+    "library/provengo/meta-spec/ensemble-code.js",
+    "library/provengo/spec/js/lib_stories.js",
+    "library/provengo/meta-spec/tests/ranking_eval/ranking_core.py",
+    "library/provengo/products/coverage-experiments/*"
+  ]
+}

@@ -397,11 +397,11 @@ ctx.bthread("markLoanBlockedSubConditions", "UserBook.CannotCreateLoan", functio
   var viaUser = hasLoanForUser(userbook.userid);
   var viaBook = hasLoanForBook(userbook.bookid);
   if (viaUser && viaBook) {
-    markStateFeatureOnce("LOAN_BLOCKED_VIA_BOTH");
+    markStateFeatureOnce("LOAN_BLOCKED");
   } else if (viaUser) {
-    markStateFeatureOnce("LOAN_BLOCKED_VIA_USER_ONLY");
+    markStateFeatureOnce("LOAN_BLOCKED");
   } else if (viaBook) {
-    markStateFeatureOnce("LOAN_BLOCKED_VIA_BOOK_ONLY");
+    markStateFeatureOnce("LOAN_BLOCKED");
   }
 });
 
@@ -413,7 +413,7 @@ ctx.bthread("markLoanBlockedViaBothRescan", "Loan.All", function (loan) {
     var pair = blocked[i];
     if (entityExists('Loan.All', loanId(pair.userid, pair.bookid))) continue;
     if (hasLoanForUser(pair.userid) && hasLoanForBook(pair.bookid)) {
-      markStateFeatureOnce("LOAN_BLOCKED_VIA_BOTH");
+      markStateFeatureOnce("LOAN_BLOCKED");
       break;
     }
   }

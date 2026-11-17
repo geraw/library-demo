@@ -1,0 +1,22 @@
+{
+  "M1": {
+    "n_covered_but_not_detected": 77,
+    "n_never_attempted_triggering_op": 0,
+    "n_attempted_triggering_op_but_still_not_detected": 77
+  },
+  "M2": {
+    "n_covered_but_not_detected": 93,
+    "n_never_attempted_triggering_op": 55,
+    "n_attempted_triggering_op_but_still_not_detected": 38
+  },
+  "M3": {
+    "n_covered_but_not_detected": 92,
+    "n_never_attempted_triggering_op": 48,
+    "n_attempted_triggering_op_but_still_not_detected": 44
+  },
+  "M4": {
+    "n_covered_but_not_detected": 0,
+    "n_never_attempted_triggering_op": 0,
+    "n_attempted_triggering_op_but_still_not_detected": 0
+  }
+}

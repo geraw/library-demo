@@ -1,0 +1,4 @@
+trace=0 ev=0 typeof(e.name)=string typeof(d.lib)=string d.lib===REST:true typeof(d.verb)=undefined d.verb===marker:false typeof(d.body)=undefined typeof(d.model)=object typeof(d.model&&d.model.name)=string classifyResult=deleteBook:VALID_NONEXISTENT
+trace=0 ev=0 typeof(e.name)=string typeof(d.lib)=string d.lib===REST:true typeof(d.verb)=undefined d.verb===marker:false typeof(d.body)=string typeof(d.model)=object typeof(d.model&&d.model.name)=string classifyResult=createBook:VALID
+trace=0 ev=0 typeof(e.name)=string typeof(d.lib)=string d.lib===REST:true typeof(d.verb)=undefined d.verb===marker:false typeof(d.body)=undefined typeof(d.model)=object typeof(d.model&&d.model.name)=string classifyResult=deleteBook:VALID_NONEXISTENT
+trace=0 ev=1 typeof(e.name)=string typeof(d.lib)=string d.lib===REST:true typeof(d.verb)=undefined d.verb===marker:false typeof(d.body)=string typeof(d.model)=object typeof(d.model&&d.model.name)=string classifyResult=createBook:NULL

@@ -1,0 +1,3149 @@
+{
+  "generated_by": "run_phase15_evaluation.py",
+  "protocol_reference": "phase15_protocol_freeze.md",
+  "num_pools": 10,
+  "traces_per_pool": 10,
+  "ensemble_size": 5,
+  "reference_url": "http://127.0.0.1:23250",
+  "primary_mutant_url": "http://127.0.0.1:23256",
+  "exploratory_mutant_urls": {
+    "M1": "http://127.0.0.1:23251",
+    "M2": "http://127.0.0.1:23252",
+    "M3": "http://127.0.0.1:23253",
+    "M4": "http://127.0.0.1:23254",
+    "M5": "http://127.0.0.1:23255"
+  },
+  "within_pool_duplicate_traces": {
+    "pool01": false,
+    "pool02": false,
+    "pool03": false,
+    "pool04": false,
+    "pool05": false,
+    "pool06": false,
+    "pool07": false,
+    "pool08": false,
+    "pool09": false,
+    "pool10": false
+  },
+  "cross_pool_duplicate_pairs": [],
+  "total_elapsed_seconds": 664.741640329361,
+  "pool_analyses": [
+    {
+      "pool_id": "pool01",
+      "S_selected_trace_indices": [
+        0,
+        1,
+        2,
+        7,
+        8
+      ],
+      "B_selected_trace_indices": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "S_score_vector": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "B_score_vector": [
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "S_detects_N1": true,
+      "B_detects_N1": true,
+      "Delta_N1": 0,
+      "ensemble_overlap_count": 1,
+      "N1_detection_ceiling_achievable": true,
+      "exploratory_secondary": {
+        "M1": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M2_M3": {
+          "S_detects": false,
+          "B_detects": false
+        },
+        "M4": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M5": {
+          "S_detects": false,
+          "B_detects": true
+        }
+      },
+      "exploratory_ceilings": {
+        "M1": true,
+        "M2_M3": false,
+        "M4": true,
+        "M5": true
+      },
+      "tie_break": {
+        "S_tier_size": 1,
+        "S_tier_N1_ceiling_reach_rate": 1.0,
+        "B_tier_size": 20,
+        "B_tier_N1_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool02",
+      "S_selected_trace_indices": [
+        0,
+        1,
+        3,
+        4,
+        9
+      ],
+      "B_selected_trace_indices": [
+        0,
+        1,
+        2,
+        4,
+        9
+      ],
+      "S_score_vector": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5
+      ],
+      "B_score_vector": [
+        2,
+        3,
+        5,
+        5,
+        5
+      ],
+      "S_detects_N1": true,
+      "B_detects_N1": true,
+      "Delta_N1": 0,
+      "ensemble_overlap_count": 4,
+      "N1_detection_ceiling_achievable": true,
+      "exploratory_secondary": {
+        "M1": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M2_M3": {
+          "S_detects": false,
+          "B_detects": false
+        },
+        "M4": {
+          "S_detects": false,
+          "B_detects": false
+        },
+        "M5": {
+          "S_detects": true,
+          "B_detects": true
+        }
+      },
+      "exploratory_ceilings": {
+        "M1": true,
+        "M2_M3": false,
+        "M4": false,
+        "M5": true
+      },
+      "tie_break": {
+        "S_tier_size": 1,
+        "S_tier_N1_ceiling_reach_rate": 1.0,
+        "B_tier_size": 21,
+        "B_tier_N1_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool03",
+      "S_selected_trace_indices": [
+        0,
+        5,
+        6,
+        7,
+        8
+      ],
+      "B_selected_trace_indices": [
+        0,
+        4,
+        6,
+        8,
+        9
+      ],
+      "S_score_vector": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "B_score_vector": [
+        1,
+        5,
+        5,
+        5,
+        5
+      ],
+      "S_detects_N1": true,
+      "B_detects_N1": true,
+      "Delta_N1": 0,
+      "ensemble_overlap_count": 3,
+      "N1_detection_ceiling_achievable": true,
+      "exploratory_secondary": {
+        "M1": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M2_M3": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M4": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M5": {
+          "S_detects": true,
+          "B_detects": false
+        }
+      },
+      "exploratory_ceilings": {
+        "M1": true,
+        "M2_M3": true,
+        "M4": true,
+        "M5": true
+      },
+      "tie_break": {
+        "S_tier_size": 1,
+        "S_tier_N1_ceiling_reach_rate": 1.0,
+        "B_tier_size": 1,
+        "B_tier_N1_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool04",
+      "S_selected_trace_indices": [
+        0,
+        1,
+        3,
+        6,
+        9
+      ],
+      "B_selected_trace_indices": [
+        0,
+        3,
+        5,
+        6,
+        7
+      ],
+      "S_score_vector": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5
+      ],
+      "B_score_vector": [
+        1,
+        5,
+        5,
+        5,
+        5
+      ],
+      "S_detects_N1": true,
+      "B_detects_N1": true,
+      "Delta_N1": 0,
+      "ensemble_overlap_count": 3,
+      "N1_detection_ceiling_achievable": true,
+      "exploratory_secondary": {
+        "M1": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M2_M3": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M4": {
+          "S_detects": true,
+          "B_detects": false
+        },
+        "M5": {
+          "S_detects": true,
+          "B_detects": true
+        }
+      },
+      "exploratory_ceilings": {
+        "M1": true,
+        "M2_M3": true,
+        "M4": true,
+        "M5": true
+      },
+      "tie_break": {
+        "S_tier_size": 1,
+        "S_tier_N1_ceiling_reach_rate": 1.0,
+        "B_tier_size": 5,
+        "B_tier_N1_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool05",
+      "S_selected_trace_indices": [
+        0,
+        3,
+        4,
+        5,
+        9
+      ],
+      "B_selected_trace_indices": [
+        0,
+        2,
+        3,
+        5,
+        6
+      ],
+      "S_score_vector": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5
+      ],
+      "B_score_vector": [
+        1,
+        5,
+        5,
+        5,
+        5
+      ],
+      "S_detects_N1": true,
+      "B_detects_N1": true,
+      "Delta_N1": 0,
+      "ensemble_overlap_count": 3,
+      "N1_detection_ceiling_achievable": true,
+      "exploratory_secondary": {
+        "M1": {
+          "S_detects": true,
+          "B_detects": false
+        },
+        "M2_M3": {
+          "S_detects": false,
+          "B_detects": false
+        },
+        "M4": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M5": {
+          "S_detects": true,
+          "B_detects": false
+        }
+      },
+      "exploratory_ceilings": {
+        "M1": true,
+        "M2_M3": false,
+        "M4": true,
+        "M5": true
+      },
+      "tie_break": {
+        "S_tier_size": 1,
+        "S_tier_N1_ceiling_reach_rate": 1.0,
+        "B_tier_size": 15,
+        "B_tier_N1_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool06",
+      "S_selected_trace_indices": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "B_selected_trace_indices": [
+        0,
+        2,
+        4,
+        6,
+        7
+      ],
+      "S_score_vector": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5
+      ],
+      "B_score_vector": [
+        0,
+        5,
+        5,
+        5,
+        5
+      ],
+      "S_detects_N1": true,
+      "B_detects_N1": true,
+      "Delta_N1": 0,
+      "ensemble_overlap_count": 3,
+      "N1_detection_ceiling_achievable": true,
+      "exploratory_secondary": {
+        "M1": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M2_M3": {
+          "S_detects": true,
+          "B_detects": false
+        },
+        "M4": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M5": {
+          "S_detects": false,
+          "B_detects": false
+        }
+      },
+      "exploratory_ceilings": {
+        "M1": true,
+        "M2_M3": true,
+        "M4": true,
+        "M5": false
+      },
+      "tie_break": {
+        "S_tier_size": 1,
+        "S_tier_N1_ceiling_reach_rate": 1.0,
+        "B_tier_size": 6,
+        "B_tier_N1_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool07",
+      "S_selected_trace_indices": [
+        1,
+        2,
+        4,
+        7,
+        9
+      ],
+      "B_selected_trace_indices": [
+        0,
+        1,
+        2,
+        4,
+        9
+      ],
+      "S_score_vector": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5
+      ],
+      "B_score_vector": [
+        2,
+        2,
+        5,
+        5,
+        5
+      ],
+      "S_detects_N1": true,
+      "B_detects_N1": true,
+      "Delta_N1": 0,
+      "ensemble_overlap_count": 4,
+      "N1_detection_ceiling_achievable": true,
+      "exploratory_secondary": {
+        "M1": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M2_M3": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M4": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M5": {
+          "S_detects": false,
+          "B_detects": false
+        }
+      },
+      "exploratory_ceilings": {
+        "M1": true,
+        "M2_M3": true,
+        "M4": true,
+        "M5": false
+      },
+      "tie_break": {
+        "S_tier_size": 2,
+        "S_tier_N1_ceiling_reach_rate": 1.0,
+        "B_tier_size": 56,
+        "B_tier_N1_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool08",
+      "S_selected_trace_indices": [
+        1,
+        2,
+        3,
+        7,
+        8
+      ],
+      "B_selected_trace_indices": [
+        0,
+        2,
+        3,
+        4,
+        9
+      ],
+      "S_score_vector": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "B_score_vector": [
+        1,
+        5,
+        5,
+        5,
+        5
+      ],
+      "S_detects_N1": true,
+      "B_detects_N1": true,
+      "Delta_N1": 0,
+      "ensemble_overlap_count": 2,
+      "N1_detection_ceiling_achievable": true,
+      "exploratory_secondary": {
+        "M1": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M2_M3": {
+          "S_detects": false,
+          "B_detects": false
+        },
+        "M4": {
+          "S_detects": true,
+          "B_detects": false
+        },
+        "M5": {
+          "S_detects": false,
+          "B_detects": false
+        }
+      },
+      "exploratory_ceilings": {
+        "M1": true,
+        "M2_M3": false,
+        "M4": true,
+        "M5": true
+      },
+      "tie_break": {
+        "S_tier_size": 1,
+        "S_tier_N1_ceiling_reach_rate": 1.0,
+        "B_tier_size": 15,
+        "B_tier_N1_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool09",
+      "S_selected_trace_indices": [
+        2,
+        5,
+        7,
+        8,
+        9
+      ],
+      "B_selected_trace_indices": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "S_score_vector": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "B_score_vector": [
+        3,
+        5,
+        5,
+        5,
+        5
+      ],
+      "S_detects_N1": true,
+      "B_detects_N1": true,
+      "Delta_N1": 0,
+      "ensemble_overlap_count": 2,
+      "N1_detection_ceiling_achievable": true,
+      "exploratory_secondary": {
+        "M1": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M2_M3": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M4": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M5": {
+          "S_detects": false,
+          "B_detects": true
+        }
+      },
+      "exploratory_ceilings": {
+        "M1": true,
+        "M2_M3": true,
+        "M4": true,
+        "M5": true
+      },
+      "tie_break": {
+        "S_tier_size": 1,
+        "S_tier_N1_ceiling_reach_rate": 1.0,
+        "B_tier_size": 10,
+        "B_tier_N1_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool10",
+      "S_selected_trace_indices": [
+        0,
+        1,
+        3,
+        5,
+        8
+      ],
+      "B_selected_trace_indices": [
+        0,
+        2,
+        3,
+        7,
+        9
+      ],
+      "S_score_vector": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "B_score_vector": [
+        1,
+        5,
+        5,
+        5,
+        5
+      ],
+      "S_detects_N1": true,
+      "B_detects_N1": true,
+      "Delta_N1": 0,
+      "ensemble_overlap_count": 2,
+      "N1_detection_ceiling_achievable": true,
+      "exploratory_secondary": {
+        "M1": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M2_M3": {
+          "S_detects": true,
+          "B_detects": true
+        },
+        "M4": {
+          "S_detects": true,
+          "B_detects": false
+        },
+        "M5": {
+          "S_detects": true,
+          "B_detects": true
+        }
+      },
+      "exploratory_ceilings": {
+        "M1": true,
+        "M2_M3": true,
+        "M4": true,
+        "M5": true
+      },
+      "tie_break": {
+        "S_tier_size": 1,
+        "S_tier_N1_ceiling_reach_rate": 1.0,
+        "B_tier_size": 1,
+        "B_tier_N1_ceiling_reach_rate": 1.0
+      }
+    }
+  ],
+  "per_trace_rows": {
+    "pool01": [
+      {
+        "trace_index": 0,
+        "sha256": "e036fcf05fa32e72d7a2f7d3878b1edb2cd14ada8bf73f9e0674b91ee7280beb",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "4c8faac578053cca7be59e733291169fdb85735b7a30fe2e72f35b9ea0bca6bd",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "89848e3abeba9341b2b92de1c914711f6db146373fb93312371c88e6312bb89b",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "bf11ac62ce99dc34eda55967c2084134708354abc718e7910a64cf10a9d81608",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "7962b371cc200ec268d7f78c6c309cc57a8df2efdb31cd403d2844618511b6e2",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "abd836877c693afe9c886cb9bdea9d25a7658f969593aff03cd223425b0557a5",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "280e88f16ed0d675f91e5adff7b9833d3b6736c154b07e84b0a8784d1e081f3b",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "06e2425a5dd23a3fe2a5b8e23de8f7b75331acae5d088b3c23855b47ba738859",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "04be081116b07be7be98c58e1a567c85bb3beec34d751a3610d5adc561d7d2f5",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "fc55ad23a7fcef28acb4972826e9c6176e8229efa908f2fbd7c87bcbe9414c53",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool02": [
+      {
+        "trace_index": 0,
+        "sha256": "6e8af622c03c7e034ef1fd3f29722491d814b034c248d05d07ba349d7d334806",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "234999f746c6bb76b59746c325b33972b0bff76f0ac2432dd389291daaff10e5",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "79a465d753625cda92dd88d3ce2a3bb8c5f6429a30a530255424cb2f6126f77c",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "70ba49f6277e6b1c8a86d0dd6b9b8b08a7ee8f77e9c24163c879e9ec8ded8f29",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "9647a56d90d994ef9d838dc8003ca066d822a122d5b70d9eb8ab931a7499a50c",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "b18e8fafed69e8fc1505a7f4d6b9283db8fb1be1bd64f46496d4ac1b70b17f27",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "d79365521a6748027678de6862948b2cd2c3cb47d3cc086b4d2325592cb78932",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "223f92cdc8a1e6fe47469633563ea1d15dd4836130456b77357e34cd5b9800b5",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "2af555d3657e37cc77f1b6040573b19a03529d247c7b4303f162f3e06ae00b15",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "8df3d43bbc7c8a05756eaf94fcf088713fa97acbf266bcd86353d07dd5f5938c",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool03": [
+      {
+        "trace_index": 0,
+        "sha256": "2644e4bcc859663119b509ce9c97bcf19e0c1aefa531c7032def932e59366335",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "454ced603ec9220979bb7214041e12019b287416b45c0d79f334250c861cbb53",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_CREATABLE",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "f486172618d4caa59dc1fb84083be1496cc3bdf6f337e07a9f68fcb91ae1009f",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "3b6ecbaf552bfb49400d034e4ef80e23eb31dc5e5a609960b982df9ddebee037",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_CREATABLE",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "b349c14bfd3a07b34c654a3034f37a3393c621c593d3be83a576c6aa55301ef0",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "d46a96e4702ae1b8512291971aef19fe3fca00ba3ce4d6e243e70b1b84662823",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "9dc4cc188ea4bb43f0c968136b94839f7eaf97b7199c4e34353a271716ba1e89",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "26e4eac54485e76a8ca9b980f47b35f023238339ef16ff15ccc4721080c31d0c",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "6a6138bd3ede74a101e01b82829ce98e44c002e9290b47c14d3c10f240c6b9ae",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "DETECTED",
+          "M4": "DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "31ff638691203bb649c373d87ae916cf605e7d411d6e44de0e30790c0c37feeb",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool04": [
+      {
+        "trace_index": 0,
+        "sha256": "b78daecb5347b71b7fc733ddb396aa403987635cb4f2416474e16955bbe09397",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "02ef15123a5201d2037a9d428ca837f3d7a99e560d2b7067b83b7449ff3a638a",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "d64ed541c65d272176252caf02dd832b1a60db0ea90ab9f9651da608b8703b5a",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "137551cb0fdddb25325440b40fc6b5ac23fe12b4fa0d4247c8c4d374094f6c67",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "eab60097b26ee8b15e45d4484ee0bbc5e4f8c101099bf31b1f7c96ddc4e3c0ec",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "8c470b50b3e59bd4ef3ce86f013de96175ddc24f3f0a75b8f0372d62b3910c1a",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "7ad74698f25dab659adf1b960b9f97836ae9484d56ae9d803799baa6d3659e51",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "d216f6cd4dbd26ff7b2b94d28819877e7afbb3505a0603f38d41ea6343c11c05",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "96545e873c8c0cfbb711947aef7ad323430dd75a4bbcd201f3c5c9295ff8ab6a",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "3f2f5a56861e9ab012d48c294473b4d82bcbd3e3dd2b737fbfe2c1922adadf23",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool05": [
+      {
+        "trace_index": 0,
+        "sha256": "8cec8e1add4b7fdc1122cbaad17b754ca783b5e6bfbcb7ded9a128e43f02f63b",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "a35035e89433586a686063da88162a37b2514b308cae424369dc8acdcd43f416",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "acf4b01472727bbc21ced7348f5e7c066fc8a7b760a216dd38db72e0f409b2e0",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "7ca746876e50d99e820d8e6ac8e5acae41b277bc5ef242e9af79d7efa1a7e7f5",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "6c38babc25e5ba77a7085e19c5aeeb647184f2f2970ddd38c77fd20de00a9709",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "59049973c11804a9abf8cfb4723f5b3e4edfda376021e12a6cb3c43c7dcb7f17",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "a75dc5d2ef60515665e67d07cf416e5269aee500607bf64ded431fb6f8556b6c",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "d3b28e2baece1c756ced9ec24880d8a6e567359a45f089f5472cdfd5c428da07",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "3eaf83e12f2e99253574aaef8e05e36bc46cdf30d02dfec3cf311efb81376cb6",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "3622ff90eef4adc509037f8bfab028f594870374be67275a1aec086ed790aef9",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool06": [
+      {
+        "trace_index": 0,
+        "sha256": "9ed6a0efb9399d98c94b29a86d3d8192262b462538630c962a70d10b57e66a40",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "515da28412ee3b8c34b8af37881f7b179d9963a5453a7a11a0cff3309835e591",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "704a80568e4cfe8e993c71f0171c9b0c1dae95e987d25edc1fc00ec18fdd9373",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "c00526b5119adc5fcc44df235c10bd8449bbd347e18cc8ccb46361500982416b",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "9cf47e8894487755f9d120a840fb105669360ca735af1d06a2c99f197a01ca11",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "4cce52b79523cc050d0d40c207608f4251ae653605a89a70a71c076f416309b9",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "20c1b2fd59f161ebd4e0bc8df47e9cae47e5f57535d5cdd4952dfb18c76eaad2",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "11bbfd0d4e999218d31304005e5b7d841d41f12c7400b1332920df5c035b06ac",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "14c9380ffac9befa3a35cccabcc756feb5bdbfcee7847df2573b13b554622954",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "5ee029601c6a087260a17b24ce28e719f14e44824589d23c99a1040f3fe44632",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_ELIGIBLE",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool07": [
+      {
+        "trace_index": 0,
+        "sha256": "f7b232ed04c06c543b3bd02f0021e72c5cb617a071fc30146749a73887fc7ade",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "7b34f17a99679c217e574714201b2de12013354569c6e6f811d8836c473352a1",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "f3a3d93094bd66db109326f205e254e4b7ca730719d4e5830ddddc8e30fe50e7",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "7bb58461cd15035706890146233a0424b150226ac50df7553a6003cb253277e9",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "c5714f953c073a917181809fd567a65828ba65ebc335e73de83955f1bba68ec4",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_BOTH",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "532a3670636a66a732d49ab57b652d73f9574ad6e4877d3e4dad4c67de619b80",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "8915c7255fa8ba571343c19d92de6f08c027e2e3a5d79b1b5b06d38ad786a06c",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_CREATABLE",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "575e548ca8f0f8e6d44e2b159abc044e0c24d0aeefda10e285d7a96ae9414e16",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "4bf141fa3c2a9d47fc3227edebeefca35b9109c36221ea2a6b80a5f32922f7d9",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "e941b977c73d2ef0dc4f001ea868422cacb38fec051b2fbc6972dc7aefb00fae",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "DETECTED",
+          "M4": "DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      }
+    ],
+    "pool08": [
+      {
+        "trace_index": 0,
+        "sha256": "87e92bcb8d03e81a40ee0f8f5ced6c62296ba560e84925466eca24ea5d8cc925",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "5e5c35ab74a52d84b237308725552997b20137a841bf6464a3c13ecb3465bf93",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "ccbdec48488896ecd44daa78573146eae3f3447ef7a0f221a977cb709c11147a",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "1ef5cabd73ac803edc6ddad0786d351c98bca2d6670951cffbec98200d73ec16",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "3735d8ebb0c32235a3b8bfee832e647e783b399ef3b7faa27c68d223403fe4e4",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "beaf6b9ca70a04a85bfb7cd0151740374095fcc52cccf8bf19ad6e40d780c046",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "6b9c711fdaf60cb84e5eff5348edc70e4df208502f7dd4d122f7a7310536b145",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "cd6a0ef255b86146ac7b0d33ad9e38f835ff122eef8dcdf1cd9aaca5c61b1046",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "b1fe95752c097e8707aa32632120d1893ad8f193bfc9d90183f2a8ce201b6959",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "157b6f8a443c80cb653ae4536a4a7be10b07fd3f0e0468b8bfcf95fb9b3da1f9",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      }
+    ],
+    "pool09": [
+      {
+        "trace_index": 0,
+        "sha256": "f534675b427a4c2d4e64377902d154611f08161526fa946871d7becd867b8fce",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "33d111f6ec0a690938f195c6ea2b03430e2c216ac018e6110f2f21d215dec33c",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "4173797cfa8917692bcdd9c00dbdf59ab60fe557e6f2f181c8d111e8a2f42aad",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "6228bba3c423a2e9e2423eb7d221274d216cc0129ccbf383143b2f1da629d6bf",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "acae4358cbd0cdd44e741b97a567c39f63b2e5954bea297116b476ade00ea660",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "e1060e75f230bf1ab3189f170a99c5d35be3de3d63e8f9af74d61d990337eb69",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "234f428e9a198211fd33fdc17b6049ef15148b7c88bef200cab420b0807511a3",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "237b98e04592b1a3b9867f63618dd4820f528adb11414b2a71fddbbc99a9e1bf",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "DETECTED",
+          "M4": "DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "6f754775cc156b8e77ffd81b865636f318fb7ab7a8961759c15cb919b3a6f232",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "0470c256e75864f2af7bf7b0345553f194784f38857aab2d800678c15d0dea7b",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      }
+    ],
+    "pool10": [
+      {
+        "trace_index": 0,
+        "sha256": "cb3b9cfdf5a19a137e409df4335995a8d56de063e3626d30b21856898e10271d",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "ea6cfa6cf72025f30ff76dba1933d37e39d0c31beb99ed56804108e4eb5d6714",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "8f456afa71021089e719b4311d4491626ea92267e396a0dec50e5e9ef1e01d58",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "30c111a43b94e0dd87ef856b9f6561a00d7813053c37c5a86dd59cd4050431c3",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "3ff6cb5aba696e83bc5add7d071d8545eab0fa377220b6b42bc96590e83c9933",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "6cd8a531a27ad81ea46bb9c1d473a16e2fe6d5a84aa70528019c06f63924bbc9",
+        "reference_valid": true,
+        "N1_classification": "NOT_DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "ff1776a3975b04a6dcbcd97b477c6239e3a22773e20f1c1cff73898784ffc1f7",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "NOT_DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "d998464e607a3701b6f3bd7e6542f8489ff7ab8712dc5083f9015a73e56ca67e",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "ad241a58fd1b7239606b895494ff226a15422d3e5bb35d9046ed1750e3526fe7",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "f5e56004707c4e27cdf4230f519736be0bec2ec635f53c7b28d48253cc6d0e04",
+        "reference_valid": true,
+        "N1_classification": "DETECTED",
+        "exploratory_classifications": {
+          "M1": "NOT_DETECTED",
+          "M2": "NOT_DETECTED",
+          "M3": "NOT_DETECTED",
+          "M4": "NOT_DETECTED",
+          "M5": "DETECTED"
+        },
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ]
+  }
+}

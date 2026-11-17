@@ -1,0 +1,8 @@
+function,family,role_in_final_selection
+WS1_balanced,WeightedStateCtd,Required simple balanced baseline; stable reference point at every size/subset tested.
+MINK2,MinKStateCtd,Mild redundancy-threshold member; robust independence from baseline.
+MINK3,MinKStateCtd,"Moderate redundancy-threshold member; added in this robustness pass (replaces NL2_harmonic), robust independence confirmed."
+MINK5,MinKStateCtd,Strict/unanimous redundancy-threshold member; robust independence at size 5, with a documented ceiling-effect caveat below size 5.
+IW2_profileB,ImportanceWeighted,"Only non-degenerate importance profile; KEPT WITH CAVEAT - its independence does not replicate within single independent trace subsets, flagged as the weakest member of the final 7."
+HY2_profileB_linear,HybridFrequencyImportance,Most robustly independent function in the entire study (both size- and subset-robustness checks).
+HY3_profileA_log,HybridFrequencyImportance,Second most robustly independent function; distinct damping mechanism from HY2.

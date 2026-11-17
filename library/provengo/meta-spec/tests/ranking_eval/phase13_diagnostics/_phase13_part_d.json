@@ -1,0 +1,1598 @@
+{
+  "phase11b_fresh_pool1.json": {
+    "A": {
+      "n_tied": 2,
+      "pct_of_252": 0.79,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 0.0,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "B": {
+      "n_tied": 52,
+      "pct_of_252": 20.63,
+      "fam_dist": {
+        "min": 1,
+        "max": 4,
+        "mean": 2.423,
+        "median": 2.0
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 3,
+        "mean": 2.019,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 3.8,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 75.0
+    },
+    "C": {
+      "n_tied": 3,
+      "pct_of_252": 1.19,
+      "fam_dist": {
+        "min": 2,
+        "max": 3,
+        "mean": 2.667,
+        "median": 3
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.667,
+        "median": 2
+      },
+      "pct_tied_class_at_ceiling": 0.0,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 66.7
+    },
+    "E": {
+      "n_tied": 121,
+      "pct_of_252": 48.02,
+      "fam_dist": {
+        "min": 0,
+        "max": 4,
+        "mean": 2.066,
+        "median": 2
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 3,
+        "mean": 1.603,
+        "median": 2
+      },
+      "pct_tied_class_at_ceiling": 1.7,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 85.5
+    }
+  },
+  "phase11b_fresh_pool2.json": {
+    "A": {
+      "n_tied": 1,
+      "pct_of_252": 0.4,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3
+      },
+      "fam_no_m1_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3
+      },
+      "pct_tied_class_at_ceiling": 0.0,
+      "ceiling": 4,
+      "historical_pick": [
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 3,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "B": {
+      "n_tied": 115,
+      "pct_of_252": 45.63,
+      "fam_dist": {
+        "min": 2,
+        "max": 4,
+        "mean": 3.435,
+        "median": 3
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 3,
+        "mean": 2.957,
+        "median": 3
+      },
+      "pct_tied_class_at_ceiling": 44.3,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        9
+      ],
+      "historical_fam": 4,
+      "historical_fam_no_m1": 3,
+      "historical_percentile_in_tied_class": 77.8
+    },
+    "C": {
+      "n_tied": 1,
+      "pct_of_252": 0.4,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3
+      },
+      "fam_no_m1_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3
+      },
+      "pct_tied_class_at_ceiling": 0.0,
+      "ceiling": 4,
+      "historical_pick": [
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 3,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "E": {
+      "n_tied": 126,
+      "pct_of_252": 50.0,
+      "fam_dist": {
+        "min": 2,
+        "max": 4,
+        "mean": 3.405,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 3,
+        "mean": 2.96,
+        "median": 3.0
+      },
+      "pct_tied_class_at_ceiling": 41.3,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        9
+      ],
+      "historical_fam": 4,
+      "historical_fam_no_m1": 3,
+      "historical_percentile_in_tied_class": 79.4
+    }
+  },
+  "phase11b_fresh_pool3.json": {
+    "A": {
+      "n_tied": 2,
+      "pct_of_252": 0.79,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 0.0,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        3,
+        5,
+        8,
+        9
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "B": {
+      "n_tied": 191,
+      "pct_of_252": 75.79,
+      "fam_dist": {
+        "min": 1,
+        "max": 4,
+        "mean": 3.513,
+        "median": 4
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 3,
+        "mean": 2.67,
+        "median": 3
+      },
+      "pct_tied_class_at_ceiling": 61.3,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "historical_fam": 4,
+      "historical_fam_no_m1": 3,
+      "historical_percentile_in_tied_class": 69.4
+    },
+    "C": {
+      "n_tied": 4,
+      "pct_of_252": 1.59,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 0.0,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        3,
+        8,
+        9
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "E": {
+      "n_tied": 196,
+      "pct_of_252": 77.78,
+      "fam_dist": {
+        "min": 1,
+        "max": 4,
+        "mean": 3.413,
+        "median": 4.0
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 3,
+        "mean": 2.592,
+        "median": 3.0
+      },
+      "pct_tied_class_at_ceiling": 54.6,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        8
+      ],
+      "historical_fam": 4,
+      "historical_fam_no_m1": 3,
+      "historical_percentile_in_tied_class": 72.7
+    }
+  },
+  "phase11b_fresh_pool4.json": {
+    "A": {
+      "n_tied": 1,
+      "pct_of_252": 0.4,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        8
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "B": {
+      "n_tied": 146,
+      "pct_of_252": 57.94,
+      "fam_dist": {
+        "min": 2,
+        "max": 3,
+        "mean": 2.932,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.932,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 93.2,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 53.4
+    },
+    "C": {
+      "n_tied": 10,
+      "pct_of_252": 3.97,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        8
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "E": {
+      "n_tied": 196,
+      "pct_of_252": 77.78,
+      "fam_dist": {
+        "min": 1,
+        "max": 3,
+        "mean": 2.668,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 2,
+        "mean": 1.668,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 69.4,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 65.3
+    }
+  },
+  "phase11b_fresh_pool5.json": {
+    "A": {
+      "n_tied": 1,
+      "pct_of_252": 0.4,
+      "fam_dist": {
+        "min": 4,
+        "max": 4,
+        "mean": 4,
+        "median": 4
+      },
+      "fam_no_m1_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        7,
+        8
+      ],
+      "historical_fam": 4,
+      "historical_fam_no_m1": 3,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "B": {
+      "n_tied": 146,
+      "pct_of_252": 57.94,
+      "fam_dist": {
+        "min": 1,
+        "max": 4,
+        "mean": 3.288,
+        "median": 4.0
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 3,
+        "mean": 2.589,
+        "median": 3.0
+      },
+      "pct_tied_class_at_ceiling": 52.7,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 4,
+      "historical_fam_no_m1": 3,
+      "historical_percentile_in_tied_class": 73.6
+    },
+    "C": {
+      "n_tied": 1,
+      "pct_of_252": 0.4,
+      "fam_dist": {
+        "min": 4,
+        "max": 4,
+        "mean": 4,
+        "median": 4
+      },
+      "fam_no_m1_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        3,
+        6,
+        7
+      ],
+      "historical_fam": 4,
+      "historical_fam_no_m1": 3,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "E": {
+      "n_tied": 196,
+      "pct_of_252": 77.78,
+      "fam_dist": {
+        "min": 1,
+        "max": 4,
+        "mean": 3.133,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 3,
+        "mean": 2.388,
+        "median": 3.0
+      },
+      "pct_tied_class_at_ceiling": 39.3,
+      "ceiling": 4,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 4,
+      "historical_fam_no_m1": 3,
+      "historical_percentile_in_tied_class": 80.4
+    }
+  },
+  "phase4_2_run1.json": {
+    "A": {
+      "n_tied": 2,
+      "pct_of_252": 0.79,
+      "fam_dist": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.5,
+        "median": 1.5
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 1,
+        "mean": 1,
+        "median": 1.0
+      },
+      "pct_tied_class_at_ceiling": 0.0,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        3,
+        4,
+        6,
+        9
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 75.0
+    },
+    "B": {
+      "n_tied": 195,
+      "pct_of_252": 77.38,
+      "fam_dist": {
+        "min": 1,
+        "max": 3,
+        "mean": 1.928,
+        "median": 2
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.462,
+        "median": 1
+      },
+      "pct_tied_class_at_ceiling": 18.5,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 53.6
+    },
+    "C": {
+      "n_tied": 3,
+      "pct_of_252": 1.19,
+      "fam_dist": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.333,
+        "median": 1
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 1,
+        "mean": 1,
+        "median": 1
+      },
+      "pct_tied_class_at_ceiling": 0.0,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        3,
+        4,
+        6,
+        9
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 83.3
+    },
+    "E": {
+      "n_tied": 196,
+      "pct_of_252": 77.78,
+      "fam_dist": {
+        "min": 1,
+        "max": 3,
+        "mean": 1.929,
+        "median": 2.0
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.464,
+        "median": 1.0
+      },
+      "pct_tied_class_at_ceiling": 18.4,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 53.6
+    }
+  },
+  "phase4_2_run2.json": {
+    "A": {
+      "n_tied": 1,
+      "pct_of_252": 0.4,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 3,
+      "historical_pick": [
+        1,
+        2,
+        3,
+        5,
+        9
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "B": {
+      "n_tied": 222,
+      "pct_of_252": 88.1,
+      "fam_dist": {
+        "min": 2,
+        "max": 3,
+        "mean": 2.883,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.95,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 88.3,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 55.9
+    },
+    "C": {
+      "n_tied": 2,
+      "pct_of_252": 0.79,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "E": {
+      "n_tied": 244,
+      "pct_of_252": 96.83,
+      "fam_dist": {
+        "min": 1,
+        "max": 3,
+        "mean": 2.799,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 2,
+        "mean": 1.861,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 80.3,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 59.8
+    }
+  },
+  "phase4_2_run3.json": {
+    "A": {
+      "n_tied": 1,
+      "pct_of_252": 0.4,
+      "fam_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 1,
+        "mean": 1,
+        "median": 1
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 2,
+      "historical_pick": [
+        1,
+        3,
+        4,
+        5,
+        8
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "B": {
+      "n_tied": 171,
+      "pct_of_252": 67.86,
+      "fam_dist": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.889,
+        "median": 2
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 1,
+        "mean": 1,
+        "median": 1
+      },
+      "pct_tied_class_at_ceiling": 88.9,
+      "ceiling": 2,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 1,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 5.6
+    },
+    "C": {
+      "n_tied": 1,
+      "pct_of_252": 0.4,
+      "fam_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 1,
+        "mean": 1,
+        "median": 1
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 2,
+      "historical_pick": [
+        1,
+        3,
+        4,
+        5,
+        8
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "E": {
+      "n_tied": 211,
+      "pct_of_252": 83.73,
+      "fam_dist": {
+        "min": 0,
+        "max": 2,
+        "mean": 1.716,
+        "median": 2
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 1,
+        "mean": 0.81,
+        "median": 1
+      },
+      "pct_tied_class_at_ceiling": 72.0,
+      "ceiling": 2,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 1,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 14.2
+    }
+  },
+  "phase4_fix_run1.json": {
+    "A": {
+      "n_tied": 4,
+      "pct_of_252": 1.59,
+      "fam_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2.0
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 1,
+        "mean": 1,
+        "median": 1.0
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 2,
+      "historical_pick": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "B": {
+      "n_tied": 96,
+      "pct_of_252": 38.1,
+      "fam_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2.0
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 1,
+        "mean": 1,
+        "median": 1.0
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 2,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "C": {
+      "n_tied": 4,
+      "pct_of_252": 1.59,
+      "fam_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2.0
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 1,
+        "mean": 1,
+        "median": 1.0
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 2,
+      "historical_pick": [
+        0,
+        2,
+        3,
+        6,
+        7
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "E": {
+      "n_tied": 111,
+      "pct_of_252": 44.05,
+      "fam_dist": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.865,
+        "median": 2
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 1,
+        "mean": 0.865,
+        "median": 1
+      },
+      "pct_tied_class_at_ceiling": 86.5,
+      "ceiling": 2,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 56.8
+    }
+  },
+  "phase4_fix_run2.json": {
+    "A": {
+      "n_tied": 2,
+      "pct_of_252": 0.79,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 3,
+      "historical_pick": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "B": {
+      "n_tied": 36,
+      "pct_of_252": 14.29,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3.0
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "C": {
+      "n_tied": 3,
+      "pct_of_252": 1.19,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "E": {
+      "n_tied": 195,
+      "pct_of_252": 77.38,
+      "fam_dist": {
+        "min": 0,
+        "max": 3,
+        "mean": 2.19,
+        "median": 3
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 2,
+        "mean": 1.292,
+        "median": 2
+      },
+      "pct_tied_class_at_ceiling": 56.9,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 71.5
+    }
+  },
+  "phase4_fix_run3.json": {
+    "A": {
+      "n_tied": 2,
+      "pct_of_252": 0.79,
+      "fam_dist": {
+        "min": 0,
+        "max": 1,
+        "mean": 0.5,
+        "median": 0.5
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "median": 0.0
+      },
+      "pct_tied_class_at_ceiling": 50.0,
+      "ceiling": 1,
+      "historical_pick": [
+        2,
+        4,
+        6,
+        7,
+        9
+      ],
+      "historical_fam": 1,
+      "historical_fam_no_m1": 0,
+      "historical_percentile_in_tied_class": 75.0
+    },
+    "B": {
+      "n_tied": 225,
+      "pct_of_252": 89.29,
+      "fam_dist": {
+        "min": 0,
+        "max": 1,
+        "mean": 0.471,
+        "median": 0
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "median": 0
+      },
+      "pct_tied_class_at_ceiling": 47.1,
+      "ceiling": 1,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "historical_fam": 1,
+      "historical_fam_no_m1": 0,
+      "historical_percentile_in_tied_class": 76.4
+    },
+    "C": {
+      "n_tied": 4,
+      "pct_of_252": 1.59,
+      "fam_dist": {
+        "min": 0,
+        "max": 1,
+        "mean": 0.75,
+        "median": 1.0
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "median": 0.0
+      },
+      "pct_tied_class_at_ceiling": 75.0,
+      "ceiling": 1,
+      "historical_pick": [
+        2,
+        3,
+        4,
+        6,
+        9
+      ],
+      "historical_fam": 1,
+      "historical_fam_no_m1": 0,
+      "historical_percentile_in_tied_class": 62.5
+    },
+    "E": {
+      "n_tied": 231,
+      "pct_of_252": 91.67,
+      "fam_dist": {
+        "min": 0,
+        "max": 1,
+        "mean": 0.481,
+        "median": 0
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "median": 0
+      },
+      "pct_tied_class_at_ceiling": 48.1,
+      "ceiling": 1,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "historical_fam": 1,
+      "historical_fam_no_m1": 0,
+      "historical_percentile_in_tied_class": 76.0
+    }
+  },
+  "phase4_full_run1.json": {
+    "A": {
+      "n_tied": 1,
+      "pct_of_252": 0.4,
+      "fam_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2
+      },
+      "pct_tied_class_at_ceiling": 0.0,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "B": {
+      "n_tied": 161,
+      "pct_of_252": 63.89,
+      "fam_dist": {
+        "min": 1,
+        "max": 3,
+        "mean": 2.447,
+        "median": 2
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.565,
+        "median": 2
+      },
+      "pct_tied_class_at_ceiling": 47.8,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 76.1
+    },
+    "C": {
+      "n_tied": 1,
+      "pct_of_252": 0.4,
+      "fam_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2
+      },
+      "pct_tied_class_at_ceiling": 0.0,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "E": {
+      "n_tied": 196,
+      "pct_of_252": 77.78,
+      "fam_dist": {
+        "min": 0,
+        "max": 3,
+        "mean": 2.184,
+        "median": 2.0
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 2,
+        "mean": 1.286,
+        "median": 1.0
+      },
+      "pct_tied_class_at_ceiling": 39.3,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 80.4
+    }
+  },
+  "phase4_full_run2.json": {
+    "A": {
+      "n_tied": 2,
+      "pct_of_252": 0.79,
+      "fam_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2.0
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 1,
+        "mean": 1,
+        "median": 1.0
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 2,
+      "historical_pick": [
+        1,
+        2,
+        5,
+        7,
+        8
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "B": {
+      "n_tied": 126,
+      "pct_of_252": 50.0,
+      "fam_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2.0
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 1,
+        "mean": 1,
+        "median": 1.0
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 2,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "C": {
+      "n_tied": 1,
+      "pct_of_252": 0.4,
+      "fam_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 1,
+        "mean": 1,
+        "median": 1
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 2,
+      "historical_pick": [
+        1,
+        3,
+        4,
+        5,
+        8
+      ],
+      "historical_fam": 2,
+      "historical_fam_no_m1": 1,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "E": {
+      "n_tied": 239,
+      "pct_of_252": 94.84,
+      "fam_dist": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.527,
+        "median": 2
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 1,
+        "mean": 0.527,
+        "median": 1
+      },
+      "pct_tied_class_at_ceiling": 52.7,
+      "ceiling": 2,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 1,
+      "historical_fam_no_m1": 0,
+      "historical_percentile_in_tied_class": 23.6
+    }
+  },
+  "phase4_full_run3.json": {
+    "A": {
+      "n_tied": 1,
+      "pct_of_252": 0.4,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 3,
+      "historical_pick": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "B": {
+      "n_tied": 56,
+      "pct_of_252": 22.22,
+      "fam_dist": {
+        "min": 1,
+        "max": 3,
+        "mean": 2.286,
+        "median": 2.0
+      },
+      "fam_no_m1_dist": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.643,
+        "median": 2.0
+      },
+      "pct_tied_class_at_ceiling": 35.7,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 82.1
+    },
+    "C": {
+      "n_tied": 3,
+      "pct_of_252": 1.19,
+      "fam_dist": {
+        "min": 3,
+        "max": 3,
+        "mean": 3,
+        "median": 3
+      },
+      "fam_no_m1_dist": {
+        "min": 2,
+        "max": 2,
+        "mean": 2,
+        "median": 2
+      },
+      "pct_tied_class_at_ceiling": 100.0,
+      "ceiling": 3,
+      "historical_pick": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 50.0
+    },
+    "E": {
+      "n_tied": 126,
+      "pct_of_252": 50.0,
+      "fam_dist": {
+        "min": 0,
+        "max": 3,
+        "mean": 1.889,
+        "median": 2.0
+      },
+      "fam_no_m1_dist": {
+        "min": 0,
+        "max": 2,
+        "mean": 1.167,
+        "median": 1.0
+      },
+      "pct_tied_class_at_ceiling": 15.9,
+      "ceiling": 3,
+      "historical_pick": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "historical_fam": 3,
+      "historical_fam_no_m1": 2,
+      "historical_percentile_in_tied_class": 92.1
+    }
+  }
+}

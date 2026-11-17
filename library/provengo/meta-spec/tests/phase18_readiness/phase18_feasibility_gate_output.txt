@@ -1,0 +1,94 @@
+
+=== n=10 (actual frozen Phase 15 pools, each evaluated separately) ===
+  group=['pool01'] fam=N1 n=10 k=8 p=1.0 band=ALMOST_GUARANTEED
+  group=['pool01'] fam=N2 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool01'] fam=N3 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool01'] fam=C3 n=10 k=3 p=0.9167 band=SENSITIVE_TO_SELECTION
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+  group=['pool02'] fam=N1 n=10 k=8 p=1.0 band=ALMOST_GUARANTEED
+  group=['pool02'] fam=N2 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool02'] fam=N3 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool02'] fam=C3 n=10 k=4 p=0.9762 band=ALMOST_GUARANTEED
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+  group=['pool03'] fam=N1 n=10 k=7 p=1.0 band=ALMOST_GUARANTEED
+  group=['pool03'] fam=N2 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool03'] fam=N3 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool03'] fam=C3 n=10 k=3 p=0.9167 band=SENSITIVE_TO_SELECTION
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+  group=['pool04'] fam=N1 n=10 k=6 p=1.0 band=ALMOST_GUARANTEED
+  group=['pool04'] fam=N2 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool04'] fam=N3 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool04'] fam=C3 n=10 k=6 p=1.0 band=ALMOST_GUARANTEED
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+  group=['pool05'] fam=N1 n=10 k=10 p=1.0 band=ALMOST_GUARANTEED
+  group=['pool05'] fam=N2 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool05'] fam=N3 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool05'] fam=C3 n=10 k=4 p=0.9762 band=ALMOST_GUARANTEED
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+  group=['pool06'] fam=N1 n=10 k=6 p=1.0 band=ALMOST_GUARANTEED
+  group=['pool06'] fam=N2 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool06'] fam=N3 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool06'] fam=C3 n=10 k=2 p=0.7778 band=SENSITIVE_TO_SELECTION
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+  group=['pool07'] fam=N1 n=10 k=7 p=1.0 band=ALMOST_GUARANTEED
+  group=['pool07'] fam=N2 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool07'] fam=N3 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool07'] fam=C3 n=10 k=6 p=1.0 band=ALMOST_GUARANTEED
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+  group=['pool08'] fam=N1 n=10 k=5 p=0.996 band=ALMOST_GUARANTEED
+  group=['pool08'] fam=N2 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool08'] fam=N3 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool08'] fam=C3 n=10 k=3 p=0.9167 band=SENSITIVE_TO_SELECTION
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+  group=['pool09'] fam=N1 n=10 k=6 p=1.0 band=ALMOST_GUARANTEED
+  group=['pool09'] fam=N2 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool09'] fam=N3 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool09'] fam=C3 n=10 k=3 p=0.9167 band=SENSITIVE_TO_SELECTION
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+  group=['pool10'] fam=N1 n=10 k=6 p=1.0 band=ALMOST_GUARANTEED
+  group=['pool10'] fam=N2 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool10'] fam=N3 n=10 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool10'] fam=C3 n=10 k=3 p=0.9167 band=SENSITIVE_TO_SELECTION
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+
+=== n=30 (real traces regrouped into 3 groups of 3 pools) ===
+  group=['pool01', 'pool02', 'pool03'] fam=N1 n=30 k=23 p=0.9999 band=ALMOST_GUARANTEED
+  group=['pool01', 'pool02', 'pool03'] fam=N2 n=30 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool01', 'pool02', 'pool03'] fam=N3 n=30 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool01', 'pool02', 'pool03'] fam=C3 n=30 k=10 p=0.8912 band=SENSITIVE_TO_SELECTION
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+  group=['pool04', 'pool05', 'pool06'] fam=N1 n=30 k=22 p=0.9996 band=ALMOST_GUARANTEED
+  group=['pool04', 'pool05', 'pool06'] fam=N2 n=30 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool04', 'pool05', 'pool06'] fam=N3 n=30 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool04', 'pool05', 'pool06'] fam=C3 n=30 k=12 p=0.9399 band=SENSITIVE_TO_SELECTION
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+  group=['pool07', 'pool08', 'pool09'] fam=N1 n=30 k=18 p=0.9944 band=ALMOST_GUARANTEED
+  group=['pool07', 'pool08', 'pool09'] fam=N2 n=30 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool07', 'pool08', 'pool09'] fam=N3 n=30 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool07', 'pool08', 'pool09'] fam=C3 n=30 k=12 p=0.9399 band=SENSITIVE_TO_SELECTION
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+
+=== n=50 (real traces regrouped into 2 groups of 5 pools) ===
+  group=['pool01', 'pool02', 'pool03', 'pool04', 'pool05'] fam=N1 n=50 k=39 p=0.9998 band=ALMOST_GUARANTEED
+  group=['pool01', 'pool02', 'pool03', 'pool04', 'pool05'] fam=N2 n=50 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool01', 'pool02', 'pool03', 'pool04', 'pool05'] fam=N3 n=50 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool01', 'pool02', 'pool03', 'pool04', 'pool05'] fam=C3 n=50 k=20 p=0.9327 band=SENSITIVE_TO_SELECTION
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+  group=['pool06', 'pool07', 'pool08', 'pool09', 'pool10'] fam=N1 n=50 k=30 p=0.9927 band=ALMOST_GUARANTEED
+  group=['pool06', 'pool07', 'pool08', 'pool09', 'pool10'] fam=N2 n=50 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool06', 'pool07', 'pool08', 'pool09', 'pool10'] fam=N3 n=50 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool06', 'pool07', 'pool08', 'pool09', 'pool10'] fam=C3 n=50 k=17 p=0.888 band=SENSITIVE_TO_SELECTION
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+
+=== n=100 (all 100 real traces as one group) ===
+  group=['pool01', 'pool02', 'pool03', 'pool04', 'pool05', 'pool06', 'pool07', 'pool08', 'pool09', 'pool10'] fam=N1 n=100 k=69 p=0.9977 band=ALMOST_GUARANTEED
+  group=['pool01', 'pool02', 'pool03', 'pool04', 'pool05', 'pool06', 'pool07', 'pool08', 'pool09', 'pool10'] fam=N2 n=100 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool01', 'pool02', 'pool03', 'pool04', 'pool05', 'pool06', 'pool07', 'pool08', 'pool09', 'pool10'] fam=N3 n=100 k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  group=['pool01', 'pool02', 'pool03', 'pool04', 'pool05', 'pool06', 'pool07', 'pool08', 'pool09', 'pool10'] fam=C3 n=100 k=37 p=0.9066 band=SENSITIVE_TO_SELECTION
+  -> gate (>=2 SENSITIVE_TO_SELECTION families) passes for this group: False
+
+=== n=10, Phase 17's predeclared representative-mean convention (for comparability) ===
+  fam=N1 per_pool_k=[8, 8, 7, 6, 10, 6, 7, 5, 6, 6] mean_k=6.9 rounded_k=7 p=1.0 band=ALMOST_GUARANTEED
+  fam=N2 per_pool_k=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0] mean_k=0 rounded_k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  fam=N3 per_pool_k=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0] mean_k=0 rounded_k=0 p=0.0 band=ALMOST_IMPOSSIBLE
+  fam=C3 per_pool_k=[3, 4, 3, 6, 4, 2, 6, 3, 3, 3] mean_k=3.7 rounded_k=4 p=0.9762 band=ALMOST_GUARANTEED

@@ -1,0 +1,16 @@
+{
+  "M1_fixed": {
+    "n_covered_undetected": 77,
+    "n_never_triggered_fixed": 73,
+    "n_triggered_anyway": 4
+  },
+  "M4": {
+    "n_covered_undetected": 0
+  },
+  "M5": {
+    "n_total": 50,
+    "n_detected": 10,
+    "n_triggered": 20,
+    "n_triggered_and_detected": 10
+  }
+}

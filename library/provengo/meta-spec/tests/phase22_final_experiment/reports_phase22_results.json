@@ -1,0 +1,2614 @@
+{
+  "generated_by": "run_phase22_evaluation.py",
+  "protocol_reference": "phase22_protocol_freeze.md",
+  "num_pools": 10,
+  "traces_per_pool": 10,
+  "ensemble_size": 5,
+  "reference_url": "http://127.0.0.1:23250",
+  "c3_mutant_url": "http://127.0.0.1:23260",
+  "within_pool_duplicate_traces": {
+    "pool01": false,
+    "pool02": false,
+    "pool03": false,
+    "pool04": false,
+    "pool05": false,
+    "pool06": false,
+    "pool07": false,
+    "pool08": false,
+    "pool09": false,
+    "pool10": false
+  },
+  "cross_pool_duplicate_pairs": [],
+  "total_elapsed_seconds": 284.90837049484253,
+  "pool_analyses": [
+    {
+      "pool_id": "pool01",
+      "C3_detecting_trace_count": 3,
+      "C3_detecting_ensemble_count_of_252": 231,
+      "C3_ensemble_detection_fraction": 0.9166666666666666,
+      "C3_detection_ceiling_achievable": true,
+      "primary": {
+        "S_selected_trace_indices": [
+          1,
+          4,
+          6,
+          8,
+          9
+        ],
+        "B_selected_trace_indices": [
+          0,
+          1,
+          6,
+          8,
+          9
+        ],
+        "S_score_vector": [
+          0,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5
+        ],
+        "B_score_vector": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "S_detects_C3": true,
+        "B_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 4,
+        "S_tier_size": 1,
+        "S_tier_C3_ceiling_reach_rate": 1.0,
+        "B_tier_size": 1,
+        "B_tier_C3_ceiling_reach_rate": 1.0
+      },
+      "secondary_cardinality_matched": {
+        "S5_selected_trace_indices": [
+          1,
+          5,
+          7,
+          8,
+          9
+        ],
+        "B5_selected_trace_indices": [
+          0,
+          1,
+          6,
+          8,
+          9
+        ],
+        "S5_score_vector": [
+          2,
+          4,
+          4,
+          5,
+          5
+        ],
+        "B5_score_vector": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "S5_detects_C3": true,
+        "B5_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 3,
+        "S5_tier_size": 1,
+        "S5_tier_C3_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool02",
+      "C3_detecting_trace_count": 2,
+      "C3_detecting_ensemble_count_of_252": 196,
+      "C3_ensemble_detection_fraction": 0.7777777777777778,
+      "C3_detection_ceiling_achievable": true,
+      "primary": {
+        "S_selected_trace_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "B_selected_trace_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "S_score_vector": [
+          0,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "B_score_vector": [
+          2,
+          4,
+          5,
+          5,
+          5
+        ],
+        "S_detects_C3": true,
+        "B_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 5,
+        "S_tier_size": 1,
+        "S_tier_C3_ceiling_reach_rate": 1.0,
+        "B_tier_size": 20,
+        "B_tier_C3_ceiling_reach_rate": 1.0
+      },
+      "secondary_cardinality_matched": {
+        "S5_selected_trace_indices": [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        "B5_selected_trace_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "S5_score_vector": [
+          1,
+          2,
+          4,
+          5,
+          5
+        ],
+        "B5_score_vector": [
+          2,
+          4,
+          5,
+          5,
+          5
+        ],
+        "S5_detects_C3": true,
+        "B5_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 4,
+        "S5_tier_size": 1,
+        "S5_tier_C3_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool03",
+      "C3_detecting_trace_count": 2,
+      "C3_detecting_ensemble_count_of_252": 196,
+      "C3_ensemble_detection_fraction": 0.7777777777777778,
+      "C3_detection_ceiling_achievable": true,
+      "primary": {
+        "S_selected_trace_indices": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "B_selected_trace_indices": [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        "S_score_vector": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5
+        ],
+        "B_score_vector": [
+          1,
+          5,
+          5,
+          5,
+          5
+        ],
+        "S_detects_C3": true,
+        "B_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 4,
+        "S_tier_size": 1,
+        "S_tier_C3_ceiling_reach_rate": 1.0,
+        "B_tier_size": 1,
+        "B_tier_C3_ceiling_reach_rate": 1.0
+      },
+      "secondary_cardinality_matched": {
+        "S5_selected_trace_indices": [
+          2,
+          4,
+          5,
+          6,
+          8
+        ],
+        "B5_selected_trace_indices": [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        "S5_score_vector": [
+          0,
+          0,
+          3,
+          3,
+          3
+        ],
+        "B5_score_vector": [
+          1,
+          5,
+          5,
+          5,
+          5
+        ],
+        "S5_detects_C3": true,
+        "B5_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 4,
+        "S5_tier_size": 1,
+        "S5_tier_C3_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool04",
+      "C3_detecting_trace_count": 6,
+      "C3_detecting_ensemble_count_of_252": 252,
+      "C3_ensemble_detection_fraction": 1.0,
+      "C3_detection_ceiling_achievable": true,
+      "primary": {
+        "S_selected_trace_indices": [
+          0,
+          3,
+          4,
+          5,
+          8
+        ],
+        "B_selected_trace_indices": [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "S_score_vector": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5
+        ],
+        "B_score_vector": [
+          1,
+          5,
+          5,
+          5,
+          5
+        ],
+        "S_detects_C3": true,
+        "B_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 3,
+        "S_tier_size": 1,
+        "S_tier_C3_ceiling_reach_rate": 1.0,
+        "B_tier_size": 5,
+        "B_tier_C3_ceiling_reach_rate": 1.0
+      },
+      "secondary_cardinality_matched": {
+        "S5_selected_trace_indices": [
+          0,
+          3,
+          4,
+          6,
+          8
+        ],
+        "B5_selected_trace_indices": [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "S5_score_vector": [
+          0,
+          1,
+          4,
+          4,
+          5
+        ],
+        "B5_score_vector": [
+          1,
+          5,
+          5,
+          5,
+          5
+        ],
+        "S5_detects_C3": true,
+        "B5_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 3,
+        "S5_tier_size": 5,
+        "S5_tier_C3_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool05",
+      "C3_detecting_trace_count": 5,
+      "C3_detecting_ensemble_count_of_252": 251,
+      "C3_ensemble_detection_fraction": 0.996031746031746,
+      "C3_detection_ceiling_achievable": true,
+      "primary": {
+        "S_selected_trace_indices": [
+          0,
+          2,
+          4,
+          7,
+          8
+        ],
+        "B_selected_trace_indices": [
+          0,
+          2,
+          3,
+          6,
+          8
+        ],
+        "S_score_vector": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4
+        ],
+        "B_score_vector": [
+          1,
+          4,
+          5,
+          5,
+          5
+        ],
+        "S_detects_C3": true,
+        "B_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 3,
+        "S_tier_size": 1,
+        "S_tier_C3_ceiling_reach_rate": 1.0,
+        "B_tier_size": 5,
+        "B_tier_C3_ceiling_reach_rate": 0.8
+      },
+      "secondary_cardinality_matched": {
+        "S5_selected_trace_indices": [
+          0,
+          2,
+          4,
+          7,
+          8
+        ],
+        "B5_selected_trace_indices": [
+          0,
+          2,
+          3,
+          6,
+          8
+        ],
+        "S5_score_vector": [
+          0,
+          2,
+          3,
+          3,
+          3
+        ],
+        "B5_score_vector": [
+          1,
+          4,
+          5,
+          5,
+          5
+        ],
+        "S5_detects_C3": true,
+        "B5_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 3,
+        "S5_tier_size": 1,
+        "S5_tier_C3_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool06",
+      "C3_detecting_trace_count": 4,
+      "C3_detecting_ensemble_count_of_252": 246,
+      "C3_ensemble_detection_fraction": 0.9761904761904762,
+      "C3_detection_ceiling_achievable": true,
+      "primary": {
+        "S_selected_trace_indices": [
+          0,
+          1,
+          6,
+          7,
+          8
+        ],
+        "B_selected_trace_indices": [
+          0,
+          3,
+          4,
+          5,
+          8
+        ],
+        "S_score_vector": [
+          0,
+          0,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4
+        ],
+        "B_score_vector": [
+          1,
+          4,
+          5,
+          5,
+          5
+        ],
+        "S_detects_C3": true,
+        "B_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 2,
+        "S_tier_size": 1,
+        "S_tier_C3_ceiling_reach_rate": 1.0,
+        "B_tier_size": 6,
+        "B_tier_C3_ceiling_reach_rate": 1.0
+      },
+      "secondary_cardinality_matched": {
+        "S5_selected_trace_indices": [
+          0,
+          5,
+          6,
+          7,
+          8
+        ],
+        "B5_selected_trace_indices": [
+          0,
+          3,
+          4,
+          5,
+          8
+        ],
+        "S5_score_vector": [
+          0,
+          3,
+          3,
+          4,
+          4
+        ],
+        "B5_score_vector": [
+          1,
+          4,
+          5,
+          5,
+          5
+        ],
+        "S5_detects_C3": true,
+        "B5_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 3,
+        "S5_tier_size": 1,
+        "S5_tier_C3_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool07",
+      "C3_detecting_trace_count": 5,
+      "C3_detecting_ensemble_count_of_252": 251,
+      "C3_ensemble_detection_fraction": 0.996031746031746,
+      "C3_detection_ceiling_achievable": true,
+      "primary": {
+        "S_selected_trace_indices": [
+          1,
+          2,
+          5,
+          8,
+          9
+        ],
+        "B_selected_trace_indices": [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        "S_score_vector": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4
+        ],
+        "B_score_vector": [
+          0,
+          4,
+          5,
+          5,
+          5
+        ],
+        "S_detects_C3": true,
+        "B_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 3,
+        "S_tier_size": 1,
+        "S_tier_C3_ceiling_reach_rate": 1.0,
+        "B_tier_size": 6,
+        "B_tier_C3_ceiling_reach_rate": 1.0
+      },
+      "secondary_cardinality_matched": {
+        "S5_selected_trace_indices": [
+          1,
+          2,
+          3,
+          6,
+          9
+        ],
+        "B5_selected_trace_indices": [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        "S5_score_vector": [
+          0,
+          3,
+          3,
+          4,
+          4
+        ],
+        "B5_score_vector": [
+          0,
+          4,
+          5,
+          5,
+          5
+        ],
+        "S5_detects_C3": true,
+        "B5_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 2,
+        "S5_tier_size": 1,
+        "S5_tier_C3_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool08",
+      "C3_detecting_trace_count": 5,
+      "C3_detecting_ensemble_count_of_252": 251,
+      "C3_ensemble_detection_fraction": 0.996031746031746,
+      "C3_detection_ceiling_achievable": true,
+      "primary": {
+        "S_selected_trace_indices": [
+          1,
+          2,
+          4,
+          5,
+          8
+        ],
+        "B_selected_trace_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "S_score_vector": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          5
+        ],
+        "B_score_vector": [
+          1,
+          5,
+          5,
+          5,
+          5
+        ],
+        "S_detects_C3": true,
+        "B_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 3,
+        "S_tier_size": 1,
+        "S_tier_C3_ceiling_reach_rate": 1.0,
+        "B_tier_size": 15,
+        "B_tier_C3_ceiling_reach_rate": 1.0
+      },
+      "secondary_cardinality_matched": {
+        "S5_selected_trace_indices": [
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "B5_selected_trace_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "S5_score_vector": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "B5_score_vector": [
+          1,
+          5,
+          5,
+          5,
+          5
+        ],
+        "S5_detects_C3": true,
+        "B5_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 3,
+        "S5_tier_size": 1,
+        "S5_tier_C3_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool09",
+      "C3_detecting_trace_count": 6,
+      "C3_detecting_ensemble_count_of_252": 252,
+      "C3_ensemble_detection_fraction": 1.0,
+      "C3_detection_ceiling_achievable": true,
+      "primary": {
+        "S_selected_trace_indices": [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        "B_selected_trace_indices": [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        "S_score_vector": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "B_score_vector": [
+          1,
+          5,
+          5,
+          5,
+          5
+        ],
+        "S_detects_C3": true,
+        "B_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 4,
+        "S_tier_size": 2,
+        "S_tier_C3_ceiling_reach_rate": 1.0,
+        "B_tier_size": 5,
+        "B_tier_C3_ceiling_reach_rate": 1.0
+      },
+      "secondary_cardinality_matched": {
+        "S5_selected_trace_indices": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "B5_selected_trace_indices": [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        "S5_score_vector": [
+          0,
+          1,
+          3,
+          4,
+          4
+        ],
+        "B5_score_vector": [
+          1,
+          5,
+          5,
+          5,
+          5
+        ],
+        "S5_detects_C3": true,
+        "B5_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 4,
+        "S5_tier_size": 4,
+        "S5_tier_C3_ceiling_reach_rate": 1.0
+      }
+    },
+    {
+      "pool_id": "pool10",
+      "C3_detecting_trace_count": 2,
+      "C3_detecting_ensemble_count_of_252": 196,
+      "C3_ensemble_detection_fraction": 0.7777777777777778,
+      "C3_detection_ceiling_achievable": true,
+      "primary": {
+        "S_selected_trace_indices": [
+          1,
+          3,
+          6,
+          7,
+          8
+        ],
+        "B_selected_trace_indices": [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "S_score_vector": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          5
+        ],
+        "B_score_vector": [
+          2,
+          5,
+          5,
+          5,
+          5
+        ],
+        "S_detects_C3": true,
+        "B_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 4,
+        "S_tier_size": 1,
+        "S_tier_C3_ceiling_reach_rate": 1.0,
+        "B_tier_size": 20,
+        "B_tier_C3_ceiling_reach_rate": 0.5
+      },
+      "secondary_cardinality_matched": {
+        "S5_selected_trace_indices": [
+          0,
+          1,
+          6,
+          7,
+          8
+        ],
+        "B5_selected_trace_indices": [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "S5_score_vector": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "B5_score_vector": [
+          2,
+          5,
+          5,
+          5,
+          5
+        ],
+        "S5_detects_C3": true,
+        "B5_detects_C3": true,
+        "Delta": 0,
+        "ensemble_overlap_count": 3,
+        "S5_tier_size": 4,
+        "S5_tier_C3_ceiling_reach_rate": 1.0
+      }
+    }
+  ],
+  "per_trace_rows": {
+    "pool01": [
+      {
+        "trace_index": 0,
+        "sha256": "ae7d12ce8c6d914d0282aba4255f71f9187c9fc7ab3b9b191d70c7c93627fb3f",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "b7152dd5bca40ca759291bcd903fe1ffe636824974c0c722c79330ababaccbd0",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_BOTH",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "d1f3a91286be50c68b19676c998080fc5c69de68d236521032dbabdfc3d47548",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "1ff28736437bc695f5a8d2c70fff6ce09694c930bb279201821cab9967f0c2b3",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_CREATABLE",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "6e5928b6f00c01f7a7bc7fb3519cfdd95309398cd3c32906c159460d2204d5a0",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "ca8d8c49a63eca5667aaee95042c421ff9ecc5553104bd3397ff7290f18d50ac",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "a0b88fa61034c22846c8610bbb071d7591a63dcbd342caf2333a44edd1ddba76",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "c3ea3f51de4ade978b87cf6506998ae8b15e5ccbd4f32b951664eb68ffbac430",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "51a15d318f872256dbdea262eea93a997e5047e89515ecd717b8a86eed7d8d0b",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_BOTH",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "1b0eb9e37867fcf4d77447b790acbc823aadc720e4712fa614ae8eb8ea189c98",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      }
+    ],
+    "pool02": [
+      {
+        "trace_index": 0,
+        "sha256": "d04bd384d30955d4777052bb25a63fa2a4e876b773b493115dd98cecea34e00e",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "1db0f0e8b0968fef6822b2402da2312ce32f1aa67f3cff7bf7a7f32576c0a576",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "f82cb1040e9978cc2959fde1512bc5b7b532da91be46a388c952afc809f982df",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_BOTH",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "3c2a9edcd99468583021f635f82865a43373b2686626fa8b308d162b92db2ef7",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "595827ff9e51158fc2a50250a055c1ce0706838eab75ecbba5ff3d44fb52a013",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "e82200ca5b2bbf763435dbde3fa8856efd5982db3df2685b094270078e86ab35",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_CREATABLE",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "3314e0444f9b32e718f31ab95331083a8159f74fe259b30cd126c2f53ef8e9ff",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "4fca8f65741e0057c08229e1265a5163ffa27fa260bb8300acc0e20f8998bcb5",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "0e094a07788985c1793924b31e098c9c2dc37bedfd402399d3f0b30943465423",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "ba01e7b35b870919be72010ec8c2d25acb433431bafb7d6a266789200120bc56",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_ELIGIBLE",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool03": [
+      {
+        "trace_index": 0,
+        "sha256": "4f3f8452f79d5da212161f8fb213b7cd1a400886bf8ea2cd2450bcb67e52bbc7",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "ffa4e94f62ab4621013afaa77637667326266093e67342b8946152f1773bd7fc",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "4bdeb2b072188d20a06183d813d7b0333aeabd75deed11081e4b13f6255cc923",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "8e173bb3edf41aaa83db5a212d27490e777f08cfe15893f5f036c52ac8c7cf10",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "a45c4d175bdfdc91cd29f83afd261ae38a62816b54ffb2f42f1cb4bf0f42974e",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "ecd199e63b76e158d41f693f23e5b8ce504ca6af85eaad5cee7752727bd7df03",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "de9bc663f00a15b944148af88bd0f00d0d96d570c515e850888aef44d5f6f4a3",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "646351a43f8e4732bfdcff276ca7cf11ecbc66147a211acd1b1f2c23c50c6b0e",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_CREATABLE",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "4fa08c730a48643de542a282b012153c5bfe1e6181b2597d18b41b3ecb74c8fe",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "a9315f427b620132dfe3ae3d03470a80fc6341cb30df9f4323f657dd86460f36",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool04": [
+      {
+        "trace_index": 0,
+        "sha256": "af5d77fc823c77a3755e04afbc6122e7ed270b01d497024ec01ebd89a842500c",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "d8e243f86c2b112a1fc86a4fe37b978b330fb18d72bb4b4a55aedd106c5cc803",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "bf9c62a53c4b23c9593b6665616b08997160fd26099d67368a82b91241913ce9",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "88874bb48f2b16c4184407aedb47041261f399c06578643e9c3731a28ff46e7e",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "1cd65386f3c5ab98a83586aa7c0d3f7edf69470f477e278151dca50134fac1f5",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "035122eeec16a8f0a20501d4230727258ad9700306fa0b7a43d0ecb8a810e129",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "f230f74c33d2e219195d2c33b7a42087b878628ae9dc4065c58628727622149f",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "73cce1c9430e46312ce6fdfb07cd86e4b40f9765016b020273a7c6a524a78ee6",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_CREATABLE",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "9cbd002971e38df09fe0bd9dcd819ee9faabe1d64bd2311daa29af60381c37bb",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_BOTH",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "8c200d4fc9d7e27cf696f9adf7eb47aec12c347c5cffba466b85ae348c3d4c17",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool05": [
+      {
+        "trace_index": 0,
+        "sha256": "891227b580d6efb8f5ce99d70f55f3e59c059c6f7301d3a94c16da5689ca9bab",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "b7894e2c252f9678eafb85bb957f0ac555f915c0a3eb69a805a14641c35565d7",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "2b5a8336605aab4cc799cc7bd0e01297241fb5bd9a97396a2d6d3d86e5a1e4f5",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "0eaa7e00f4b883fedaa82a904f2b17ba0ec8494b159dbfd3f3a7994d0e5d2690",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "c4299ab6fedbc99ed74eb7290d1557e0585097776fae49f2377713542c41336a",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "890cffcc26b560b63bddfe9254deeea3ff41b946d1f7270f9fc807f5ace0d82a",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "4587240a1cc5f59acea38e231468bc63e70ca969502f41b8104faf29e0d9fb16",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "b13471b5967674f4d728ce985e8291bf8b69e75aa54f0bd5ebb6f29c4fb65712",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "7b7782a892d11b8e3f58e0022cf103f05d632043d1661a9114cb1ac1ce1d28a3",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "2d921f6b76ca78f42432082814e3c3936872c9e6820d4eea0fcde35dc34ce828",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool06": [
+      {
+        "trace_index": 0,
+        "sha256": "b763c14b7eb87e2e8155e7c5abcfc1e0e2f59ca3d1cd28af897a72e80a1cc888",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "fd0cc0ac6f95760251298d8ce6f37ad9990c174d3a7dadfc7212c446b017db1e",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "de0f5a09ff76f3a45dd122e9d90c7e9c6ddbec6e148bd0fb74a27f57da5a6fb7",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_CREATABLE",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "a57c27d51ea576273b8309eb27ef6ff5b4e815a8919eccd10b3cca60565f17b1",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "cb6ed9716c7035fea26a771ec160db29fdafcd04f508cea7cd79ff8732fdc247",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "36d912c3cca9e60e4a50999a6c1feb2305bf961d280142e310b73ee37f7367a2",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "2adda4bd1835469be9c0f459e7bbefe4a7a18a623eb2ce8481a0c0d52f7408ef",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "866cb1ca18bff2e516d78683ca8e5f23ec277f9fc06a495becc795ae777d062f",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "4b76b601a73414938b63fb586b306954a78d09a0c3273fcc89c5afa1f9e04bd7",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "9aa765367ef91a1b20c60aa83ff08ac17938896e7b0286640940aa2f3142da7c",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool07": [
+      {
+        "trace_index": 0,
+        "sha256": "fc5ba9d627a50eee716e5364a5cf6872a5ecf164019b1246e676edcc697c16b2",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_CREATABLE",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "71f0934889e5e7e6994b0a45c691ec0ac0a53f869ed5d7d98914a1a58365fce3",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "8d8d8f972acdb15795620fc392854c8acf2e474bdd1602b93d928a0fe0522883",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "a1a5d0338efc5442d4594bdfa97b920a2c06378bbe599a157a2a373600a73b46",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "3edf7e8f8735464cfc42d8ac6ea19223b970a97c3be2b4c4396df80d0ddd1d9e",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "dc09b2c7292342088dcdc09cd8ebd21888aa8277fec4dd4e59ce886297924372",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "31cb6e0fb1cf35d50bc60204db9157be26ba8fff90576a70c5cf48125f44b7fc",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "b4b161041946642ea489a0f0b27b2cc5dca7c5ea1095d2c3108974fad4a3fc8f",
+        "reference_valid": false,
+        "C3_classification": "INVALID_BASELINE",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "e1566bad9fb5756a78ae4929597352fa71920ceed8b3180e792e6a13b00b8e20",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "70a7e3da17b859e4ca0db86f1ba661c6e7545d5ecce3d52c7f31822d8bc717d8",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool08": [
+      {
+        "trace_index": 0,
+        "sha256": "8ddc6f21ed650f8a878bd4573e0d795fadc981ff1f1e06b6c611299c9c2dd625",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "046c7eb2aab2fcf798cb13c187cad5f328a3f7299917983b091af75b14b36996",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "0efbdae84d4abe6e62bd13f4a8168dba81d4e0e3a2f5d55ce5eb0ee3f38b6c30",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "2f554c486a0469796285e87057085fbbf3cc5790c4c1028cdefb9c478aa045e3",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "ac5ec3f49356ab17fc3b5dcb05ac26a919f8b121113174a9220bcde5f29909d7",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "751d7aebdb6547c51936af62c80775073df9c758183f4ca4d4dfc2837780251b",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "76eb28972311ec0b1f5ffa1ac9628c3c49f955fa8d5d11bf542a301135d42607",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "d62c672d0c71ebdac7daed301862e1769454f9727440a5c759346ede03a1322d",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "f661bd04bbbaf9adaaecb07ae3a5623a842af241f457a0caa6050fdb3b9aed91",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "c0e1b06e2aeecbae1d23941715188ba4e2164a82db091d428a248a02dd744949",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool09": [
+      {
+        "trace_index": 0,
+        "sha256": "2963ef9c3d24378d9d28f53dd9df75c1fdce4af87aa1600aa9d6a0250bebbe87",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "3431f7f48bc352d4a5dc6baba64ccf231f5bb6f517a54faf5bb1aedae6ea6da0",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "46566090834c7c3dc42576e910ae6dfe3e2071f2d7cfbd90b97710bfc6b75924",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "7506ffdac18274517963ee2782d2d1e15f81f7619f834537c344485887a13eac",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "829aee5049dd7ecf6908446cd2faf6470d76ccafa74624c3e6ab2b56ada14768",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "b95fa13665239fb1781beeba3f12c91b89b75205944021e9a95cbbe7481557b3",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "c87cd5665a474de0e6c44e3e5f4dd604ece58e6898f35a290ccc2ea974ada2d8",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "0b88636e1783bad81efb411992eaa14209ae1d979044e5967a22c5345ebc0700",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "ed8df6e8d0522a149a525054635bcb868334b873052745a121e3185548b6c05c",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "be75d7071d13e16e9776d2a14f9ac336967d231da1a5bf7ce397dc0f29233cca",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_CREATABLE",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ],
+    "pool10": [
+      {
+        "trace_index": 0,
+        "sha256": "96effe54774bc0a382af2384e812a664dc5d982a300f7ae947da057178ba9439",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 1,
+        "sha256": "7f464d65d4a4a70587a392c91e986539bcc745d7fcc1b71e16f3a27eb469e862",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 2,
+        "sha256": "3d395df221ca5355ed36fd2bf7d04fd786537195897f17b3b3e4468e618e01de",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 3,
+        "sha256": "5c16b237a0a389f89f59be411e78980f4098625b0d97006b586a765136a24ab2",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 4,
+        "sha256": "477a4dda22ceaa6f2eb4214ad482f50a9051b04a3e74ee31db621adc8a68ba6b",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      },
+      {
+        "trace_index": 5,
+        "sha256": "9e8a636e90002b3a8b8547677b792aa0e90007061e5894f4c3618c4edc90882c",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 6,
+        "sha256": "977a250b5d6165e1bfd72ee0d2e991aaf5518886b871ce922325d9e7b36a54b0",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      },
+      {
+        "trace_index": 7,
+        "sha256": "6680ecf169f18993adfa453f0b868708354ad50780e3f32e835aa5138c9fd1fa",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "MULTI_USER_BOOK_RELATIONS",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 8,
+        "sha256": "80300a4bd5b9bd3e956fbf5f4c8e4adf1bd2e4fca39f0fd2f5494bd4e931be0a",
+        "reference_valid": true,
+        "C3_classification": "NOT_DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "HOLD_WITHOUT_LOAN",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_HOLD_ONLY",
+          "USER_DELETE_ELIGIBLE",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_TWO_BOOKS_VIA_HOLDS_ONLY"
+        ]
+      },
+      {
+        "trace_index": 9,
+        "sha256": "15673bc2de8017ebbd2986380db8df13e1436a457b52c93d59353fc61c11ac63",
+        "reference_valid": true,
+        "C3_classification": "DETECTED",
+        "features_gt": [
+          "BOOK_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "BOOK_DELETE_ELIGIBLE",
+          "LOAN_BLOCKED_VIA_BOOK_ONLY",
+          "LOAN_BLOCKED_VIA_USER_ONLY",
+          "LOAN_CREATABLE",
+          "USER_DELETE_BLOCKED_BY_LOAN_ONLY",
+          "USER_DELETE_ELIGIBLE"
+        ]
+      }
+    ]
+  }
+}

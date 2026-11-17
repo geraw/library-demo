@@ -1,0 +1,570 @@
+{
+  "M1": [
+    {
+      "pool": "pool01",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool01",
+      "method": "B",
+      "tier_size": 20,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool02",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool02",
+      "method": "B",
+      "tier_size": 21,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool03",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool03",
+      "method": "B",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool04",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool04",
+      "method": "B",
+      "tier_size": 5,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool05",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool05",
+      "method": "B",
+      "tier_size": 15,
+      "reach_rate": 0.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool06",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool06",
+      "method": "B",
+      "tier_size": 6,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool07",
+      "method": "S",
+      "tier_size": 2,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool07",
+      "method": "B",
+      "tier_size": 56,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool08",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool08",
+      "method": "B",
+      "tier_size": 15,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool09",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool09",
+      "method": "B",
+      "tier_size": 10,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool10",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool10",
+      "method": "B",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    }
+  ],
+  "M2_M3": [
+    {
+      "pool": "pool01",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool01",
+      "method": "B",
+      "tier_size": 20,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool02",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool02",
+      "method": "B",
+      "tier_size": 21,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool03",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool03",
+      "method": "B",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool04",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool04",
+      "method": "B",
+      "tier_size": 5,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool05",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool05",
+      "method": "B",
+      "tier_size": 15,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool06",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool06",
+      "method": "B",
+      "tier_size": 6,
+      "reach_rate": 0.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool07",
+      "method": "S",
+      "tier_size": 2,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool07",
+      "method": "B",
+      "tier_size": 56,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool08",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool08",
+      "method": "B",
+      "tier_size": 15,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool09",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool09",
+      "method": "B",
+      "tier_size": 10,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool10",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool10",
+      "method": "B",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    }
+  ],
+  "M4": [
+    {
+      "pool": "pool01",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool01",
+      "method": "B",
+      "tier_size": 20,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool02",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool02",
+      "method": "B",
+      "tier_size": 21,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool03",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool03",
+      "method": "B",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool04",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool04",
+      "method": "B",
+      "tier_size": 5,
+      "reach_rate": 0.8,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool05",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool05",
+      "method": "B",
+      "tier_size": 15,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool06",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool06",
+      "method": "B",
+      "tier_size": 6,
+      "reach_rate": 0.8333333333333334,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool07",
+      "method": "S",
+      "tier_size": 2,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool07",
+      "method": "B",
+      "tier_size": 56,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool08",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool08",
+      "method": "B",
+      "tier_size": 15,
+      "reach_rate": 0.6666666666666666,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool09",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool09",
+      "method": "B",
+      "tier_size": 10,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool10",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool10",
+      "method": "B",
+      "tier_size": 1,
+      "reach_rate": 0.0,
+      "ceiling_achievable": true
+    }
+  ],
+  "M5": [
+    {
+      "pool": "pool01",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 0.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool01",
+      "method": "B",
+      "tier_size": 20,
+      "reach_rate": 0.5,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool02",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool02",
+      "method": "B",
+      "tier_size": 21,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool03",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool03",
+      "method": "B",
+      "tier_size": 1,
+      "reach_rate": 0.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool04",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool04",
+      "method": "B",
+      "tier_size": 5,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool05",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool05",
+      "method": "B",
+      "tier_size": 15,
+      "reach_rate": 0.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool06",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool06",
+      "method": "B",
+      "tier_size": 6,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool07",
+      "method": "S",
+      "tier_size": 2,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool07",
+      "method": "B",
+      "tier_size": 56,
+      "reach_rate": 0.0,
+      "ceiling_achievable": false
+    },
+    {
+      "pool": "pool08",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 0.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool08",
+      "method": "B",
+      "tier_size": 15,
+      "reach_rate": 0.6666666666666666,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool09",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 0.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool09",
+      "method": "B",
+      "tier_size": 10,
+      "reach_rate": 0.4,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool10",
+      "method": "S",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    },
+    {
+      "pool": "pool10",
+      "method": "B",
+      "tier_size": 1,
+      "reach_rate": 1.0,
+      "ceiling_achievable": true
+    }
+  ]
+}

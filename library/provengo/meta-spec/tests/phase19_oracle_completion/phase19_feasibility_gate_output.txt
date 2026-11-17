@@ -1,0 +1,80 @@
+N1: k per pool = [8, 8, 7, 6, 10, 6, 7, 5, 6, 6]
+    pool01: k=8 p=1.0000 -> ALMOST_GUARANTEED
+    pool02: k=8 p=1.0000 -> ALMOST_GUARANTEED
+    pool03: k=7 p=1.0000 -> ALMOST_GUARANTEED
+    pool04: k=6 p=1.0000 -> ALMOST_GUARANTEED
+    pool05: k=10 p=1.0000 -> ALMOST_GUARANTEED
+    pool06: k=6 p=1.0000 -> ALMOST_GUARANTEED
+    pool07: k=7 p=1.0000 -> ALMOST_GUARANTEED
+    pool08: k=5 p=0.9960 -> ALMOST_GUARANTEED
+    pool09: k=6 p=1.0000 -> ALMOST_GUARANTEED
+    pool10: k=6 p=1.0000 -> ALMOST_GUARANTEED
+  -> 0/10 pools SENSITIVE_TO_SELECTION
+
+N2: k per pool = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    pool01: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool02: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool03: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool04: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool05: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool06: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool07: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool08: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool09: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool10: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+  -> 0/10 pools SENSITIVE_TO_SELECTION
+
+N3: k per pool = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    pool01: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool02: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool03: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool04: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool05: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool06: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool07: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool08: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool09: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool10: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+  -> 0/10 pools SENSITIVE_TO_SELECTION
+
+C3: k per pool = [3, 4, 3, 6, 4, 2, 6, 3, 3, 3]
+    pool01: k=3 p=0.9167 -> SENSITIVE_TO_SELECTION
+    pool02: k=4 p=0.9762 -> ALMOST_GUARANTEED
+    pool03: k=3 p=0.9167 -> SENSITIVE_TO_SELECTION
+    pool04: k=6 p=1.0000 -> ALMOST_GUARANTEED
+    pool05: k=4 p=0.9762 -> ALMOST_GUARANTEED
+    pool06: k=2 p=0.7778 -> SENSITIVE_TO_SELECTION
+    pool07: k=6 p=1.0000 -> ALMOST_GUARANTEED
+    pool08: k=3 p=0.9167 -> SENSITIVE_TO_SELECTION
+    pool09: k=3 p=0.9167 -> SENSITIVE_TO_SELECTION
+    pool10: k=3 p=0.9167 -> SENSITIVE_TO_SELECTION
+  -> 6/10 pools SENSITIVE_TO_SELECTION
+
+C1: k per pool = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    pool01: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool02: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool03: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool04: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool05: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool06: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool07: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool08: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool09: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+    pool10: k=0 p=0.0000 -> ALMOST_IMPOSSIBLE
+  -> 0/10 pools SENSITIVE_TO_SELECTION
+
+C2: k per pool = [9, 7, 10, 9, 10, 9, 9, 9, 7, 8]
+    pool01: k=9 p=1.0000 -> ALMOST_GUARANTEED
+    pool02: k=7 p=1.0000 -> ALMOST_GUARANTEED
+    pool03: k=10 p=1.0000 -> ALMOST_GUARANTEED
+    pool04: k=9 p=1.0000 -> ALMOST_GUARANTEED
+    pool05: k=10 p=1.0000 -> ALMOST_GUARANTEED
+    pool06: k=9 p=1.0000 -> ALMOST_GUARANTEED
+    pool07: k=9 p=1.0000 -> ALMOST_GUARANTEED
+    pool08: k=9 p=1.0000 -> ALMOST_GUARANTEED
+    pool09: k=7 p=1.0000 -> ALMOST_GUARANTEED
+    pool10: k=8 p=1.0000 -> ALMOST_GUARANTEED
+  -> 0/10 pools SENSITIVE_TO_SELECTION
+
+Families reliably (>=6/10 pools) SENSITIVE_TO_SELECTION: ['C3']
+FEASIBILITY GATE (>=2 independent reliably-sensitive families) PASSES: False

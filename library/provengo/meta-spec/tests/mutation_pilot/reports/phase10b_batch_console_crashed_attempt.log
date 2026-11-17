@@ -1,0 +1,62 @@
+[full/phase4_full_run1.json#0] ref=VALID M1=NOT_DETECTED M2=NOT_DETECTED M3=NOT_DETECTED M4=NOT_DETECTED elapsed=5.3s
+[full/phase4_full_run1.json#1] ref=VALID M1=NOT_DETECTED M2=NOT_DETECTED M3=NOT_DETECTED M4=NOT_DETECTED elapsed=10.7s
+[full/phase4_full_run1.json#2] ref=VALID M1=DETECTED M2=NOT_DETECTED M3=NOT_DETECTED M4=NOT_DETECTED elapsed=15.5s
+[full/phase4_full_run1.json#3] ref=VALID M1=NOT_DETECTED M2=NOT_DETECTED M3=NOT_DETECTED M4=NOT_DETECTED elapsed=21.1s
+[full/phase4_full_run1.json#4] ref=VALID M1=NOT_DETECTED M2=DETECTED M3=DETECTED M4=DETECTED elapsed=26.6s
+[full/phase4_full_run1.json#5] ref=VALID M1=DETECTED M2=NOT_DETECTED M3=NOT_DETECTED M4=NOT_DETECTED elapsed=32.8s
+[full/phase4_full_run1.json#6] ref=VALID M1=NOT_DETECTED M2=NOT_DETECTED M3=NOT_DETECTED M4=DETECTED elapsed=38.2s
+[full/phase4_full_run1.json#7] ref=VALID M1=NOT_DETECTED M2=NOT_DETECTED M3=NOT_DETECTED M4=NOT_DETECTED elapsed=44.3s
+[full/phase4_full_run1.json#8] ref=VALID M1=NOT_DETECTED M2=NOT_DETECTED M3=NOT_DETECTED M4=NOT_DETECTED elapsed=50.8s
+[full/phase4_full_run1.json#9] ref=VALID M1=DETECTED M2=NOT_DETECTED M3=NOT_DETECTED M4=NOT_DETECTED elapsed=56.9s
+[full/phase4_full_run2.json#0] ref=VALID M1=DETECTED M2=NOT_DETECTED M3=NOT_DETECTED M4=NOT_DETECTED elapsed=62.8s
+[full/phase4_full_run2.json#1] ref=VALID M1=NOT_DETECTED M2=NOT_DETECTED M3=NOT_DETECTED M4=NOT_DETECTED elapsed=68.1s
+[full/phase4_full_run2.json#2] ref=VALID M1=DETECTED M2=DETECTED M3=NOT_DETECTED M4=NOT_DETECTED elapsed=74.6s
+Traceback (most recent call last):
+  File "C:\Users\layan\library-demo\library\provengo\meta-spec\tests\mutation_pilot\replay_driver.py", line 126, in http_request
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\layan\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\layan\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 493, in open
+    response = meth(req, response)
+  File "C:\Users\layan\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\layan\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\layan\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Users\layan\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: BAD REQUEST
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\layan\library-demo\library\provengo\meta-spec\tests\mutation_pilot\run_phase10b_batch.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\layan\library-demo\library\provengo\meta-spec\tests\mutation_pilot\run_phase10b_batch.py", line 164, in main
+    mutant_result = run_one(mutant_url, events)
+  File "C:\Users\layan\library-demo\library\provengo\meta-spec\tests\mutation_pilot\run_phase10b_batch.py", line 82, in run_one
+    log, id_map, checks = replay_full_trace(events, base_url)
+                          ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\layan\library-demo\library\provengo\meta-spec\tests\mutation_pilot\replay_driver.py", line 414, in replay_full_trace
+    return _replay_full_trace_inner(events, base_url, id_map, log, checks)
+  File "C:\Users\layan\library-demo\library\provengo\meta-spec\tests\mutation_pilot\replay_driver.py", line 469, in _replay_full_trace_inner
+    result = http_request(method, url, substituted_body)
+  File "C:\Users\layan\library-demo\library\provengo\meta-spec\tests\mutation_pilot\replay_driver.py", line 131, in http_request
+    raw = e.read().decode("utf-8")
+          ~~~~~~^^
+  File "C:\Users\layan\AppData\Local\Programs\Python\Python314\Lib\tempfile.py", line 520, in func_wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\layan\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 495, in read
+    s = self._safe_read(self.length)
+  File "C:\Users\layan\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 642, in _safe_read
+    data = self.fp.read(amt)
+  File "C:\Users\layan\AppData\Local\Programs\Python\Python314\Lib\socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host

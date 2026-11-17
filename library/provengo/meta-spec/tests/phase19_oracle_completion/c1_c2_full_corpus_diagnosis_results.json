@@ -1,0 +1,815 @@
+{
+  "total_traces": 100,
+  "summary": {
+    "C1": {
+      "TRIGGER_EXECUTED_NO_DIVERGENCE": 41,
+      "STATE_NOT_REACHED": 59
+    },
+    "C2": {
+      "DETECTED": 87,
+      "STATE_NOT_REACHED": 13
+    }
+  },
+  "per_trace": [
+    {
+      "pool": "pool01",
+      "trace": 0,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 40,
+      "C2": "DETECTED",
+      "C2_trigger_index": 5
+    },
+    {
+      "pool": "pool01",
+      "trace": 1,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 7
+    },
+    {
+      "pool": "pool01",
+      "trace": 2,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 38,
+      "C2": "DETECTED",
+      "C2_trigger_index": 47
+    },
+    {
+      "pool": "pool01",
+      "trace": 3,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 6
+    },
+    {
+      "pool": "pool01",
+      "trace": 4,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 46
+    },
+    {
+      "pool": "pool01",
+      "trace": 5,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 76,
+      "C2": "DETECTED",
+      "C2_trigger_index": 21
+    },
+    {
+      "pool": "pool01",
+      "trace": 6,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 35
+    },
+    {
+      "pool": "pool01",
+      "trace": 7,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool01",
+      "trace": 8,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 15
+    },
+    {
+      "pool": "pool01",
+      "trace": 9,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 66
+    },
+    {
+      "pool": "pool02",
+      "trace": 0,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool02",
+      "trace": 1,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 6
+    },
+    {
+      "pool": "pool02",
+      "trace": 2,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 20,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool02",
+      "trace": 3,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 61,
+      "C2": "DETECTED",
+      "C2_trigger_index": 1
+    },
+    {
+      "pool": "pool02",
+      "trace": 4,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 51,
+      "C2": "DETECTED",
+      "C2_trigger_index": 0
+    },
+    {
+      "pool": "pool02",
+      "trace": 5,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 15
+    },
+    {
+      "pool": "pool02",
+      "trace": 6,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 1
+    },
+    {
+      "pool": "pool02",
+      "trace": 7,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 51,
+      "C2": "DETECTED",
+      "C2_trigger_index": 3
+    },
+    {
+      "pool": "pool02",
+      "trace": 8,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool02",
+      "trace": 9,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 57
+    },
+    {
+      "pool": "pool03",
+      "trace": 0,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 3
+    },
+    {
+      "pool": "pool03",
+      "trace": 1,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 0
+    },
+    {
+      "pool": "pool03",
+      "trace": 2,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 22,
+      "C2": "DETECTED",
+      "C2_trigger_index": 0
+    },
+    {
+      "pool": "pool03",
+      "trace": 3,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 1
+    },
+    {
+      "pool": "pool03",
+      "trace": 4,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 23
+    },
+    {
+      "pool": "pool03",
+      "trace": 5,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 4
+    },
+    {
+      "pool": "pool03",
+      "trace": 6,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 52,
+      "C2": "DETECTED",
+      "C2_trigger_index": 29
+    },
+    {
+      "pool": "pool03",
+      "trace": 7,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 49,
+      "C2": "DETECTED",
+      "C2_trigger_index": 12
+    },
+    {
+      "pool": "pool03",
+      "trace": 8,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 36
+    },
+    {
+      "pool": "pool03",
+      "trace": 9,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 6
+    },
+    {
+      "pool": "pool04",
+      "trace": 0,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 78,
+      "C2": "DETECTED",
+      "C2_trigger_index": 22
+    },
+    {
+      "pool": "pool04",
+      "trace": 1,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 26,
+      "C2": "DETECTED",
+      "C2_trigger_index": 8
+    },
+    {
+      "pool": "pool04",
+      "trace": 2,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 3
+    },
+    {
+      "pool": "pool04",
+      "trace": 3,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 72,
+      "C2": "DETECTED",
+      "C2_trigger_index": 1
+    },
+    {
+      "pool": "pool04",
+      "trace": 4,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 31,
+      "C2": "DETECTED",
+      "C2_trigger_index": 52
+    },
+    {
+      "pool": "pool04",
+      "trace": 5,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 5
+    },
+    {
+      "pool": "pool04",
+      "trace": 6,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 45
+    },
+    {
+      "pool": "pool04",
+      "trace": 7,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 2
+    },
+    {
+      "pool": "pool04",
+      "trace": 8,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 32,
+      "C2": "DETECTED",
+      "C2_trigger_index": 3
+    },
+    {
+      "pool": "pool04",
+      "trace": 9,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 32,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool05",
+      "trace": 0,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 22
+    },
+    {
+      "pool": "pool05",
+      "trace": 1,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 1
+    },
+    {
+      "pool": "pool05",
+      "trace": 2,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 12
+    },
+    {
+      "pool": "pool05",
+      "trace": 3,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 59,
+      "C2": "DETECTED",
+      "C2_trigger_index": 35
+    },
+    {
+      "pool": "pool05",
+      "trace": 4,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 75,
+      "C2": "DETECTED",
+      "C2_trigger_index": 5
+    },
+    {
+      "pool": "pool05",
+      "trace": 5,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 10
+    },
+    {
+      "pool": "pool05",
+      "trace": 6,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 5
+    },
+    {
+      "pool": "pool05",
+      "trace": 7,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 70,
+      "C2": "DETECTED",
+      "C2_trigger_index": 7
+    },
+    {
+      "pool": "pool05",
+      "trace": 8,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 0
+    },
+    {
+      "pool": "pool05",
+      "trace": 9,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 43,
+      "C2": "DETECTED",
+      "C2_trigger_index": 10
+    },
+    {
+      "pool": "pool06",
+      "trace": 0,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 9
+    },
+    {
+      "pool": "pool06",
+      "trace": 1,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 8
+    },
+    {
+      "pool": "pool06",
+      "trace": 2,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 0
+    },
+    {
+      "pool": "pool06",
+      "trace": 3,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 23
+    },
+    {
+      "pool": "pool06",
+      "trace": 4,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 79,
+      "C2": "DETECTED",
+      "C2_trigger_index": 0
+    },
+    {
+      "pool": "pool06",
+      "trace": 5,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 62,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool06",
+      "trace": 6,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 20
+    },
+    {
+      "pool": "pool06",
+      "trace": 7,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 19
+    },
+    {
+      "pool": "pool06",
+      "trace": 8,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 4
+    },
+    {
+      "pool": "pool06",
+      "trace": 9,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 8
+    },
+    {
+      "pool": "pool07",
+      "trace": 0,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool07",
+      "trace": 1,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 40,
+      "C2": "DETECTED",
+      "C2_trigger_index": 13
+    },
+    {
+      "pool": "pool07",
+      "trace": 2,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 62,
+      "C2": "DETECTED",
+      "C2_trigger_index": 10
+    },
+    {
+      "pool": "pool07",
+      "trace": 3,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 59,
+      "C2": "DETECTED",
+      "C2_trigger_index": 8
+    },
+    {
+      "pool": "pool07",
+      "trace": 4,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 12
+    },
+    {
+      "pool": "pool07",
+      "trace": 5,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 76,
+      "C2": "DETECTED",
+      "C2_trigger_index": 20
+    },
+    {
+      "pool": "pool07",
+      "trace": 6,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 18
+    },
+    {
+      "pool": "pool07",
+      "trace": 7,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 49,
+      "C2": "DETECTED",
+      "C2_trigger_index": 2
+    },
+    {
+      "pool": "pool07",
+      "trace": 8,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 12
+    },
+    {
+      "pool": "pool07",
+      "trace": 9,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 69,
+      "C2": "DETECTED",
+      "C2_trigger_index": 1
+    },
+    {
+      "pool": "pool08",
+      "trace": 0,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 9
+    },
+    {
+      "pool": "pool08",
+      "trace": 1,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 50,
+      "C2": "DETECTED",
+      "C2_trigger_index": 8
+    },
+    {
+      "pool": "pool08",
+      "trace": 2,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 67,
+      "C2": "DETECTED",
+      "C2_trigger_index": 0
+    },
+    {
+      "pool": "pool08",
+      "trace": 3,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 6
+    },
+    {
+      "pool": "pool08",
+      "trace": 4,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 36
+    },
+    {
+      "pool": "pool08",
+      "trace": 5,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 0
+    },
+    {
+      "pool": "pool08",
+      "trace": 6,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 15
+    },
+    {
+      "pool": "pool08",
+      "trace": 7,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool08",
+      "trace": 8,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 77,
+      "C2": "DETECTED",
+      "C2_trigger_index": 0
+    },
+    {
+      "pool": "pool08",
+      "trace": 9,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 3
+    },
+    {
+      "pool": "pool09",
+      "trace": 0,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 17
+    },
+    {
+      "pool": "pool09",
+      "trace": 1,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool09",
+      "trace": 2,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 3
+    },
+    {
+      "pool": "pool09",
+      "trace": 3,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 61,
+      "C2": "DETECTED",
+      "C2_trigger_index": 5
+    },
+    {
+      "pool": "pool09",
+      "trace": 4,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 2
+    },
+    {
+      "pool": "pool09",
+      "trace": 5,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 40,
+      "C2": "DETECTED",
+      "C2_trigger_index": 3
+    },
+    {
+      "pool": "pool09",
+      "trace": 6,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 69,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool09",
+      "trace": 7,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 1
+    },
+    {
+      "pool": "pool09",
+      "trace": 8,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 58,
+      "C2": "DETECTED",
+      "C2_trigger_index": 5
+    },
+    {
+      "pool": "pool09",
+      "trace": 9,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 66,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool10",
+      "trace": 0,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool10",
+      "trace": 1,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 44,
+      "C2": "DETECTED",
+      "C2_trigger_index": 1
+    },
+    {
+      "pool": "pool10",
+      "trace": 2,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 0
+    },
+    {
+      "pool": "pool10",
+      "trace": 3,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 9
+    },
+    {
+      "pool": "pool10",
+      "trace": 4,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 65,
+      "C2": "STATE_NOT_REACHED",
+      "C2_trigger_index": null
+    },
+    {
+      "pool": "pool10",
+      "trace": 5,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 61,
+      "C2": "DETECTED",
+      "C2_trigger_index": 0
+    },
+    {
+      "pool": "pool10",
+      "trace": 6,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 63,
+      "C2": "DETECTED",
+      "C2_trigger_index": 64
+    },
+    {
+      "pool": "pool10",
+      "trace": 7,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 1
+    },
+    {
+      "pool": "pool10",
+      "trace": 8,
+      "C1": "TRIGGER_EXECUTED_NO_DIVERGENCE",
+      "C1_trigger_index": 69,
+      "C2": "DETECTED",
+      "C2_trigger_index": 1
+    },
+    {
+      "pool": "pool10",
+      "trace": 9,
+      "C1": "STATE_NOT_REACHED",
+      "C1_trigger_index": null,
+      "C2": "DETECTED",
+      "C2_trigger_index": 8
+    }
+  ]
+}

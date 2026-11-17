@@ -1,0 +1,133 @@
+[
+  {
+    "pool": "phase11b_fresh_pool1.json",
+    "pool_counts": {
+      "MULTI_USER_BOOK_RELATIONS": 1,
+      "USER_WITH_TWO_BOOKS": 4,
+      "HOLD_WITHOUT_LOAN": 5,
+      "LOAN_BLOCKED_VIA_USER_ONLY": 6,
+      "LOAN_BLOCKED_VIA_BOOK_ONLY": 5,
+      "BOOK_LOANED_WITH_ACTIVE_HOLD": 5,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+    },
+    "rare_features": {
+      "MULTI_USER_BOOK_RELATIONS": 1,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+    },
+    "pct_ensembles_where_rare_feature_is_binding_min": 98.4
+  },
+  {
+    "pool": "phase11b_fresh_pool2.json",
+    "pool_counts": {
+      "MULTI_USER_BOOK_RELATIONS": 1,
+      "USER_WITH_TWO_BOOKS": 4,
+      "HOLD_WITHOUT_LOAN": 6,
+      "LOAN_BLOCKED_VIA_USER_ONLY": 4,
+      "LOAN_BLOCKED_VIA_BOOK_ONLY": 5,
+      "BOOK_LOANED_WITH_ACTIVE_HOLD": 4,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+    },
+    "rare_features": {
+      "MULTI_USER_BOOK_RELATIONS": 1
+    },
+    "pct_ensembles_where_rare_feature_is_binding_min": 95.6
+  },
+  {
+    "pool": "phase11b_fresh_pool4.json",
+    "pool_counts": {
+      "MULTI_USER_BOOK_RELATIONS": 0,
+      "USER_WITH_TWO_BOOKS": 2,
+      "HOLD_WITHOUT_LOAN": 6,
+      "LOAN_BLOCKED_VIA_USER_ONLY": 3,
+      "LOAN_BLOCKED_VIA_BOOK_ONLY": 9,
+      "BOOK_LOANED_WITH_ACTIVE_HOLD": 7,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2
+    },
+    "rare_features": {
+      "MULTI_USER_BOOK_RELATIONS": 0
+    },
+    "pct_ensembles_where_rare_feature_is_binding_min": 100.0
+  },
+  {
+    "pool": "phase4_fix_run1.json",
+    "pool_counts": {
+      "MULTI_USER_BOOK_RELATIONS": 1,
+      "USER_WITH_TWO_BOOKS": 3,
+      "HOLD_WITHOUT_LOAN": 7,
+      "LOAN_BLOCKED_VIA_USER_ONLY": 5,
+      "LOAN_BLOCKED_VIA_BOOK_ONLY": 4,
+      "BOOK_LOANED_WITH_ACTIVE_HOLD": 3,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3
+    },
+    "rare_features": {
+      "MULTI_USER_BOOK_RELATIONS": 1
+    },
+    "pct_ensembles_where_rare_feature_is_binding_min": 88.1
+  },
+  {
+    "pool": "phase4_fix_run2.json",
+    "pool_counts": {
+      "MULTI_USER_BOOK_RELATIONS": 2,
+      "USER_WITH_TWO_BOOKS": 6,
+      "HOLD_WITHOUT_LOAN": 5,
+      "LOAN_BLOCKED_VIA_USER_ONLY": 5,
+      "LOAN_BLOCKED_VIA_BOOK_ONLY": 1,
+      "BOOK_LOANED_WITH_ACTIVE_HOLD": 2,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+    },
+    "rare_features": {
+      "LOAN_BLOCKED_VIA_BOOK_ONLY": 1,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+    },
+    "pct_ensembles_where_rare_feature_is_binding_min": 92.1
+  },
+  {
+    "pool": "phase4_fix_run3.json",
+    "pool_counts": {
+      "MULTI_USER_BOOK_RELATIONS": 3,
+      "USER_WITH_TWO_BOOKS": 5,
+      "HOLD_WITHOUT_LOAN": 6,
+      "LOAN_BLOCKED_VIA_USER_ONLY": 6,
+      "LOAN_BLOCKED_VIA_BOOK_ONLY": 5,
+      "BOOK_LOANED_WITH_ACTIVE_HOLD": 4,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 0
+    },
+    "rare_features": {
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 0
+    },
+    "pct_ensembles_where_rare_feature_is_binding_min": 100.0
+  },
+  {
+    "pool": "phase4_full_run2.json",
+    "pool_counts": {
+      "MULTI_USER_BOOK_RELATIONS": 4,
+      "USER_WITH_TWO_BOOKS": 4,
+      "HOLD_WITHOUT_LOAN": 6,
+      "LOAN_BLOCKED_VIA_USER_ONLY": 8,
+      "LOAN_BLOCKED_VIA_BOOK_ONLY": 6,
+      "BOOK_LOANED_WITH_ACTIVE_HOLD": 7,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+    },
+    "rare_features": {
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+    },
+    "pct_ensembles_where_rare_feature_is_binding_min": 100.0
+  },
+  {
+    "pool": "phase4_full_run3.json",
+    "pool_counts": {
+      "MULTI_USER_BOOK_RELATIONS": 1,
+      "USER_WITH_TWO_BOOKS": 2,
+      "HOLD_WITHOUT_LOAN": 7,
+      "LOAN_BLOCKED_VIA_USER_ONLY": 3,
+      "LOAN_BLOCKED_VIA_BOOK_ONLY": 5,
+      "BOOK_LOANED_WITH_ACTIVE_HOLD": 5,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+    },
+    "rare_features": {
+      "MULTI_USER_BOOK_RELATIONS": 1,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1
+    },
+    "pct_ensembles_where_rare_feature_is_binding_min": 100.0
+  }
+]

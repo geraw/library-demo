@@ -1,0 +1,101 @@
+{
+  "repeats_per_entry": 5,
+  "results": {
+    "phase4_full_run1.json#2/M1": {
+      "original_classification": "DETECTED",
+      "repeat_outcomes": [
+        "DETECTED",
+        "DETECTED",
+        "DETECTED",
+        "DETECTED",
+        "DETECTED"
+      ],
+      "stable": true,
+      "matches_original": true
+    },
+    "phase4_full_run1.json#0/M1": {
+      "original_classification": "NOT_DETECTED",
+      "repeat_outcomes": [
+        "NOT_DETECTED",
+        "NOT_DETECTED",
+        "NOT_DETECTED",
+        "NOT_DETECTED",
+        "NOT_DETECTED"
+      ],
+      "stable": true,
+      "matches_original": true
+    },
+    "phase4_full_run1.json#4/M2": {
+      "original_classification": "DETECTED",
+      "repeat_outcomes": [
+        "DETECTED",
+        "DETECTED",
+        "DETECTED",
+        "DETECTED",
+        "DETECTED"
+      ],
+      "stable": true,
+      "matches_original": true
+    },
+    "phase4_full_run1.json#0/M2": {
+      "original_classification": "NOT_DETECTED",
+      "repeat_outcomes": [
+        "NOT_DETECTED",
+        "NOT_DETECTED",
+        "NOT_DETECTED",
+        "NOT_DETECTED",
+        "NOT_DETECTED"
+      ],
+      "stable": true,
+      "matches_original": true
+    },
+    "phase4_full_run1.json#4/M3": {
+      "original_classification": "DETECTED",
+      "repeat_outcomes": [
+        "DETECTED",
+        "DETECTED",
+        "DETECTED",
+        "DETECTED",
+        "DETECTED"
+      ],
+      "stable": true,
+      "matches_original": true
+    },
+    "phase4_full_run1.json#0/M3": {
+      "original_classification": "NOT_DETECTED",
+      "repeat_outcomes": [
+        "NOT_DETECTED",
+        "NOT_DETECTED",
+        "NOT_DETECTED",
+        "NOT_DETECTED",
+        "NOT_DETECTED"
+      ],
+      "stable": true,
+      "matches_original": true
+    },
+    "phase4_full_run1.json#4/M4": {
+      "original_classification": "DETECTED",
+      "repeat_outcomes": [
+        "DETECTED",
+        "DETECTED",
+        "DETECTED",
+        "DETECTED",
+        "DETECTED"
+      ],
+      "stable": true,
+      "matches_original": true
+    },
+    "phase4_full_run1.json#0/M4": {
+      "original_classification": "NOT_DETECTED",
+      "repeat_outcomes": [
+        "NOT_DETECTED",
+        "NOT_DETECTED",
+        "NOT_DETECTED",
+        "NOT_DETECTED",
+        "NOT_DETECTED"
+      ],
+      "stable": true,
+      "matches_original": true
+    }
+  }
+}

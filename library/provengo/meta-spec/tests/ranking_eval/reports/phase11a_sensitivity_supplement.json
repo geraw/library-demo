@@ -1,0 +1,130 @@
+{
+  "alt_tiebreak_values": {
+    "A": [
+      1,
+      4,
+      2,
+      2,
+      3,
+      0,
+      3,
+      2,
+      3
+    ],
+    "B": [
+      3,
+      3,
+      2,
+      2,
+      3,
+      0,
+      2,
+      2,
+      3
+    ],
+    "C": [
+      1,
+      4,
+      2,
+      2,
+      3,
+      0,
+      3,
+      2,
+      3
+    ],
+    "E": [
+      3,
+      3,
+      1,
+      1,
+      1,
+      0,
+      2,
+      2,
+      2
+    ]
+  },
+  "alt_tiebreak_wlt": {
+    "A_vs_B": {
+      "A_wins": 2,
+      "ties": 6,
+      "A_losses": 1
+    },
+    "A_vs_C": {
+      "A_wins": 0,
+      "ties": 9,
+      "A_losses": 0
+    },
+    "A_vs_E": {
+      "A_wins": 6,
+      "ties": 2,
+      "A_losses": 1
+    }
+  },
+  "per_mutant_by_pool_methodA": [
+    {
+      "pool": "phase4_2_run1.json",
+      "M1": true,
+      "M2": false,
+      "M3": false,
+      "M4": true
+    },
+    {
+      "pool": "phase4_2_run2.json",
+      "M1": true,
+      "M2": true,
+      "M3": true,
+      "M4": true
+    },
+    {
+      "pool": "phase4_2_run3.json",
+      "M1": true,
+      "M2": false,
+      "M3": false,
+      "M4": true
+    },
+    {
+      "pool": "phase4_fix_run1.json",
+      "M1": true,
+      "M2": false,
+      "M3": false,
+      "M4": true
+    },
+    {
+      "pool": "phase4_fix_run2.json",
+      "M1": true,
+      "M2": true,
+      "M3": false,
+      "M4": true
+    },
+    {
+      "pool": "phase4_fix_run3.json",
+      "M1": true,
+      "M2": false,
+      "M3": false,
+      "M4": false
+    },
+    {
+      "pool": "phase4_full_run1.json",
+      "M1": false,
+      "M2": true,
+      "M3": true,
+      "M4": true
+    },
+    {
+      "pool": "phase4_full_run2.json",
+      "M1": true,
+      "M2": false,
+      "M3": false,
+      "M4": true
+    },
+    {
+      "pool": "phase4_full_run3.json",
+      "M1": true,
+      "M2": false,
+      "M3": true,
+      "M4": true
+    }
+  ]
+}

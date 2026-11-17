@@ -1,0 +1,511 @@
+{
+  "total_traces": 100,
+  "summary": {
+    "C3": {
+      "DETECTED": 37,
+      "STATE_NOT_REACHED": 63
+    }
+  },
+  "per_trace": [
+    {
+      "pool": "pool01",
+      "trace": 0,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool01",
+      "trace": 1,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool01",
+      "trace": 2,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool01",
+      "trace": 3,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool01",
+      "trace": 4,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool01",
+      "trace": 5,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool01",
+      "trace": 6,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool01",
+      "trace": 7,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool01",
+      "trace": 8,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool01",
+      "trace": 9,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool02",
+      "trace": 0,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool02",
+      "trace": 1,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool02",
+      "trace": 2,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool02",
+      "trace": 3,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool02",
+      "trace": 4,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool02",
+      "trace": 5,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool02",
+      "trace": 6,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool02",
+      "trace": 7,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool02",
+      "trace": 8,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool02",
+      "trace": 9,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool03",
+      "trace": 0,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool03",
+      "trace": 1,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool03",
+      "trace": 2,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool03",
+      "trace": 3,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool03",
+      "trace": 4,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool03",
+      "trace": 5,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool03",
+      "trace": 6,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool03",
+      "trace": 7,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool03",
+      "trace": 8,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool03",
+      "trace": 9,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool04",
+      "trace": 0,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool04",
+      "trace": 1,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool04",
+      "trace": 2,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool04",
+      "trace": 3,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool04",
+      "trace": 4,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool04",
+      "trace": 5,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool04",
+      "trace": 6,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool04",
+      "trace": 7,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool04",
+      "trace": 8,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool04",
+      "trace": 9,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool05",
+      "trace": 0,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool05",
+      "trace": 1,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool05",
+      "trace": 2,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool05",
+      "trace": 3,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool05",
+      "trace": 4,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool05",
+      "trace": 5,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool05",
+      "trace": 6,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool05",
+      "trace": 7,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool05",
+      "trace": 8,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool05",
+      "trace": 9,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool06",
+      "trace": 0,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool06",
+      "trace": 1,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool06",
+      "trace": 2,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool06",
+      "trace": 3,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool06",
+      "trace": 4,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool06",
+      "trace": 5,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool06",
+      "trace": 6,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool06",
+      "trace": 7,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool06",
+      "trace": 8,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool06",
+      "trace": 9,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool07",
+      "trace": 0,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool07",
+      "trace": 1,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool07",
+      "trace": 2,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool07",
+      "trace": 3,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool07",
+      "trace": 4,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool07",
+      "trace": 5,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool07",
+      "trace": 6,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool07",
+      "trace": 7,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool07",
+      "trace": 8,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool07",
+      "trace": 9,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool08",
+      "trace": 0,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool08",
+      "trace": 1,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool08",
+      "trace": 2,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool08",
+      "trace": 3,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool08",
+      "trace": 4,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool08",
+      "trace": 5,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool08",
+      "trace": 6,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool08",
+      "trace": 7,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool08",
+      "trace": 8,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool08",
+      "trace": 9,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool09",
+      "trace": 0,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool09",
+      "trace": 1,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool09",
+      "trace": 2,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool09",
+      "trace": 3,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool09",
+      "trace": 4,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool09",
+      "trace": 5,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool09",
+      "trace": 6,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool09",
+      "trace": 7,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool09",
+      "trace": 8,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool09",
+      "trace": 9,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool10",
+      "trace": 0,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool10",
+      "trace": 1,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool10",
+      "trace": 2,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool10",
+      "trace": 3,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool10",
+      "trace": 4,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool10",
+      "trace": 5,
+      "C3": "DETECTED"
+    },
+    {
+      "pool": "pool10",
+      "trace": 6,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool10",
+      "trace": 7,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool10",
+      "trace": 8,
+      "C3": "STATE_NOT_REACHED"
+    },
+    {
+      "pool": "pool10",
+      "trace": 9,
+      "C3": "STATE_NOT_REACHED"
+    }
+  ]
+}

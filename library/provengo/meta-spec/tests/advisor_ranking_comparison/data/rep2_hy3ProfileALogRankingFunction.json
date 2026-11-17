@@ -1,0 +1,44 @@
+{
+  "selectedHashes": [
+    "005db5ef8f7e40e0d6ed01a2f0d68e4d8c68a7fb840d78b9f6655f75d6888954",
+    "91e867620357eb3d840d90f3bb95dba4e22b9d79b85d389571bab8b0b5d6fc4a",
+    "cfe5dacfc35ccea88113768d69feef481c24030d58a3ff749f063d6144f00006",
+    "77f00b8ecbc7f6e15758c52f53d2060865c05d4551ca82465ecf283b36247cb3",
+    "cb4d7d15a2a8d547fee3a25a09b56a5d1e74a2cc7277ec54466bb171db6aacd0"
+  ],
+  "selectedPoolIndices": [
+    0,
+    7,
+    1,
+    3,
+    5
+  ],
+  "stateFeaturesHit": [
+    "BOOK_LOANED_WITH_ACTIVE_HOLD",
+    "LOAN_AND_HOLD_SAME_PAIR",
+    "LOAN_BLOCKED"
+  ],
+  "stateCoveragePct": 60,
+  "ctdUnitsHitCount": 57,
+  "ctdCoveragePct": 79.16666666666666,
+  "perFeatureTraceCount": {
+    "LOAN_BLOCKED": 5,
+    "BOOK_LOANED_WITH_ACTIVE_HOLD": 1,
+    "LOAN_AND_HOLD_SAME_PAIR": 1
+  },
+  "minKStateOnly": {
+    "mink2": 40,
+    "mink3": 33.33333333333333,
+    "mink5": 27.999999999999996
+  },
+  "scores": {
+    "ws1BalancedRankingFunction": 69.58333333333333,
+    "mink2RankingFunction": 59.583333333333336,
+    "mink3RankingFunction": 56.25,
+    "mink5RankingFunction": 53.58333333333333,
+    "iw2ProfileBRankingFunction": 58.74999999999999,
+    "hy2ProfileBLinearRankingFunction": 47.266666666666666,
+    "hy3ProfileALogRankingFunction": 54.679318985184466,
+    "combinedCoverageFunctionV3": 69.58333333333333
+  }
+}

@@ -1,0 +1,3545 @@
+{
+  "generated_by": "run_phase11b_batch.py",
+  "pools": [
+    "phase11b_fresh_pool1.json",
+    "phase11b_fresh_pool2.json",
+    "phase11b_fresh_pool3.json",
+    "phase11b_fresh_pool4.json",
+    "phase11b_fresh_pool5.json"
+  ],
+  "reference_url": "http://localhost:23250",
+  "mutant_urls": {
+    "M1": "http://localhost:23251",
+    "M2": "http://localhost:23252",
+    "M3": "http://localhost:23253",
+    "M4": "http://localhost:23254",
+    "M5": "http://localhost:23255"
+  },
+  "total_traces": 50,
+  "total_trace_mutant_pairs": 250,
+  "total_elapsed_seconds": 299.3422725200653,
+  "rows": [
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool1.json",
+      "trace_index": 0,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 69,
+        "ignored_observational_count": 11,
+        "expectation_checks_total": 69,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 39,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool1.json",
+      "trace_index": 1,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 67,
+        "ignored_observational_count": 13,
+        "expectation_checks_total": 67,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 73,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool1.json",
+      "trace_index": 2,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 70,
+        "ignored_observational_count": 10,
+        "expectation_checks_total": 70,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool1.json",
+      "trace_index": 3,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 72,
+        "ignored_observational_count": 8,
+        "expectation_checks_total": 72,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 69,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool1.json",
+      "trace_index": 4,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 69,
+        "ignored_observational_count": 11,
+        "expectation_checks_total": 69,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool1.json",
+      "trace_index": 5,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 70,
+        "ignored_observational_count": 10,
+        "expectation_checks_total": 70,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool1.json",
+      "trace_index": 6,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 66,
+        "ignored_observational_count": 14,
+        "expectation_checks_total": 66,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "DETECTED",
+          "violation_count": 2,
+          "first_violation_event_index": 54,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool1.json",
+      "trace_index": 7,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 64,
+        "ignored_observational_count": 16,
+        "expectation_checks_total": 64,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "MULTI_USER_BOOK_RELATIONS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "MULTI_USER_BOOK_RELATIONS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool1.json",
+      "trace_index": 8,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 72,
+        "ignored_observational_count": 8,
+        "expectation_checks_total": 72,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 60,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool1.json",
+      "trace_index": 9,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 73,
+        "ignored_observational_count": 7,
+        "expectation_checks_total": 73,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool2.json",
+      "trace_index": 0,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 71,
+        "ignored_observational_count": 9,
+        "expectation_checks_total": 71,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 53,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool2.json",
+      "trace_index": 1,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 70,
+        "ignored_observational_count": 10,
+        "expectation_checks_total": 70,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool2.json",
+      "trace_index": 2,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 70,
+        "ignored_observational_count": 10,
+        "expectation_checks_total": 70,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool2.json",
+      "trace_index": 3,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 69,
+        "ignored_observational_count": 11,
+        "expectation_checks_total": 69,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "DETECTED",
+          "violation_count": 3,
+          "first_violation_event_index": 68,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 74,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "DETECTED",
+          "violation_count": 2,
+          "first_violation_event_index": 51,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool2.json",
+      "trace_index": 4,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 70,
+        "ignored_observational_count": 10,
+        "expectation_checks_total": 70,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "DETECTED",
+          "violation_count": 2,
+          "first_violation_event_index": 12,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool2.json",
+      "trace_index": 5,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 69,
+        "ignored_observational_count": 11,
+        "expectation_checks_total": 69,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 74,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool2.json",
+      "trace_index": 6,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 65,
+        "ignored_observational_count": 15,
+        "expectation_checks_total": 65,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 79,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool2.json",
+      "trace_index": 7,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 67,
+        "ignored_observational_count": 13,
+        "expectation_checks_total": 67,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool2.json",
+      "trace_index": 8,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 66,
+        "ignored_observational_count": 14,
+        "expectation_checks_total": 66,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "DETECTED",
+          "violation_count": 4,
+          "first_violation_event_index": 41,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool2.json",
+      "trace_index": 9,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 66,
+        "ignored_observational_count": 14,
+        "expectation_checks_total": 66,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "DETECTED",
+          "violation_count": 2,
+          "first_violation_event_index": 61,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 45,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "MULTI_USER_BOOK_RELATIONS",
+        "USER_WITH_TWO_BOOKS",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "MULTI_USER_BOOK_RELATIONS",
+        "USER_WITH_TWO_BOOKS",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool3.json",
+      "trace_index": 0,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 67,
+        "ignored_observational_count": 13,
+        "expectation_checks_total": 67,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool3.json",
+      "trace_index": 1,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 72,
+        "ignored_observational_count": 8,
+        "expectation_checks_total": 72,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool3.json",
+      "trace_index": 2,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 64,
+        "ignored_observational_count": 16,
+        "expectation_checks_total": 64,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 65,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 52,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "MULTI_USER_BOOK_RELATIONS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool3.json",
+      "trace_index": 3,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 65,
+        "ignored_observational_count": 15,
+        "expectation_checks_total": 65,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 78,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool3.json",
+      "trace_index": 4,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 67,
+        "ignored_observational_count": 13,
+        "expectation_checks_total": 67,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 28,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool3.json",
+      "trace_index": 5,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 70,
+        "ignored_observational_count": 10,
+        "expectation_checks_total": 70,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 71,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "DETECTED",
+          "violation_count": 3,
+          "first_violation_event_index": 35,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool3.json",
+      "trace_index": 6,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 66,
+        "ignored_observational_count": 14,
+        "expectation_checks_total": 66,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 18,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool3.json",
+      "trace_index": 7,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 70,
+        "ignored_observational_count": 10,
+        "expectation_checks_total": 70,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool3.json",
+      "trace_index": 8,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 67,
+        "ignored_observational_count": 13,
+        "expectation_checks_total": 67,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 30,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "DETECTED",
+          "violation_count": 2,
+          "first_violation_event_index": 26,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 37,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "MULTI_USER_BOOK_RELATIONS",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "MULTI_USER_BOOK_RELATIONS",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool3.json",
+      "trace_index": 9,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 66,
+        "ignored_observational_count": 14,
+        "expectation_checks_total": 66,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "MULTI_USER_BOOK_RELATIONS",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "MULTI_USER_BOOK_RELATIONS",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool4.json",
+      "trace_index": 0,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 71,
+        "ignored_observational_count": 9,
+        "expectation_checks_total": 71,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 74,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool4.json",
+      "trace_index": 1,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 70,
+        "ignored_observational_count": 10,
+        "expectation_checks_total": 70,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "DETECTED",
+          "violation_count": 2,
+          "first_violation_event_index": 50,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool4.json",
+      "trace_index": 2,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 65,
+        "ignored_observational_count": 15,
+        "expectation_checks_total": 65,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool4.json",
+      "trace_index": 3,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 68,
+        "ignored_observational_count": 12,
+        "expectation_checks_total": 68,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 33,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 37,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool4.json",
+      "trace_index": 4,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 71,
+        "ignored_observational_count": 9,
+        "expectation_checks_total": 71,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool4.json",
+      "trace_index": 5,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 71,
+        "ignored_observational_count": 9,
+        "expectation_checks_total": 71,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "DETECTED",
+          "violation_count": 2,
+          "first_violation_event_index": 45,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool4.json",
+      "trace_index": 6,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 68,
+        "ignored_observational_count": 12,
+        "expectation_checks_total": 68,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool4.json",
+      "trace_index": 7,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 73,
+        "ignored_observational_count": 7,
+        "expectation_checks_total": 73,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool4.json",
+      "trace_index": 8,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 66,
+        "ignored_observational_count": 14,
+        "expectation_checks_total": 66,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "DETECTED",
+          "violation_count": 3,
+          "first_violation_event_index": 61,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "DETECTED",
+          "violation_count": 2,
+          "first_violation_event_index": 31,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool4.json",
+      "trace_index": 9,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 71,
+        "ignored_observational_count": 9,
+        "expectation_checks_total": 71,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool5.json",
+      "trace_index": 0,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 64,
+        "ignored_observational_count": 16,
+        "expectation_checks_total": 64,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "DETECTED",
+          "violation_count": 4,
+          "first_violation_event_index": 42,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "DETECTED",
+          "violation_count": 2,
+          "first_violation_event_index": 43,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "DETECTED",
+          "violation_count": 2,
+          "first_violation_event_index": 19,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "MULTI_USER_BOOK_RELATIONS",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "LOAN_BLOCKED_VIA_BOTH",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "MULTI_USER_BOOK_RELATIONS",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "LOAN_BLOCKED_VIA_BOTH",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool5.json",
+      "trace_index": 1,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 66,
+        "ignored_observational_count": 14,
+        "expectation_checks_total": 66,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "DETECTED",
+          "violation_count": 3,
+          "first_violation_event_index": 39,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool5.json",
+      "trace_index": 2,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 73,
+        "ignored_observational_count": 7,
+        "expectation_checks_total": 73,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 67,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool5.json",
+      "trace_index": 3,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 69,
+        "ignored_observational_count": 11,
+        "expectation_checks_total": 69,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "DETECTED",
+          "violation_count": 2,
+          "first_violation_event_index": 46,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "DETECTED",
+          "violation_count": 2,
+          "first_violation_event_index": 51,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool5.json",
+      "trace_index": 4,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 68,
+        "ignored_observational_count": 12,
+        "expectation_checks_total": 68,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool5.json",
+      "trace_index": 5,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 71,
+        "ignored_observational_count": 9,
+        "expectation_checks_total": 71,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool5.json",
+      "trace_index": 6,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 67,
+        "ignored_observational_count": 13,
+        "expectation_checks_total": 67,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 60,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool5.json",
+      "trace_index": 7,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 64,
+        "ignored_observational_count": 16,
+        "expectation_checks_total": 64,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "MULTI_USER_BOOK_RELATIONS",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "LOAN_BLOCKED_VIA_BOTH",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "HOLD_WITHOUT_LOAN",
+        "MULTI_USER_BOOK_RELATIONS",
+        "USER_WITH_TWO_BOOKS",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "LOAN_BLOCKED_VIA_BOTH",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool5.json",
+      "trace_index": 8,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 70,
+        "ignored_observational_count": 10,
+        "expectation_checks_total": 70,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "DETECTED",
+          "violation_count": 1,
+          "first_violation_event_index": 74,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_BOOK_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "DELETE_BLOCKED_BY_HOLD_ONLY"
+      ]
+    },
+    {
+      "dataset": "phase11b_fresh",
+      "trace_file": "phase11b_fresh_pool5.json",
+      "trace_index": 9,
+      "reference": {
+        "ok": true,
+        "reset_status": {
+          "books": 0,
+          "holds": 0,
+          "loans": 0,
+          "users": 0
+        },
+        "total_events": 80,
+        "replayed_count": 71,
+        "ignored_observational_count": 9,
+        "expectation_checks_total": 71,
+        "mismatches": [],
+        "infra_failures": [],
+        "aborted_unmapped_id": null
+      },
+      "mutants": {
+        "M1": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M2": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M3": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M4": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        },
+        "M5": {
+          "classification": "NOT_DETECTED",
+          "violation_count": 0,
+          "first_violation_event_index": null,
+          "infra_failure_count": 0
+        }
+      },
+      "ground_truth_state_features_observed": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD"
+      ],
+      "ground_truth_markers_fired": [
+        "BOOK_DELETE_ELIGIBLE",
+        "USER_DELETE_ELIGIBLE",
+        "LOAN_CREATABLE",
+        "LOAN_BLOCKED_VIA_USER_ONLY",
+        "BOOK_LOANED_WITH_ACTIVE_HOLD"
+      ]
+    }
+  ]
+}

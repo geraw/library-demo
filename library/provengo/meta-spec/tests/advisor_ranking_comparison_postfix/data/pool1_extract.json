@@ -1,0 +1,241 @@
+{
+  "poolSize": 10,
+  "traces": [
+    {
+      "poolIndex": 0,
+      "hash": "a30723a4a75affb44980a47a3fb6c6e029eb26e47e3fa9dce23f2b5af7fd21bb",
+      "stateFeatures": [],
+      "ctdUnits": [
+        "deleteHold:VALID_NONEXISTENT",
+        "deleteBook:VALID_NONEXISTENT",
+        "createBook:VALID",
+        "deleteBook:OUT_OF_RANGE",
+        "createUser:MISSING",
+        "deleteBook:WRONG_TYPE",
+        "createBook:NULL",
+        "createBook:MISSING",
+        "createUser:VALID",
+        "createHold:VALID,OUT_OF_RANGE",
+        "deleteUser:OUT_OF_RANGE",
+        "createHold:MISSING,VALID",
+        "createLoan:OUT_OF_RANGE,VALID",
+        "createLoan:VALID_NONEXISTENT,WRONG_TYPE",
+        "createHold:MISSING,MISSING",
+        "createLoan:VALID,NULL"
+      ],
+      "numEvents": 20
+    },
+    {
+      "poolIndex": 1,
+      "hash": "36f206fd10a9ce7e7144889b6e4169970e476828c036e8822c95622228bdea50",
+      "stateFeatures": [],
+      "ctdUnits": [
+        "createBook:MISSING",
+        "createUser:NULL",
+        "createUser:MISSING",
+        "createUser:VALID",
+        "deleteUser:VALID_NONEXISTENT",
+        "deleteUser:OUT_OF_RANGE",
+        "createBook:VALID",
+        "createLoan:OUT_OF_RANGE,VALID",
+        "createHold:WRONG_TYPE,VALID",
+        "createHold:MISSING,MISSING",
+        "createHold:MISSING,VALID",
+        "createHold:NULL,VALID",
+        "createHold:VALID_NONEXISTENT,VALID",
+        "createLoan:MISSING,MISSING",
+        "createLoan:VALID_NONEXISTENT,VALID",
+        "createHold:OUT_OF_RANGE,VALID_NONEXISTENT",
+        "createHold:VALID,MISSING",
+        "createHold:NULL,VALID_NONEXISTENT"
+      ],
+      "numEvents": 20
+    },
+    {
+      "poolIndex": 2,
+      "hash": "83cedd065652ca7d7233c9f4fdf013196b4a49726022fb53b2f94b50ed498188",
+      "stateFeatures": [],
+      "ctdUnits": [
+        "deleteUser:VALID_NONEXISTENT",
+        "createBook:EMPTY",
+        "createBook:VALID",
+        "deleteBook:WRONG_TYPE",
+        "createUser:NULL",
+        "createUser:VALID",
+        "deleteBook:VALID",
+        "createLoan:OUT_OF_RANGE,VALID",
+        "createHold:VALID_NONEXISTENT,OUT_OF_RANGE",
+        "createUser:WRONG_TYPE",
+        "createLoan:VALID_NONEXISTENT,VALID",
+        "createHold:VALID_NONEXISTENT,WRONG_TYPE",
+        "createHold:NULL,VALID",
+        "createLoan:VALID,OUT_OF_RANGE"
+      ],
+      "numEvents": 20
+    },
+    {
+      "poolIndex": 3,
+      "hash": "048d5b361059e9ea7998064c50179613d57a529893fc3c322edf2d253ca31375",
+      "stateFeatures": [],
+      "ctdUnits": [
+        "createBook:VALID",
+        "createBook:NULL",
+        "deleteBook:WRONG_TYPE",
+        "deleteLoan:VALID_NONEXISTENT,VALID_NONEXISTENT",
+        "createUser:VALID",
+        "createHold:WRONG_TYPE,VALID",
+        "createLoan:WRONG_TYPE,VALID",
+        "createLoan:VALID_NONEXISTENT,WRONG_TYPE",
+        "createLoan:VALID,OUT_OF_RANGE",
+        "createHold:OUT_OF_RANGE,VALID",
+        "createHold:VALID_NONEXISTENT,VALID",
+        "createHold:MISSING,VALID_NONEXISTENT",
+        "createLoan:MISSING,VALID",
+        "createLoan:VALID_NONEXISTENT,OUT_OF_RANGE",
+        "createUser:MISSING",
+        "createHold:VALID,VALID",
+        "createLoan:WRONG_TYPE,WRONG_TYPE"
+      ],
+      "numEvents": 20
+    },
+    {
+      "poolIndex": 4,
+      "hash": "0fff1ffb8cbc185320515c9549c630b50c7c60adc598bd4c2189a60ca6ac2b57",
+      "stateFeatures": [
+        "LOAN_BLOCKED"
+      ],
+      "ctdUnits": [
+        "createUser:VALID",
+        "deleteUser:VALID_NONEXISTENT",
+        "deleteBook:VALID_NONEXISTENT",
+        "deleteUser:OUT_OF_RANGE",
+        "createUser:WRONG_TYPE",
+        "createBook:VALID",
+        "createLoan:VALID_NONEXISTENT,VALID",
+        "createLoan:OUT_OF_RANGE,VALID",
+        "createHold:VALID_NONEXISTENT,WRONG_TYPE",
+        "createHold:VALID,WRONG_TYPE",
+        "createLoan:MISSING,VALID_NONEXISTENT",
+        "createLoan:WRONG_TYPE,WRONG_TYPE",
+        "createLoan:VALID,MISSING",
+        "deleteBook:OUT_OF_RANGE",
+        "createLoan:VALID,VALID"
+      ],
+      "numEvents": 20
+    },
+    {
+      "poolIndex": 5,
+      "hash": "e46e0f8fad1dba8b3dd812a06ed4682b58d2d8d03236154d4d70a6d8014ca34f",
+      "stateFeatures": [],
+      "ctdUnits": [
+        "createUser:EMPTY",
+        "deleteUser:VALID_NONEXISTENT",
+        "createUser:MISSING",
+        "deleteBook:VALID_NONEXISTENT",
+        "createUser:VALID",
+        "createBook:MISSING",
+        "createBook:WRONG_TYPE",
+        "deleteHold:VALID_NONEXISTENT",
+        "deleteUser:VALID",
+        "deleteUser:OUT_OF_RANGE",
+        "deleteUser:WRONG_TYPE"
+      ],
+      "numEvents": 20
+    },
+    {
+      "poolIndex": 6,
+      "hash": "10682dd5f983e344e6a410261ca8f492a74838abb380e274e53800ce43c286bf",
+      "stateFeatures": [],
+      "ctdUnits": [
+        "createUser:VALID",
+        "createBook:VALID",
+        "createUser:EMPTY",
+        "deleteBook:WRONG_TYPE",
+        "createLoan:VALID,OUT_OF_RANGE",
+        "createLoan:WRONG_TYPE,VALID",
+        "deleteHold:VALID_NONEXISTENT",
+        "createHold:VALID_NONEXISTENT,OUT_OF_RANGE",
+        "createBook:EMPTY",
+        "createHold:WRONG_TYPE,WRONG_TYPE",
+        "createHold:VALID_NONEXISTENT,NULL",
+        "createLoan:MISSING,MISSING",
+        "createHold:VALID_NONEXISTENT,WRONG_TYPE",
+        "createLoan:VALID_NONEXISTENT,OUT_OF_RANGE",
+        "createHold:VALID,OUT_OF_RANGE",
+        "deleteLoan:VALID_NONEXISTENT,VALID_NONEXISTENT",
+        "createLoan:VALID,VALID",
+        "deleteLoan:VALID,VALID"
+      ],
+      "numEvents": 20
+    },
+    {
+      "poolIndex": 7,
+      "hash": "ba01a058d65c16fbd10aaebc2a6730ca3000d9c06d439475434c1343f233b846",
+      "stateFeatures": [],
+      "ctdUnits": [
+        "deleteHold:VALID_NONEXISTENT",
+        "createUser:MISSING",
+        "createBook:WRONG_TYPE",
+        "deleteUser:VALID_NONEXISTENT",
+        "deleteBook:VALID_NONEXISTENT",
+        "createBook:NULL",
+        "createUser:WRONG_TYPE",
+        "deleteLoan:VALID_NONEXISTENT,VALID_NONEXISTENT",
+        "createUser:EMPTY",
+        "createBook:VALID",
+        "deleteBook:WRONG_TYPE",
+        "createBook:MISSING",
+        "createBook:EMPTY",
+        "createUser:VALID",
+        "createLoan:WRONG_TYPE,VALID"
+      ],
+      "numEvents": 20
+    },
+    {
+      "poolIndex": 8,
+      "hash": "9c36a0f682c3508d2cdbedeffb551f7fdf191d4b608377950becf8b5a7b2d015",
+      "stateFeatures": [],
+      "ctdUnits": [
+        "createUser:EMPTY",
+        "createUser:VALID",
+        "deleteUser:OUT_OF_RANGE",
+        "createUser:MISSING",
+        "createBook:VALID",
+        "createLoan:NULL,VALID",
+        "createHold:VALID,NULL",
+        "createHold:VALID_NONEXISTENT,WRONG_TYPE",
+        "createHold:OUT_OF_RANGE,VALID",
+        "createLoan:MISSING,VALID",
+        "createHold:VALID_NONEXISTENT,NULL",
+        "createHold:VALID,WRONG_TYPE",
+        "createBook:EMPTY",
+        "deleteBook:WRONG_TYPE",
+        "createLoan:VALID,VALID"
+      ],
+      "numEvents": 20
+    },
+    {
+      "poolIndex": 9,
+      "hash": "f2e97099a2d9c8d50383d0bd824ff84b163e09d83ae3c01b5210028d2cb9c22b",
+      "stateFeatures": [],
+      "ctdUnits": [
+        "createUser:VALID",
+        "deleteUser:VALID",
+        "createBook:VALID",
+        "deleteLoan:VALID_NONEXISTENT,VALID_NONEXISTENT",
+        "createBook:NULL",
+        "createBook:WRONG_TYPE",
+        "createLoan:MISSING,VALID",
+        "createHold:VALID,VALID",
+        "createHold:MISSING,VALID",
+        "createLoan:VALID,OUT_OF_RANGE",
+        "createLoan:WRONG_TYPE,VALID",
+        "deleteHold:OUT_OF_RANGE",
+        "createLoan:VALID_NONEXISTENT,VALID",
+        "createHold:OUT_OF_RANGE,VALID",
+        "createHold:WRONG_TYPE,VALID"
+      ],
+      "numEvents": 20
+    }
+  ]
+}

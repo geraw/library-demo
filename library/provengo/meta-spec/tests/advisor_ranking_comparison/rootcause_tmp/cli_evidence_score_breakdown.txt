@@ -1,0 +1,8 @@
+DIAG_SCORE_BEGIN
+stateHit(distinctStateFeaturesHit)=0 STATE_FEATURES.length=5
+r.state=0 r.ctd=0 r.size=5
+ctdDetails.hit.size=0 CTD_UNIVERSE_SIZE=40
+perFeatureTraceCount={}
+ws1BalancedRankingFunction(ensemble) returns=0
+manually recomputed 100*(0.5*r.state+0.5*r.ctd)=0
+DIAG_SCORE_END

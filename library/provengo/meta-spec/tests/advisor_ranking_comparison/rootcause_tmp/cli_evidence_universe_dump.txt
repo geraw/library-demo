@@ -1,0 +1,30 @@
+DIAG_UNIVERSE_BEGIN
+CTD_UNIVERSE.length=40
+CTD_UNIVERSE_SET.size=5
+perFeatureTraceCount={}
+action=createBook combos=5
+action=createUser combos=5
+action=createLoan combos=22
+ws1BalancedRankingFunction(ensemble) returns=0
+action=createHold combos=22
+manually recomputed 100*(0.5*r.state+0.5*r.ctd)=0
+DIAG_SCORE_END
+DIAG_UNIVERSE_BEGIN
+action=deleteBook combos=4
+CTD_UNIVERSE.length=40
+CTD_UNIVERSE_SET.size=5
+action=deleteUser combos=4
+action=createBook combos=5
+action=deleteHold combos=4
+action=createUser combos=5
+action=deleteLoan combos=6
+action=createLoan combos=22
+action=createHold combos=22
+action=deleteBook combos=4
+action=deleteUser combos=4
+action=deleteHold combos=4
+action=deleteLoan combos=6
+STATE_FEATURES=["LOAN_BLOCKED","BOOK_LOANED_WITH_ACTIVE_HOLD","LOAN_AND_HOLD_SAME_PAIR","BOOK_WITH_MULTIPLE_ACTIVE_HOLDS","USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"]
+CTD_UNIVERSE_FULL=["createBook:VALID","createBook:MISSING","createBook:WRONG_TYPE","createBook:NULL","createBook:EMPTY","createBook:VALID","createBook:MISSING","createBook:WRONG_TYPE","createBook:NULL","createBook:EMPTY","createBook:VALID","createBook:MISSING","createBook:WRONG_TYPE","createBook:NULL","createBook:EMPTY","createBook:VALID","createBook:MISSING","createBook:WRONG_TYPE","createBook:NULL","createBook:EMPTY","createBook:VALID","createBook:MISSING","createBook:WRONG_TYPE","createBook:NULL","createBook:EMPTY","createBook:VALID","createBook:MISSING","createBook:WRONG_TYPE","createBook:NULL","createBook:EMPTY","createBook:VALID","createBook:MISSING","createBook:WRONG_TYPE","createBook:NULL","createBook:EMPTY","createBook:VALID","createBook:MISSING","createBook:WRONG_TYPE","createBook:NULL","createBook:EMPTY"]
+CTD_UNIVERSE_SET_FULL=["createBook:VALID","createBook:MISSING","createBook:WRONG_TYPE","createBook:NULL","createBook:EMPTY"]
+DIAG_UNIVERSE_END

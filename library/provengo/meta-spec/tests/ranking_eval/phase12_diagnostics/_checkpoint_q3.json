@@ -1,0 +1,240 @@
+[
+  {
+    "pool": "phase11b_fresh_pool1.json",
+    "distinct_scores": {
+      "A": 78,
+      "B": 4,
+      "C": 10,
+      "E": 3
+    },
+    "top_tier_size": {
+      "A": 2,
+      "B": 52,
+      "C": 3,
+      "E": 121
+    },
+    "kendall_tau_b_A_vs_C": 0.5664751407419916,
+    "top_tier_jaccard_A_vs_C": 0.6666666666666666
+  },
+  {
+    "pool": "phase11b_fresh_pool2.json",
+    "distinct_scores": {
+      "A": 88,
+      "B": 4,
+      "C": 11,
+      "E": 3
+    },
+    "top_tier_size": {
+      "A": 1,
+      "B": 115,
+      "C": 1,
+      "E": 126
+    },
+    "kendall_tau_b_A_vs_C": 0.5955892501502811,
+    "top_tier_jaccard_A_vs_C": 1.0
+  },
+  {
+    "pool": "phase11b_fresh_pool3.json",
+    "distinct_scores": {
+      "A": 98,
+      "B": 4,
+      "C": 10,
+      "E": 3
+    },
+    "top_tier_size": {
+      "A": 2,
+      "B": 191,
+      "C": 4,
+      "E": 196
+    },
+    "kendall_tau_b_A_vs_C": 0.7546141007810145,
+    "top_tier_jaccard_A_vs_C": 0.5
+  },
+  {
+    "pool": "phase11b_fresh_pool4.json",
+    "distinct_scores": {
+      "A": 79,
+      "B": 4,
+      "C": 10,
+      "E": 2
+    },
+    "top_tier_size": {
+      "A": 1,
+      "B": 146,
+      "C": 10,
+      "E": 196
+    },
+    "kendall_tau_b_A_vs_C": 0.5418043508504291,
+    "top_tier_jaccard_A_vs_C": 0.1
+  },
+  {
+    "pool": "phase11b_fresh_pool5.json",
+    "distinct_scores": {
+      "A": 111,
+      "B": 4,
+      "C": 15,
+      "E": 3
+    },
+    "top_tier_size": {
+      "A": 1,
+      "B": 146,
+      "C": 1,
+      "E": 196
+    },
+    "kendall_tau_b_A_vs_C": 0.5664838389630293,
+    "top_tier_jaccard_A_vs_C": 0.0
+  },
+  {
+    "pool": "phase4_2_run1.json",
+    "distinct_scores": {
+      "A": 100,
+      "B": 3,
+      "C": 12,
+      "E": 3
+    },
+    "top_tier_size": {
+      "A": 2,
+      "B": 195,
+      "C": 3,
+      "E": 196
+    },
+    "kendall_tau_b_A_vs_C": 0.7311512503771321,
+    "top_tier_jaccard_A_vs_C": 0.6666666666666666
+  },
+  {
+    "pool": "phase4_2_run2.json",
+    "distinct_scores": {
+      "A": 110,
+      "B": 3,
+      "C": 18,
+      "E": 2
+    },
+    "top_tier_size": {
+      "A": 1,
+      "B": 222,
+      "C": 2,
+      "E": 244
+    },
+    "kendall_tau_b_A_vs_C": 0.7231911051709659,
+    "top_tier_jaccard_A_vs_C": 0.0
+  },
+  {
+    "pool": "phase4_2_run3.json",
+    "distinct_scores": {
+      "A": 131,
+      "B": 5,
+      "C": 18,
+      "E": 3
+    },
+    "top_tier_size": {
+      "A": 1,
+      "B": 171,
+      "C": 1,
+      "E": 211
+    },
+    "kendall_tau_b_A_vs_C": 0.8431960938805181,
+    "top_tier_jaccard_A_vs_C": 1.0
+  },
+  {
+    "pool": "phase4_fix_run1.json",
+    "distinct_scores": {
+      "A": 60,
+      "B": 4,
+      "C": 11,
+      "E": 3
+    },
+    "top_tier_size": {
+      "A": 4,
+      "B": 96,
+      "C": 4,
+      "E": 111
+    },
+    "kendall_tau_b_A_vs_C": 0.7521594530949587,
+    "top_tier_jaccard_A_vs_C": 0.0
+  },
+  {
+    "pool": "phase4_fix_run2.json",
+    "distinct_scores": {
+      "A": 95,
+      "B": 5,
+      "C": 11,
+      "E": 2
+    },
+    "top_tier_size": {
+      "A": 2,
+      "B": 36,
+      "C": 3,
+      "E": 195
+    },
+    "kendall_tau_b_A_vs_C": 0.7160767760309806,
+    "top_tier_jaccard_A_vs_C": 0.6666666666666666
+  },
+  {
+    "pool": "phase4_fix_run3.json",
+    "distinct_scores": {
+      "A": 92,
+      "B": 3,
+      "C": 12,
+      "E": 3
+    },
+    "top_tier_size": {
+      "A": 2,
+      "B": 225,
+      "C": 4,
+      "E": 231
+    },
+    "kendall_tau_b_A_vs_C": 0.8431749226299385,
+    "top_tier_jaccard_A_vs_C": 0.5
+  },
+  {
+    "pool": "phase4_full_run1.json",
+    "distinct_scores": {
+      "A": 127,
+      "B": 4,
+      "C": 13,
+      "E": 3
+    },
+    "top_tier_size": {
+      "A": 1,
+      "B": 161,
+      "C": 1,
+      "E": 196
+    },
+    "kendall_tau_b_A_vs_C": 0.7931565584074116,
+    "top_tier_jaccard_A_vs_C": 1.0
+  },
+  {
+    "pool": "phase4_full_run2.json",
+    "distinct_scores": {
+      "A": 142,
+      "B": 3,
+      "C": 13,
+      "E": 2
+    },
+    "top_tier_size": {
+      "A": 2,
+      "B": 126,
+      "C": 1,
+      "E": 239
+    },
+    "kendall_tau_b_A_vs_C": 0.7180881597513159,
+    "top_tier_jaccard_A_vs_C": 0.0
+  },
+  {
+    "pool": "phase4_full_run3.json",
+    "distinct_scores": {
+      "A": 76,
+      "B": 5,
+      "C": 11,
+      "E": 3
+    },
+    "top_tier_size": {
+      "A": 1,
+      "B": 56,
+      "C": 3,
+      "E": 126
+    },
+    "kendall_tau_b_A_vs_C": 0.799261156886698,
+    "top_tier_jaccard_A_vs_C": 0.0
+  }
+]

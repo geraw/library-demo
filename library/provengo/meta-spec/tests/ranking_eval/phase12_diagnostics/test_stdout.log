@@ -1,0 +1,136 @@
+[Input verification] 14 pools confirmed, 10 traces each, mutant fields present for all rows.
+  11A pools (M1-M4): ['phase4_2_run1.json', 'phase4_2_run2.json', 'phase4_2_run3.json', 'phase4_fix_run1.json', 'phase4_fix_run2.json', 'phase4_fix_run3.json', 'phase4_full_run1.json', 'phase4_full_run2.json', 'phase4_full_run3.json']
+  11B pools (M1-M5): ['phase11b_fresh_pool1.json', 'phase11b_fresh_pool2.json', 'phase11b_fresh_pool3.json', 'phase11b_fresh_pool4.json', 'phase11b_fresh_pool5.json']
+
+[Setup] Selected ensembles computed for A/B/C/E across all 14 pools.
+
+=== Question 1: ensemble identity, MIN vs repetition ===
+  phase11b_fresh_pool1.json      identical_ensemble                     intersection=5/5  A=[0, 1, 4, 6, 7] C=[0, 1, 4, 6, 7]
+  phase11b_fresh_pool2.json      identical_ensemble                     intersection=5/5  A=[3, 6, 7, 8, 9] C=[3, 6, 7, 8, 9]
+  phase11b_fresh_pool3.json      different_ensemble_identical_detection intersection=4/5  A=[0, 3, 5, 8, 9] C=[0, 1, 3, 8, 9]
+  phase11b_fresh_pool4.json      identical_ensemble                     intersection=5/5  A=[0, 1, 2, 3, 8] C=[0, 1, 2, 3, 8]
+  phase11b_fresh_pool5.json      different_ensemble_identical_detection intersection=3/5  A=[0, 1, 2, 7, 8] C=[0, 1, 3, 6, 7]
+  phase4_2_run1.json             identical_ensemble                     intersection=5/5  A=[0, 3, 4, 6, 9] C=[0, 3, 4, 6, 9]
+  phase4_2_run2.json             different_ensemble_identical_detection intersection=4/5  A=[1, 2, 3, 5, 9] C=[0, 1, 2, 3, 5]
+  phase4_2_run3.json             identical_ensemble                     intersection=5/5  A=[1, 3, 4, 5, 8] C=[1, 3, 4, 5, 8]
+  phase4_fix_run1.json           different_ensemble_identical_detection intersection=4/5  A=[0, 2, 3, 4, 6] C=[0, 2, 3, 6, 7]
+  phase4_fix_run2.json           different_ensemble_identical_detection intersection=4/5  A=[1, 2, 4, 6, 8] C=[0, 1, 2, 4, 8]
+  phase4_fix_run3.json           different_ensemble_identical_detection intersection=4/5  A=[2, 4, 6, 7, 9] C=[2, 3, 4, 6, 9]
+  phase4_full_run1.json          identical_ensemble                     intersection=5/5  A=[0, 1, 4, 6, 7] C=[0, 1, 4, 6, 7]
+  phase4_full_run2.json          different_ensemble_identical_detection intersection=3/5  A=[1, 2, 5, 7, 8] C=[1, 3, 4, 5, 8]
+  phase4_full_run3.json          different_ensemble_identical_detection intersection=3/5  A=[2, 3, 4, 8, 9] C=[1, 2, 3, 4, 7]
+Summary: {'identical_ensemble': 6, 'different_ensemble_identical_detection': 8}
+
+=== Question 2: detection saturation (exact enumeration, all C(10,5)=252 ensembles per pool) ===
+  phase11b_fresh_pool1.json      ceiling=4/4  A=3 B=3 C=3 E=3  A_at_ceiling=False
+  phase11b_fresh_pool2.json      ceiling=4/4  A=3 B=4 C=3 E=4  A_at_ceiling=False
+  phase11b_fresh_pool3.json      ceiling=4/4  A=3 B=4 C=3 E=4  A_at_ceiling=False
+  phase11b_fresh_pool4.json      ceiling=3/4  A=3 B=3 C=3 E=3  A_at_ceiling=True
+  phase11b_fresh_pool5.json      ceiling=4/4  A=4 B=4 C=4 E=4  A_at_ceiling=True
+  phase4_2_run1.json             ceiling=3/3  A=2 B=2 C=2 E=2  A_at_ceiling=False
+  phase4_2_run2.json             ceiling=3/3  A=3 B=3 C=3 E=3  A_at_ceiling=True
+  phase4_2_run3.json             ceiling=2/3  A=2 B=1 C=2 E=1  A_at_ceiling=True
+  phase4_fix_run1.json           ceiling=2/3  A=2 B=2 C=2 E=2  A_at_ceiling=True
+  phase4_fix_run2.json           ceiling=3/3  A=3 B=3 C=3 E=3  A_at_ceiling=True
+  phase4_fix_run3.json           ceiling=1/3  A=1 B=1 C=1 E=1  A_at_ceiling=True
+  phase4_full_run1.json          ceiling=3/3  A=2 B=3 C=2 E=3  A_at_ceiling=False
+  phase4_full_run2.json          ceiling=2/3  A=2 B=2 C=2 E=1  A_at_ceiling=True
+  phase4_full_run3.json          ceiling=3/3  A=3 B=3 C=3 E=3  A_at_ceiling=True
+A (MIN) reaches the pool's true ceiling in 9/14 pools.
+
+Checkpoint (Q1,Q2) written.
+
+=== Question 3: ranking discrimination (full score distribution, all 252 ensembles/pool) ===
+  phase11b_fresh_pool1.json      distinct(A,B,C,E)={'A': 78, 'B': 4, 'C': 10, 'E': 3}  top_tier(A,B,C,E)={'A': 2, 'B': 52, 'C': 3, 'E': 121}  tau_b(A,C)=0.566  top_jaccard(A,C)=0.667
+  phase11b_fresh_pool2.json      distinct(A,B,C,E)={'A': 88, 'B': 4, 'C': 11, 'E': 3}  top_tier(A,B,C,E)={'A': 1, 'B': 115, 'C': 1, 'E': 126}  tau_b(A,C)=0.596  top_jaccard(A,C)=1.000
+  phase11b_fresh_pool3.json      distinct(A,B,C,E)={'A': 98, 'B': 4, 'C': 10, 'E': 3}  top_tier(A,B,C,E)={'A': 2, 'B': 191, 'C': 4, 'E': 196}  tau_b(A,C)=0.755  top_jaccard(A,C)=0.500
+  phase11b_fresh_pool4.json      distinct(A,B,C,E)={'A': 79, 'B': 4, 'C': 10, 'E': 2}  top_tier(A,B,C,E)={'A': 1, 'B': 146, 'C': 10, 'E': 196}  tau_b(A,C)=0.542  top_jaccard(A,C)=0.100
+  phase11b_fresh_pool5.json      distinct(A,B,C,E)={'A': 111, 'B': 4, 'C': 15, 'E': 3}  top_tier(A,B,C,E)={'A': 1, 'B': 146, 'C': 1, 'E': 196}  tau_b(A,C)=0.566  top_jaccard(A,C)=0.000
+  phase4_2_run1.json             distinct(A,B,C,E)={'A': 100, 'B': 3, 'C': 12, 'E': 3}  top_tier(A,B,C,E)={'A': 2, 'B': 195, 'C': 3, 'E': 196}  tau_b(A,C)=0.731  top_jaccard(A,C)=0.667
+  phase4_2_run2.json             distinct(A,B,C,E)={'A': 110, 'B': 3, 'C': 18, 'E': 2}  top_tier(A,B,C,E)={'A': 1, 'B': 222, 'C': 2, 'E': 244}  tau_b(A,C)=0.723  top_jaccard(A,C)=0.000
+  phase4_2_run3.json             distinct(A,B,C,E)={'A': 131, 'B': 5, 'C': 18, 'E': 3}  top_tier(A,B,C,E)={'A': 1, 'B': 171, 'C': 1, 'E': 211}  tau_b(A,C)=0.843  top_jaccard(A,C)=1.000
+  phase4_fix_run1.json           distinct(A,B,C,E)={'A': 60, 'B': 4, 'C': 11, 'E': 3}  top_tier(A,B,C,E)={'A': 4, 'B': 96, 'C': 4, 'E': 111}  tau_b(A,C)=0.752  top_jaccard(A,C)=0.000
+  phase4_fix_run2.json           distinct(A,B,C,E)={'A': 95, 'B': 5, 'C': 11, 'E': 2}  top_tier(A,B,C,E)={'A': 2, 'B': 36, 'C': 3, 'E': 195}  tau_b(A,C)=0.716  top_jaccard(A,C)=0.667
+  phase4_fix_run3.json           distinct(A,B,C,E)={'A': 92, 'B': 3, 'C': 12, 'E': 3}  top_tier(A,B,C,E)={'A': 2, 'B': 225, 'C': 4, 'E': 231}  tau_b(A,C)=0.843  top_jaccard(A,C)=0.500
+  phase4_full_run1.json          distinct(A,B,C,E)={'A': 127, 'B': 4, 'C': 13, 'E': 3}  top_tier(A,B,C,E)={'A': 1, 'B': 161, 'C': 1, 'E': 196}  tau_b(A,C)=0.793  top_jaccard(A,C)=1.000
+  phase4_full_run2.json          distinct(A,B,C,E)={'A': 142, 'B': 3, 'C': 13, 'E': 2}  top_tier(A,B,C,E)={'A': 2, 'B': 126, 'C': 1, 'E': 239}  tau_b(A,C)=0.718  top_jaccard(A,C)=0.000
+  phase4_full_run3.json          distinct(A,B,C,E)={'A': 76, 'B': 5, 'C': 11, 'E': 3}  top_tier(A,B,C,E)={'A': 1, 'B': 56, 'C': 3, 'E': 126}  tau_b(A,C)=0.799  top_jaccard(A,C)=0.000
+
+Mean Kendall tau-b (A vs C) across 14 pools: 0.710  (1.0 = identical ordering, 0 = no association)
+Checkpoint (Q3) written.
+
+=== Question 4: rare/absent CORE-feature bottleneck (mechanical check, exact enumeration) ===
+  phase11b_fresh_pool1.json      rare={'MULTI_USER_BOOK_RELATIONS': 1, 'BOOK_WITH_MULTIPLE_ACTIVE_HOLDS': 1}  binding_in=98.4% of 252 ensembles
+  phase11b_fresh_pool2.json      rare={'MULTI_USER_BOOK_RELATIONS': 1}  binding_in=95.6% of 252 ensembles
+  phase11b_fresh_pool4.json      rare={'MULTI_USER_BOOK_RELATIONS': 0}  binding_in=100.0% of 252 ensembles
+  phase4_fix_run1.json           rare={'MULTI_USER_BOOK_RELATIONS': 1}  binding_in=88.1% of 252 ensembles
+  phase4_fix_run2.json           rare={'LOAN_BLOCKED_VIA_BOOK_ONLY': 1, 'BOOK_WITH_MULTIPLE_ACTIVE_HOLDS': 1}  binding_in=92.1% of 252 ensembles
+  phase4_fix_run3.json           rare={'BOOK_WITH_MULTIPLE_ACTIVE_HOLDS': 0}  binding_in=100.0% of 252 ensembles
+  phase4_full_run2.json          rare={'BOOK_WITH_MULTIPLE_ACTIVE_HOLDS': 1}  binding_in=100.0% of 252 ensembles
+  phase4_full_run3.json          rare={'MULTI_USER_BOOK_RELATIONS': 1, 'BOOK_WITH_MULTIPLE_ACTIVE_HOLDS': 1}  binding_in=100.0% of 252 ensembles
+Checkpoint (Q4) written.
+
+=== Question 6: mutant/family discrimination quality ===
+  M1: detected in 33/140 traces (23.6%)
+  M2: detected in 11/140 traces (7.9%)
+  M3: detected in 12/140 traces (8.6%)
+  M4: detected in 28/140 traces (20.0%)
+  M5: detected in 10/50 traces (20.0%)
+
+M2 vs M3 co-detection across all 90+50=140 trace instances: both=3 onlyM2=8 onlyM3=9 neither=120
+
+Per-pool % of all 252 ensembles that detect each family (near-universal if close to 100%):
+  phase11b_fresh_pool1.json      {'F1_loan_exclusivity': 50.0, 'F2_deletion_guard': 50.0, 'F3_hold_multiplicity': 50.0, 'F4_referential_integrity': 77.8}  (n_detecting_traces={'F1_loan_exclusivity': 1, 'F2_deletion_guard': 1, 'F3_hold_multiplicity': 1, 'F4_referential_integrity': 2})
+  phase11b_fresh_pool2.json      {'F1_loan_exclusivity': 50.0, 'F2_deletion_guard': 91.7, 'F3_hold_multiplicity': 77.8, 'F4_referential_integrity': 97.6}  (n_detecting_traces={'F1_loan_exclusivity': 1, 'F2_deletion_guard': 3, 'F3_hold_multiplicity': 2, 'F4_referential_integrity': 4})
+  phase11b_fresh_pool3.json      {'F1_loan_exclusivity': 77.8, 'F2_deletion_guard': 91.7, 'F3_hold_multiplicity': 91.7, 'F4_referential_integrity': 77.8}  (n_detecting_traces={'F1_loan_exclusivity': 2, 'F2_deletion_guard': 3, 'F3_hold_multiplicity': 3, 'F4_referential_integrity': 2})
+  phase11b_fresh_pool4.json      {'F1_loan_exclusivity': 77.8, 'F2_deletion_guard': 91.7, 'F3_hold_multiplicity': 77.8, 'F4_referential_integrity': 0.0}  (n_detecting_traces={'F1_loan_exclusivity': 2, 'F2_deletion_guard': 3, 'F3_hold_multiplicity': 2, 'F4_referential_integrity': 0})
+  phase11b_fresh_pool5.json      {'F1_loan_exclusivity': 77.8, 'F2_deletion_guard': 77.8, 'F3_hold_multiplicity': 77.8, 'F4_referential_integrity': 77.8}  (n_detecting_traces={'F1_loan_exclusivity': 2, 'F2_deletion_guard': 2, 'F3_hold_multiplicity': 2, 'F4_referential_integrity': 2})
+  phase4_2_run1.json             {'F1_loan_exclusivity': 50.0, 'F2_deletion_guard': 50.0, 'F3_hold_multiplicity': 99.6}  (n_detecting_traces={'F1_loan_exclusivity': 1, 'F2_deletion_guard': 1, 'F3_hold_multiplicity': 5})
+  phase4_2_run2.json             {'F1_loan_exclusivity': 91.7, 'F2_deletion_guard': 91.7, 'F3_hold_multiplicity': 91.7}  (n_detecting_traces={'F1_loan_exclusivity': 3, 'F2_deletion_guard': 3, 'F3_hold_multiplicity': 3})
+  phase4_2_run3.json             {'F1_loan_exclusivity': 91.7, 'F2_deletion_guard': 0.0, 'F3_hold_multiplicity': 77.8}  (n_detecting_traces={'F1_loan_exclusivity': 3, 'F2_deletion_guard': 0, 'F3_hold_multiplicity': 2})
+  phase4_fix_run1.json           {'F1_loan_exclusivity': 91.7, 'F2_deletion_guard': 0.0, 'F3_hold_multiplicity': 91.7}  (n_detecting_traces={'F1_loan_exclusivity': 3, 'F2_deletion_guard': 0, 'F3_hold_multiplicity': 3})
+  phase4_fix_run2.json           {'F1_loan_exclusivity': 91.7, 'F2_deletion_guard': 50.0, 'F3_hold_multiplicity': 50.0}  (n_detecting_traces={'F1_loan_exclusivity': 3, 'F2_deletion_guard': 1, 'F3_hold_multiplicity': 1})
+  phase4_fix_run3.json           {'F1_loan_exclusivity': 50.0, 'F2_deletion_guard': 0.0, 'F3_hold_multiplicity': 0.0}  (n_detecting_traces={'F1_loan_exclusivity': 1, 'F2_deletion_guard': 0, 'F3_hold_multiplicity': 0})
+  phase4_full_run1.json          {'F1_loan_exclusivity': 91.7, 'F2_deletion_guard': 50.0, 'F3_hold_multiplicity': 77.8}  (n_detecting_traces={'F1_loan_exclusivity': 3, 'F2_deletion_guard': 1, 'F3_hold_multiplicity': 2})
+  phase4_full_run2.json          {'F1_loan_exclusivity': 100.0, 'F2_deletion_guard': 0.0, 'F3_hold_multiplicity': 50.0}  (n_detecting_traces={'F1_loan_exclusivity': 6, 'F2_deletion_guard': 0, 'F3_hold_multiplicity': 1})
+  phase4_full_run3.json          {'F1_loan_exclusivity': 77.8, 'F2_deletion_guard': 77.8, 'F3_hold_multiplicity': 50.0}  (n_detecting_traces={'F1_loan_exclusivity': 2, 'F2_deletion_guard': 2, 'F3_hold_multiplicity': 1})
+Checkpoint (Q6) written.
+
+=== Section 10: counterfactual examples (real ensembles, exact search) ===
+  phase11b_fresh_pool1.json: A achieves 3/4 (ceiling=4)
+      A selected       [0, 1, 4, 6, 7]  L(E)=(1, 1, 2, 3, 3, 4, 4)  families=['F1_loan_exclusivity', 'F2_deletion_guard', 'F3_hold_multiplicity']
+      counterfactual   [0, 1, 2, 3, 6]  L(E)=(0, 1, 2, 2, 3, 3, 4)  families=['F1_loan_exclusivity', 'F2_deletion_guard', 'F3_hold_multiplicity', 'F4_referential_integrity']  (misses nothing A gets: True)
+      families A misses that the counterfactual catches: ['F4_referential_integrity']
+      why A ranked it lower: counterfactual's L(E)=(0, 1, 2, 2, 3, 3, 4) vs A's L(E)=(1, 1, 2, 3, 3, 4, 4) -- counterfactual has a LOWER lexicographic tuple (A correctly prefers its own pick on the frozen criterion; the ceiling ensemble is simply not what lexicographic MIN optimizes for)
+  phase11b_fresh_pool2.json: A achieves 3/4 (ceiling=4)
+      A selected       [3, 6, 7, 8, 9]  L(E)=(1, 2, 2, 2, 3, 3, 5)  families=['F2_deletion_guard', 'F3_hold_multiplicity', 'F4_referential_integrity']
+      counterfactual   [0, 1, 2, 3, 4]  L(E)=(0, 0, 1, 1, 2, 3, 3)  families=['F1_loan_exclusivity', 'F2_deletion_guard', 'F3_hold_multiplicity', 'F4_referential_integrity']  (misses nothing A gets: True)
+      families A misses that the counterfactual catches: ['F1_loan_exclusivity']
+      why A ranked it lower: counterfactual's L(E)=(0, 0, 1, 1, 2, 3, 3) vs A's L(E)=(1, 2, 2, 2, 3, 3, 5) -- counterfactual has a LOWER lexicographic tuple (A correctly prefers its own pick on the frozen criterion; the ceiling ensemble is simply not what lexicographic MIN optimizes for)
+  phase11b_fresh_pool3.json: A achieves 3/4 (ceiling=4)
+      A selected       [0, 3, 5, 8, 9]  L(E)=(2, 2, 2, 3, 3, 4, 4)  families=['F1_loan_exclusivity', 'F2_deletion_guard', 'F3_hold_multiplicity']
+      counterfactual   [0, 1, 2, 3, 5]  L(E)=(1, 1, 1, 1, 2, 3, 5)  families=['F1_loan_exclusivity', 'F2_deletion_guard', 'F3_hold_multiplicity', 'F4_referential_integrity']  (misses nothing A gets: True)
+      families A misses that the counterfactual catches: ['F4_referential_integrity']
+      why A ranked it lower: counterfactual's L(E)=(1, 1, 1, 1, 2, 3, 5) vs A's L(E)=(2, 2, 2, 3, 3, 4, 4) -- counterfactual has a LOWER lexicographic tuple (A correctly prefers its own pick on the frozen criterion; the ceiling ensemble is simply not what lexicographic MIN optimizes for)
+  phase11b_fresh_pool4.json: A already achieves this pool's ceiling (3/4) -- no counterfactual exists.
+  phase11b_fresh_pool5.json: A already achieves this pool's ceiling (4/4) -- no counterfactual exists.
+  phase4_2_run1.json: A achieves 2/3 (ceiling=3)
+      A selected       [0, 3, 4, 6, 9]  L(E)=(2, 3, 3, 3, 3, 4, 5)  families=['F1_loan_exclusivity', 'F3_hold_multiplicity']
+      counterfactual   [0, 1, 2, 3, 5]  L(E)=(0, 0, 1, 3, 3, 3, 4)  families=['F1_loan_exclusivity', 'F2_deletion_guard', 'F3_hold_multiplicity']  (misses nothing A gets: True)
+      families A misses that the counterfactual catches: ['F2_deletion_guard']
+      why A ranked it lower: counterfactual's L(E)=(0, 0, 1, 3, 3, 3, 4) vs A's L(E)=(2, 3, 3, 3, 3, 4, 5) -- counterfactual has a LOWER lexicographic tuple (A correctly prefers its own pick on the frozen criterion; the ceiling ensemble is simply not what lexicographic MIN optimizes for)
+  phase4_2_run2.json: A already achieves this pool's ceiling (3/3) -- no counterfactual exists.
+  phase4_2_run3.json: A already achieves this pool's ceiling (2/3) -- no counterfactual exists.
+  phase4_fix_run1.json: A already achieves this pool's ceiling (2/3) -- no counterfactual exists.
+  phase4_fix_run2.json: A already achieves this pool's ceiling (3/3) -- no counterfactual exists.
+  phase4_fix_run3.json: A already achieves this pool's ceiling (1/3) -- no counterfactual exists.
+  phase4_full_run1.json: A achieves 2/3 (ceiling=3)
+      A selected       [0, 1, 4, 6, 7]  L(E)=(2, 2, 3, 4, 4, 4, 5)  families=['F2_deletion_guard', 'F3_hold_multiplicity']
+      counterfactual   [0, 1, 2, 3, 4]  L(E)=(1, 1, 2, 3, 4, 4, 5)  families=['F1_loan_exclusivity', 'F2_deletion_guard', 'F3_hold_multiplicity']  (misses nothing A gets: True)
+      families A misses that the counterfactual catches: ['F1_loan_exclusivity']
+      why A ranked it lower: counterfactual's L(E)=(1, 1, 2, 3, 4, 4, 5) vs A's L(E)=(2, 2, 3, 4, 4, 4, 5) -- counterfactual has a LOWER lexicographic tuple (A correctly prefers its own pick on the frozen criterion; the ceiling ensemble is simply not what lexicographic MIN optimizes for)
+  phase4_full_run2.json: A already achieves this pool's ceiling (2/3) -- no counterfactual exists.
+  phase4_full_run3.json: A already achieves this pool's ceiling (3/3) -- no counterfactual exists.
+
+Checkpoint (counterfactuals) written.
+Full checkpoint written to _checkpoint_all.json

@@ -39,12 +39,12 @@ function restEvent(verb, url, parameters) {
 // tests exercise rankingFunction()'s actual counting logic (Set semantics, duplicate handling,
 // unknown-marker rejection) against whatever STATE_FEATURES currently is, not a frozen list of
 // its own.
-const ALL_STATE_FEATURES = ["LOAN_BLOCKED_VIA_USER_ONLY", "LOAN_BLOCKED_VIA_BOOK_ONLY", "LOAN_BLOCKED_VIA_BOTH", "BOOK_LOANED_WITH_ACTIVE_HOLD", "LOAN_AND_HOLD_SAME_PAIR", "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS", "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"];
+const ALL_STATE_FEATURES = ["LOAN_BLOCKED", "BOOK_LOANED_WITH_ACTIVE_HOLD", "LOAN_AND_HOLD_SAME_PAIR", "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS", "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"];
 const NUM_STATE_FEATURES = ALL_STATE_FEATURES.length;
 
 // --- Test 1: state-feature coverage counted from StateFeature marker events ------------------
 {
-  const partialTrace = ["LOAN_BLOCKED_VIA_USER_ONLY", "LOAN_BLOCKED_VIA_BOOK_ONLY", "LOAN_BLOCKED_VIA_BOTH", "BOOK_LOANED_WITH_ACTIVE_HOLD"].map(stateFeatureEvent);
+  const partialTrace = ["LOAN_BLOCKED", "BOOK_LOANED_WITH_ACTIVE_HOLD", "LOAN_AND_HOLD_SAME_PAIR", "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"].map(stateFeatureEvent);
   const fullTrace = ALL_STATE_FEATURES.map(stateFeatureEvent);
 
   const scorePartial = sandbox.rankingFunction([partialTrace]);
@@ -56,14 +56,14 @@ const NUM_STATE_FEATURES = ALL_STATE_FEATURES.length;
 
 // --- Test 2: unrelated (non-StateFeature) events don't affect the score ----------------------
 {
-  const trace = [stateFeatureEvent("LOAN_BLOCKED_VIA_USER_ONLY"), restEvent("POST", "/loans", { userId: 1, bookId: 1 })];
+  const trace = [stateFeatureEvent("LOAN_BLOCKED"), restEvent("POST", "/loans", { userId: 1, bookId: 1 })];
   const score = sandbox.rankingFunction([trace]);
   assertEqual(score, 100 * (1 / NUM_STATE_FEATURES), "T2: a REST event alongside one marker doesn't add or remove coverage");
 }
 
 // --- Test 3: duplicate markers/traces don't inflate the score --------------------------------
 {
-  const trace = [stateFeatureEvent("LOAN_BLOCKED_VIA_USER_ONLY"), stateFeatureEvent("LOAN_BLOCKED_VIA_USER_ONLY")];
+  const trace = [stateFeatureEvent("LOAN_BLOCKED"), stateFeatureEvent("LOAN_BLOCKED")];
   const s1 = sandbox.rankingFunction([trace]);
   const s2 = sandbox.rankingFunction([trace, trace, trace]);
   assertEqual(s1, 100 * (1 / NUM_STATE_FEATURES), "T3a: repeating the same marker in one trace counts once");
@@ -72,8 +72,8 @@ const NUM_STATE_FEATURES = ALL_STATE_FEATURES.length;
 
 // --- Test 4: coverage accumulates across different tests in the ensemble ---------------------
 {
-  const t1 = [stateFeatureEvent("LOAN_BLOCKED_VIA_USER_ONLY")];
-  const t2 = [stateFeatureEvent("LOAN_BLOCKED_VIA_BOOK_ONLY")];
+  const t1 = [stateFeatureEvent("LOAN_BLOCKED")];
+  const t2 = [stateFeatureEvent("BOOK_LOANED_WITH_ACTIVE_HOLD")];
   const score = sandbox.rankingFunction([t1, t2]);
   assertEqual(score, 100 * (2 / NUM_STATE_FEATURES), "T4: markers from different tests in the ensemble both count");
 }

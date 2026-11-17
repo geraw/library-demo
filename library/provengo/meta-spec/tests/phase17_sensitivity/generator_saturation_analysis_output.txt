@@ -1,0 +1,44 @@
+=== N1-like family (measured trace-level rate p=0.69) ===
+Asymptotic ceiling as n->inf: 0.997137
+  n=  10 k=   7  P(detect)=1.000000  band=ALMOST_GUARANTEED
+  n=  15 k=  10  P(detect)=0.999667  band=ALMOST_GUARANTEED
+  n=  20 k=  14  P(detect)=0.999613  band=ALMOST_GUARANTEED
+  n=  30 k=  21  P(detect)=0.999116  band=ALMOST_GUARANTEED
+  n=  50 k=  34  P(detect)=0.997938  band=ALMOST_GUARANTEED
+  n= 100 k=  69  P(detect)=0.997743  band=ALMOST_GUARANTEED
+Conclusion: already essentially at the asymptotic ceiling (~0.999) even at
+n=10; raising pool size for a family already this common cannot meaningfully
+reduce its saturation -- confirms the task's own warning quantitatively for
+THIS specific family, rather than asserting it qualitatively.
+
+=== N2-like family (measured trace-level rate p=0.03) ===
+Asymptotic ceiling as n->inf: 0.141266
+  n=   10 k=   0  P(detect)=0.000000  band=ALMOST_IMPOSSIBLE
+  n=   30 k=   1  P(detect)=0.166667  band=SENSITIVE_TO_SELECTION
+  n=  100 k=   3  P(detect)=0.144001  band=SENSITIVE_TO_SELECTION
+  n=  300 k=   9  P(detect)=0.142160  band=SENSITIVE_TO_SELECTION
+  n= 1000 k=  30  P(detect)=0.141532  band=SENSITIVE_TO_SELECTION
+Conclusion: raising n moves this family from ALMOST_IMPOSSIBLE (effectively
+absent at n=10) into SENSITIVE_TO_SELECTION already by n~30, converging
+toward the ~14.1% asymptotic ceiling. This IS a real, quantified improvement
+achievable by pool-size alone, at this measured rate -- correcting an initial
+hand-computed guess during this phase's own drafting, which wrongly assumed
+the family would stay ALMOST_IMPOSSIBLE at every n; rerunning the actual
+formula showed otherwise, and the corrected conclusion is reported here rather
+than the discarded first guess. The remaining caveat: the ~14% ceiling is a
+per-ensemble detection probability, not a certainty -- a single future run at
+n=30-100 would very likely still show several pools where neither Method S
+nor Method B happens to detect N2 at all, so this materially helps but does
+not single-handedly guarantee a fully discriminating experiment.
+
+=== Where exactly does the SENSITIVE_TO_SELECTION band sit, for reference? ===
+  trace-level p=0.1 -> asymptotic P(detect)=0.4095
+  trace-level p=0.2 -> asymptotic P(detect)=0.6723
+  trace-level p=0.3 -> asymptotic P(detect)=0.8319
+  trace-level p=0.5 -> asymptotic P(detect)=0.9688
+  trace-level p=0.7 -> asymptotic P(detect)=0.9976
+  trace-level p=0.9 -> asymptotic P(detect)=1.0000
+A trace-level rate roughly in [0.01, 0.40] keeps the FIVE-trace ensemble-level
+detection probability within the predeclared [0.05,0.95] band at large n --
+this is a property of the fixed ensemble size m=5 and the 1-(1-p)^5 formula,
+not a per-family tuning choice.

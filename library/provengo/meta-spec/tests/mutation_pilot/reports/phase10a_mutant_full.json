@@ -1,0 +1,175 @@
+{
+  "trace_reports": [
+    {
+      "base_url": "http://localhost:23251",
+      "trace_file": "phase4_fix_run3.json",
+      "trace_index": 1,
+      "reset_status": {
+        "books": 0,
+        "holds": 0,
+        "loans": 0,
+        "users": 0
+      },
+      "total_events": 80,
+      "replayed_count": 70,
+      "ignored_observational_count": 10,
+      "final_id_map": {
+        "BOOK3": 239031,
+        "USER3": 762894,
+        "BOOK4": 849241,
+        "BOOK5": 732985,
+        "BOOK6": 430341,
+        "USER4": 496186,
+        "USER5": 901040
+      },
+      "expectation_checks_total": 70,
+      "expectation_mismatches": [],
+      "infrastructure_failures": [],
+      "all_expectations_matched": true,
+      "selection_name": "mostly_successful",
+      "selection_rationale": "24/70 REST events expect success (2xx); lowest negative-test ratio found across 90 traces inspected"
+    },
+    {
+      "base_url": "http://localhost:23251",
+      "trace_file": "phase4_full_run3.json",
+      "trace_index": 9,
+      "reset_status": {
+        "books": 0,
+        "holds": 0,
+        "loans": 0,
+        "users": 0
+      },
+      "total_events": 80,
+      "replayed_count": 73,
+      "ignored_observational_count": 7,
+      "final_id_map": {
+        "BOOK3": 954415,
+        "BOOK4": 211556,
+        "USER2": 271895,
+        "HOLD4": 128253,
+        "BOOK5": 576533
+      },
+      "expectation_checks_total": 73,
+      "expectation_mismatches": [
+        {
+          "index": 38,
+          "method": "POST",
+          "url": "http://localhost:23251/loans",
+          "expected": [
+            400
+          ],
+          "actual": 201
+        }
+      ],
+      "infrastructure_failures": [],
+      "all_expectations_matched": false,
+      "selection_name": "negative_heavy",
+      "selection_rationale": "67/73 REST events expect a 4xx failure; highest negative-test ratio found"
+    },
+    {
+      "base_url": "http://localhost:23251",
+      "trace_file": "phase4_fix_run1.json",
+      "trace_index": 1,
+      "reset_status": {
+        "books": 0,
+        "holds": 0,
+        "loans": 0,
+        "users": 0
+      },
+      "total_events": 80,
+      "replayed_count": 67,
+      "ignored_observational_count": 13,
+      "final_id_map": {
+        "BOOK3": 149649,
+        "BOOK4": 946848,
+        "BOOK5": 365001,
+        "BOOK6": 249540,
+        "USER3": 192691,
+        "HOLD3": 579000
+      },
+      "expectation_checks_total": 67,
+      "expectation_mismatches": [],
+      "infrastructure_failures": [],
+      "all_expectations_matched": true,
+      "selection_name": "loan_hold_interaction",
+      "selection_rationale": "contains at least one successful loan AND one successful hold, plus 5 successful deletions"
+    },
+    {
+      "base_url": "http://localhost:23251",
+      "trace_file": "phase4_2_run3.json",
+      "trace_index": 6,
+      "reset_status": {
+        "books": 0,
+        "holds": 0,
+        "loans": 0,
+        "users": 0
+      },
+      "total_events": 80,
+      "replayed_count": 70,
+      "ignored_observational_count": 10,
+      "final_id_map": {
+        "BOOK3": 200803,
+        "BOOK4": 596426,
+        "BOOK5": 153152,
+        "BOOK6": 467160,
+        "USER3": 311091,
+        "USER4": 527300,
+        "USER5": 443706
+      },
+      "expectation_checks_total": 70,
+      "expectation_mismatches": [],
+      "infrastructure_failures": [],
+      "all_expectations_matched": true,
+      "selection_name": "deletion_ops",
+      "selection_rationale": "5 successful (200) DELETE operations, the most found across 90 traces inspected"
+    },
+    {
+      "base_url": "http://localhost:23251",
+      "trace_file": "phase4_2_run1.json",
+      "trace_index": 0,
+      "reset_status": {
+        "books": 0,
+        "holds": 0,
+        "loans": 0,
+        "users": 0
+      },
+      "total_events": 80,
+      "replayed_count": 70,
+      "ignored_observational_count": 10,
+      "final_id_map": {
+        "BOOK3": 341229,
+        "USER3": 602796,
+        "HOLD2": 973118,
+        "BOOK4": 377510,
+        "BOOK5": 578938,
+        "BOOK6": 101591
+      },
+      "expectation_checks_total": 70,
+      "expectation_mismatches": [
+        {
+          "index": 46,
+          "method": "POST",
+          "url": "http://localhost:23251/loans",
+          "expected": [
+            400
+          ],
+          "actual": 201
+        },
+        {
+          "index": 58,
+          "method": "POST",
+          "url": "http://localhost:23251/loans",
+          "expected": [
+            400
+          ],
+          "actual": 201
+        }
+      ],
+      "infrastructure_failures": [],
+      "all_expectations_matched": false,
+      "selection_name": "max_length_continuity",
+      "selection_rationale": "80-event trace; same trace Phase 9B's 5-event hand-curated pilot replayed, for regression comparison"
+    }
+  ],
+  "semantic_check": null
+}

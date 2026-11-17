@@ -1,0 +1,24 @@
+test_core_counts_reconstructs_known_value (test_phase12_diagnostics.TestCoverageVectorReconstruction.test_core_counts_reconstructs_known_value) ... ok
+test_ensemble_core_counts_over_combo (test_phase12_diagnostics.TestCoverageVectorReconstruction.test_ensemble_core_counts_over_combo) ... ok
+test_different_ensemble_detected (test_phase12_diagnostics.TestEnsembleIdentity.test_different_ensemble_detected) ... ok
+test_identical_ensemble_detected (test_phase12_diagnostics.TestEnsembleIdentity.test_identical_ensemble_detected) ... ok
+test_m2_or_m3_counts_as_one_family_not_two (test_phase12_diagnostics.TestFamilyGrouping.test_m2_or_m3_counts_as_one_family_not_two) ... ok
+test_ceiling_is_2_not_1 (test_phase12_diagnostics.TestMaxAchievableFamilyDetection.test_ceiling_is_2_not_1) ... ok
+test_single_trace_ensemble_misses_one_family (test_phase12_diagnostics.TestMaxAchievableFamilyDetection.test_single_trace_ensemble_misses_one_family) ... ok
+test_every_pool_has_exactly_10_traces (test_phase12_diagnostics.TestMissingDataHandling.test_every_pool_has_exactly_10_traces) ... ok
+test_every_row_has_required_keys (test_phase12_diagnostics.TestMissingDataHandling.test_every_row_has_required_keys) ... ok
+test_14_pools_loaded_from_two_disjoint_sources (test_phase12_diagnostics.TestPoolIsolation.test_14_pools_loaded_from_two_disjoint_sources) ... ok
+test_no_cross_pool_trace_index_leakage (test_phase12_diagnostics.TestPoolIsolation.test_no_cross_pool_trace_index_leakage) ... ok
+test_identical_scores_give_tau_none_or_one (test_phase12_diagnostics.TestRankAgreementWithTies.test_identical_scores_give_tau_none_or_one) ... ok
+test_perfectly_concordant_gives_tau_near_one (test_phase12_diagnostics.TestRankAgreementWithTies.test_perfectly_concordant_gives_tau_near_one) ... ok
+test_perfectly_discordant_gives_tau_near_negative_one (test_phase12_diagnostics.TestRankAgreementWithTies.test_perfectly_discordant_gives_tau_near_negative_one) ... ok
+test_absent_feature_has_zero_pool_count (test_phase12_diagnostics.TestRareFeatureFrequency.test_absent_feature_has_zero_pool_count) ... ok
+test_hypergeometric_rate_matches_manual_count (test_phase12_diagnostics.TestSaturationCalculation.test_hypergeometric_rate_matches_manual_count)
+If exactly n_detect of 10 traces individually detect a family, the exact ... ok
+test_disjoint (test_phase12_diagnostics.TestTraceIntersection.test_disjoint) ... ok
+test_intersection_size (test_phase12_diagnostics.TestTraceIntersection.test_intersection_size) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.005s
+
+OK

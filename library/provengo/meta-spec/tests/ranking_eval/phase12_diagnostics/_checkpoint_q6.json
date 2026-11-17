@@ -1,0 +1,224 @@
+{
+  "mutant_freq": {
+    "M1": {
+      "detected": 33,
+      "total_applicable": 140
+    },
+    "M2": {
+      "detected": 11,
+      "total_applicable": 140
+    },
+    "M3": {
+      "detected": 12,
+      "total_applicable": 140
+    },
+    "M4": {
+      "detected": 28,
+      "total_applicable": 140
+    },
+    "M5": {
+      "detected": 10,
+      "total_applicable": 50
+    }
+  },
+  "M2_M3_co_detection": {
+    "both": 3,
+    "onlyM2": 8,
+    "onlyM3": 9,
+    "neither": 120
+  },
+  "saturation": [
+    {
+      "pool": "phase11b_fresh_pool1.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 50.0,
+        "F2_deletion_guard": 50.0,
+        "F3_hold_multiplicity": 50.0,
+        "F4_referential_integrity": 77.8
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 1,
+        "F2_deletion_guard": 1,
+        "F3_hold_multiplicity": 1,
+        "F4_referential_integrity": 2
+      }
+    },
+    {
+      "pool": "phase11b_fresh_pool2.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 50.0,
+        "F2_deletion_guard": 91.7,
+        "F3_hold_multiplicity": 77.8,
+        "F4_referential_integrity": 97.6
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 1,
+        "F2_deletion_guard": 3,
+        "F3_hold_multiplicity": 2,
+        "F4_referential_integrity": 4
+      }
+    },
+    {
+      "pool": "phase11b_fresh_pool3.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 77.8,
+        "F2_deletion_guard": 91.7,
+        "F3_hold_multiplicity": 91.7,
+        "F4_referential_integrity": 77.8
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 2,
+        "F2_deletion_guard": 3,
+        "F3_hold_multiplicity": 3,
+        "F4_referential_integrity": 2
+      }
+    },
+    {
+      "pool": "phase11b_fresh_pool4.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 77.8,
+        "F2_deletion_guard": 91.7,
+        "F3_hold_multiplicity": 77.8,
+        "F4_referential_integrity": 0.0
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 2,
+        "F2_deletion_guard": 3,
+        "F3_hold_multiplicity": 2,
+        "F4_referential_integrity": 0
+      }
+    },
+    {
+      "pool": "phase11b_fresh_pool5.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 77.8,
+        "F2_deletion_guard": 77.8,
+        "F3_hold_multiplicity": 77.8,
+        "F4_referential_integrity": 77.8
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 2,
+        "F2_deletion_guard": 2,
+        "F3_hold_multiplicity": 2,
+        "F4_referential_integrity": 2
+      }
+    },
+    {
+      "pool": "phase4_2_run1.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 50.0,
+        "F2_deletion_guard": 50.0,
+        "F3_hold_multiplicity": 99.6
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 1,
+        "F2_deletion_guard": 1,
+        "F3_hold_multiplicity": 5
+      }
+    },
+    {
+      "pool": "phase4_2_run2.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 91.7,
+        "F2_deletion_guard": 91.7,
+        "F3_hold_multiplicity": 91.7
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 3,
+        "F2_deletion_guard": 3,
+        "F3_hold_multiplicity": 3
+      }
+    },
+    {
+      "pool": "phase4_2_run3.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 91.7,
+        "F2_deletion_guard": 0.0,
+        "F3_hold_multiplicity": 77.8
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 3,
+        "F2_deletion_guard": 0,
+        "F3_hold_multiplicity": 2
+      }
+    },
+    {
+      "pool": "phase4_fix_run1.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 91.7,
+        "F2_deletion_guard": 0.0,
+        "F3_hold_multiplicity": 91.7
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 3,
+        "F2_deletion_guard": 0,
+        "F3_hold_multiplicity": 3
+      }
+    },
+    {
+      "pool": "phase4_fix_run2.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 91.7,
+        "F2_deletion_guard": 50.0,
+        "F3_hold_multiplicity": 50.0
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 3,
+        "F2_deletion_guard": 1,
+        "F3_hold_multiplicity": 1
+      }
+    },
+    {
+      "pool": "phase4_fix_run3.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 50.0,
+        "F2_deletion_guard": 0.0,
+        "F3_hold_multiplicity": 0.0
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 1,
+        "F2_deletion_guard": 0,
+        "F3_hold_multiplicity": 0
+      }
+    },
+    {
+      "pool": "phase4_full_run1.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 91.7,
+        "F2_deletion_guard": 50.0,
+        "F3_hold_multiplicity": 77.8
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 3,
+        "F2_deletion_guard": 1,
+        "F3_hold_multiplicity": 2
+      }
+    },
+    {
+      "pool": "phase4_full_run2.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 100.0,
+        "F2_deletion_guard": 0.0,
+        "F3_hold_multiplicity": 50.0
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 6,
+        "F2_deletion_guard": 0,
+        "F3_hold_multiplicity": 1
+      }
+    },
+    {
+      "pool": "phase4_full_run3.json",
+      "pct_ensembles_detecting_family": {
+        "F1_loan_exclusivity": 77.8,
+        "F2_deletion_guard": 77.8,
+        "F3_hold_multiplicity": 50.0
+      },
+      "n_detecting_traces_per_family": {
+        "F1_loan_exclusivity": 2,
+        "F2_deletion_guard": 2,
+        "F3_hold_multiplicity": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+[
+  {
+    "base_url": "http://localhost:23251",
+    "trace_path": "C:\\Users\\layan\\library-demo\\library\\provengo\\products\\coverage-experiments\\phase4_2_run1.json",
+    "trace_index": 0,
+    "reset_status": {
+      "books": 0,
+      "holds": 0,
+      "loans": 0,
+      "users": 0
+    },
+    "total_events_in_trace": 80,
+    "replayed_count": 5,
+    "ignored_observational_count": 10,
+    "ignored_out_of_scope_count": 65,
+    "id_map": {
+      "BOOK3": 259170,
+      "USER3": 741262,
+      "BOOK4": 916950
+    },
+    "replayed_events": [
+      {
+        "index": 0,
+        "method": "POST",
+        "url": "http://localhost:23251/books",
+        "sent_body": {
+          "title": " Book title 180885"
+        },
+        "actual_status": 201,
+        "actual_body": {
+          "id": 259170,
+          "title": " Book title 180885"
+        },
+        "infra_error": null,
+        "captured_id_mapping": {
+          "BOOK3": 259170
+        }
+      },
+      {
+        "index": 3,
+        "method": "POST",
+        "url": "http://localhost:23251/users",
+        "sent_body": {
+          "name": "User name 272869",
+          "unexpected": "value"
+        },
+        "actual_status": 201,
+        "actual_body": {
+          "id": 741262,
+          "name": "User name 272869"
+        },
+        "infra_error": null,
+        "captured_id_mapping": {
+          "USER3": 741262
+        }
+      },
+      {
+        "index": 12,
+        "method": "POST",
+        "url": "http://localhost:23251/loans",
+        "sent_body": {
+          "bookId": 259170,
+          "userId": 741262
+        },
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 259170,
+          "id": 817338,
+          "userId": 741262
+        },
+        "infra_error": null
+      },
+      {
+        "index": 35,
+        "method": "POST",
+        "url": "http://localhost:23251/books",
+        "sent_body": {
+          "title": "Book title 667926"
+        },
+        "actual_status": 201,
+        "actual_body": {
+          "id": 916950,
+          "title": "Book title 667926"
+        },
+        "infra_error": null,
+        "captured_id_mapping": {
+          "BOOK4": 916950
+        }
+      },
+      {
+        "index": 46,
+        "method": "POST",
+        "url": "http://localhost:23251/loans",
+        "sent_body": {
+          "userId": 741262,
+          "bookId": 916950,
+          "unexpected": "value"
+        },
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 916950,
+          "id": 364940,
+          "userId": 741262
+        },
+        "infra_error": null
+      }
+    ],
+    "oracle_result": {
+      "event_index": 46,
+      "expected_status": 400,
+      "actual_status": 201,
+      "classification": "violation_detected",
+      "note": "expected 400, got 201"
+    },
+    "run": 0
+  }
+]
