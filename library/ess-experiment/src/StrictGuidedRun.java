@@ -42,9 +42,9 @@ import java.util.Set;
  * selectable on its own. That bug has since been fixed upstream, so the strict, fallback-free
  * approach below now works directly.
  *
- * chooserName(event) reads the descriptive name from data.variant.name when present (every
- * migrated single-sync action), falling back to the raw event name otherwise -- see its own doc
- * comment.
+ * chooserName(event) reconstructs a descriptive name from the event's own transport shape
+ * (method + URL path + expectedResponseCodes + parameters) now that the old data.model.name
+ * field is gone under the single-event-actions model -- see its own doc comment.
  *
  * Identity tracking: steps require later actions to refer back to the SAME bound user/book/hold,
  * not just any entity of the right type -- otherwise results are unreliable once more than one
@@ -5826,41 +5826,92 @@ expectBlocked("sample-derived-blocked-116 (7 prefix steps, deleteBook should be 
         return asMap(event == null ? null : event.getData());
     }
 
+    /** Path segment -> capitalized entity name, for transport-shape naming (see chooserName). */
+    private static final Map<String, String> ENTITY_BY_PATH = Map.of(
+            "books", "Book", "users", "User", "loans", "Loan", "holds", "Hold");
+
     /**
-     * The event's chooser-style name. A classic two-phase action (chooser sync, then a separate
-     * REST sync) names its chooser event descriptively (e.g. "deleteBook (valid): 1"), so
-     * event.getName() is what we want. A single-sync action (every create/delete action after the
-     * requestOneOfDirect migration -- see interfaces.library.js) offers the concrete REST event
-     * itself, named after the HTTP verb ("DELETE"), with the descriptive name carried instead at
-     * data.variant.name -- same place extractParameters() already looks for parameters.
+     * The event's chooser-style name. The single-event-actions model offers every action as one
+     * concrete REST event named only after its HTTP verb ("POST"/"DELETE"/"GET") -- the old
+     * two-phase/variant model's descriptive data.model.name field is gone along with it, so this
+     * reconstructs an equivalent descriptive name from the event's own transport shape instead:
+     * method + URL path + expectedResponseCodes + parameters -- e.g. "createBook (valid): 3",
+     * matching exactly what chooserNameMatches() already expects (same approach already proven in
+     * campaign-v013/V013Match.java's actionName(), ported here rather than depended on, so this
+     * file stays self-contained). A rejection (any non-2xx expected code) gets its own distinct
+     * "rejectDeleteUser404 (valid): ..."-style name instead of the create/delete name, so it can
+     * never be mistaken for that action's own success chooser name.
      */
     private static String chooserName(BEvent event) {
         Map<String, Object> data = eventData(event);
-        if (data != null) {
-            Map<String, Object> variant = asMap(data.get("model"));
-            if (variant != null && variant.get("name") != null) {
-                return String.valueOf(variant.get("name"));
-            }
+        if (data == null || !"REST".equals(data.get("lib"))) return event.getName();
+
+        String method = String.valueOf(data.get("method")).toUpperCase();
+        String path = String.valueOf(data.get("url")).replaceFirst("^https?://[^/]+", "");
+        int query = path.indexOf('?');
+        if (query >= 0) path = path.substring(0, query);
+        List<String> segments = new ArrayList<>();
+        for (String s : path.split("/")) if (!s.isEmpty()) segments.add(s);
+        if (segments.isEmpty() || !ENTITY_BY_PATH.containsKey(segments.get(0))) return event.getName();
+        String entity = ENTITY_BY_PATH.get(segments.get(0));
+
+        String action;
+        switch (method) {
+            case "POST": action = "create" + entity; break;
+            case "DELETE": action = "delete" + entity; break;
+            case "GET": action = segments.size() == 2 && "Book".equals(entity) ? "readBookDetail" : "read" + entity + "s"; break;
+            default: action = method.toLowerCase() + entity;
         }
-        return event.getName();
+
+        List<Integer> codes = new ArrayList<>();
+        Object expected = data.get("expectedResponseCodes");
+        if (expected instanceof List) {
+            for (Object o : (List<?>) expected) if (o instanceof Number) codes.add(((Number) o).intValue());
+        }
+        boolean success = !codes.isEmpty();
+        for (int code : codes) if (code < 200 || code >= 300) success = false;
+
+        Map<String, Object> parameters = extractParameters(event);
+        if (parameters == null) parameters = Map.of();
+        if (success) return action + " (valid): " + identitySuffix(parameters, false);
+        String codeLabel = codes.size() == 1 ? String.valueOf(codes.get(0)) : codes.toString();
+        return "reject" + Character.toUpperCase(action.charAt(0)) + action.substring(1) + codeLabel
+                + " (valid): " + identitySuffix(parameters, true);
+    }
+
+    private static final double MISSING_ID = 1_000_000_000d;
+
+    /** "id userId/bookId"-style identity label matching campaign-v013/V013Match.java's naming. */
+    private static String identitySuffix(Map<String, Object> parameters, boolean maskMissing) {
+        Object id = parameters.get("id"), userId = parameters.get("userId"), bookId = parameters.get("bookId");
+        StringBuilder label = new StringBuilder();
+        if (id != null) label.append(formatIdentityNumber(id, maskMissing));
+        if (userId != null || bookId != null) {
+            if (label.length() > 0) label.append(' ');
+            label.append(formatIdentityNumber(userId, maskMissing)).append('/').append(formatIdentityNumber(bookId, maskMissing));
+        }
+        if (label.length() == 0 && parameters.get("description") != null) label.append(parameters.get("description"));
+        return label.toString();
+    }
+
+    private static String formatIdentityNumber(Object value, boolean maskMissing) {
+        if (value instanceof Number) {
+            double d = ((Number) value).doubleValue();
+            if (maskMissing && d >= MISSING_ID) return "missing";
+            if (d == Math.rint(d)) return String.valueOf((long) d);
+        }
+        return String.valueOf(value);
     }
 
     /**
-     * Identity fields (id/userId/bookId/...) of an event -- from event.data.parameters directly
-     * for a concrete REST event, from event.data.model.parameters for a single-sync action's
-     * combined chooser+REST event, or from event.data.variant.parameters for a genuine two-phase
-     * action's lightweight chooser event (requestOneOf -- e.g. createLoan; see isTwoPhaseChooser).
+     * Identity fields (id/userId/bookId/...) of an event, read from event.data.parameters --
+     * confirmed the only location any current event carries them. The old data.model.parameters/
+     * data.variant.parameters fallbacks belonged to the removed two-phase/variant model and are
+     * gone along with it, so they're dropped here rather than kept as dead code.
      */
     private static Map<String, Object> extractParameters(BEvent event) {
         Map<String, Object> data = eventData(event);
-        if (data == null) return null;
-        Map<String, Object> direct = asMap(data.get("parameters"));
-        if (direct != null) return direct;
-        Map<String, Object> model = asMap(data.get("model"));
-        if (model != null) return asMap(model.get("parameters"));
-        Map<String, Object> variant = asMap(data.get("variant"));
-        if (variant != null) return asMap(variant.get("parameters"));
-        return null;
+        return data == null ? null : asMap(data.get("parameters"));
     }
 
     /**
@@ -5920,15 +5971,29 @@ expectBlocked("sample-derived-blocked-116 (7 prefix steps, deleteBook should be 
     }
 
     /**
-     * True if this event's own expectedResponseCodes marks it as an intentional-rejection test
-     * (expects 400), regardless of its "valid"-labeled name. A well-formed request that's supposed
-     * to fail (e.g. tryToCreateLoanAndExpectError, spawned once a pair becomes ineligible) gets the
-     * SAME descriptive chooser name as a well-formed request that's supposed to succeed ("valid"
-     * only ever describes the request's SHAPE, not its expected outcome) -- so name matching alone
-     * can't tell them apart. Both live copies can be pending at once for the very same
-     * userId/bookId once a pair goes from eligible to ineligible mid-scenario, so this check is
-     * what keeps this checker from mistaking a correctly-rejected request for the target action
-     * actually succeeding.
+     * HTTP codes the model's own business rules use for an intentional rejection: 400 (a
+     * stale/ineligible request, e.g. tryToCreateLoanAndExpectError) and 404 (a
+     * nonexistent/already-deleted entity) -- confirmed by exhaustive reading of every literal
+     * expectedResponseCodes array in interfaces.library.js/lib_stories.js/utils.js (the only place
+     * any event's expectedResponseCodes is ever set): 200/201 for success, 400/404 for a
+     * rejection, nothing else, ever. Deliberately a whitelist, not "anything outside 2xx" -- a
+     * transport failure never reaches this field at all (expectedResponseCodes is the request's
+     * own pre-declared expectation, set before it's sent, not an observed outcome), but a future
+     * 5xx/3xx "expected" code for some non-business reason (e.g. a diagnostic probe) must NOT be
+     * silently treated as a business-rule rejection just because it isn't 2xx.
+     */
+    private static final Set<Integer> BUSINESS_REJECTION_CODES = Set.of(400, 404);
+
+    /**
+     * True if this event's own expectedResponseCodes marks it as an intentional business-rule
+     * rejection test (see BUSINESS_REJECTION_CODES), regardless of its "valid"-labeled name. A
+     * well-formed request that's supposed to fail shares the SAME create/delete action prefix as
+     * a well-formed request that's supposed to succeed ("valid" only ever describes the request's
+     * SHAPE, not its expected outcome) -- chooserName() already gives a rejection a distinct
+     * "rejectXxx<code>" name using this exact check, so this function mainly guards the two-phase
+     * REST-send confirmation path below (dormant under the current single-event-actions model,
+     * since isTwoPhaseChooser is always false there, but kept correct rather than assumed dead).
+     * A 2xx response is never classified as a rejection.
      */
     private static boolean expectsRejection(BEvent event) {
         Map<String, Object> data = eventData(event);
@@ -5940,7 +6005,7 @@ expectBlocked("sample-derived-blocked-116 (7 prefix steps, deleteBook should be 
         }
         if (codes instanceof List) {
             for (Object c : (List<?>) codes) {
-                if (c instanceof Number && ((Number) c).intValue() == 400) return true;
+                if (c instanceof Number && BUSINESS_REJECTION_CODES.contains(((Number) c).intValue())) return true;
             }
         }
         return false;
