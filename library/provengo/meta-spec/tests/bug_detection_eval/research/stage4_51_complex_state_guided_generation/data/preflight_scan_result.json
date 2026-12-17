@@ -1,0 +1,1079 @@
+{
+  "level_histogram": {
+    "A": {
+      "B1": [
+        27,
+        10,
+        7,
+        5,
+        1,
+        0
+      ],
+      "B2": [
+        12,
+        25,
+        11,
+        0,
+        0,
+        2
+      ],
+      "B3": [
+        29,
+        17,
+        1,
+        1,
+        1,
+        1
+      ],
+      "B4": [
+        45,
+        3,
+        0,
+        1,
+        1,
+        0
+      ],
+      "B5": [
+        34,
+        13,
+        3,
+        0,
+        0,
+        0
+      ],
+      "B6": [
+        45,
+        0,
+        2,
+        2,
+        0,
+        1
+      ]
+    },
+    "B": {
+      "B1": [
+        20,
+        11,
+        8,
+        10,
+        1,
+        0
+      ],
+      "B2": [
+        2,
+        31,
+        16,
+        1,
+        0,
+        0
+      ],
+      "B3": [
+        25,
+        14,
+        2,
+        6,
+        0,
+        3
+      ],
+      "B4": [
+        38,
+        6,
+        3,
+        0,
+        2,
+        1
+      ],
+      "B5": [
+        22,
+        22,
+        6,
+        0,
+        0,
+        0
+      ],
+      "B6": [
+        39,
+        3,
+        3,
+        2,
+        0,
+        3
+      ]
+    },
+    "C": {
+      "B1": [
+        0,
+        41,
+        0,
+        0,
+        0,
+        9
+      ],
+      "B2": [
+        0,
+        16,
+        25,
+        0,
+        0,
+        9
+      ],
+      "B3": [
+        42,
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "B4": [
+        34,
+        8,
+        0,
+        0,
+        0,
+        8
+      ],
+      "B5": [
+        34,
+        8,
+        0,
+        0,
+        0,
+        8
+      ],
+      "B6": [
+        42,
+        0,
+        0,
+        0,
+        0,
+        8
+      ]
+    }
+  },
+  "level5_candidates": [
+    {
+      "arm": "A",
+      "pool": 2,
+      "trace_idx": 7,
+      "fault": "B2",
+      "level": 5,
+      "detail": {
+        "user": 1,
+        "books_touched_in_order": [
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        "cycle_closed": true
+      }
+    },
+    {
+      "arm": "A",
+      "pool": 3,
+      "trace_idx": 5,
+      "fault": "B2",
+      "level": 5,
+      "detail": {
+        "user": 1,
+        "books_touched_in_order": [
+          2,
+          2,
+          2,
+          3,
+          4
+        ],
+        "cycle_closed": true
+      }
+    },
+    {
+      "arm": "A",
+      "pool": 4,
+      "trace_idx": 4,
+      "fault": "B3",
+      "level": 5,
+      "detail": {
+        "pinned_users": [
+          1,
+          2
+        ],
+        "transitions": 2
+      }
+    },
+    {
+      "arm": "A",
+      "pool": 5,
+      "trace_idx": 2,
+      "fault": "B6",
+      "level": 5,
+      "detail": {
+        "holder": 1,
+        "books": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "arm": "B",
+      "pool": 1,
+      "trace_idx": 0,
+      "fault": "B3",
+      "level": 5,
+      "detail": {
+        "pinned_users": [
+          1,
+          2
+        ],
+        "transitions": 2
+      }
+    },
+    {
+      "arm": "B",
+      "pool": 1,
+      "trace_idx": 0,
+      "fault": "B6",
+      "level": 5,
+      "detail": {
+        "holder": 2,
+        "books": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "arm": "B",
+      "pool": 2,
+      "trace_idx": 3,
+      "fault": "B6",
+      "level": 5,
+      "detail": {
+        "holder": 3,
+        "books": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "arm": "B",
+      "pool": 3,
+      "trace_idx": 1,
+      "fault": "B4",
+      "level": 5,
+      "detail": {
+        "pair": [
+          4,
+          3
+        ],
+        "b2": 2
+      }
+    },
+    {
+      "arm": "B",
+      "pool": 3,
+      "trace_idx": 5,
+      "fault": "B3",
+      "level": 5,
+      "detail": {
+        "pinned_users": [
+          1,
+          2
+        ],
+        "transitions": 2
+      }
+    },
+    {
+      "arm": "B",
+      "pool": 3,
+      "trace_idx": 5,
+      "fault": "B6",
+      "level": 5,
+      "detail": {
+        "holder": 2,
+        "books": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "arm": "B",
+      "pool": 4,
+      "trace_idx": 7,
+      "fault": "B3",
+      "level": 5,
+      "detail": {
+        "pinned_users": [
+          2,
+          3
+        ],
+        "transitions": 2
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 0,
+      "fault": "B1",
+      "level": 5,
+      "detail": {
+        "book": 1,
+        "original_loaner": 1,
+        "level_reached_detail": {
+          "two_holders_idx": 7,
+          "handoff_idx": 12,
+          "unrelated_loan_idx": 16,
+          "last_release_idx": 17,
+          "fresh_loan_attempt_idx": 18
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 1,
+      "fault": "B2",
+      "level": 5,
+      "detail": {
+        "user": 1,
+        "books_touched_in_order": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "cycle_closed": true
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 2,
+      "fault": "B3",
+      "level": 5,
+      "detail": {
+        "pinned_users": [
+          2,
+          3
+        ],
+        "transitions": 3
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 3,
+      "fault": "B4",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ],
+        "b2": 2
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 4,
+      "fault": "B5",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 5,
+      "fault": "B6",
+      "level": 5,
+      "detail": {
+        "holder": 3,
+        "books": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 6,
+      "fault": "B1",
+      "level": 5,
+      "detail": {
+        "book": 1,
+        "original_loaner": 1,
+        "level_reached_detail": {
+          "two_holders_idx": 8,
+          "handoff_idx": 12,
+          "unrelated_loan_idx": 14,
+          "last_release_idx": 15,
+          "fresh_loan_attempt_idx": 16
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 7,
+      "fault": "B2",
+      "level": 5,
+      "detail": {
+        "user": 1,
+        "books_touched_in_order": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "cycle_closed": true
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 8,
+      "fault": "B3",
+      "level": 5,
+      "detail": {
+        "pinned_users": [
+          2,
+          3
+        ],
+        "transitions": 3
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 9,
+      "fault": "B4",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ],
+        "b2": 2
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 2,
+      "trace_idx": 0,
+      "fault": "B5",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 2,
+      "trace_idx": 1,
+      "fault": "B6",
+      "level": 5,
+      "detail": {
+        "holder": 3,
+        "books": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 2,
+      "trace_idx": 2,
+      "fault": "B1",
+      "level": 5,
+      "detail": {
+        "book": 1,
+        "original_loaner": 1,
+        "level_reached_detail": {
+          "two_holders_idx": 7,
+          "handoff_idx": 11,
+          "unrelated_loan_idx": 13,
+          "last_release_idx": 14,
+          "fresh_loan_attempt_idx": 15
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 2,
+      "trace_idx": 3,
+      "fault": "B2",
+      "level": 5,
+      "detail": {
+        "user": 1,
+        "books_touched_in_order": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "cycle_closed": true
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 2,
+      "trace_idx": 4,
+      "fault": "B3",
+      "level": 5,
+      "detail": {
+        "pinned_users": [
+          2,
+          3
+        ],
+        "transitions": 3
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 2,
+      "trace_idx": 5,
+      "fault": "B4",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ],
+        "b2": 2
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 2,
+      "trace_idx": 6,
+      "fault": "B5",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 2,
+      "trace_idx": 7,
+      "fault": "B6",
+      "level": 5,
+      "detail": {
+        "holder": 3,
+        "books": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 2,
+      "trace_idx": 8,
+      "fault": "B1",
+      "level": 5,
+      "detail": {
+        "book": 1,
+        "original_loaner": 1,
+        "level_reached_detail": {
+          "two_holders_idx": 8,
+          "handoff_idx": 12,
+          "unrelated_loan_idx": 14,
+          "last_release_idx": 15,
+          "fresh_loan_attempt_idx": 16
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 2,
+      "trace_idx": 9,
+      "fault": "B2",
+      "level": 5,
+      "detail": {
+        "user": 1,
+        "books_touched_in_order": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "cycle_closed": true
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 3,
+      "trace_idx": 0,
+      "fault": "B3",
+      "level": 5,
+      "detail": {
+        "pinned_users": [
+          2,
+          3
+        ],
+        "transitions": 3
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 3,
+      "trace_idx": 1,
+      "fault": "B4",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ],
+        "b2": 2
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 3,
+      "trace_idx": 2,
+      "fault": "B5",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 3,
+      "trace_idx": 3,
+      "fault": "B6",
+      "level": 5,
+      "detail": {
+        "holder": 3,
+        "books": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 3,
+      "trace_idx": 4,
+      "fault": "B1",
+      "level": 5,
+      "detail": {
+        "book": 1,
+        "original_loaner": 1,
+        "level_reached_detail": {
+          "two_holders_idx": 7,
+          "handoff_idx": 12,
+          "unrelated_loan_idx": 14,
+          "last_release_idx": 15,
+          "fresh_loan_attempt_idx": 16
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 3,
+      "trace_idx": 5,
+      "fault": "B2",
+      "level": 5,
+      "detail": {
+        "user": 1,
+        "books_touched_in_order": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "cycle_closed": true
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 3,
+      "trace_idx": 6,
+      "fault": "B3",
+      "level": 5,
+      "detail": {
+        "pinned_users": [
+          2,
+          3
+        ],
+        "transitions": 3
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 3,
+      "trace_idx": 7,
+      "fault": "B4",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ],
+        "b2": 2
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 3,
+      "trace_idx": 8,
+      "fault": "B5",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 3,
+      "trace_idx": 9,
+      "fault": "B6",
+      "level": 5,
+      "detail": {
+        "holder": 3,
+        "books": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 4,
+      "trace_idx": 0,
+      "fault": "B1",
+      "level": 5,
+      "detail": {
+        "book": 1,
+        "original_loaner": 1,
+        "level_reached_detail": {
+          "two_holders_idx": 8,
+          "handoff_idx": 13,
+          "unrelated_loan_idx": 16,
+          "last_release_idx": 17,
+          "fresh_loan_attempt_idx": 19
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 4,
+      "trace_idx": 1,
+      "fault": "B2",
+      "level": 5,
+      "detail": {
+        "user": 1,
+        "books_touched_in_order": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "cycle_closed": true
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 4,
+      "trace_idx": 2,
+      "fault": "B3",
+      "level": 5,
+      "detail": {
+        "pinned_users": [
+          2,
+          3
+        ],
+        "transitions": 3
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 4,
+      "trace_idx": 3,
+      "fault": "B4",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ],
+        "b2": 2
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 4,
+      "trace_idx": 4,
+      "fault": "B5",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 4,
+      "trace_idx": 5,
+      "fault": "B6",
+      "level": 5,
+      "detail": {
+        "holder": 3,
+        "books": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 4,
+      "trace_idx": 6,
+      "fault": "B1",
+      "level": 5,
+      "detail": {
+        "book": 1,
+        "original_loaner": 1,
+        "level_reached_detail": {
+          "two_holders_idx": 10,
+          "handoff_idx": 14,
+          "unrelated_loan_idx": 16,
+          "last_release_idx": 17,
+          "fresh_loan_attempt_idx": 18
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 4,
+      "trace_idx": 7,
+      "fault": "B2",
+      "level": 5,
+      "detail": {
+        "user": 1,
+        "books_touched_in_order": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "cycle_closed": true
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 4,
+      "trace_idx": 8,
+      "fault": "B3",
+      "level": 5,
+      "detail": {
+        "pinned_users": [
+          2,
+          3
+        ],
+        "transitions": 3
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 4,
+      "trace_idx": 9,
+      "fault": "B4",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ],
+        "b2": 2
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 5,
+      "trace_idx": 0,
+      "fault": "B5",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 5,
+      "trace_idx": 1,
+      "fault": "B6",
+      "level": 5,
+      "detail": {
+        "holder": 3,
+        "books": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 5,
+      "trace_idx": 2,
+      "fault": "B1",
+      "level": 5,
+      "detail": {
+        "book": 1,
+        "original_loaner": 1,
+        "level_reached_detail": {
+          "two_holders_idx": 9,
+          "handoff_idx": 13,
+          "unrelated_loan_idx": 15,
+          "last_release_idx": 16,
+          "fresh_loan_attempt_idx": 17
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 5,
+      "trace_idx": 3,
+      "fault": "B2",
+      "level": 5,
+      "detail": {
+        "user": 1,
+        "books_touched_in_order": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "cycle_closed": true
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 5,
+      "trace_idx": 4,
+      "fault": "B3",
+      "level": 5,
+      "detail": {
+        "pinned_users": [
+          2,
+          3
+        ],
+        "transitions": 3
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 5,
+      "trace_idx": 5,
+      "fault": "B4",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ],
+        "b2": 2
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 5,
+      "trace_idx": 6,
+      "fault": "B5",
+      "level": 5,
+      "detail": {
+        "pair": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 5,
+      "trace_idx": 7,
+      "fault": "B6",
+      "level": 5,
+      "detail": {
+        "holder": 3,
+        "books": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 5,
+      "trace_idx": 8,
+      "fault": "B1",
+      "level": 5,
+      "detail": {
+        "book": 1,
+        "original_loaner": 1,
+        "level_reached_detail": {
+          "two_holders_idx": 7,
+          "handoff_idx": 12,
+          "unrelated_loan_idx": 14,
+          "last_release_idx": 15,
+          "fresh_loan_attempt_idx": 16
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "pool": 5,
+      "trace_idx": 9,
+      "fault": "B2",
+      "level": 5,
+      "detail": {
+        "user": 1,
+        "books_touched_in_order": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "cycle_closed": true
+      }
+    }
+  ],
+  "n_level5_candidates": 61
+}

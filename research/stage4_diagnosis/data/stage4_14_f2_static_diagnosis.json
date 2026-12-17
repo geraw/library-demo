@@ -1,0 +1,1026 @@
+{
+  "n_distinct": 91,
+  "rows": [
+    {
+      "pool": 0,
+      "slot": 0,
+      "hash": "933f351191d878ea",
+      "raw_structural": 1,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 0,
+      "slot": 1,
+      "hash": "3429d9c8f1cc1dad",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 0,
+      "slot": 2,
+      "hash": "3aacc62e192fdf0b",
+      "raw_structural": 5,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 0,
+      "slot": 3,
+      "hash": "cbdd518a43f17573",
+      "raw_structural": 9,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 0,
+      "slot": 4,
+      "hash": "e013553f57850c58",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 0,
+      "slot": 5,
+      "hash": "3a62a53d128c185c",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 0,
+      "slot": 6,
+      "hash": "687814c0656a9772",
+      "raw_structural": 1,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 0,
+      "slot": 7,
+      "hash": "cd9655445cfe6eb5",
+      "raw_structural": 3,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 0,
+      "slot": 8,
+      "hash": "421dc0aac763132e",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 0,
+      "slot": 9,
+      "hash": "4c8f5cc9083f42cf",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 1,
+      "slot": 0,
+      "hash": "4b22ed553385793a",
+      "raw_structural": 3,
+      "legacy_candidates": 2,
+      "corrected_candidates": 1,
+      "legacy_pairs": [
+        [
+          35,
+          38
+        ],
+        [
+          35,
+          56
+        ]
+      ],
+      "corrected_pairs": [
+        [
+          35,
+          38
+        ]
+      ]
+    },
+    {
+      "pool": 1,
+      "slot": 1,
+      "hash": "0c2019202588309b",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 1,
+      "slot": 2,
+      "hash": "6c7312a71e1b1334",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 1,
+      "slot": 3,
+      "hash": "ab32e93072a89d02",
+      "raw_structural": 9,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 1,
+      "slot": 4,
+      "hash": "bdd9aa3adfb2f7e1",
+      "raw_structural": 1,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 1,
+      "slot": 5,
+      "hash": "832b7599288c1bae",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 1,
+      "slot": 6,
+      "hash": "49d0dce2cb080f89",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 1,
+      "slot": 7,
+      "hash": "7916e5517ecf6d88",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 1,
+      "slot": 8,
+      "hash": "4b91dd377e8a386f",
+      "raw_structural": 4,
+      "legacy_candidates": 1,
+      "corrected_candidates": 1,
+      "legacy_pairs": [
+        [
+          50,
+          64
+        ]
+      ],
+      "corrected_pairs": [
+        [
+          50,
+          64
+        ]
+      ]
+    },
+    {
+      "pool": 1,
+      "slot": 9,
+      "hash": "21c67c99be9bea55",
+      "raw_structural": 3,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 2,
+      "slot": 0,
+      "hash": "c031cc97dd01effd",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 2,
+      "slot": 1,
+      "hash": "c646065cfd629b1f",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 2,
+      "slot": 5,
+      "hash": "73aaa829033ad515",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 2,
+      "slot": 6,
+      "hash": "19801793421207b0",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 2,
+      "slot": 7,
+      "hash": "e0b9ef3bddf9e265",
+      "raw_structural": 1,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 2,
+      "slot": 8,
+      "hash": "8724c7d59c7094f2",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 2,
+      "slot": 9,
+      "hash": "518ac834c45208a7",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 3,
+      "slot": 0,
+      "hash": "b864dc35d1e926ae",
+      "raw_structural": 2,
+      "legacy_candidates": 2,
+      "corrected_candidates": 1,
+      "legacy_pairs": [
+        [
+          48,
+          59
+        ],
+        [
+          49,
+          55
+        ]
+      ],
+      "corrected_pairs": [
+        [
+          49,
+          55
+        ]
+      ]
+    },
+    {
+      "pool": 3,
+      "slot": 1,
+      "hash": "9aa2607d72b9eff3",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 3,
+      "slot": 2,
+      "hash": "5deab8ac7affdab4",
+      "raw_structural": 5,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 3,
+      "slot": 3,
+      "hash": "281e4c9c1cd21ea5",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 3,
+      "slot": 4,
+      "hash": "a68179aced2a23a8",
+      "raw_structural": 5,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 3,
+      "slot": 5,
+      "hash": "c933cc78d1170d9d",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 3,
+      "slot": 6,
+      "hash": "43beeb1a6c0af92f",
+      "raw_structural": 3,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 3,
+      "slot": 7,
+      "hash": "39c35e1b882f6b7a",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 3,
+      "slot": 8,
+      "hash": "df23fd41118de599",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 3,
+      "slot": 9,
+      "hash": "efc944130f548cc1",
+      "raw_structural": 4,
+      "legacy_candidates": 1,
+      "corrected_candidates": 1,
+      "legacy_pairs": [
+        [
+          11,
+          21
+        ]
+      ],
+      "corrected_pairs": [
+        [
+          11,
+          21
+        ]
+      ]
+    },
+    {
+      "pool": 4,
+      "slot": 1,
+      "hash": "6f8cf8e7e603ff6c",
+      "raw_structural": 4,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 4,
+      "slot": 3,
+      "hash": "32b604a2e7fe1b91",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 4,
+      "slot": 4,
+      "hash": "237aeacfc8d58e82",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 4,
+      "slot": 5,
+      "hash": "af94533f21880352",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 4,
+      "slot": 6,
+      "hash": "a99f3135a8f07d86",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 4,
+      "slot": 7,
+      "hash": "421e783fd6ed5bd0",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 4,
+      "slot": 8,
+      "hash": "50e0daf5eb8e24f9",
+      "raw_structural": 2,
+      "legacy_candidates": 1,
+      "corrected_candidates": 0,
+      "legacy_pairs": [
+        [
+          43,
+          63
+        ]
+      ],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 5,
+      "slot": 0,
+      "hash": "63ce9b5264a9d83c",
+      "raw_structural": 1,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 5,
+      "slot": 1,
+      "hash": "0eb6c51df36c4d58",
+      "raw_structural": 5,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 5,
+      "slot": 2,
+      "hash": "5913a0b680bfa21c",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 5,
+      "slot": 3,
+      "hash": "d5ae45c5df64af31",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 5,
+      "slot": 4,
+      "hash": "ed5356f353da4ec4",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 5,
+      "slot": 5,
+      "hash": "2dee88bb6176018d",
+      "raw_structural": 1,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 5,
+      "slot": 6,
+      "hash": "eeb86048ae620791",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 5,
+      "slot": 7,
+      "hash": "9b28bc8a42eda230",
+      "raw_structural": 3,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 5,
+      "slot": 8,
+      "hash": "998e199ab80f116c",
+      "raw_structural": 1,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 5,
+      "slot": 9,
+      "hash": "705cc9bbc3350b74",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 6,
+      "slot": 0,
+      "hash": "daa1c8991210c20e",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 6,
+      "slot": 1,
+      "hash": "8635aa9f0270f095",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 6,
+      "slot": 2,
+      "hash": "ba185b16f3468ca9",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 6,
+      "slot": 3,
+      "hash": "050e261edbd43c7c",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 6,
+      "slot": 5,
+      "hash": "3697cc88000abf49",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 6,
+      "slot": 6,
+      "hash": "5d17ea5c1d436f89",
+      "raw_structural": 1,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 6,
+      "slot": 7,
+      "hash": "98d614ca376e1c15",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 6,
+      "slot": 8,
+      "hash": "a6149b54e3fde7b4",
+      "raw_structural": 1,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 6,
+      "slot": 9,
+      "hash": "915edab3ec46d415",
+      "raw_structural": 7,
+      "legacy_candidates": 1,
+      "corrected_candidates": 1,
+      "legacy_pairs": [
+        [
+          13,
+          58
+        ]
+      ],
+      "corrected_pairs": [
+        [
+          13,
+          58
+        ]
+      ]
+    },
+    {
+      "pool": 7,
+      "slot": 1,
+      "hash": "545fcdf620f75fa1",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 7,
+      "slot": 2,
+      "hash": "c4104126b4f16bda",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 7,
+      "slot": 3,
+      "hash": "04a7698d2c4107be",
+      "raw_structural": 2,
+      "legacy_candidates": 1,
+      "corrected_candidates": 0,
+      "legacy_pairs": [
+        [
+          45,
+          58
+        ]
+      ],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 7,
+      "slot": 6,
+      "hash": "3e8b8ceccc945b35",
+      "raw_structural": 9,
+      "legacy_candidates": 2,
+      "corrected_candidates": 2,
+      "legacy_pairs": [
+        [
+          17,
+          70
+        ],
+        [
+          48,
+          55
+        ]
+      ],
+      "corrected_pairs": [
+        [
+          17,
+          70
+        ],
+        [
+          48,
+          55
+        ]
+      ]
+    },
+    {
+      "pool": 7,
+      "slot": 7,
+      "hash": "64d67a97c681a723",
+      "raw_structural": 6,
+      "legacy_candidates": 1,
+      "corrected_candidates": 0,
+      "legacy_pairs": [
+        [
+          33,
+          72
+        ]
+      ],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 7,
+      "slot": 9,
+      "hash": "d1f5a48bf6d2a236",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 8,
+      "slot": 0,
+      "hash": "3a433c19682c7db8",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 8,
+      "slot": 4,
+      "hash": "fb3135eeba063136",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 9,
+      "slot": 0,
+      "hash": "0690ce221ee3d4c5",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 9,
+      "slot": 3,
+      "hash": "f0f820778d0cfdda",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 9,
+      "slot": 4,
+      "hash": "a31e8b5472214944",
+      "raw_structural": 1,
+      "legacy_candidates": 1,
+      "corrected_candidates": 1,
+      "legacy_pairs": [
+        [
+          28,
+          73
+        ]
+      ],
+      "corrected_pairs": [
+        [
+          28,
+          73
+        ]
+      ]
+    },
+    {
+      "pool": 9,
+      "slot": 5,
+      "hash": "604c5c7dc56f8870",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 9,
+      "slot": 6,
+      "hash": "85cffa6ce75a7e7a",
+      "raw_structural": 6,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 9,
+      "slot": 7,
+      "hash": "ac1aea56fad64bf1",
+      "raw_structural": 7,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 9,
+      "slot": 9,
+      "hash": "83a99bd7e5314e8d",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 10,
+      "slot": 0,
+      "hash": "b4692cba9521f418",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 10,
+      "slot": 1,
+      "hash": "71734c1ebb172b20",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 10,
+      "slot": 3,
+      "hash": "bec22712eb727fe0",
+      "raw_structural": 6,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 10,
+      "slot": 5,
+      "hash": "b6e27accac6ae108",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 10,
+      "slot": 6,
+      "hash": "5e0392387e87e0b5",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 10,
+      "slot": 7,
+      "hash": "ab5dc8464d259f06",
+      "raw_structural": 5,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 10,
+      "slot": 8,
+      "hash": "626c8d8f682acb49",
+      "raw_structural": 0,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 11,
+      "slot": 1,
+      "hash": "6589f7741ecea977",
+      "raw_structural": 4,
+      "legacy_candidates": 1,
+      "corrected_candidates": 1,
+      "legacy_pairs": [
+        [
+          46,
+          51
+        ]
+      ],
+      "corrected_pairs": [
+        [
+          46,
+          51
+        ]
+      ]
+    },
+    {
+      "pool": 11,
+      "slot": 3,
+      "hash": "d79bf7fe9e22da24",
+      "raw_structural": 8,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 11,
+      "slot": 4,
+      "hash": "0a4afe6913121ce8",
+      "raw_structural": 1,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 11,
+      "slot": 6,
+      "hash": "ec97ba5e71813735",
+      "raw_structural": 4,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 11,
+      "slot": 7,
+      "hash": "2bec9b7b6d61bc44",
+      "raw_structural": 3,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    },
+    {
+      "pool": 11,
+      "slot": 9,
+      "hash": "e3e3aeafbbe6bfc4",
+      "raw_structural": 2,
+      "legacy_candidates": 0,
+      "corrected_candidates": 0,
+      "legacy_pairs": [],
+      "corrected_pairs": []
+    }
+  ]
+}

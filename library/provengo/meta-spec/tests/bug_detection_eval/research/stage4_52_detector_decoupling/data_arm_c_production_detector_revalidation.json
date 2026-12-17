@@ -1,0 +1,122 @@
+[
+  {
+    "fault": "B2",
+    "pool": 1,
+    "trace_idx": 1,
+    "classification": "DETECTED",
+    "candidates_checked": 1,
+    "results": [
+      {
+        "candidate": {
+          "deleted_book": "BOOK1",
+          "owner": "USER1",
+          "surviving_book": "BOOK2",
+          "surviving_loan_idx": 23,
+          "delete_idx": 29,
+          "read_idx": 30
+        },
+        "verdict": true
+      }
+    ]
+  },
+  {
+    "fault": "B2",
+    "pool": 2,
+    "trace_idx": 3,
+    "classification": "DETECTED",
+    "candidates_checked": 1,
+    "results": [
+      {
+        "candidate": {
+          "deleted_book": "BOOK1",
+          "owner": "USER1",
+          "surviving_book": "BOOK2",
+          "surviving_loan_idx": 22,
+          "delete_idx": 27,
+          "read_idx": 28
+        },
+        "verdict": true
+      }
+    ]
+  },
+  {
+    "fault": "B2",
+    "pool": 4,
+    "trace_idx": 7,
+    "classification": "DETECTED",
+    "candidates_checked": 1,
+    "results": [
+      {
+        "candidate": {
+          "deleted_book": "BOOK1",
+          "owner": "USER1",
+          "surviving_book": "BOOK2",
+          "surviving_loan_idx": 25,
+          "delete_idx": 31,
+          "read_idx": 32
+        },
+        "verdict": true
+      }
+    ]
+  },
+  {
+    "fault": "B3",
+    "pool": 1,
+    "trace_idx": 2,
+    "classification": "DETECTED",
+    "candidates_checked": 1,
+    "results": [
+      {
+        "candidate": {
+          "target": "HOLD2",
+          "buggy_pos": 1,
+          "true_idx": 0,
+          "wrong_victim_if_faulty": "HOLD3",
+          "event_idx": 24,
+          "read_idx": 25
+        },
+        "verdict": true
+      }
+    ]
+  },
+  {
+    "fault": "B3",
+    "pool": 3,
+    "trace_idx": 0,
+    "classification": "DETECTED",
+    "candidates_checked": 1,
+    "results": [
+      {
+        "candidate": {
+          "target": "HOLD2",
+          "buggy_pos": 1,
+          "true_idx": 0,
+          "wrong_victim_if_faulty": "HOLD3",
+          "event_idx": 22,
+          "read_idx": 23
+        },
+        "verdict": true
+      }
+    ]
+  },
+  {
+    "fault": "B3",
+    "pool": 4,
+    "trace_idx": 8,
+    "classification": "DETECTED",
+    "candidates_checked": 1,
+    "results": [
+      {
+        "candidate": {
+          "target": "HOLD2",
+          "buggy_pos": 1,
+          "true_idx": 0,
+          "wrong_victim_if_faulty": "HOLD3",
+          "event_idx": 24,
+          "read_idx": 25
+        },
+        "verdict": true
+      }
+    ]
+  }
+]

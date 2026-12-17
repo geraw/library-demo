@@ -1,0 +1,74 @@
+{
+  "armA_natural_officialR50": {
+    "n": 12,
+    "mean": 5.666666666666667,
+    "median": 5.5,
+    "stdev": 0.9847319278346619,
+    "min": 4,
+    "max": 7,
+    "ci": [
+      5.11,
+      6.22
+    ]
+  },
+  "armC_mixed_officialR50": {
+    "n": 12,
+    "mean": 5.916666666666667,
+    "median": 6.0,
+    "stdev": 0.9962049198956219,
+    "min": 4,
+    "max": 7,
+    "ci": [
+      5.35,
+      6.48
+    ]
+  },
+  "armD_mixed_restR50": {
+    "n": 12,
+    "mean": 10.75,
+    "median": 12.0,
+    "stdev": 2.927145677649443,
+    "min": 6,
+    "max": 14,
+    "ci": [
+      9.09,
+      12.41
+    ]
+  },
+  "armE_mixed_restR50_allmotifs": {
+    "n": 12,
+    "mean": 11.75,
+    "median": 12.5,
+    "stdev": 2.8324419275118906,
+    "min": 5,
+    "max": 14,
+    "ci": [
+      10.15,
+      13.35
+    ]
+  },
+  "armF_random_mixed": {
+    "n": 10,
+    "mean": 6.7,
+    "median": 6.0,
+    "stdev": 3.917198545446024,
+    "min": 0,
+    "max": 12,
+    "ci": [
+      4.27,
+      9.13
+    ]
+  },
+  "armF_random_natural": {
+    "n": 8,
+    "mean": 4.125,
+    "median": 4.0,
+    "stdev": 0.6408699444616557,
+    "min": 3,
+    "max": 5,
+    "ci": [
+      3.68,
+      4.57
+    ]
+  }
+}

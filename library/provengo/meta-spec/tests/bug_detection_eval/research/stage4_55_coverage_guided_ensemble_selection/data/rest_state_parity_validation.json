@@ -1,0 +1,24 @@
+{
+  "n_traces": 50,
+  "confusion": {
+    "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+      "TP": 21,
+      "FP": 0,
+      "FN": 0,
+      "TN": 29
+    },
+    "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+      "TP": 28,
+      "FP": 0,
+      "FN": 0,
+      "TN": 22
+    },
+    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+      "TP": 20,
+      "FP": 0,
+      "FN": 0,
+      "TN": 30
+    }
+  },
+  "disagreements": []
+}

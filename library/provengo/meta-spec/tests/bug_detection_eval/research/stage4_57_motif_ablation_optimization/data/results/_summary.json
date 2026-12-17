@@ -1,0 +1,874 @@
+{
+  "armD2_mixed_restR50_repl": [
+    {
+      "name": "armD2_mixed_restR50_repl_sel0",
+      "detected": [
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 8
+    },
+    {
+      "name": "armD2_mixed_restR50_repl_sel1",
+      "detected": [
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 7
+    },
+    {
+      "name": "armD2_mixed_restR50_repl_sel10",
+      "detected": [
+        "C1",
+        "C3",
+        "F1",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 7
+    },
+    {
+      "name": "armD2_mixed_restR50_repl_sel11",
+      "detected": [
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 8
+    },
+    {
+      "name": "armD2_mixed_restR50_repl_sel2",
+      "detected": [
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 7
+    },
+    {
+      "name": "armD2_mixed_restR50_repl_sel3",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armD2_mixed_restR50_repl_sel4",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armD2_mixed_restR50_repl_sel5",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armD2_mixed_restR50_repl_sel6",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 12
+    },
+    {
+      "name": "armD2_mixed_restR50_repl_sel7",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 14
+    },
+    {
+      "name": "armD2_mixed_restR50_repl_sel8",
+      "detected": [
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 6
+    },
+    {
+      "name": "armD2_mixed_restR50_repl_sel9",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    }
+  ],
+  "armG2_mixed_bestmotifs_repl": [
+    {
+      "name": "armG2_mixed_bestmotifs_repl_sel0",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 14
+    },
+    {
+      "name": "armG2_mixed_bestmotifs_repl_sel1",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 14
+    },
+    {
+      "name": "armG2_mixed_bestmotifs_repl_sel10",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 14
+    },
+    {
+      "name": "armG2_mixed_bestmotifs_repl_sel11",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 14
+    },
+    {
+      "name": "armG2_mixed_bestmotifs_repl_sel2",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 12
+    },
+    {
+      "name": "armG2_mixed_bestmotifs_repl_sel3",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armG2_mixed_bestmotifs_repl_sel4",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armG2_mixed_bestmotifs_repl_sel5",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armG2_mixed_bestmotifs_repl_sel6",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 14
+    },
+    {
+      "name": "armG2_mixed_bestmotifs_repl_sel7",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armG2_mixed_bestmotifs_repl_sel8",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 12
+    },
+    {
+      "name": "armG2_mixed_bestmotifs_repl_sel9",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    }
+  ],
+  "armH_mixed_motifB": [
+    {
+      "name": "armH_mixed_motifB_sel0",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armH_mixed_motifB_sel1",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 12
+    },
+    {
+      "name": "armH_mixed_motifB_sel10",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armH_mixed_motifB_sel11",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armH_mixed_motifB_sel2",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armH_mixed_motifB_sel3",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 14
+    },
+    {
+      "name": "armH_mixed_motifB_sel4",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armH_mixed_motifB_sel5",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armH_mixed_motifB_sel6",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 14
+    },
+    {
+      "name": "armH_mixed_motifB_sel7",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armH_mixed_motifB_sel8",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 12
+    },
+    {
+      "name": "armH_mixed_motifB_sel9",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    }
+  ],
+  "armI_mixed_motifC": [
+    {
+      "name": "armI_mixed_motifC_sel0",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 12
+    },
+    {
+      "name": "armI_mixed_motifC_sel1",
+      "detected": [
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 6
+    },
+    {
+      "name": "armI_mixed_motifC_sel10",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 12
+    },
+    {
+      "name": "armI_mixed_motifC_sel11",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 14
+    },
+    {
+      "name": "armI_mixed_motifC_sel2",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 14
+    },
+    {
+      "name": "armI_mixed_motifC_sel3",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armI_mixed_motifC_sel4",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 12
+    },
+    {
+      "name": "armI_mixed_motifC_sel5",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 12
+    },
+    {
+      "name": "armI_mixed_motifC_sel6",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armI_mixed_motifC_sel7",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    },
+    {
+      "name": "armI_mixed_motifC_sel8",
+      "detected": [
+        "C1",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 6
+    },
+    {
+      "name": "armI_mixed_motifC_sel9",
+      "detected": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "n_detected": 13
+    }
+  ]
+}

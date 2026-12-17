@@ -1,0 +1,334 @@
+{
+  "trace_file": "c:\\Users\\layan\\library-demo\\library\\booking_provengo\\meta-spec\\tests\\phase23_evaluation\\pilot_traces\\diagnostic_pool.json",
+  "mutants": [
+    "M1_resource_slot_removed",
+    "M2_employee_slot_removed",
+    "M3_active_check_inverted",
+    "M4_resource_delete_guard_wrong_fk",
+    "M5_double_cancel_allowed",
+    "M6_cancelled_still_blocks_slot"
+  ],
+  "rows": [
+    {
+      "trace_index": 0,
+      "features": [
+        "APPOINTMENT_BLOCKED_VIA_EMPLOYEE_SLOT_ONLY",
+        "APPOINTMENT_BLOCKED_VIA_INACTIVE_EMPLOYEE",
+        "APPOINTMENT_BLOCKED_VIA_RESOURCE_SLOT_ONLY",
+        "APPOINTMENT_CREATABLE",
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "DELETE_BLOCKED_BY_ACTIVE_APPOINTMENT",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "EMPLOYEE_DOUBLE_BOOKED_ACROSS_RESOURCES",
+        "REASSIGNMENT_AFTER_CANCELLATION",
+        "RESOURCE_DELETE_ELIGIBLE",
+        "RESOURCE_SHARED_BY_COMPETING_EMPLOYEES"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "DETECTED",
+        "M2_employee_slot_removed": "DETECTED",
+        "M3_active_check_inverted": "DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "NOT_DETECTED",
+        "M5_double_cancel_allowed": "NOT_DETECTED",
+        "M6_cancelled_still_blocks_slot": "DETECTED"
+      }
+    },
+    {
+      "trace_index": 1,
+      "features": [
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "RESOURCE_DELETE_ELIGIBLE"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "NOT_DETECTED",
+        "M2_employee_slot_removed": "NOT_DETECTED",
+        "M3_active_check_inverted": "NOT_DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "NOT_DETECTED",
+        "M5_double_cancel_allowed": "NOT_DETECTED",
+        "M6_cancelled_still_blocks_slot": "NOT_DETECTED"
+      }
+    },
+    {
+      "trace_index": 2,
+      "features": [
+        "APPOINTMENT_BLOCKED_VIA_BOTH_SLOTS",
+        "APPOINTMENT_BLOCKED_VIA_INACTIVE_EMPLOYEE",
+        "APPOINTMENT_BLOCKED_VIA_RESOURCE_SLOT_ONLY",
+        "APPOINTMENT_CREATABLE",
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "DELETE_BLOCKED_BY_ACTIVE_APPOINTMENT",
+        "DOUBLE_CANCEL_ATTEMPTED",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "REASSIGNMENT_AFTER_CANCELLATION",
+        "RESOURCE_DELETE_ELIGIBLE",
+        "RESOURCE_SHARED_BY_COMPETING_EMPLOYEES"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "DETECTED",
+        "M2_employee_slot_removed": "NOT_DETECTED",
+        "M3_active_check_inverted": "DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "DETECTED",
+        "M5_double_cancel_allowed": "DETECTED",
+        "M6_cancelled_still_blocks_slot": "DETECTED"
+      }
+    },
+    {
+      "trace_index": 3,
+      "features": [
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "RESOURCE_DELETE_ELIGIBLE"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "NOT_DETECTED",
+        "M2_employee_slot_removed": "NOT_DETECTED",
+        "M3_active_check_inverted": "NOT_DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "NOT_DETECTED",
+        "M5_double_cancel_allowed": "NOT_DETECTED",
+        "M6_cancelled_still_blocks_slot": "NOT_DETECTED"
+      }
+    },
+    {
+      "trace_index": 4,
+      "features": [
+        "APPOINTMENT_BLOCKED_VIA_BOTH_SLOTS",
+        "APPOINTMENT_BLOCKED_VIA_INACTIVE_EMPLOYEE",
+        "APPOINTMENT_BLOCKED_VIA_RESOURCE_SLOT_ONLY",
+        "APPOINTMENT_CREATABLE",
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "DELETE_BLOCKED_BY_ACTIVE_APPOINTMENT",
+        "DOUBLE_CANCEL_ATTEMPTED",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "REASSIGNMENT_AFTER_CANCELLATION",
+        "RESOURCE_DELETE_ELIGIBLE",
+        "RESOURCE_SHARED_BY_COMPETING_EMPLOYEES"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "DETECTED",
+        "M2_employee_slot_removed": "NOT_DETECTED",
+        "M3_active_check_inverted": "DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "DETECTED",
+        "M5_double_cancel_allowed": "DETECTED",
+        "M6_cancelled_still_blocks_slot": "DETECTED"
+      }
+    },
+    {
+      "trace_index": 5,
+      "features": [
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "RESOURCE_DELETE_ELIGIBLE"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "NOT_DETECTED",
+        "M2_employee_slot_removed": "NOT_DETECTED",
+        "M3_active_check_inverted": "NOT_DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "NOT_DETECTED",
+        "M5_double_cancel_allowed": "NOT_DETECTED",
+        "M6_cancelled_still_blocks_slot": "NOT_DETECTED"
+      }
+    },
+    {
+      "trace_index": 6,
+      "features": [
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "RESOURCE_DELETE_ELIGIBLE"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "NOT_DETECTED",
+        "M2_employee_slot_removed": "NOT_DETECTED",
+        "M3_active_check_inverted": "NOT_DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "NOT_DETECTED",
+        "M5_double_cancel_allowed": "NOT_DETECTED",
+        "M6_cancelled_still_blocks_slot": "NOT_DETECTED"
+      }
+    },
+    {
+      "trace_index": 7,
+      "features": [
+        "APPOINTMENT_BLOCKED_VIA_BOTH_SLOTS",
+        "APPOINTMENT_BLOCKED_VIA_EMPLOYEE_SLOT_ONLY",
+        "APPOINTMENT_BLOCKED_VIA_INACTIVE_EMPLOYEE",
+        "APPOINTMENT_BLOCKED_VIA_RESOURCE_SLOT_ONLY",
+        "APPOINTMENT_CREATABLE",
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "DELETE_BLOCKED_BY_ACTIVE_APPOINTMENT",
+        "DOUBLE_CANCEL_ATTEMPTED",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "EMPLOYEE_DOUBLE_BOOKED_ACROSS_RESOURCES",
+        "REASSIGNMENT_AFTER_CANCELLATION",
+        "RESOURCE_DELETE_ELIGIBLE",
+        "RESOURCE_SHARED_BY_COMPETING_EMPLOYEES"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "DETECTED",
+        "M2_employee_slot_removed": "DETECTED",
+        "M3_active_check_inverted": "DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "DETECTED",
+        "M5_double_cancel_allowed": "DETECTED",
+        "M6_cancelled_still_blocks_slot": "DETECTED"
+      }
+    },
+    {
+      "trace_index": 8,
+      "features": [
+        "APPOINTMENT_BLOCKED_VIA_INACTIVE_EMPLOYEE",
+        "APPOINTMENT_CREATABLE",
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "DELETE_BLOCKED_BY_ACTIVE_APPOINTMENT",
+        "DOUBLE_CANCEL_ATTEMPTED",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "RESOURCE_DELETE_ELIGIBLE"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "NOT_DETECTED",
+        "M2_employee_slot_removed": "NOT_DETECTED",
+        "M3_active_check_inverted": "DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "DETECTED",
+        "M5_double_cancel_allowed": "DETECTED",
+        "M6_cancelled_still_blocks_slot": "NOT_DETECTED"
+      }
+    },
+    {
+      "trace_index": 9,
+      "features": [
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "RESOURCE_DELETE_ELIGIBLE"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "NOT_DETECTED",
+        "M2_employee_slot_removed": "NOT_DETECTED",
+        "M3_active_check_inverted": "NOT_DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "NOT_DETECTED",
+        "M5_double_cancel_allowed": "NOT_DETECTED",
+        "M6_cancelled_still_blocks_slot": "NOT_DETECTED"
+      }
+    },
+    {
+      "trace_index": 10,
+      "features": [
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "RESOURCE_DELETE_ELIGIBLE"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "NOT_DETECTED",
+        "M2_employee_slot_removed": "NOT_DETECTED",
+        "M3_active_check_inverted": "NOT_DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "NOT_DETECTED",
+        "M5_double_cancel_allowed": "NOT_DETECTED",
+        "M6_cancelled_still_blocks_slot": "NOT_DETECTED"
+      }
+    },
+    {
+      "trace_index": 11,
+      "features": [
+        "APPOINTMENT_BLOCKED_VIA_BOTH_SLOTS",
+        "APPOINTMENT_BLOCKED_VIA_EMPLOYEE_SLOT_ONLY",
+        "APPOINTMENT_BLOCKED_VIA_INACTIVE_EMPLOYEE",
+        "APPOINTMENT_CREATABLE",
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "DELETE_BLOCKED_BY_ACTIVE_APPOINTMENT",
+        "DOUBLE_CANCEL_ATTEMPTED",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "EMPLOYEE_DOUBLE_BOOKED_ACROSS_RESOURCES",
+        "REASSIGNMENT_AFTER_CANCELLATION",
+        "RESOURCE_DELETE_ELIGIBLE"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "NOT_DETECTED",
+        "M2_employee_slot_removed": "DETECTED",
+        "M3_active_check_inverted": "DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "DETECTED",
+        "M5_double_cancel_allowed": "DETECTED",
+        "M6_cancelled_still_blocks_slot": "DETECTED"
+      }
+    },
+    {
+      "trace_index": 12,
+      "features": [
+        "APPOINTMENT_BLOCKED_VIA_BOTH_SLOTS",
+        "APPOINTMENT_CREATABLE",
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "DELETE_BLOCKED_BY_ACTIVE_APPOINTMENT",
+        "DOUBLE_CANCEL_ATTEMPTED",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "RESOURCE_DELETE_ELIGIBLE"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "NOT_DETECTED",
+        "M2_employee_slot_removed": "NOT_DETECTED",
+        "M3_active_check_inverted": "DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "NOT_DETECTED",
+        "M5_double_cancel_allowed": "DETECTED",
+        "M6_cancelled_still_blocks_slot": "NOT_DETECTED"
+      }
+    },
+    {
+      "trace_index": 13,
+      "features": [
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "RESOURCE_DELETE_ELIGIBLE"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "NOT_DETECTED",
+        "M2_employee_slot_removed": "NOT_DETECTED",
+        "M3_active_check_inverted": "NOT_DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "NOT_DETECTED",
+        "M5_double_cancel_allowed": "NOT_DETECTED",
+        "M6_cancelled_still_blocks_slot": "NOT_DETECTED"
+      }
+    },
+    {
+      "trace_index": 14,
+      "features": [
+        "CUSTOMER_DELETE_ELIGIBLE",
+        "EMPLOYEE_ACTIVE",
+        "EMPLOYEE_DELETE_ELIGIBLE",
+        "RESOURCE_DELETE_ELIGIBLE"
+      ],
+      "results": {
+        "M1_resource_slot_removed": "NOT_DETECTED",
+        "M2_employee_slot_removed": "NOT_DETECTED",
+        "M3_active_check_inverted": "NOT_DETECTED",
+        "M4_resource_delete_guard_wrong_fk": "NOT_DETECTED",
+        "M5_double_cancel_allowed": "NOT_DETECTED",
+        "M6_cancelled_still_blocks_slot": "NOT_DETECTED"
+      }
+    }
+  ],
+  "detection_counts": {
+    "M1_resource_slot_removed": 4,
+    "M2_employee_slot_removed": 3,
+    "M3_active_check_inverted": 7,
+    "M4_resource_delete_guard_wrong_fk": 5,
+    "M5_double_cancel_allowed": 6,
+    "M6_cancelled_still_blocks_slot": 5
+  },
+  "inconclusive_counts": {
+    "M1_resource_slot_removed": 0,
+    "M2_employee_slot_removed": 0,
+    "M3_active_check_inverted": 0,
+    "M4_resource_delete_guard_wrong_fk": 0,
+    "M5_double_cancel_allowed": 0,
+    "M6_cancelled_still_blocks_slot": 0
+  }
+}

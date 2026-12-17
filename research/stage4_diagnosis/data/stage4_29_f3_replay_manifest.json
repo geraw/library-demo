@@ -1,0 +1,86 @@
+{
+  "stage": "4.29",
+  "purpose": "Minimal paired-replay manifest for the 4 F3 activation opportunities surfaced by Stage 4.28's corrected find_f3_candidates. Preparation only -- not executed.",
+  "fault_inventory_version_to_use": "v4_14fault_plus_b3_evidence_2",
+  "finder": "state_fault_adapters.find_f3_candidates (official, corrected Stage 4.28)",
+  "detector": "state_fault_adapters._f3_detected",
+  "entries": [
+    {
+      "trace_id": "TIER2_pool0_slot2",
+      "source_file": "research_analysis/final_optimization/overnight_research_campaign/data/pools/pool_0.json",
+      "trace_index": 2,
+      "full_sha256": "02f33854cea3d88a2670a80ae1172109243d570d1bb7186c8e694059aa45e725",
+      "rest_sha256_16": "3aacc62e192fdf0b",
+      "known_ensembles": [
+        {"file": "research_analysis/final_optimization/overnight_research_campaign/data/evaluations/pool_0/eval_combinedCoverageFunctionV3_ws1BalancedRankingFunction_mink2RankingFunction_mink3RankingFunction_iw2ProfileBRankingFunction.json", "indices": [0,1,2,3,6], "historical_F3_status": "NOT_DETECTED", "historical_cause": "slot_3 (legacy candidate, guard-violated: no prior return) -- slot_2 never replayed for F3", "fault_inventory_version": "v4_14fault_plus_b3 (stale, pre-evidence_2)"},
+        {"file": "research_analysis/final_optimization/overnight_research_campaign/data/evaluations/pool_0/eval_mink5RankingFunction_hy2ProfileBLinearRankingFunction_hy3ProfileALogRankingFunction.json", "indices": [0,2,3,6,7], "historical_F3_status": "NOT_DETECTED", "historical_cause": "same as above -- slot_3 drove the verdict, slot_2 inert"}
+      ],
+      "candidate": {"book": "BOOK2", "deleted_hold": "HOLD10", "read_idx": 46, "filtered": true},
+      "binding_instructions": {
+        "target_hold_placeholder": "HOLD10", "created_at_idx": 24,
+        "note": "id_map['HOLD10'] after healthy/faulty replay resolves to the real backend-assigned hold id; _f3_detected reads this from each arm's own id_map, not a fixed value."
+      },
+      "required_observation": {"read_idx": 46, "method": "GET", "url_suffix": "/holds?q=@{HOLD10}", "compare": "presence of id_map['HOLD10'] in the response body list, healthy vs faulty"},
+      "secondary_observation_available": {"idx": 40, "method": "DELETE", "expected": 404, "note": "between target cancel (34) and read-back (46); independent corroboration only, not a substitute per Stage 4.29 Section 3"},
+      "expected_divergence_if_real": "healthy: hold10 absent from GET /holds?q=@{HOLD10} response; faulty: hold10 still present (mutant fakes the 200 delete without removing it)",
+      "replay_readiness": "READY_FOR_PAIRED_REPLAY"
+    },
+    {
+      "trace_id": "TIER2_pool5_slot2",
+      "source_file": "research_analysis/final_optimization/overnight_research_campaign/data/pools/pool_5.json",
+      "trace_index": 2,
+      "full_sha256": "c3e38bebf24bc57d2aa49bd45b083eb75c7a23ab30448f6b91c2792da588fac7",
+      "rest_sha256_16": "5913a0b680bfa21c",
+      "known_ensembles": [
+        {"file": "research_analysis/final_optimization/overnight_research_campaign/data/evaluations/pool_5/eval_combinedCoverageFunctionV3_ws1BalancedRankingFunction_mink2RankingFunction_iw2ProfileBRankingFunction.json", "indices": [0,1,2,3,8], "historical_F3_status": "NOT_APPLICABLE", "historical_cause": "zero legacy candidates among any of the 5 members"},
+        {"file": "research_analysis/final_optimization/overnight_research_campaign/data/evaluations/pool_5/eval_mink3RankingFunction.json", "indices": [0,1,2,4,8], "historical_F3_status": "NOT_APPLICABLE", "historical_cause": "same"},
+        {"file": "research_analysis/final_optimization/overnight_research_campaign/data/evaluations/pool_5/eval_mink5RankingFunction_hy2ProfileBLinearRankingFunction_hy3ProfileALogRankingFunction.json", "indices": [1,2,4,7,8], "historical_F3_status": "NOT_APPLICABLE", "historical_cause": "same"}
+      ],
+      "candidate": {"book": "BOOK1", "deleted_hold": "HOLD1", "read_idx": 56, "filtered": true},
+      "binding_instructions": {"target_hold_placeholder": "HOLD1", "created_at_idx": 14},
+      "required_observation": {"read_idx": 56, "method": "GET", "url_suffix": "/holds?q=@{HOLD1}", "compare": "presence of id_map['HOLD1'] in response body, healthy vs faulty"},
+      "secondary_observation_available": {"idx": 52, "method": "DELETE", "expected": 404, "note": "between target cancel (49) and read-back (56)"},
+      "expected_divergence_if_real": "healthy: hold1 absent; faulty: hold1 still present",
+      "replay_readiness": "READY_FOR_PAIRED_REPLAY"
+    },
+    {
+      "trace_id": "TIER2_pool7_slot3",
+      "source_file": "research_analysis/final_optimization/overnight_research_campaign/data/pools/pool_7.json",
+      "trace_index": 3,
+      "full_sha256": "88f3d7b8377fdd36ebc657a70a19c8a2ef386a0e410d15e8f24f48672fe74aa3",
+      "rest_sha256_16": "04a7698d2c4107be",
+      "known_ensembles": [
+        {"file": "research_analysis/final_optimization/overnight_research_campaign/data/evaluations/pool_7/eval_combinedCoverageFunctionV3_ws1BalancedRankingFunction_iw2ProfileBRankingFunction.json", "indices": [0,1,2,3,4], "historical_F3_status": "NOT_APPLICABLE"},
+        {"file": "research_analysis/final_optimization/overnight_research_campaign/data/evaluations/pool_7/eval_mink2RankingFunction.json", "indices": [0,1,2,3,6], "historical_F3_status": "NOT_APPLICABLE"},
+        {"file": "research_analysis/final_optimization/overnight_research_campaign/data/evaluations/pool_7/eval_mink3RankingFunction.json", "indices": [0,1,3,6,7], "historical_F3_status": "NOT_APPLICABLE"},
+        {"file": "research_analysis/final_optimization/overnight_research_campaign/data/evaluations/pool_7/eval_mink5RankingFunction_hy2ProfileBLinearRankingFunction_hy3ProfileALogRankingFunction.json", "indices": [0,3,5,6,7], "historical_F3_status": "NOT_APPLICABLE"}
+      ],
+      "candidate": {"book": "BOOK2", "deleted_hold": "HOLD6", "read_idx": 57, "filtered": true},
+      "binding_instructions": {"target_hold_placeholder": "HOLD6", "created_at_idx": 50},
+      "required_observation": {"read_idx": 57, "method": "GET", "url_suffix": "/holds?q=@{HOLD6}", "compare": "presence of id_map['HOLD6'] in response body, healthy vs faulty"},
+      "secondary_observation_available": null,
+      "secondary_observation_note": "a re-DELETE on HOLD6 exists at idx 62 but occurs AFTER the primary read-back (57), not between cancel and read -- less useful as independent corroboration than the other 3 traces",
+      "expected_divergence_if_real": "healthy: hold6 absent; faulty: hold6 still present",
+      "replay_readiness": "READY_FOR_PAIRED_REPLAY"
+    },
+    {
+      "trace_id": "V4_pool1_slot5",
+      "source_file": "research_analysis/ranking_framework_v4/data/pools_v4/pool_1.json",
+      "trace_index": 5,
+      "full_sha256": "96068432e91ea948130bb3edc69faf527c36a728ba6137b964bcdb62fc19efa3",
+      "rest_sha256_16": "4dcf8c7524dcb18b",
+      "known_ensembles": [
+        {"file": "research_analysis/ranking_framework_v4/data/pools_v4/pool_1_eval_A.json", "label": "pool1_A", "indices": [0,1,5,8,9], "historical_F3_status": "NOT_DETECTED", "historical_cause": "slot_1 (legacy candidate, guard-violated: book reloaned between return and cancel) -- slot_5 never replayed for F3"},
+        {"file": "research_analysis/ranking_framework_v4/data/pools_v4/pool_1_eval_C.json", "label": "pool1_C", "indices": [0,1,5,8,9], "historical_F3_status": "NOT_DETECTED", "historical_cause": "same as pool1_A -- identical membership"}
+      ],
+      "candidate": {"book": "BOOK2", "deleted_hold": "HOLD14", "read_idx": 72, "filtered": true},
+      "binding_instructions": {"target_hold_placeholder": "HOLD14", "created_at_idx": 29},
+      "required_observation": {"read_idx": 72, "method": "GET", "url_suffix": "/holds?q=@{HOLD14}", "compare": "presence of id_map['HOLD14'] in response body, healthy vs faulty"},
+      "secondary_observation_available": {"idx": 68, "method": "DELETE", "expected": 404, "note": "between target cancel (61) and read-back (72)"},
+      "expected_divergence_if_real": "healthy: hold14 absent; faulty: hold14 still present",
+      "replay_readiness": "READY_FOR_PAIRED_REPLAY",
+      "note": "pool1_A/pool1_C's historical NOT_DETECTED record remains valid as a true statement about slot_1 under the OLD finder; it is not overwritten or relabeled. Re-evaluating these two ensembles under the corrected finder is recommended as a follow-up, not decided here."
+    }
+  ],
+  "not_executed": true
+}

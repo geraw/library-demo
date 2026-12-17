@@ -1,0 +1,50 @@
+{
+  "A": {
+    "n_traces": 50,
+    "n_traces_with_any_ctrl_event": 40,
+    "per_state_confusion": {
+      "state4": {
+        "true_positive": 21,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 29
+      },
+      "state5": {
+        "true_positive": 28,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 22
+      },
+      "state9": {
+        "true_positive": 20,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 30
+      }
+    }
+  },
+  "B": {
+    "n_traces": 50,
+    "n_traces_with_any_ctrl_event": 50,
+    "per_state_confusion": {
+      "state4": {
+        "true_positive": 34,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 16
+      },
+      "state5": {
+        "true_positive": 31,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 19
+      },
+      "state9": {
+        "true_positive": 28,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 22
+      }
+    }
+  }
+}

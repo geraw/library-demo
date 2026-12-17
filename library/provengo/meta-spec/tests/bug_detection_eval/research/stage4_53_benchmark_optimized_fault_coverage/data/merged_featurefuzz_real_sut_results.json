@@ -1,0 +1,12 @@
+{
+  "n_events": 13,
+  "confirmed_detections": [
+    "C1",
+    "C3"
+  ],
+  "fault_detected": {
+    "C1": true,
+    "C3": true
+  },
+  "infra_errors": []
+}

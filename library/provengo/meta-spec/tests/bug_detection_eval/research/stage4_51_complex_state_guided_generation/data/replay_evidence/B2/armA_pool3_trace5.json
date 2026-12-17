@@ -1,0 +1,2570 @@
+{
+  "fault_id": "B2",
+  "run_label": "armA_pool3_trace5",
+  "n_events": 80,
+  "elapsed_seconds": 2.99,
+  "reachable": false,
+  "healthy_activated": null,
+  "faulty_activated": null,
+  "confirmed_new_real_sut_detection": false,
+  "healthy_evidence": {},
+  "faulty_evidence": {},
+  "healthy_full": {
+    "mode": "baseline",
+    "id_map": {
+      "BOOK1": 480273,
+      "USER1": 832054,
+      "HOLD1": 466127,
+      "BOOK2": 276588,
+      "HOLD2": 240390,
+      "USER2": 321582,
+      "HOLD6": 917712,
+      "BOOK3": 606815,
+      "BOOK4": 344535,
+      "HOLD3": 820038,
+      "HOLD8": 640859
+    },
+    "log": [
+      {
+        "index": 0,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/loans/1000000001/1000000002",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Loan not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 1,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 1000000001,
+            "bookId": 1000000002
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User 1000000001 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 2,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/holds/1000000001",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Hold not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 3,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/users/1000000001",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "User not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 4,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/books",
+          "sent_body": {
+            "title": "Book title 1"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 480273,
+            "title": "Book title 1"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK1": 480273
+          }
+        }
+      },
+      {
+        "index": 5,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 1000000001,
+            "bookId": 480273
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User 1000000001 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 6,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/books/1000000001",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Book not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 7,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/holds",
+          "sent_body": {
+            "userId": 1000000001,
+            "bookId": 1000000002
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User 1000000001 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 8,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/holds",
+          "sent_body": {
+            "userId": 1000000001,
+            "bookId": 480273
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User 1000000001 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 9,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/users",
+          "sent_body": {
+            "name": "User name 1"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 832054,
+            "name": "User name 1"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "USER1": 832054
+          }
+        }
+      },
+      {
+        "index": 10,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 1000000001
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Book 1000000001 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 11,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/holds",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 480273
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 480273,
+            "id": 466127,
+            "userId": 832054
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD1": 466127
+          }
+        }
+      },
+      {
+        "index": 12,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/holds?q=466127",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "bookId": 480273,
+              "id": 466127,
+              "userId": 832054
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 13,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/users/832054",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete user with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 14,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/books/480273?id=1",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "id": 480273,
+            "title": "Book title 1"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 15,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/holds",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 1000000001
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Book 1000000001 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 16,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/holds/466127",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Hold deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 17,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/books",
+          "sent_body": {
+            "title": "Book title 2"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 276588,
+            "title": "Book title 2"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK2": 276588
+          }
+        }
+      },
+      {
+        "index": 18,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/users?q=832054",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "id": 832054,
+              "name": "User name 1"
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 19,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/holds",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 276588
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 276588,
+            "id": 240390,
+            "userId": 832054
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD2": 240390
+          }
+        }
+      },
+      {
+        "index": 20,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/books/276588",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete book with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 21,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/users/832054",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete user with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 22,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/books/276588?id=2",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "id": 276588,
+            "title": "Book title 2"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 23,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 276588
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 276588,
+            "id": 419657,
+            "userId": 832054
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 24,
+        "classification": "ignored_observational",
+        "detail": {
+          "verb": "marker",
+          "value": "LOAN_AND_HOLD_SAME_PAIR"
+        }
+      },
+      {
+        "index": 25,
+        "classification": "ignored_observational",
+        "detail": {
+          "verb": "marker",
+          "value": "LOAN_BLOCKED"
+        }
+      },
+      {
+        "index": 26,
+        "classification": "ignored_observational",
+        "detail": {
+          "verb": "marker",
+          "value": "BOOK_LOANED_WITH_ACTIVE_HOLD"
+        }
+      },
+      {
+        "index": 27,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/books/480273",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Book deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 28,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/loans/832054/276588",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 29,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/holds?q=240390",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "bookId": 276588,
+              "id": 240390,
+              "userId": 832054
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 30,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/holds?q=466127",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 31,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/loans/832054/276588",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Loan not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 32,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 276588
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 276588,
+            "id": 426138,
+            "userId": 832054
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 33,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/users/832054",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete user with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 34,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/books/480273?id=1",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Book not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 35,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/loans/832054/276588",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 36,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/books/276588",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete book with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 37,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 276588
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 276588,
+            "id": 400021,
+            "userId": 832054
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 38,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 276588
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User already has an active loan"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 39,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/books/276588",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete book with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 40,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/books?q=480273",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 41,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/loans?bookId=480273",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 42,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/users/832054",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete user with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 43,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/books?q=276588",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "id": 276588,
+              "title": "Book title 2"
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 44,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/users",
+          "sent_body": {
+            "name": "User name 2"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 321582,
+            "name": "User name 2"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "USER2": 321582
+          }
+        }
+      },
+      {
+        "index": 45,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/holds",
+          "sent_body": {
+            "userId": 321582,
+            "bookId": 276588
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 276588,
+            "id": 917712,
+            "userId": 321582
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD6": 917712
+          }
+        }
+      },
+      {
+        "index": 46,
+        "classification": "ignored_observational",
+        "detail": {
+          "verb": "marker",
+          "value": "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        }
+      },
+      {
+        "index": 47,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 480273
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Book 480273 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 48,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/loans/832054/276588",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 49,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 321582,
+            "bookId": 276588
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 276588,
+            "id": 474514,
+            "userId": 321582
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 50,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/books",
+          "sent_body": {
+            "title": "Book title 3"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 606815,
+            "title": "Book title 3"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK3": 606815
+          }
+        }
+      },
+      {
+        "index": 51,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/loans?userId=832054&bookId=276588",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 52,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 606815
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 606815,
+            "id": 280201,
+            "userId": 832054
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 53,
+        "classification": "ignored_observational",
+        "detail": {
+          "verb": "marker",
+          "value": "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        }
+      },
+      {
+        "index": 54,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 606815
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User already has an active loan"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 55,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/holds/240390",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Hold deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 56,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/loans?userId=321582&bookId=276588",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "bookId": 276588,
+              "id": 474514,
+              "userId": 321582
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 57,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/books",
+          "sent_body": {
+            "title": "Book title 4"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 344535,
+            "title": "Book title 4"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK4": 344535
+          }
+        }
+      },
+      {
+        "index": 58,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/holds",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 606815
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 606815,
+            "id": 820038,
+            "userId": 832054
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD3": 820038
+          }
+        }
+      },
+      {
+        "index": 59,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/books/276588",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete book with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 60,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/loans/832054/606815",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 61,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 321582,
+            "bookId": 276588
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User already has an active loan"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 62,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 344535
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 344535,
+            "id": 741824,
+            "userId": 832054
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 63,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 832054,
+            "bookId": 606815
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User already has an active loan"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 64,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 321582,
+            "bookId": 606815
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User already has an active loan"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 65,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/users/321582",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete user with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 66,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 321582,
+            "bookId": 344535
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User already has an active loan"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 67,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/holds?q=480273",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 68,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/loans/832054/276588",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Loan not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 69,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/loans/832054/344535",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 70,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/holds?q=820038",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "bookId": 606815,
+              "id": 820038,
+              "userId": 832054
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 71,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/loans/832054/606815",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Loan not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 72,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/holds",
+          "sent_body": {
+            "userId": 321582,
+            "bookId": 344535
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 344535,
+            "id": 640859,
+            "userId": 321582
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD8": 640859
+          }
+        }
+      },
+      {
+        "index": 73,
+        "classification": "ignored_observational",
+        "detail": {
+          "verb": "marker",
+          "value": "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        }
+      },
+      {
+        "index": 74,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/loans/321582/276588",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 75,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/users/321582",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete user with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 76,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63512/holds?q=640859",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "bookId": 344535,
+              "id": 640859,
+              "userId": 321582
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 77,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63512/holds/917712",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Hold deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 78,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/loans",
+          "sent_body": {
+            "userId": 321582,
+            "bookId": 1000000002
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Book 1000000002 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 79,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63512/holds",
+          "sent_body": {
+            "userId": 1000000002,
+            "bookId": 276588
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User 1000000002 does not exist"
+          },
+          "infra_error": null
+        }
+      }
+    ],
+    "detection": {
+      "fault_id": "B2",
+      "reachable": false,
+      "activated": null,
+      "detected": false,
+      "note": "no before/after GET /loans pair found",
+      "evidence": {}
+    }
+  },
+  "faulty_full": {
+    "mode": "B2",
+    "id_map": {
+      "BOOK1": 591710,
+      "USER1": 275350,
+      "HOLD1": 709043,
+      "BOOK2": 313627,
+      "HOLD2": 718970,
+      "USER2": 813493,
+      "HOLD6": 121972,
+      "BOOK3": 427737,
+      "BOOK4": 897265,
+      "HOLD3": 674526,
+      "HOLD8": 430379
+    },
+    "log": [
+      {
+        "index": 0,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/loans/1000000001/1000000002",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Loan not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 1,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 1000000001,
+            "bookId": 1000000002
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User 1000000001 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 2,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/holds/1000000001",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Hold not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 3,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/users/1000000001",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "User not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 4,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/books",
+          "sent_body": {
+            "title": "Book title 1"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 591710,
+            "title": "Book title 1"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK1": 591710
+          }
+        }
+      },
+      {
+        "index": 5,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 1000000001,
+            "bookId": 591710
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User 1000000001 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 6,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/books/1000000001",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Book not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 7,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/holds",
+          "sent_body": {
+            "userId": 1000000001,
+            "bookId": 1000000002
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User 1000000001 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 8,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/holds",
+          "sent_body": {
+            "userId": 1000000001,
+            "bookId": 591710
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User 1000000001 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 9,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/users",
+          "sent_body": {
+            "name": "User name 1"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 275350,
+            "name": "User name 1"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "USER1": 275350
+          }
+        }
+      },
+      {
+        "index": 10,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 1000000001
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Book 1000000001 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 11,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/holds",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 591710
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 591710,
+            "id": 709043,
+            "userId": 275350
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD1": 709043
+          }
+        }
+      },
+      {
+        "index": 12,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/holds?q=709043",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "bookId": 591710,
+              "id": 709043,
+              "userId": 275350
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 13,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/users/275350",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete user with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 14,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/books/591710?id=1",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "id": 591710,
+            "title": "Book title 1"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 15,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/holds",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 1000000001
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Book 1000000001 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 16,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/holds/709043",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Hold deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 17,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/books",
+          "sent_body": {
+            "title": "Book title 2"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 313627,
+            "title": "Book title 2"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK2": 313627
+          }
+        }
+      },
+      {
+        "index": 18,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/users?q=275350",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "id": 275350,
+              "name": "User name 1"
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 19,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/holds",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 313627
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 313627,
+            "id": 718970,
+            "userId": 275350
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD2": 718970
+          }
+        }
+      },
+      {
+        "index": 20,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/books/313627",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete book with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 21,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/users/275350",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete user with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 22,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/books/313627?id=2",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "id": 313627,
+            "title": "Book title 2"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 23,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 313627
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 313627,
+            "id": 658611,
+            "userId": 275350
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 24,
+        "classification": "ignored_observational",
+        "detail": {
+          "verb": "marker",
+          "value": "LOAN_AND_HOLD_SAME_PAIR"
+        }
+      },
+      {
+        "index": 25,
+        "classification": "ignored_observational",
+        "detail": {
+          "verb": "marker",
+          "value": "LOAN_BLOCKED"
+        }
+      },
+      {
+        "index": 26,
+        "classification": "ignored_observational",
+        "detail": {
+          "verb": "marker",
+          "value": "BOOK_LOANED_WITH_ACTIVE_HOLD"
+        }
+      },
+      {
+        "index": 27,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/books/591710",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Book deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 28,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/loans/275350/313627",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 29,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/holds?q=718970",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "bookId": 313627,
+              "id": 718970,
+              "userId": 275350
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 30,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/holds?q=709043",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 31,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/loans/275350/313627",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Loan not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 32,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 313627
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 313627,
+            "id": 798599,
+            "userId": 275350
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 33,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/users/275350",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete user with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 34,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/books/591710?id=1",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Book not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 35,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/loans/275350/313627",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 36,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/books/313627",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete book with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 37,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 313627
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 313627,
+            "id": 795693,
+            "userId": 275350
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 38,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 313627
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User already has an active loan"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 39,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/books/313627",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete book with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 40,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/books?q=591710",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 41,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/loans?bookId=591710",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 42,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/users/275350",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete user with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 43,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/books?q=313627",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "id": 313627,
+              "title": "Book title 2"
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 44,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/users",
+          "sent_body": {
+            "name": "User name 2"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 813493,
+            "name": "User name 2"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "USER2": 813493
+          }
+        }
+      },
+      {
+        "index": 45,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/holds",
+          "sent_body": {
+            "userId": 813493,
+            "bookId": 313627
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 313627,
+            "id": 121972,
+            "userId": 813493
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD6": 121972
+          }
+        }
+      },
+      {
+        "index": 46,
+        "classification": "ignored_observational",
+        "detail": {
+          "verb": "marker",
+          "value": "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        }
+      },
+      {
+        "index": 47,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 591710
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Book 591710 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 48,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/loans/275350/313627",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 49,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 813493,
+            "bookId": 313627
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 313627,
+            "id": 638220,
+            "userId": 813493
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 50,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/books",
+          "sent_body": {
+            "title": "Book title 3"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 427737,
+            "title": "Book title 3"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK3": 427737
+          }
+        }
+      },
+      {
+        "index": 51,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/loans?userId=275350&bookId=313627",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 52,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 427737
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 427737,
+            "id": 982788,
+            "userId": 275350
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 53,
+        "classification": "ignored_observational",
+        "detail": {
+          "verb": "marker",
+          "value": "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        }
+      },
+      {
+        "index": 54,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 427737
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User already has an active loan"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 55,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/holds/718970",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Hold deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 56,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/loans?userId=813493&bookId=313627",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "bookId": 313627,
+              "id": 638220,
+              "userId": 813493
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 57,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/books",
+          "sent_body": {
+            "title": "Book title 4"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 897265,
+            "title": "Book title 4"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK4": 897265
+          }
+        }
+      },
+      {
+        "index": 58,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/holds",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 427737
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 427737,
+            "id": 674526,
+            "userId": 275350
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD3": 674526
+          }
+        }
+      },
+      {
+        "index": 59,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/books/313627",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete book with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 60,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/loans/275350/427737",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 61,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 813493,
+            "bookId": 313627
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User already has an active loan"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 62,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 897265
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 897265,
+            "id": 459203,
+            "userId": 275350
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 63,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 275350,
+            "bookId": 427737
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User already has an active loan"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 64,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 813493,
+            "bookId": 427737
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User already has an active loan"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 65,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/users/813493",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete user with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 66,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 813493,
+            "bookId": 897265
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User already has an active loan"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 67,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/holds?q=591710",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 68,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/loans/275350/313627",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Loan not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 69,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/loans/275350/897265",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 70,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/holds?q=674526",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "bookId": 427737,
+              "id": 674526,
+              "userId": 275350
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 71,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/loans/275350/427737",
+          "sent_body": null,
+          "actual_status": 404,
+          "actual_body": {
+            "error": "Loan not found"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 72,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/holds",
+          "sent_body": {
+            "userId": 813493,
+            "bookId": 897265
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 897265,
+            "id": 430379,
+            "userId": 813493
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD8": 430379
+          }
+        }
+      },
+      {
+        "index": 73,
+        "classification": "ignored_observational",
+        "detail": {
+          "verb": "marker",
+          "value": "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        }
+      },
+      {
+        "index": 74,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/loans/813493/313627",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 75,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/users/813493",
+          "sent_body": null,
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Cannot delete user with active loans or holds"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 76,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:63589/holds?q=430379",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "bookId": 897265,
+              "id": 430379,
+              "userId": 813493
+            }
+          ],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 77,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:63589/holds/121972",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Hold deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 78,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/loans",
+          "sent_body": {
+            "userId": 813493,
+            "bookId": 1000000002
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "Book 1000000002 does not exist"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 79,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:63589/holds",
+          "sent_body": {
+            "userId": 1000000002,
+            "bookId": 313627
+          },
+          "actual_status": 400,
+          "actual_body": {
+            "error": "User 1000000002 does not exist"
+          },
+          "infra_error": null
+        }
+      }
+    ],
+    "detection": {
+      "fault_id": "B2",
+      "reachable": false,
+      "activated": null,
+      "detected": false,
+      "note": "no before/after GET /loans pair found",
+      "evidence": {}
+    }
+  }
+}

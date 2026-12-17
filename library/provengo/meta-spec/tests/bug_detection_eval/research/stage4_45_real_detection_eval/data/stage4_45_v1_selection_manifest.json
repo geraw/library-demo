@@ -1,0 +1,839 @@
+{
+  "evaluator_note": "Stage 4.45 Section 4 -- selection via the ACTUAL live ensemble-code.js combinedCoverageFunctionV3, loaded verbatim via vm, not score_expansion.js's separate seven/advanced reimplementation.",
+  "ensemble_code_js_path": "C:/Users/layan/library-demo/library/provengo/meta-spec/ensemble-code.js",
+  "ensemble_code_js_sha256": "eec42d41228071fd2f361a5c89dae2d2e9d94687cf1416583937de97b56b1d25",
+  "state_features": [
+    "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+    "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+  ],
+  "ctd_universe_size": 26,
+  "generated_at": "2026-12-08T17:32:35.333Z",
+  "pools": [
+    {
+      "pool_id": "stage1_6_13_natural_pool_00",
+      "cohort": "stage1_6_13",
+      "pool_sha256": "94cfd111a19a6fce507e2cea28fd2aaadfa4c24f6397ae0be3ab31830a473b2b",
+      "num_traces": 10,
+      "num_candidate_memberships": 64,
+      "selected_indices": [
+        0,
+        2,
+        3,
+        7,
+        8
+      ],
+      "selected_score": 71.41828681564114,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 2,
+      "per_trace_state_features": [
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        []
+      ]
+    },
+    {
+      "pool_id": "stage1_6_13_natural_pool_01",
+      "cohort": "stage1_6_13",
+      "pool_sha256": "f67070efbe3fc5f2906e4876342b813293ff61ce1cbbc91806fb4cb99988f787",
+      "num_traces": 10,
+      "num_candidate_memberships": 64,
+      "selected_indices": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "selected_score": 79.94148005679757,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 1,
+      "per_trace_state_features": [
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        []
+      ]
+    },
+    {
+      "pool_id": "stage1_6_13_natural_pool_02",
+      "cohort": "stage1_6_13",
+      "pool_sha256": "66cacddfc12a7b8143e2055b86cbf333e34e9f1ff5b261c042d55571b186b537",
+      "num_traces": 10,
+      "num_candidate_memberships": 64,
+      "selected_indices": [
+        2,
+        3,
+        4,
+        5,
+        9
+      ],
+      "selected_score": 81.63740669506545,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 3,
+      "per_trace_state_features": [
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      ]
+    },
+    {
+      "pool_id": "stage1_6_13_natural_pool_03",
+      "cohort": "stage1_6_13",
+      "pool_sha256": "6bd8f9c2a824b654f57f53d7e647e8f47477e0d6f4ea0e6ac1567ed4db7d4f9b",
+      "num_traces": 10,
+      "num_candidate_memberships": 64,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "selected_score": 75.79018714896944,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 4,
+      "per_trace_state_features": [
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "pool_id": "stage1_6_13_natural_pool_04",
+      "cohort": "stage1_6_13",
+      "pool_sha256": "a503938cdd2994e4cdad60e6615cff98dd4aa74559199bec52c54c20cc6bec06",
+      "num_traces": 10,
+      "num_candidate_memberships": 64,
+      "selected_indices": [
+        3,
+        5,
+        6,
+        7,
+        9
+      ],
+      "selected_score": 71.41828681564114,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 1,
+      "per_trace_state_features": [
+        [],
+        [],
+        [],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "pool_id": "stage1_6_13_natural_pool_05",
+      "cohort": "stage1_6_13",
+      "pool_sha256": "4bd86caf56824d3a36bb34c380b358b33759c548fb046ceeec61ee2aba7969ea",
+      "num_traces": 10,
+      "num_candidate_memberships": 64,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "selected_score": 62.89509357448472,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 28,
+      "per_trace_state_features": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "pool_id": "stage1_6_13_natural_pool_06",
+      "cohort": "stage1_6_13",
+      "pool_sha256": "5c6d34f161cbee8671299b39f04dcd8a3bc8cb2ce8f0cd6bc6ab4c533b7db490",
+      "num_traces": 10,
+      "num_candidate_memberships": 64,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "selected_score": 73.11421345390903,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 2,
+      "per_trace_state_features": [
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "pool_id": "stage1_6_13_natural_pool_07",
+      "cohort": "stage1_6_13",
+      "pool_sha256": "df84037efc5ad4f4d3b3e58cdf262280aa3b7e29d7a88c62e61d417130c4d898",
+      "num_traces": 10,
+      "num_candidate_memberships": 64,
+      "selected_indices": [
+        1,
+        2,
+        4,
+        5,
+        8
+      ],
+      "selected_score": 73.11421345390903,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 3,
+      "per_trace_state_features": [
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        []
+      ]
+    },
+    {
+      "pool_id": "stage1_6_13_natural_pool_08",
+      "cohort": "stage1_6_13",
+      "pool_sha256": "800788a46609f0d31473ab510ffdae2927cde4462f43f1a15e4d653ffd61c750",
+      "num_traces": 10,
+      "num_candidate_memberships": 64,
+      "selected_indices": [
+        0,
+        2,
+        4,
+        7,
+        9
+      ],
+      "selected_score": 77.8658336028835,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 7,
+      "per_trace_state_features": [
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        [],
+        [],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      ]
+    },
+    {
+      "pool_id": "stage1_6_13_natural_pool_09",
+      "cohort": "stage1_6_13",
+      "pool_sha256": "eb1b856b9623ca032f3e98801e6e7032a9e47c9c3b312eed1f9793a672791153",
+      "num_traces": 10,
+      "num_candidate_memberships": 64,
+      "selected_indices": [
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "selected_score": 73.11421345390903,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 2,
+      "per_trace_state_features": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "pool_id": "stage1_6_13_natural_pool_10",
+      "cohort": "stage1_6_13",
+      "pool_sha256": "5b67ac27844abce397852e55ea6a89b71bc62d5c880df5dfbdcdc09789071529",
+      "num_traces": 10,
+      "num_candidate_memberships": 64,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        5,
+        8
+      ],
+      "selected_score": 73.11421345390903,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 9,
+      "per_trace_state_features": [
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        []
+      ]
+    },
+    {
+      "pool_id": "stage1_6_13_natural_pool_11",
+      "cohort": "stage1_6_13",
+      "pool_sha256": "92dc9955e939c956ead7664d940690c5a7c58079eca93ad868c49487cd0ad06a",
+      "num_traces": 10,
+      "num_candidate_memberships": 64,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        4,
+        9
+      ],
+      "selected_score": 77.8658336028835,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 3,
+      "per_trace_state_features": [
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      ]
+    },
+    {
+      "pool_id": "stage2_9_batch_01_d80",
+      "cohort": "stage2_9",
+      "pool_sha256": "3fffaa01da48b29870798e080679c6d10e444eaee4068d1f4ed24bb327831160",
+      "num_traces": 8,
+      "num_candidate_memberships": 56,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "selected_score": 66.66666666666666,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 10,
+      "per_trace_state_features": [
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      ]
+    },
+    {
+      "pool_id": "stage2_9_batch_02_d120",
+      "cohort": "stage2_9",
+      "pool_sha256": "62c0c4e55716225a436f542b776cef1eaa23eb1c707a738b587fe0c51d3a185b",
+      "num_traces": 8,
+      "num_candidate_memberships": 56,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "selected_score": 66.66666666666666,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 20,
+      "per_trace_state_features": [
+        [],
+        [],
+        [],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "pool_id": "stage2_9_batch_03_d120",
+      "cohort": "stage2_9",
+      "pool_sha256": "5bc1b5065ab4c3f459b2672c1d0278982dfd7f37f53b2c62971fe1a648fa2fc4",
+      "num_traces": 5,
+      "num_candidate_memberships": 1,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "selected_score": 73.11421345390903,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 1,
+      "per_trace_state_features": [
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      ]
+    },
+    {
+      "pool_id": "stage2_9_batch_04_d80",
+      "cohort": "stage2_9",
+      "pool_sha256": "7385480721f000a488bebe6c3c4e07f51c97b599a41c7125cbfa872608cef04b",
+      "num_traces": 7,
+      "num_candidate_memberships": 21,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "selected_score": 75.79018714896944,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 2,
+      "per_trace_state_features": [
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "pool_id": "stage3_0_batch_01_d80",
+      "cohort": "stage3_0_replication",
+      "pool_sha256": "b54c0343d8bb98d8be177c7ee108635fa68ba1e12978aba58f8583120b4db1c4",
+      "num_traces": 5,
+      "num_candidate_memberships": 1,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "selected_score": 62.89509357448472,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 1,
+      "per_trace_state_features": [
+        [],
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        []
+      ]
+    },
+    {
+      "pool_id": "stage3_0_batch_02_d120",
+      "cohort": "stage3_0_replication",
+      "pool_sha256": "8508f7044e9d1c30c9f9beab382b45539b34e24bb201b11324429650987913ee",
+      "num_traces": 5,
+      "num_candidate_memberships": 1,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "selected_score": 66.66666666666666,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 1,
+      "per_trace_state_features": [
+        [],
+        [],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      ]
+    },
+    {
+      "pool_id": "stage3_0_batch_03_d120",
+      "cohort": "stage3_0_replication",
+      "pool_sha256": "cdf8d9ac1f4ac5dd75c9431d41cf53b3951ed3a7b3bf3c18eb7fdd92df58a64d",
+      "num_traces": 8,
+      "num_candidate_memberships": 56,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "selected_score": 73.11421345390903,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 10,
+      "per_trace_state_features": [
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [],
+        [
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ]
+      ]
+    },
+    {
+      "pool_id": "stage3_0_batch_04_d80",
+      "cohort": "stage3_0_replication",
+      "pool_sha256": "92c1acc62a43f48b91cba3d6cf3443dc38c781a6214d81562caf41a3a14cc907",
+      "num_traces": 8,
+      "num_candidate_memberships": 56,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "selected_score": 66.66666666666666,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 20,
+      "per_trace_state_features": [
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ]
+      ]
+    },
+    {
+      "pool_id": "stage3_0_batch_05_d80",
+      "cohort": "stage3_0_replication",
+      "pool_sha256": "c35acda392d0644061afaf7838f64fb420b32cc5565ede74a1c594efa9cf644f",
+      "num_traces": 8,
+      "num_candidate_memberships": 56,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "selected_score": 75.18985990782309,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 4,
+      "per_trace_state_features": [
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS"
+        ]
+      ]
+    },
+    {
+      "pool_id": "stage3_0_batch_06_d120",
+      "cohort": "stage3_0_replication",
+      "pool_sha256": "82503164edec96c6c1bffb7117e1f4d5d6914bb470ed2d72d486be521078b6b3",
+      "num_traces": 6,
+      "num_candidate_memberships": 6,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "selected_score": 62.89509357448472,
+      "selected_state_features_hit": 2,
+      "selected_ctd_percent": 100,
+      "tie_count": 5,
+      "per_trace_state_features": [
+        [],
+        [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  ]
+}

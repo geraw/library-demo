@@ -1,0 +1,160 @@
+{
+  "_read_only_note": "Compiled from existing reports only. No replay was run, no file outside research/stage4_diagnosis was modified. null/\"unknown\" means the cited sources do not say, not that the answer is negative.",
+  "_key_sources": [
+    "full_15_fault_reassessment/05_FAULT_ACTIVATION_ANALYSIS.md",
+    "full_15_fault_reassessment/03_ORACLE_VALIDATION_REPORT.md",
+    "full_15_fault_reassessment/B2_ACTIVATION_INVESTIGATION.md",
+    "full_15_fault_reassessment/STAGE_3_5_B2_INTEGRATION.md",
+    "full_15_fault_reassessment/STAGE_3_6_B3_LEGITIMATE_TRACE_INVESTIGATION.md",
+    "full_15_fault_reassessment/B4_B5_B6_INTEGRATION_REPORT.md",
+    "full_15_fault_reassessment/C1_COUNTING_RECONCILIATION.md",
+    "ALL_FAULTS_REACHABILITY_REPORT.md",
+    "ranking_framework_v3/src/state_fault_adapters.py",
+    "stage1_6_recovery/scripts/diagnostic_evaluator.py, pilot.py (F3 finder/guard-gap category)"
+  ],
+  "faults": {
+    "B1": {
+      "natural_opportunity": true,
+      "enriched_only": false,
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": "yes, per 05_FAULT_ACTIVATION_ANALYSIS.md's carried-forward claim that all 10 generically-evaluable faults were detected at least once in Phase 2-9 real-replay history; not independently re-verified bit-for-bit this pass",
+      "most_common_missing_precondition": "none identified; generic status-code oracle, PROVEN_REACHED 16/16",
+      "complete_vs_partial_note": "complete opportunity; no finder/guard distinction applies (status-code-only oracle, no precondition-shape finder)"
+    },
+    "B2": {
+      "natural_opportunity": false,
+      "enriched_only": true,
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": false,
+      "most_common_missing_precondition": "a genuine 3-book handoff cycle (b1->b2->b3->b2), each retirement witnessed by a hold and each re-loan performed by a DIFFERENT user; the original 2-user symmetric cross can never satisfy this ('retired[userId] != u' guard in add_loan forbids the same user from closing their own cycle)",
+      "complete_vs_partial_note": "two distinct eras: (1) original find_b2_candidates matched a WRONG shape (2-user cross) that can never activate the mutation -- a partial/incorrect pattern match, silently producing false NOT_DETECTED/NOT_APPLICABLE rather than a real negative; (2) corrected b2_generalized_adapter.py (Stage 3.5) matches the real, complete 3-book shape correctly (unit-tested, corpus-validated) but found 0/620 natural occurrences in the full existing trace corpus. The scripted positive control (b2_three_book_chain.py, 17 events) is a complete, confirmed activation, but was never run through the standard pool/ensemble evaluator -- it is a standalone live-SUT script, not a pool trace."
+    },
+    "B3": {
+      "natural_opportunity": false,
+      "enriched_only": true,
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": "confirmed as legitimate, accepted REST/API usage throughout (every expectedResponseCodes constraint satisfied); NOT independently re-confirmed at the Provengo-model-generation (BProgramRunner/ESS) level for this specific second mechanism -- ALL_FAULTS_REACHABILITY_REPORT.md's B3 PROVEN_REACHED (10/10) tested the FIRST, now-disproven delete_hold mechanism, not the second delete_loan/pending_repairs mechanism Stage 3.6 found. Whether the real model's own event-selection can generate the validated 23-event sequence is UNVERIFIED -- flagged, not assumed.",
+      "historical_detected_evidence_exists": false,
+      "most_common_missing_precondition": "the specific pin/unpin/repin/unpin interleaving across 2 users with an intervening unrelated hold deletion that stales a superseded pending_repairs snapshot before it gets wrongly reapplied; 0/1573 scanned traces contain this choreography",
+      "complete_vs_partial_note": "see the dedicated B3 discrepancy item below -- two sequential, textually distinct mechanisms were investigated (delete_hold branch: proven real but structurally self-defeating/self-healing; delete_loan/pending_repairs branch: proven real and exploitable). The finder/detector for the second mechanism is unit-tested and regression-clean (0/13 mismatches vs. prior saved results), so there is no partial-match ambiguity left for B3 -- the sole remaining gap is that no real pool contains the shape, and the one validated candidate trace was never spliced into a real pool (raw-recording pool-file format not reverse-engineered)."
+    },
+    "B4": {
+      "natural_opportunity": "unknown at corpus scale -- NOT_APPLICABLE on the only 2 real ensembles checked (regression test), but no full-corpus scan (like B2's 620-trace or B3's 1573-trace scan) was reported for B4",
+      "enriched_only": "at minimum, yes (scripted positive control confirmed); whether it ALSO occurs naturally is unknown, not scanned",
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": "yes for the scripted control (live SUT, real divergence, validate_b456_controls.py); no for any pool/ensemble replay (both tested real ensembles returned NOT_APPLICABLE)",
+      "most_common_missing_precondition": "a filtered GET /loans issued while a lease cache entry is specifically 'dirty' (after recreating the loan, before its refresh is consumed) -- a precise timing requirement, not a missing entity/relationship",
+      "complete_vs_partial_note": "finder/detector exist, are unit-tested, and passed positive+negative+applicability controls against a live SUT -- a complete, correctly-built opportunity detector. No evidence yet either way on whether natural sampling ever produces this timing by chance at corpus scale."
+    },
+    "B5": {
+      "natural_opportunity": "unknown at corpus scale (same caveat as B4 -- only 2 ensembles checked, both NOT_APPLICABLE)",
+      "enriched_only": "at minimum, yes; naturally-occurring rate unscanned",
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": "yes for the scripted control; no for any pool/ensemble replay (both tested ensembles NOT_APPLICABLE)",
+      "most_common_missing_precondition": "a third, distinct user-book pair's own add_loan call to populate pair_forward[pair]['user_side']/['book_side'] before the recreate -- the mutation's own loop never updates a pair's own entry, so a bystander interaction is structurally required",
+      "complete_vs_partial_note": "same as B4: complete, control-validated detector; corpus-scale natural occurrence rate unknown, not assumed absent or present."
+    },
+    "B6": {
+      "natural_opportunity": "unknown at corpus scale (same caveat as B4/B5)",
+      "enriched_only": "at minimum, yes; naturally-occurring rate unscanned",
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": "yes for the scripted control; no for any pool/ensemble replay (both tested ensembles NOT_APPLICABLE)",
+      "most_common_missing_precondition": "one holder leasing two books with a delete in between, using TWO separate borrowers -- the original scripted sequence's bug (one user with two simultaneous loans) was itself rejected by the SUT's own business rule (400), a false precondition failure now fixed by using two borrowers",
+      "complete_vs_partial_note": "same as B4/B5: complete, control-validated detector; corpus-scale natural occurrence rate unknown."
+    },
+    "F1": {
+      "natural_opportunity": true,
+      "enriched_only": false,
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": "yes, per 05_FAULT_ACTIVATION_ANALYSIS.md's carried-forward claim (see B1); not independently re-verified this pass",
+      "most_common_missing_precondition": "none identified; generic status-code oracle, PROVEN_REACHED 5/5",
+      "complete_vs_partial_note": "complete opportunity; status-code-only oracle"
+    },
+    "F2": {
+      "natural_opportunity": true,
+      "enriched_only": false,
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": "yes, per carried-forward claim (see B1); not independently re-verified this pass",
+      "most_common_missing_precondition": "none identified beyond needing a POST /holds completion with a wrong-value bookId field; PROVEN_REACHED 9/9",
+      "complete_vs_partial_note": "complete opportunity"
+    },
+    "F3": {
+      "natural_opportunity": "yes, at least partially -- but see the documented finder/guard-gap distinction",
+      "enriched_only": false,
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": "yes, per carried-forward claim (see B1); not independently re-verified this pass",
+      "most_common_missing_precondition": "a finder-matched book/hold/loan shape (>=2 holds while a loan was active, loan deleted, one hold deleted) where the ACTUAL hold-deletion-before-read ordering the stricter trigger guard (f3_trigger_deletions, stage1_6_recovery/scripts/diagnostic_evaluator.py) requires does not hold -- produces a documented 'F3 finder/guard gap' category (NOT_EVALUATED), distinct from both DETECTED and a clean absence of opportunity",
+      "complete_vs_partial_note": "THE clearest documented complete-vs-partial split found in this pass for any fault: find_f3_candidates (ranking_framework_v3/src/state_fault_adapters.py) returns a candidate on a superficial shape match; the diagnostic-layer guard separately confirms whether the deletion genuinely precedes the read at the right index. A finder hit without the guard passing is a partial pattern match, not a complete opportunity, and must be reported as NOT_EVALUATED, never folded into NOT_DETECTED."
+    },
+    "F4": {
+      "natural_opportunity": true,
+      "enriched_only": false,
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": "yes, per carried-forward claim (see B1); not independently re-verified this pass",
+      "most_common_missing_precondition": "none for activation itself, PROVEN_REACHED 6/6 -- but F4 carries a SEPARATE, already-diagnosed data-quality defect (an 'UnmappedIdError') that produces spurious REPLAY_ERROR on some generated traces; this is an evaluation-reliability issue, not an opportunity/activation issue, and must not be conflated with the two",
+      "complete_vs_partial_note": "opportunity is complete when reached; the REPLAY_ERROR issue is a distinct reliability concern, documented in 05_FAULT_ACTIVATION_ANALYSIS.md section 5"
+    },
+    "F5": {
+      "natural_opportunity": true,
+      "enriched_only": false,
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": "yes, per carried-forward claim (see B1); not independently re-verified this pass",
+      "most_common_missing_precondition": "none identified beyond needing a POST /holds completion with a wrong-value userId field; PROVEN_REACHED 5/5",
+      "complete_vs_partial_note": "complete opportunity"
+    },
+    "F6": {
+      "natural_opportunity": true,
+      "enriched_only": false,
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": "yes, per carried-forward claim (see B1); not independently re-verified this pass",
+      "most_common_missing_precondition": "none identified; generic status-code oracle, PROVEN_REACHED 6/6",
+      "complete_vs_partial_note": "complete opportunity; status-code-only oracle"
+    },
+    "C1": {
+      "natural_opportunity": "structurally yes (two independent concurrent loans is a cheap, PROVEN_REACHED 6/6 shape), but see the striking empirical null below",
+      "enriched_only": false,
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": false,
+      "most_common_missing_precondition": "not explained in any report read this pass -- C1_COUNTING_RECONCILIATION.md documents the non-detection fact (0/110 historical cells) but does not diagnose WHY natural traces fail to trigger a DETECTED verdict despite the precondition being structurally common; this is reported here as a genuine open question, not guessed",
+      "complete_vs_partial_note": "C1's oracle/finder is validated and wired, and the shape it needs is common and cheap to reach -- yet it has NEVER been recorded DETECTED in any of the 110 real-replay cells checked in Phase 6 (the largest single body of real-replay evidence reviewed in this pass). This is a strong, specific candidate symptom of an OBSERVATION or SELECTION limitation (the oracle's exact read -- an unfiltered GET /loans count >=2 -- may rarely coincide with the right ensemble membership, or the natural traces that reach the precondition may not also contain the right follow-up read), not a reachability problem."
+    },
+    "C3": {
+      "natural_opportunity": true,
+      "enriched_only": false,
+      "scripted_positive_control_confirmed": true,
+      "model_observation_exists": true,
+      "historical_detected_evidence_exists": "yes, per carried-forward claim (see B1); not independently re-verified this pass",
+      "most_common_missing_precondition": "none identified beyond needing book #3 created after book #2's deletion with a stale title/id comparison; PROVEN_REACHED 4/4",
+      "complete_vs_partial_note": "complete opportunity"
+    },
+    "C2": {
+      "natural_opportunity": false,
+      "enriched_only": false,
+      "scripted_positive_control_confirmed": "not applicable by design -- C2 has no oracle (fault_oracles.py has no check_C2 entry) and is never counted",
+      "model_observation_exists": false,
+      "historical_detected_evidence_exists": false,
+      "most_common_missing_precondition": "structurally excluded: the model's UserBook.CanCreateHold ctx.bthread spawns exactly once per (user,book) pair and is never offered a second time for an already-held pair, confirmed via a live Provengo-model probe reaching NATURAL BProgram termination (not a budget cutoff) -- STRUCTURALLY_UNREACHABLE_WITH_EVIDENCE, the strongest reachability classification used anywhere in this corpus",
+      "complete_vs_partial_note": "out of scope per explicit instruction; not further investigated this pass beyond confirming it remains permanently NOT_APPLICABLE and is correctly excluded from every count"
+    }
+  },
+  "b3_discrepancy": {
+    "summary": "Two textually separate 'mode==B3' branches exist in mutants.py's hold/loan handlers. The FIRST (inside delete_hold, line ~162) was the originally hypothesized trigger -- rigorously proven, via a real instrumented-scratch-copy diagnostic outside the repo, to be structurally self-defeating: rebuild_positions() unconditionally re-syncs a non-pinned user's position on every request, so the 'stale pos' precondition the mutation checks for can never actually exist when the gate is open. This mechanism is empirically DEAD, not merely unconfirmed. The SECOND, independent branch (inside delete_loan/pending_repairs, lines ~150-154) was found later (Stage 3.6) by re-reading the full handler rather than assuming Stage 3.5's analysis of the first branch was exhaustive. It is a genuine, exploitable corruption path: a pin/unpin/repin/unpin interleaving across 2 users, with an intervening unrelated hold deletion, causes a SUPERSEDED pending-repair snapshot to be wrongly reapplied over a just-correctly-rebuilt position in the same request. This was confirmed with a real 23-event sequence against both live healthy and faulty SUT processes (divergence observed, negative control with the trigger step removed confirmed zero divergence), then generalized into a corpus-scannable finder/detector (b3_deferred_repair_adapter.py), unit-tested against the known sequence, and wired into the v4 generic pipeline with 0/13 regression mismatches against prior results.",
+    "what_remains_unresolved": [
+      "The validated 23-event candidate trace (data/b3_deferred_repair_candidate_trace.json) has never been incorporated into any real, shared candidate pool. It was not spliced into e.g. ranking_framework_v4/data/pools_v4/pool_1.json because those pool files are raw Provengo `sample` recordings paired with a separate extraction-index file, and reverse-engineering that format to hand-insert a trace safely was explicitly judged out of scope for the investigating task, left to 'whichever stage formally freezes the 15-fault experimental protocol' -- i.e. left to Stage 4.",
+      "Corpus-wide, the second mechanism's shape has 0/1573 natural occurrences -- the same situation as B2's 0/620. B3 is therefore structurally unable to report anything other than NOT_APPLICABLE on every pool that exists today.",
+      "Unlike B2/B4/B5/B6, the second B3 mechanism's 23-event sequence was validated as legitimate REST/API usage against the live SUT, but was NOT independently re-confirmed as generatable by the real Provengo model's own event-selection semantics (BProgramRunner/ESS) the way B2's corrected 3-book-chain sequence and B4/B5/B6's sequences were in ALL_FAULTS_REACHABILITY_REPORT.md. The existing PROVEN_REACHED(10/10) entry for B3 in that report tested the FIRST, now-dead mechanism -- it provides no evidence about the second mechanism's model-level reachability. This is a genuine, previously-undisclosed gap being surfaced here, not resolved."
+    ]
+  }
+}

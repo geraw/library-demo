@@ -1,0 +1,80 @@
+{
+  "samples": [
+    {
+      "pool_id": "stage1_6_13_natural_pool_00",
+      "indices": [
+        0,
+        2,
+        3,
+        7,
+        8
+      ],
+      "historical_version": "v4_14fault_plus_b3_evidence_2",
+      "historical_detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "current_version": "v4_14fault_plus_b3_evidence_2_b2_success_gated",
+      "current_detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "match": true
+    },
+    {
+      "pool_id": "stage1_6_13_natural_pool_05",
+      "indices": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "historical_version": "v4_14fault_plus_b3_evidence_2",
+      "historical_detected": [
+        "F1",
+        "F5"
+      ],
+      "current_version": "v4_14fault_plus_b3_evidence_2_b2_success_gated",
+      "current_detected": [
+        "F1",
+        "F5"
+      ],
+      "match": true
+    },
+    {
+      "pool_id": "stage2_9_batch_01_d80",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "historical_version": "v4_14fault_plus_b3_evidence_2",
+      "historical_detected": [
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "current_version": "v4_14fault_plus_b3_evidence_2_b2_success_gated",
+      "current_detected": [],
+      "match": false
+    }
+  ],
+  "all_match": false,
+  "note": "Only a SAMPLE of the 22 historical Arm A ensembles was re-run (real-SUT cost bound). Stage 4.52.1's structural scan already found 0 B2/B3 candidates across the full Arm A/B natural+motif-guided corpus (100 traces) -- the only code path the version-bumping fix touches -- so the remaining 19 historical results are treated as compatible by that independent structural evidence, not re-run here.",
+  "root_cause_investigation_stage2_9_batch_01_d80": {
+    "reproducible_not_transient": true,
+    "retry_result": "identical REPLAY_ERROR pattern on retry -- not flaky infra",
+    "isolated_per_trace_test": "trace index 3 of this pool (len=75) fails in TOTAL ISOLATION against netbox_gitea healthy SUT with UnmappedIdError: Unmapped placeholder referenced: USER3 at event 39 of 75; traces 0,1,2,7 all replay cleanly alone",
+    "root_cause": "genuine pre-existing forward-reference defect in this historical pool trace: event 39 (GET /loans?userId=@{USER3}&bookId=@{BOOK1}, expectedResponseCodes=[200]) reads a placeholder for a user that is not created until event 63 (POST /users, Create User 3) -- i.e. the trace references an entity 24 events before creating it. Not introduced by this stage; not related to the B2/B3 success-gating fix.",
+    "conclusion": "the current evaluators strict, fail-closed replay (UnmappedIdError -> REPLAY_ERROR, never silently skipped) is the correct, safe response to this malformed trace -- it refuses to fabricate a verdict from an unresolvable reference, consistent with this very stages own Part 5 instruction (do not treat incomplete evaluations as negatives). The historical Stage 4.45 detected=[F1,F4,F5,F6] verdict for this exact ensemble was most likely produced by an older, more permissive replay mechanism that did not hard-fail on this specific malformed read, or by a code path that happened not to require event 39 to resolve for its own candidate set at that time -- not independently confirmed which, since that older codes exact behavior was not preserved to test against.",
+    "scope_of_this_finding": "this is evidence of a DIFFERENT compatibility risk than the B2/B3 argument covers: trace-generation ordering defects in older pools, independent of fault-inventory-version. It does NOT retroactively invalidate the 2/3 samples that DID match exactly (pool_00, pool_05), and it does not mean the B2/B3 structural-scan argument is wrong -- it means that argument alone is insufficient to guarantee ALL 22 historical results reproduce exactly; this one concrete counterexample is now documented rather than silently assumed away."
+  }
+}

@@ -1,0 +1,4130 @@
+{
+  "1_0": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [],
+    "M3": [],
+    "M4": [],
+    "M5": [
+      {
+        "index": 6,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 14,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 50,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      }
+    ],
+    "N2": [],
+    "N3": [],
+    "C1": []
+  },
+  "1_1": {
+    "REFERENCE": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: BOOK4'"
+      }
+    ],
+    "M1": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: BOOK4'"
+      }
+    ],
+    "M2": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: BOOK4'"
+      }
+    ],
+    "M3": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: BOOK4'"
+      }
+    ],
+    "M4": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: BOOK4'"
+      }
+    ],
+    "M5": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: BOOK4'"
+      }
+    ],
+    "N2": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: BOOK4'"
+      }
+    ],
+    "N3": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: BOOK4'"
+      }
+    ],
+    "C1": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: BOOK4'"
+      }
+    ]
+  },
+  "1_2": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [],
+    "M3": [],
+    "M4": [],
+    "M5": [],
+    "N2": [
+      {
+        "index": 13,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 17,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER1}/@{BOOK1}"
+      },
+      {
+        "index": 18,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 21,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 24,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK1}"
+      },
+      {
+        "index": 26,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 45,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 72,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 75,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "N3": [],
+    "C1": []
+  },
+  "1_3": {
+    "REFERENCE": [],
+    "M1": [
+      {
+        "index": 25,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 29,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK3}"
+      },
+      {
+        "index": 47,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK3}"
+      },
+      {
+        "index": 48,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 61,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 72,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      },
+      {
+        "index": 73,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      }
+    ],
+    "M2": [
+      {
+        "index": 74,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      }
+    ],
+    "M3": [
+      {
+        "index": 79,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      }
+    ],
+    "M4": [],
+    "M5": [
+      {
+        "index": 18,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 23,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 36,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 38,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 41,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      },
+      {
+        "index": 42,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      },
+      {
+        "index": 49,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 52,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 60,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 65,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK2}"
+      }
+    ],
+    "N2": [
+      {
+        "index": 68,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK2}"
+      }
+    ],
+    "N3": [],
+    "C1": []
+  },
+  "1_4": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [
+      {
+        "index": 54,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 55,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 66,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD11}"
+      },
+      {
+        "index": 74,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "M3": [],
+    "M4": [],
+    "M5": [
+      {
+        "index": 17,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 25,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 27,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 28,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 35,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER1}/@{BOOK2}"
+      },
+      {
+        "index": 36,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 38,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 40,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      },
+      {
+        "index": 44,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 46,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      }
+    ],
+    "N2": [
+      {
+        "index": 27,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 39,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER1}/@{BOOK2}"
+      },
+      {
+        "index": 40,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      },
+      {
+        "index": 44,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 46,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      }
+    ],
+    "N3": [
+      {
+        "index": 66,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD11}"
+      },
+      {
+        "index": 70,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD11}"
+      }
+    ],
+    "C1": []
+  },
+  "1_5": {
+    "REFERENCE": [],
+    "M1": [
+      {
+        "index": 55,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 59,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 60,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      },
+      {
+        "index": 69,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 74,
+        "expected": [
+          400
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      },
+      {
+        "index": 78,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 79,
+        "expected": [
+          400
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      }
+    ],
+    "M2": [
+      {
+        "index": 76,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      }
+    ],
+    "M3": [],
+    "M4": [
+      {
+        "index": 69,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "M5": [
+      {
+        "index": 15,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 37,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 51,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 77,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK3}"
+      }
+    ],
+    "N2": [],
+    "N3": [
+      {
+        "index": 53,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD7}"
+      },
+      {
+        "index": 63,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD7}"
+      }
+    ],
+    "C1": []
+  },
+  "1_6": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD4'"
+      }
+    ],
+    "M3": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD4'"
+      }
+    ],
+    "M4": [],
+    "M5": [
+      {
+        "index": 43,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 54,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 56,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 66,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 72,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      },
+      {
+        "index": 75,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 78,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "N2": [],
+    "N3": [],
+    "C1": []
+  },
+  "1_7": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [],
+    "M3": [
+      {
+        "index": 51,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 54,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 55,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD9}"
+      },
+      {
+        "index": 67,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 69,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 70,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK1}"
+      },
+      {
+        "index": 77,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD5}"
+      }
+    ],
+    "M4": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD5'"
+      }
+    ],
+    "M5": [
+      {
+        "index": 7,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 8,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 18,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 67,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 70,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK1}"
+      }
+    ],
+    "N2": [],
+    "N3": [
+      {
+        "index": 41,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD6}"
+      },
+      {
+        "index": 47,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD6}"
+      },
+      {
+        "index": 65,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD10}"
+      }
+    ],
+    "C1": []
+  },
+  "1_8": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [],
+    "M3": [],
+    "M4": [],
+    "M5": [
+      {
+        "index": 20,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 26,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 31,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 32,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 51,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      },
+      {
+        "index": 57,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 62,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      },
+      {
+        "index": 77,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "N2": [
+      {
+        "index": 53,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER4}/@{BOOK3}"
+      },
+      {
+        "index": 67,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "N3": [],
+    "C1": []
+  },
+  "1_9": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [],
+    "M3": [],
+    "M4": [],
+    "M5": [
+      {
+        "index": 2,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 9,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 14,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 46,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 65,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 67,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER4}/@{BOOK2}"
+      },
+      {
+        "index": 68,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 72,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER4}/@{BOOK2}"
+      },
+      {
+        "index": 74,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "N2": [
+      {
+        "index": 68,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 73,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER4}/@{BOOK2}"
+      },
+      {
+        "index": 74,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "N3": [],
+    "C1": []
+  },
+  "2_0": {
+    "REFERENCE": [],
+    "M1": [
+      {
+        "index": 48,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 63,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 75,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK3}"
+      }
+    ],
+    "M2": [],
+    "M3": [],
+    "M4": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD11'"
+      }
+    ],
+    "M5": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD15'"
+      }
+    ],
+    "N2": [
+      {
+        "index": 61,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK3}"
+      },
+      {
+        "index": 63,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "N3": [
+      {
+        "index": 73,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD15}"
+      },
+      {
+        "index": 78,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD16}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD8}"
+      }
+    ],
+    "C1": []
+  },
+  "2_1": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [
+      {
+        "index": 56,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      },
+      {
+        "index": 60,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK3}"
+      },
+      {
+        "index": 68,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD15}"
+      }
+    ],
+    "M3": [
+      {
+        "index": 60,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK3}"
+      },
+      {
+        "index": 68,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD15}"
+      }
+    ],
+    "M4": [],
+    "M5": [
+      {
+        "index": 16,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 38,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 62,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 74,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "N2": [
+      {
+        "index": 64,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER4}/@{BOOK3}"
+      }
+    ],
+    "N3": [],
+    "C1": []
+  },
+  "2_2": {
+    "REFERENCE": [],
+    "M1": [
+      {
+        "index": 74,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "M2": [],
+    "M3": [
+      {
+        "index": 65,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK3}"
+      },
+      {
+        "index": 76,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD7}"
+      }
+    ],
+    "M4": [],
+    "M5": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD10'"
+      }
+    ],
+    "N2": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD6'"
+      }
+    ],
+    "N3": [
+      {
+        "index": 44,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD6}"
+      },
+      {
+        "index": 45,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD6}"
+      }
+    ],
+    "C1": []
+  },
+  "2_3": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [
+      {
+        "index": 48,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 58,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 62,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD12}"
+      },
+      {
+        "index": 65,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER3}/@{BOOK4}"
+      }
+    ],
+    "M3": [
+      {
+        "index": 44,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      },
+      {
+        "index": 48,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 58,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 62,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD12}"
+      },
+      {
+        "index": 65,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER3}/@{BOOK4}"
+      }
+    ],
+    "M4": [],
+    "M5": [
+      {
+        "index": 54,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 58,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 65,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER3}/@{BOOK4}"
+      },
+      {
+        "index": 74,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "N2": [
+      {
+        "index": 42,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 47,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER3}/@{BOOK3}"
+      },
+      {
+        "index": 50,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK3}"
+      },
+      {
+        "index": 58,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 65,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER3}/@{BOOK4}"
+      },
+      {
+        "index": 76,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK3}"
+      }
+    ],
+    "N3": [
+      {
+        "index": 62,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD12}"
+      },
+      {
+        "index": 66,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD12}"
+      }
+    ],
+    "C1": []
+  },
+  "2_4": {
+    "REFERENCE": [],
+    "M1": [
+      {
+        "index": 18,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 27,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 30,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      },
+      {
+        "index": 35,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 69,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "M2": [
+      {
+        "index": 53,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 65,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD10}"
+      },
+      {
+        "index": 69,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      }
+    ],
+    "M3": [],
+    "M4": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD10'"
+      }
+    ],
+    "M5": [],
+    "N2": [
+      {
+        "index": 60,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 62,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 69,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 74,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 75,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER3}/@{BOOK1}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "N3": [
+      {
+        "index": 65,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD10}"
+      },
+      {
+        "index": 69,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "C1": []
+  },
+  "2_5": {
+    "REFERENCE": [],
+    "M1": [
+      {
+        "index": 19,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 27,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 32,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK3}"
+      },
+      {
+        "index": 33,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 47,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      },
+      {
+        "index": 62,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK3}"
+      },
+      {
+        "index": 72,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 73,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "M2": [
+      {
+        "index": 74,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      }
+    ],
+    "M3": [
+      {
+        "index": 42,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      },
+      {
+        "index": 45,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD2}"
+      },
+      {
+        "index": 47,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      }
+    ],
+    "M4": [],
+    "M5": [],
+    "N2": [
+      {
+        "index": 72,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      }
+    ],
+    "N3": [
+      {
+        "index": 29,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD1}"
+      },
+      {
+        "index": 36,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD1}"
+      },
+      {
+        "index": 72,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 73,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "C1": []
+  },
+  "2_6": {
+    "REFERENCE": [],
+    "M1": [
+      {
+        "index": 34,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 57,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 64,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER4}/@{BOOK2}"
+      }
+    ],
+    "M2": [
+      {
+        "index": 78,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "M3": [
+      {
+        "index": 71,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "M4": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD6'"
+      }
+    ],
+    "M5": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD1'"
+      }
+    ],
+    "N2": [
+      {
+        "index": 77,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER4}/@{BOOK2}"
+      }
+    ],
+    "N3": [
+      {
+        "index": 46,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD1}"
+      },
+      {
+        "index": 49,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD1}"
+      }
+    ],
+    "C1": []
+  },
+  "2_7": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [],
+    "M3": [],
+    "M4": [],
+    "M5": [
+      {
+        "index": 12,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 21,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 29,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK1}"
+      },
+      {
+        "index": 30,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 34,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK1}"
+      },
+      {
+        "index": 37,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 51,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 54,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 56,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 63,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 64,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 67,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 68,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 73,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "N2": [
+      {
+        "index": 30,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 35,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK1}"
+      },
+      {
+        "index": 37,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 51,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 54,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 64,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 67,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      }
+    ],
+    "N3": [],
+    "C1": []
+  },
+  "2_8": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [
+      {
+        "index": 31,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 32,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD1}"
+      },
+      {
+        "index": 39,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      }
+    ],
+    "M3": [],
+    "M4": [
+      {
+        "index": 70,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "M5": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD12'"
+      }
+    ],
+    "N2": [
+      {
+        "index": 33,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER1}/@{BOOK1}"
+      },
+      {
+        "index": 39,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 50,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 59,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 66,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      }
+    ],
+    "N3": [
+      {
+        "index": 76,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD12}"
+      }
+    ],
+    "C1": []
+  },
+  "2_9": {
+    "REFERENCE": [],
+    "M1": [
+      {
+        "index": 55,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 78,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "M2": [
+      {
+        "index": 36,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 51,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 56,
+        "expected": [
+          400
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 57,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 69,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD5}"
+      },
+      {
+        "index": 71,
+        "expected": [
+          400
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      }
+    ],
+    "M3": [
+      {
+        "index": 18,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 31,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 36,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 46,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER3}/@{BOOK1}"
+      },
+      {
+        "index": 51,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 56,
+        "expected": [
+          400
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 57,
+        "expected": [
+          400
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 69,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD5}"
+      },
+      {
+        "index": 71,
+        "expected": [
+          400
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      }
+    ],
+    "M4": [],
+    "M5": [
+      {
+        "index": 12,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 20,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 24,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK2}"
+      },
+      {
+        "index": 51,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "N2": [
+      {
+        "index": 28,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK2}"
+      },
+      {
+        "index": 30,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      },
+      {
+        "index": 34,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      },
+      {
+        "index": 49,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 51,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 53,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 63,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER3}/@{BOOK1}"
+      }
+    ],
+    "N3": [
+      {
+        "index": 69,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD5}"
+      }
+    ],
+    "C1": []
+  },
+  "3_0": {
+    "REFERENCE": [],
+    "M1": [
+      {
+        "index": 29,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 52,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 69,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 72,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 74,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK2}"
+      }
+    ],
+    "M2": [
+      {
+        "index": 37,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 46,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 47,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 60,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK2}"
+      },
+      {
+        "index": 63,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD11}"
+      },
+      {
+        "index": 67,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 72,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 77,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK2}"
+      }
+    ],
+    "M3": [
+      {
+        "index": 35,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 38,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD1}"
+      },
+      {
+        "index": 52,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 74,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      }
+    ],
+    "M4": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD11'"
+      }
+    ],
+    "M5": [
+      {
+        "index": 48,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 77,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      }
+    ],
+    "N2": [
+      {
+        "index": 72,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "N3": [
+      {
+        "index": 63,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD11}"
+      },
+      {
+        "index": 68,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD15}"
+      },
+      {
+        "index": 70,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD11}"
+      },
+      {
+        "index": 77,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      }
+    ],
+    "C1": []
+  },
+  "3_1": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [],
+    "M3": [],
+    "M4": [],
+    "M5": [],
+    "N2": [
+      {
+        "index": 40,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK2}"
+      },
+      {
+        "index": 41,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 44,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 46,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      },
+      {
+        "index": 47,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 79,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      }
+    ],
+    "N3": [
+      {
+        "index": 30,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD6}"
+      },
+      {
+        "index": 32,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD6}"
+      },
+      {
+        "index": 41,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 44,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 46,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      },
+      {
+        "index": 47,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 67,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 79,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK2}"
+      }
+    ],
+    "C1": []
+  },
+  "3_2": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [
+      {
+        "index": 67,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER4}"
+      },
+      {
+        "index": 70,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD15}"
+      }
+    ],
+    "M3": [],
+    "M4": [],
+    "M5": [
+      {
+        "index": 11,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 23,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 39,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      }
+    ],
+    "N2": [
+      {
+        "index": 68,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      },
+      {
+        "index": 75,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 77,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER4}/@{BOOK4}"
+      },
+      {
+        "index": 78,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      }
+    ],
+    "N3": [],
+    "C1": []
+  },
+  "3_3": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [],
+    "M3": [],
+    "M4": [],
+    "M5": [
+      {
+        "index": 59,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 65,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 66,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      }
+    ],
+    "N2": [],
+    "N3": [],
+    "C1": []
+  },
+  "3_4": {
+    "REFERENCE": [],
+    "M1": [
+      {
+        "index": 48,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 64,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      }
+    ],
+    "M2": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD12'"
+      }
+    ],
+    "M3": [],
+    "M4": [
+      {
+        "index": 60,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "M5": [
+      {
+        "index": 7,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 10,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 14,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 67,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "N2": [],
+    "N3": [
+      {
+        "index": 40,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD7}"
+      },
+      {
+        "index": 74,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD11}"
+      },
+      {
+        "index": 75,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 79,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD11}"
+      }
+    ],
+    "C1": []
+  },
+  "3_5": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [],
+    "M3": [],
+    "M4": [],
+    "M5": [
+      {
+        "index": 15,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 16,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 30,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 77,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      }
+    ],
+    "N2": [
+      {
+        "index": 26,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER1}/@{BOOK1}"
+      },
+      {
+        "index": 27,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 36,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 56,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      }
+    ],
+    "N3": [],
+    "C1": []
+  },
+  "3_6": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [],
+    "M3": [],
+    "M4": [],
+    "M5": [
+      {
+        "index": 21,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 24,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 28,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 36,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 47,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 53,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 56,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 64,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 68,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER4}/@{BOOK4}"
+      },
+      {
+        "index": 71,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      },
+      {
+        "index": 76,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      }
+    ],
+    "N2": [
+      {
+        "index": 70,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER4}/@{BOOK4}"
+      },
+      {
+        "index": 71,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      },
+      {
+        "index": 76,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      }
+    ],
+    "N3": [],
+    "C1": []
+  },
+  "3_7": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [
+      {
+        "index": 63,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 64,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD12}"
+      },
+      {
+        "index": 69,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      }
+    ],
+    "M3": [
+      {
+        "index": 60,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      },
+      {
+        "index": 63,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 64,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD12}"
+      },
+      {
+        "index": 69,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 72,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      }
+    ],
+    "M4": [],
+    "M5": [
+      {
+        "index": 19,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 29,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 44,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      },
+      {
+        "index": 65,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 69,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 74,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      }
+    ],
+    "N2": [
+      {
+        "index": 50,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 56,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 58,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 61,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK4}"
+      },
+      {
+        "index": 72,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      }
+    ],
+    "N3": [],
+    "C1": []
+  },
+  "3_8": {
+    "REFERENCE": [],
+    "M1": [],
+    "M2": [],
+    "M3": [
+      {
+        "index": 33,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      },
+      {
+        "index": 35,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 39,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD8}"
+      },
+      {
+        "index": 40,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK4}"
+      },
+      {
+        "index": 47,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      }
+    ],
+    "M4": [],
+    "M5": [
+      {
+        "index": 54,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 56,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 66,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 69,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 70,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 73,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER3}"
+      },
+      {
+        "index": 74,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      }
+    ],
+    "N2": [
+      {
+        "index": 43,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER2}/@{BOOK4}"
+      },
+      {
+        "index": 47,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      },
+      {
+        "index": 50,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 52,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK4}"
+      },
+      {
+        "index": 69,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      },
+      {
+        "index": 74,
+        "expected": [
+          404
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/users/@{USER2}"
+      }
+    ],
+    "N3": [
+      {
+        "index": 39,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD8}"
+      },
+      {
+        "index": 41,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/holds/@{HOLD8}"
+      }
+    ],
+    "C1": []
+  },
+  "3_9": {
+    "REFERENCE": [],
+    "M1": [
+      {
+        "index": 61,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/loans"
+      }
+    ],
+    "M2": [
+      {
+        "index": 75,
+        "expected": [
+          400
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/users/@{USER1}"
+      }
+    ],
+    "M3": [
+      {
+        "error": "UnmappedIdError: 'Unmapped placeholder: HOLD4'"
+      }
+    ],
+    "M4": [
+      {
+        "index": 47,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 62,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 73,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/holds"
+      }
+    ],
+    "M5": [],
+    "N2": [
+      {
+        "index": 20,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 29,
+        "expected": [
+          200
+        ],
+        "actual": 400,
+        "method": "DELETE",
+        "path": "/books/@{BOOK1}"
+      },
+      {
+        "index": 49,
+        "expected": [
+          400
+        ],
+        "actual": 201,
+        "method": "POST",
+        "path": "/holds"
+      },
+      {
+        "index": 55,
+        "expected": [
+          200
+        ],
+        "actual": 404,
+        "method": "DELETE",
+        "path": "/loans/@{USER1}/@{BOOK2}"
+      },
+      {
+        "index": 69,
+        "expected": [
+          201
+        ],
+        "actual": 400,
+        "method": "POST",
+        "path": "/loans"
+      },
+      {
+        "index": 74,
+        "expected": [
+          404
+        ],
+        "actual": 200,
+        "method": "DELETE",
+        "path": "/loans/@{USER1}/@{BOOK1}"
+      }
+    ],
+    "N3": [],
+    "C1": []
+  }
+}

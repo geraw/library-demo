@@ -1,0 +1,23 @@
+{
+  "production_pools_pool_0_to_11": {
+    "total_possible_cells": 1680,
+    "cells_with_true_per_trace_identity_evidence": 0,
+    "cells_with_ensemble_aggregate_only_evidence": 0,
+    "cells_with_ensemble_VERDICT_ONLY_evidence": 0,
+    "note": "TIER2 production-pool evidence is ensemble-verdict-only (not even an aggregate trace_status_count), so no cell in the strict 12x10x14 trace-level matrix has a direct per-trace value. What exists instead is per-(pool,tested-5-subset,fault) verdicts: 52 ensemble-level data points across 12 pools, each covering 14 faults = 728 (ensemble, fault) verdicts total, out of 252*12*14 = 42336 possible (ensemble, fault) cells."
+  },
+  "tier1_non_production_pools": {
+    "pools": [
+      "stage1_6_13_natural_pool_01",
+      "stage1_6_13_natural_pool_07",
+      "stage1_6_13_natural_pool_08",
+      "stage1_6_13_natural_pool_11",
+      "stage2_9_batch_03_d120",
+      "stage3_0_batch_06_d120"
+    ],
+    "ensembles_with_real_trace_status_counts": 12,
+    "note": "Aggregate trace_status_counts exist here (real counts, not just a verdict), but no per-trace identity (no replay_diagnostics) in any of them."
+  },
+  "replay_diagnostics_found_anywhere": 0,
+  "conclusion": "A true trace x fault matrix (one row per trace, one column per fault, real identity-linked cells) could not be built for ANY pool from existing evidence. The schema supports it (replay_diagnostics / valid_diagnostics in replay_protocol.py) but no stored result file anywhere in the repo (131 ReplayCache entries + 49 preflight_records + full_15_fault_reassessment/data's regression/select files) actually populates it."
+}

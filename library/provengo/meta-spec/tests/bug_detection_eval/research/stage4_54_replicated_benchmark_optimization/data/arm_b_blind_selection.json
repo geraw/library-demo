@@ -1,0 +1,22 @@
+{
+  "population_size": 58,
+  "n_combinations_searched": 4582116,
+  "best_combo_indices": [
+    1,
+    8,
+    9,
+    15,
+    19
+  ],
+  "best_combo_provenance": [
+    "NATURAL_arm_a_pool_1_trace_1",
+    "NATURAL_arm_a_pool_1_trace_8",
+    "NATURAL_arm_a_pool_1_trace_9",
+    "NATURAL_arm_a_pool_2_trace_5",
+    "NATURAL_arm_a_pool_2_trace_9"
+  ],
+  "state": 1.0,
+  "parameter": 1.0,
+  "combined": 100.0,
+  "seeded_traces_in_blind_pick": []
+}

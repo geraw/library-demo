@@ -1,0 +1,194 @@
+[
+  {
+    "data": {
+      "lib": "REST",
+      "method": "POST",
+      "url": "http://localhost:0/users",
+      "parameters": {
+        "id": 1,
+        "description": "Create: User 1"
+      },
+      "expectedResponseCodes": [
+        201
+      ],
+      "body": "{\"name\": \"User1\"}"
+    }
+  },
+  {
+    "data": {
+      "lib": "REST",
+      "method": "POST",
+      "url": "http://localhost:0/users",
+      "parameters": {
+        "id": 2,
+        "description": "Create: User 2"
+      },
+      "expectedResponseCodes": [
+        201
+      ],
+      "body": "{\"name\": \"User2\"}"
+    }
+  },
+  {
+    "data": {
+      "lib": "REST",
+      "method": "POST",
+      "url": "http://localhost:0/books",
+      "parameters": {
+        "id": 1,
+        "description": "Create: Book 1"
+      },
+      "expectedResponseCodes": [
+        201
+      ],
+      "body": "{\"title\": \"Book1\"}"
+    }
+  },
+  {
+    "data": {
+      "lib": "REST",
+      "method": "POST",
+      "url": "http://localhost:0/books",
+      "parameters": {
+        "id": 2,
+        "description": "Create: Book 2"
+      },
+      "expectedResponseCodes": [
+        201
+      ],
+      "body": "{\"title\": \"Book2\"}"
+    }
+  },
+  {
+    "data": {
+      "lib": "REST",
+      "method": "POST",
+      "url": "http://localhost:0/loans",
+      "parameters": {
+        "userId": 1,
+        "bookId": 1,
+        "description": "Create: Loan 1/1"
+      },
+      "expectedResponseCodes": [
+        201
+      ],
+      "body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+    }
+  },
+  {
+    "data": {
+      "lib": "REST",
+      "method": "POST",
+      "url": "http://localhost:0/loans",
+      "parameters": {
+        "userId": 2,
+        "bookId": 2,
+        "description": "Create: Loan 2/2"
+      },
+      "expectedResponseCodes": [
+        201
+      ],
+      "body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK2}\"}"
+    }
+  },
+  {
+    "data": {
+      "lib": "REST",
+      "method": "GET",
+      "url": "http://localhost:0/loans",
+      "parameters": {
+        "userId": "@{USER1}",
+        "description": "Verify: loans filtered read"
+      },
+      "expectedResponseCodes": [
+        200
+      ]
+    }
+  },
+  {
+    "data": {
+      "lib": "REST",
+      "method": "GET",
+      "url": "http://localhost:0/loans",
+      "parameters": {
+        "description": "Verify: loans filtered read"
+      },
+      "expectedResponseCodes": [
+        200
+      ]
+    }
+  },
+  {
+    "data": {
+      "lib": "REST",
+      "method": "POST",
+      "url": "http://localhost:0/books",
+      "parameters": {
+        "id": 101,
+        "description": "Create: Book 101"
+      },
+      "expectedResponseCodes": [
+        201
+      ],
+      "body": "{\"title\": \"Book101\"}"
+    }
+  },
+  {
+    "data": {
+      "lib": "REST",
+      "method": "POST",
+      "url": "http://localhost:0/books",
+      "parameters": {
+        "id": 102,
+        "description": "Create: Book 102"
+      },
+      "expectedResponseCodes": [
+        201
+      ],
+      "body": "{\"title\": \"Book102\"}"
+    }
+  },
+  {
+    "data": {
+      "lib": "REST",
+      "method": "DELETE",
+      "url": "http://localhost:0/books/@{BOOK101}",
+      "parameters": {
+        "id": 101,
+        "description": "Delete: Book 101"
+      },
+      "expectedResponseCodes": [
+        200
+      ]
+    }
+  },
+  {
+    "data": {
+      "lib": "REST",
+      "method": "POST",
+      "url": "http://localhost:0/books",
+      "parameters": {
+        "id": 103,
+        "description": "Create: Book 103"
+      },
+      "expectedResponseCodes": [
+        201
+      ],
+      "body": "{\"title\": \"Book103\"}"
+    }
+  },
+  {
+    "data": {
+      "lib": "REST",
+      "method": "GET",
+      "url": "http://localhost:0/books/@{BOOK103}",
+      "parameters": {
+        "id": 103,
+        "description": "Verify: book 103 read"
+      },
+      "expectedResponseCodes": [
+        200
+      ]
+    }
+  }
+]

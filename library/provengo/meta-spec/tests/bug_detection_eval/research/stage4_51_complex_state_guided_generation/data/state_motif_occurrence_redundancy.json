@@ -1,0 +1,203 @@
+{
+  "n_traces_per_arm": {
+    "A": 50,
+    "B": 50,
+    "C": 50
+  },
+  "occurrence_counts": {
+    "A": {
+      "state4": 21,
+      "state5": 28,
+      "state9": 20,
+      "motif_a": 24,
+      "motif_b": 17,
+      "motif_c": 21
+    },
+    "B": {
+      "state4": 34,
+      "state5": 31,
+      "state9": 28,
+      "motif_a": 34,
+      "motif_b": 29,
+      "motif_c": 36
+    },
+    "C": {
+      "state4": 9,
+      "state5": 24,
+      "state9": 16,
+      "motif_a": 42,
+      "motif_b": 26,
+      "motif_c": 25
+    }
+  },
+  "state_vs_motif_overlap": {
+    "A": {
+      "state4_vs_motif_a": {
+        "both": 21,
+        "motif_only_no_state": 3,
+        "state_only_no_motif": 0,
+        "neither": 26
+      },
+      "state4_vs_motif_b": {
+        "both": 7,
+        "motif_only_no_state": 10,
+        "state_only_no_motif": 14,
+        "neither": 19
+      },
+      "state4_vs_motif_c": {
+        "both": 12,
+        "motif_only_no_state": 9,
+        "state_only_no_motif": 9,
+        "neither": 20
+      },
+      "state5_vs_motif_a": {
+        "both": 20,
+        "motif_only_no_state": 4,
+        "state_only_no_motif": 8,
+        "neither": 18
+      },
+      "state5_vs_motif_b": {
+        "both": 10,
+        "motif_only_no_state": 7,
+        "state_only_no_motif": 18,
+        "neither": 15
+      },
+      "state5_vs_motif_c": {
+        "both": 16,
+        "motif_only_no_state": 5,
+        "state_only_no_motif": 12,
+        "neither": 17
+      },
+      "state9_vs_motif_a": {
+        "both": 14,
+        "motif_only_no_state": 10,
+        "state_only_no_motif": 6,
+        "neither": 20
+      },
+      "state9_vs_motif_b": {
+        "both": 8,
+        "motif_only_no_state": 9,
+        "state_only_no_motif": 12,
+        "neither": 21
+      },
+      "state9_vs_motif_c": {
+        "both": 12,
+        "motif_only_no_state": 9,
+        "state_only_no_motif": 8,
+        "neither": 21
+      }
+    },
+    "B": {
+      "state4_vs_motif_a": {
+        "both": 30,
+        "motif_only_no_state": 4,
+        "state_only_no_motif": 4,
+        "neither": 12
+      },
+      "state4_vs_motif_b": {
+        "both": 15,
+        "motif_only_no_state": 14,
+        "state_only_no_motif": 19,
+        "neither": 2
+      },
+      "state4_vs_motif_c": {
+        "both": 24,
+        "motif_only_no_state": 12,
+        "state_only_no_motif": 10,
+        "neither": 4
+      },
+      "state5_vs_motif_a": {
+        "both": 29,
+        "motif_only_no_state": 5,
+        "state_only_no_motif": 2,
+        "neither": 14
+      },
+      "state5_vs_motif_b": {
+        "both": 14,
+        "motif_only_no_state": 15,
+        "state_only_no_motif": 17,
+        "neither": 4
+      },
+      "state5_vs_motif_c": {
+        "both": 21,
+        "motif_only_no_state": 15,
+        "state_only_no_motif": 10,
+        "neither": 4
+      },
+      "state9_vs_motif_a": {
+        "both": 26,
+        "motif_only_no_state": 8,
+        "state_only_no_motif": 2,
+        "neither": 14
+      },
+      "state9_vs_motif_b": {
+        "both": 12,
+        "motif_only_no_state": 17,
+        "state_only_no_motif": 16,
+        "neither": 5
+      },
+      "state9_vs_motif_c": {
+        "both": 19,
+        "motif_only_no_state": 17,
+        "state_only_no_motif": 9,
+        "neither": 5
+      }
+    },
+    "C": {
+      "state4_vs_motif_a": {
+        "both": 9,
+        "motif_only_no_state": 33,
+        "state_only_no_motif": 0,
+        "neither": 8
+      },
+      "state4_vs_motif_b": {
+        "both": 9,
+        "motif_only_no_state": 17,
+        "state_only_no_motif": 0,
+        "neither": 24
+      },
+      "state4_vs_motif_c": {
+        "both": 0,
+        "motif_only_no_state": 25,
+        "state_only_no_motif": 9,
+        "neither": 16
+      },
+      "state5_vs_motif_a": {
+        "both": 16,
+        "motif_only_no_state": 26,
+        "state_only_no_motif": 8,
+        "neither": 0
+      },
+      "state5_vs_motif_b": {
+        "both": 0,
+        "motif_only_no_state": 26,
+        "state_only_no_motif": 24,
+        "neither": 0
+      },
+      "state5_vs_motif_c": {
+        "both": 16,
+        "motif_only_no_state": 9,
+        "state_only_no_motif": 8,
+        "neither": 17
+      },
+      "state9_vs_motif_a": {
+        "both": 8,
+        "motif_only_no_state": 34,
+        "state_only_no_motif": 8,
+        "neither": 0
+      },
+      "state9_vs_motif_b": {
+        "both": 8,
+        "motif_only_no_state": 18,
+        "state_only_no_motif": 8,
+        "neither": 16
+      },
+      "state9_vs_motif_c": {
+        "both": 0,
+        "motif_only_no_state": 25,
+        "state_only_no_motif": 16,
+        "neither": 9
+      }
+    }
+  }
+}

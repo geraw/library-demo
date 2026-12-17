@@ -1,0 +1,5222 @@
+{
+  "size5": {
+    "M1": [
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "M2": [
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "M3": [
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "M4": [
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "M5": [
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "N2": [
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": false
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "N3": [
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "C1": [
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      }
+    ]
+  },
+  "size3": {
+    "M1": [
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "M2": [
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "M3": [
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": false
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": false
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "M4": [
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "M5": [
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "N2": [
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "N3": [
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": false
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": true
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": true
+      }
+    ],
+    "C1": [
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "1",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "2",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink2RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink3RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "mink5RankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "hy2ProfileBLinearRankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "hy3ProfileALogRankingFunction",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "1",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "2",
+        "detected": "INDETERMINATE"
+      },
+      {
+        "poolId": "3",
+        "function": "combinedCoverageFunctionV3",
+        "repId": "3",
+        "detected": "INDETERMINATE"
+      }
+    ]
+  }
+}

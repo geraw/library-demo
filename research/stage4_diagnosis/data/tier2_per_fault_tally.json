@@ -1,0 +1,103 @@
+{
+  "tier2_production_pool_per_fault_tally_53_ensembles": {
+    "B1": {
+      "DETECTED": 0,
+      "NOT_DETECTED": 53,
+      "NOT_APPLICABLE": 0,
+      "ERROR_OTHER": 0,
+      "total": 53
+    },
+    "B2": {
+      "DETECTED": 18,
+      "NOT_DETECTED": 0,
+      "NOT_APPLICABLE": 35,
+      "ERROR_OTHER": 0,
+      "total": 53
+    },
+    "B3": {
+      "DETECTED": 11,
+      "NOT_DETECTED": 0,
+      "NOT_APPLICABLE": 42,
+      "ERROR_OTHER": 0,
+      "total": 53
+    },
+    "B4": {
+      "DETECTED": 0,
+      "NOT_DETECTED": 0,
+      "NOT_APPLICABLE": 53,
+      "ERROR_OTHER": 0,
+      "total": 53
+    },
+    "B5": {
+      "DETECTED": 0,
+      "NOT_DETECTED": 0,
+      "NOT_APPLICABLE": 53,
+      "ERROR_OTHER": 0,
+      "total": 53
+    },
+    "B6": {
+      "DETECTED": 0,
+      "NOT_DETECTED": 0,
+      "NOT_APPLICABLE": 53,
+      "ERROR_OTHER": 0,
+      "total": 53
+    },
+    "C1": {
+      "DETECTED": 0,
+      "NOT_DETECTED": 0,
+      "NOT_APPLICABLE": 53,
+      "ERROR_OTHER": 0,
+      "total": 53
+    },
+    "C3": {
+      "DETECTED": 37,
+      "NOT_DETECTED": 16,
+      "NOT_APPLICABLE": 0,
+      "ERROR_OTHER": 0,
+      "total": 53
+    },
+    "F1": {
+      "DETECTED": 44,
+      "NOT_DETECTED": 9,
+      "NOT_APPLICABLE": 0,
+      "ERROR_OTHER": 0,
+      "total": 53
+    },
+    "F2": {
+      "DETECTED": 6,
+      "NOT_DETECTED": 18,
+      "NOT_APPLICABLE": 28,
+      "ERROR_OTHER": 1,
+      "total": 53
+    },
+    "F3": {
+      "DETECTED": 0,
+      "NOT_DETECTED": 18,
+      "NOT_APPLICABLE": 31,
+      "ERROR_OTHER": 4,
+      "total": 53
+    },
+    "F4": {
+      "DETECTED": 16,
+      "NOT_DETECTED": 30,
+      "NOT_APPLICABLE": 4,
+      "ERROR_OTHER": 3,
+      "total": 53
+    },
+    "F5": {
+      "DETECTED": 42,
+      "NOT_DETECTED": 11,
+      "NOT_APPLICABLE": 0,
+      "ERROR_OTHER": 0,
+      "total": 53
+    },
+    "F6": {
+      "DETECTED": 45,
+      "NOT_DETECTED": 8,
+      "NOT_APPLICABLE": 0,
+      "ERROR_OTHER": 0,
+      "total": 53
+    }
+  },
+  "caveat": "TIER2 = fault_inventory_version tag v4_14fault_plus_b3 (missing _evidence_2 suffix); fails current valid_result(); lower-trust, reported separately per hard rule."
+}

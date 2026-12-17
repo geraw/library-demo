@@ -1,0 +1,87 @@
+{
+  "arm": "C_seeded",
+  "label": "SEEDED fault-specific engineered traces (NOT natural samples)",
+  "pool_index": 2,
+  "traces": [
+    {
+      "arm": "C_seeded",
+      "fault_id": "B5",
+      "generator_seed": 1,
+      "source": "generation/seeded_traces/b5_canonical_pool.json",
+      "n_events": 19,
+      "n_base_events": 18
+    },
+    {
+      "arm": "C_seeded",
+      "fault_id": "B6",
+      "generator_seed": 1,
+      "source": "generation/seeded_traces/b6_canonical_pool.json",
+      "n_events": 17,
+      "n_base_events": 16
+    },
+    {
+      "arm": "C_seeded",
+      "fault_id": "B1",
+      "generator_seed": 2,
+      "source": "generation/seeded_traces/b1_canonical_pool.json",
+      "n_events": 16,
+      "n_base_events": 16
+    },
+    {
+      "arm": "C_seeded",
+      "fault_id": "B2",
+      "generator_seed": 2,
+      "source": "generation/seeded_traces/b2_canonical_pool.json",
+      "n_events": 29,
+      "n_base_events": 29
+    },
+    {
+      "arm": "C_seeded",
+      "fault_id": "B3",
+      "generator_seed": 2,
+      "source": "generation/seeded_traces/b3_canonical_pool.json",
+      "n_events": 23,
+      "n_base_events": 23
+    },
+    {
+      "arm": "C_seeded",
+      "fault_id": "B4",
+      "generator_seed": 2,
+      "source": "generation/seeded_traces/b4_canonical_pool.json",
+      "n_events": 15,
+      "n_base_events": 15
+    },
+    {
+      "arm": "C_seeded",
+      "fault_id": "B5",
+      "generator_seed": 2,
+      "source": "generation/seeded_traces/b5_canonical_pool.json",
+      "n_events": 18,
+      "n_base_events": 18
+    },
+    {
+      "arm": "C_seeded",
+      "fault_id": "B6",
+      "generator_seed": 2,
+      "source": "generation/seeded_traces/b6_canonical_pool.json",
+      "n_events": 16,
+      "n_base_events": 16
+    },
+    {
+      "arm": "C_seeded",
+      "fault_id": "B1",
+      "generator_seed": 3,
+      "source": "generation/seeded_traces/b1_canonical_pool.json",
+      "n_events": 17,
+      "n_base_events": 16
+    },
+    {
+      "arm": "C_seeded",
+      "fault_id": "B2",
+      "generator_seed": 3,
+      "source": "generation/seeded_traces/b2_canonical_pool.json",
+      "n_events": 30,
+      "n_base_events": 29
+    }
+  ]
+}

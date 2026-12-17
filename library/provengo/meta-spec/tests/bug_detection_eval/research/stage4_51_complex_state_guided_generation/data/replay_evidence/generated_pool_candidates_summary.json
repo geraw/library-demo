@@ -1,0 +1,159 @@
+{
+  "selection_policy": "<=1 Arm A + <=1 Arm B + 1 Arm C level-5 candidate per fault (B2: explicit extra A/B example)",
+  "n_candidates_tried": 13,
+  "n_total_level5_candidates_available": 61,
+  "per_fault_any_confirmed": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true
+  },
+  "results": [
+    {
+      "fault": "B1",
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 0,
+      "run_label": "armC_pool1_trace0",
+      "confirmed": true,
+      "reachable": true,
+      "healthy_activated": false,
+      "faulty_activated": true
+    },
+    {
+      "fault": "B2",
+      "arm": "A",
+      "pool": 2,
+      "trace_idx": 7,
+      "run_label": "armA_pool2_trace7",
+      "confirmed": false,
+      "reachable": false,
+      "healthy_activated": null,
+      "faulty_activated": null
+    },
+    {
+      "fault": "B2",
+      "arm": "A",
+      "pool": 3,
+      "trace_idx": 5,
+      "run_label": "armA_pool3_trace5",
+      "confirmed": false,
+      "reachable": false,
+      "healthy_activated": null,
+      "faulty_activated": null
+    },
+    {
+      "fault": "B2",
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 1,
+      "run_label": "armC_pool1_trace1",
+      "confirmed": true,
+      "reachable": true,
+      "healthy_activated": false,
+      "faulty_activated": true
+    },
+    {
+      "fault": "B3",
+      "arm": "A",
+      "pool": 4,
+      "trace_idx": 4,
+      "run_label": "armA_pool4_trace4",
+      "confirmed": false,
+      "reachable": true,
+      "healthy_activated": false,
+      "faulty_activated": false
+    },
+    {
+      "fault": "B3",
+      "arm": "B",
+      "pool": 1,
+      "trace_idx": 0,
+      "run_label": "armB_pool1_trace0",
+      "confirmed": false,
+      "reachable": true,
+      "healthy_activated": false,
+      "faulty_activated": false
+    },
+    {
+      "fault": "B3",
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 2,
+      "run_label": "armC_pool1_trace2",
+      "confirmed": true,
+      "reachable": true,
+      "healthy_activated": false,
+      "faulty_activated": true
+    },
+    {
+      "fault": "B4",
+      "arm": "B",
+      "pool": 3,
+      "trace_idx": 1,
+      "run_label": "armB_pool3_trace1",
+      "confirmed": false,
+      "reachable": null,
+      "healthy_activated": null,
+      "faulty_activated": null,
+      "infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK4"
+    },
+    {
+      "fault": "B4",
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 3,
+      "run_label": "armC_pool1_trace3",
+      "confirmed": true,
+      "reachable": true,
+      "healthy_activated": false,
+      "faulty_activated": true
+    },
+    {
+      "fault": "B5",
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 4,
+      "run_label": "armC_pool1_trace4",
+      "confirmed": true,
+      "reachable": true,
+      "healthy_activated": false,
+      "faulty_activated": true
+    },
+    {
+      "fault": "B6",
+      "arm": "A",
+      "pool": 5,
+      "trace_idx": 2,
+      "run_label": "armA_pool5_trace2",
+      "confirmed": false,
+      "reachable": false,
+      "healthy_activated": null,
+      "faulty_activated": null
+    },
+    {
+      "fault": "B6",
+      "arm": "B",
+      "pool": 1,
+      "trace_idx": 0,
+      "run_label": "armB_pool1_trace0",
+      "confirmed": false,
+      "reachable": false,
+      "healthy_activated": null,
+      "faulty_activated": null
+    },
+    {
+      "fault": "B6",
+      "arm": "C",
+      "pool": 1,
+      "trace_idx": 5,
+      "run_label": "armC_pool1_trace5",
+      "confirmed": true,
+      "reachable": true,
+      "healthy_activated": false,
+      "faulty_activated": true
+    }
+  ]
+}

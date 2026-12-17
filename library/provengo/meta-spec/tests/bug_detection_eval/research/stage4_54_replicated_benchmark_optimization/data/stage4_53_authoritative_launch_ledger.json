@@ -1,0 +1,23 @@
+{
+  "validation_batches_by_family": {
+    "literature_v003": 8,
+    "netbox_gitea": 11,
+    "featurefuzz": 4
+  },
+  "validation_batches_total": 23,
+  "arm_c_ensemble_evaluation_launches": 68,
+  "grand_total_this_rerun": 91,
+  "launch_fn_breakdown": {
+    "start_literature_v003": 28,
+    "start_netbox_gitea": 47,
+    "start_featurefuzz": 16
+  },
+  "stage_4_53_report_claimed": {
+    "literature_v003": 8,
+    "netbox_gitea": 11,
+    "featurefuzz": 4,
+    "claimed_total": 19,
+    "arithmetic_error": "8+11+4=23, not 19 -- the chat report's own sum was a simple addition slip (looks like 8+11 was computed and the +4 for featurefuzz was dropped when writing the final number)",
+    "missing_from_claimed_total": "the Arm C ensemble evaluation's OWN internal launches (run via evaluate_ensemble_full_v4) were never counted at all -- the report said 'plus the 5-trace ensemble's own run' as if that were free, when it issued its own real SUT launches captured here"
+  }
+}

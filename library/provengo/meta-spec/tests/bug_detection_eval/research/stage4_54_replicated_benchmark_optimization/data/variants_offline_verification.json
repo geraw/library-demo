@@ -1,0 +1,109 @@
+[
+  {
+    "family": "literature_v003",
+    "variant": "literature_v1_canonical_stage453",
+    "hash": "0433a55842e00b28",
+    "n_events": 117,
+    "ok": {
+      "B2": true,
+      "B3": true,
+      "B4": true,
+      "B5": true,
+      "B6": true,
+      "B1_probe_in_segment": true,
+      "B1": true
+    }
+  },
+  {
+    "family": "literature_v003",
+    "variant": "literature_v2_filler_between",
+    "hash": "bdd815549ba06f96",
+    "n_events": 137,
+    "ok": {
+      "B2": true,
+      "B3": true,
+      "B4": true,
+      "B5": true,
+      "B6": true,
+      "B1_probe_in_segment": true,
+      "B1": true
+    }
+  },
+  {
+    "family": "literature_v003",
+    "variant": "literature_v3_filler_ends",
+    "hash": "52459ce4672e98f7",
+    "n_events": 129,
+    "ok": {
+      "B2": true,
+      "B3": true,
+      "B4": true,
+      "B5": true,
+      "B6": true,
+      "B1_probe_in_segment": true,
+      "B1": true
+    }
+  },
+  {
+    "family": "netbox_gitea",
+    "variant": "netbox_v1_canonical_stage453",
+    "hash": "4c9a77ae088c2d0d",
+    "n_events": 42,
+    "ok": {
+      "F2": true,
+      "F5": true,
+      "F3": true,
+      "F4": true,
+      "F1": true,
+      "F6": true
+    }
+  },
+  {
+    "family": "netbox_gitea",
+    "variant": "netbox_v2_filler_between",
+    "hash": "ac608c918931bebd",
+    "n_events": 50,
+    "ok": {
+      "F2": true,
+      "F5": true,
+      "F3": true,
+      "F4": true,
+      "F1": true,
+      "F6": true
+    }
+  },
+  {
+    "family": "netbox_gitea",
+    "variant": "netbox_v3_reordered",
+    "hash": "7e08ce6d49e7ddae",
+    "n_events": 46,
+    "ok": {
+      "F2": true,
+      "F5": true,
+      "F3": true,
+      "F4": true,
+      "F1": true,
+      "F6": true
+    }
+  },
+  {
+    "family": "featurefuzz",
+    "variant": "featurefuzz_v1_canonical_stage453",
+    "hash": "a552da0fcf0a6d97",
+    "n_events": 13,
+    "ok": {
+      "C1": true,
+      "C3": true
+    }
+  },
+  {
+    "family": "featurefuzz",
+    "variant": "featurefuzz_v2_filler",
+    "hash": "9a421ffa9eff2427",
+    "n_events": 21,
+    "ok": {
+      "C1": true,
+      "C3": true
+    }
+  }
+]

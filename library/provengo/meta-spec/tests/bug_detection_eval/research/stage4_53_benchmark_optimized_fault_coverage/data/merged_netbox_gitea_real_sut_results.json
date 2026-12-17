@@ -1,0 +1,38 @@
+{
+  "n_events": 42,
+  "confirmed_detections": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+  ],
+  "f1_f6_detail": {
+    "healthy_ok": true,
+    "faulty_f1_ok": true,
+    "faulty_f6_ok": true,
+    "healthy_mismatches": [],
+    "faulty_f1_mismatches": [
+      4
+    ],
+    "faulty_f6_mismatches": [
+      21,
+      41
+    ]
+  },
+  "body_faults_result": {
+    "fault_detected": {
+      "F2": true,
+      "F5": true
+    },
+    "infra_errors": []
+  },
+  "state_faults_result": {
+    "fault_detected": {
+      "F3": true,
+      "F4": true
+    },
+    "infra_errors": []
+  }
+}

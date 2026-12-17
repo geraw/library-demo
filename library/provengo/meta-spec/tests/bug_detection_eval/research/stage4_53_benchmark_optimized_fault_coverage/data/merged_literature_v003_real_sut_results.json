@@ -1,0 +1,67 @@
+{
+  "n_events": 117,
+  "results": {
+    "B1": {
+      "healthy_ok": true,
+      "faulty_ok": true,
+      "probe_idx": 15,
+      "new_mismatch_indices": [
+        15
+      ],
+      "detected": true
+    },
+    "B2": {
+      "healthy_ok": true,
+      "faulty_ok": true,
+      "n_candidates": 1,
+      "verdicts": [
+        true
+      ],
+      "detected": true
+    },
+    "B3": {
+      "healthy_ok": true,
+      "faulty_ok": true,
+      "n_candidates": 1,
+      "verdicts": [
+        true
+      ],
+      "detected": true
+    },
+    "B4": {
+      "healthy_ok": true,
+      "faulty_ok": true,
+      "n_candidates": 1,
+      "verdicts": [
+        true
+      ],
+      "detected": true
+    },
+    "B5": {
+      "healthy_ok": true,
+      "faulty_ok": true,
+      "n_candidates": 1,
+      "verdicts": [
+        true
+      ],
+      "detected": true
+    },
+    "B6": {
+      "healthy_ok": true,
+      "faulty_ok": true,
+      "n_candidates": 1,
+      "verdicts": [
+        true
+      ],
+      "detected": true
+    }
+  },
+  "detected_faults": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6"
+  ]
+}

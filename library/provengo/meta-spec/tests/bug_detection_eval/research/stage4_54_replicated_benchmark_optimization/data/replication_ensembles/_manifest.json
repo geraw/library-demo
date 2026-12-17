@@ -1,0 +1,206 @@
+[
+  {
+    "ensemble_name": "lit_v1_net_v1_ff_v1",
+    "provenance": [
+      "SEEDED_literature_v1_canonical_stage453",
+      "SEEDED_netbox_v1_canonical_stage453",
+      "SEEDED_featurefuzz_v1_canonical_stage453",
+      "NATURAL_arm_a_pool_1_trace_0",
+      "NATURAL_arm_a_pool_1_trace_1"
+    ],
+    "trace_hashes": [
+      "0433a55842e00b28",
+      "4c9a77ae088c2d0d",
+      "a552da0fcf0a6d97",
+      "98f9ab32cd9eb3ed",
+      "d3ecadf9b5457c4c"
+    ]
+  },
+  {
+    "ensemble_name": "lit_v2_net_v1_ff_v1",
+    "provenance": [
+      "SEEDED_literature_v2_filler_between",
+      "SEEDED_netbox_v1_canonical_stage453",
+      "SEEDED_featurefuzz_v1_canonical_stage453",
+      "NATURAL_arm_a_pool_2_trace_0",
+      "NATURAL_arm_a_pool_2_trace_1"
+    ],
+    "trace_hashes": [
+      "bdd815549ba06f96",
+      "4c9a77ae088c2d0d",
+      "a552da0fcf0a6d97",
+      "35c331c16670580c",
+      "209f430d795fff03"
+    ]
+  },
+  {
+    "ensemble_name": "lit_v3_net_v1_ff_v1",
+    "provenance": [
+      "SEEDED_literature_v3_filler_ends",
+      "SEEDED_netbox_v1_canonical_stage453",
+      "SEEDED_featurefuzz_v1_canonical_stage453",
+      "NATURAL_arm_a_pool_3_trace_0",
+      "NATURAL_arm_a_pool_3_trace_1"
+    ],
+    "trace_hashes": [
+      "52459ce4672e98f7",
+      "4c9a77ae088c2d0d",
+      "a552da0fcf0a6d97",
+      "b046055d4b771df4",
+      "33c5f097a5bcb145"
+    ]
+  },
+  {
+    "ensemble_name": "lit_v1_net_v2_ff_v1",
+    "provenance": [
+      "SEEDED_literature_v1_canonical_stage453",
+      "SEEDED_netbox_v2_filler_between",
+      "SEEDED_featurefuzz_v1_canonical_stage453",
+      "NATURAL_arm_a_pool_4_trace_0",
+      "NATURAL_arm_a_pool_4_trace_1"
+    ],
+    "trace_hashes": [
+      "0433a55842e00b28",
+      "ac608c918931bebd",
+      "a552da0fcf0a6d97",
+      "3bdb34f0bdb7fcba",
+      "e9c3007b817fd3f2"
+    ]
+  },
+  {
+    "ensemble_name": "lit_v1_net_v3_ff_v1",
+    "provenance": [
+      "SEEDED_literature_v1_canonical_stage453",
+      "SEEDED_netbox_v3_reordered",
+      "SEEDED_featurefuzz_v1_canonical_stage453",
+      "NATURAL_arm_a_pool_5_trace_0",
+      "NATURAL_arm_a_pool_5_trace_1"
+    ],
+    "trace_hashes": [
+      "0433a55842e00b28",
+      "7e08ce6d49e7ddae",
+      "a552da0fcf0a6d97",
+      "40753f9110ace683",
+      "88fcfac7ca088689"
+    ]
+  },
+  {
+    "ensemble_name": "lit_v1_net_v1_ff_v2",
+    "provenance": [
+      "SEEDED_literature_v1_canonical_stage453",
+      "SEEDED_netbox_v1_canonical_stage453",
+      "SEEDED_featurefuzz_v2_filler",
+      "NATURAL_arm_a_pool_1_trace_0",
+      "NATURAL_arm_a_pool_1_trace_1"
+    ],
+    "trace_hashes": [
+      "0433a55842e00b28",
+      "4c9a77ae088c2d0d",
+      "9a421ffa9eff2427",
+      "98f9ab32cd9eb3ed",
+      "d3ecadf9b5457c4c"
+    ]
+  },
+  {
+    "ensemble_name": "lit_v2_net_v2_ff_v1",
+    "provenance": [
+      "SEEDED_literature_v2_filler_between",
+      "SEEDED_netbox_v2_filler_between",
+      "SEEDED_featurefuzz_v1_canonical_stage453",
+      "NATURAL_arm_a_pool_2_trace_0",
+      "NATURAL_arm_a_pool_2_trace_1"
+    ],
+    "trace_hashes": [
+      "bdd815549ba06f96",
+      "ac608c918931bebd",
+      "a552da0fcf0a6d97",
+      "35c331c16670580c",
+      "209f430d795fff03"
+    ]
+  },
+  {
+    "ensemble_name": "lit_v2_net_v1_ff_v2",
+    "provenance": [
+      "SEEDED_literature_v2_filler_between",
+      "SEEDED_netbox_v1_canonical_stage453",
+      "SEEDED_featurefuzz_v2_filler",
+      "NATURAL_arm_a_pool_3_trace_0",
+      "NATURAL_arm_a_pool_3_trace_1"
+    ],
+    "trace_hashes": [
+      "bdd815549ba06f96",
+      "4c9a77ae088c2d0d",
+      "9a421ffa9eff2427",
+      "b046055d4b771df4",
+      "33c5f097a5bcb145"
+    ]
+  },
+  {
+    "ensemble_name": "lit_v1_net_v2_ff_v2",
+    "provenance": [
+      "SEEDED_literature_v1_canonical_stage453",
+      "SEEDED_netbox_v2_filler_between",
+      "SEEDED_featurefuzz_v2_filler",
+      "NATURAL_arm_a_pool_4_trace_0",
+      "NATURAL_arm_a_pool_4_trace_1"
+    ],
+    "trace_hashes": [
+      "0433a55842e00b28",
+      "ac608c918931bebd",
+      "9a421ffa9eff2427",
+      "3bdb34f0bdb7fcba",
+      "e9c3007b817fd3f2"
+    ]
+  },
+  {
+    "ensemble_name": "lit_v3_net_v3_ff_v2",
+    "provenance": [
+      "SEEDED_literature_v3_filler_ends",
+      "SEEDED_netbox_v3_reordered",
+      "SEEDED_featurefuzz_v2_filler",
+      "NATURAL_arm_a_pool_5_trace_0",
+      "NATURAL_arm_a_pool_5_trace_1"
+    ],
+    "trace_hashes": [
+      "52459ce4672e98f7",
+      "7e08ce6d49e7ddae",
+      "9a421ffa9eff2427",
+      "40753f9110ace683",
+      "88fcfac7ca088689"
+    ]
+  },
+  {
+    "ensemble_name": "lit_v2_net_v3_ff_v2",
+    "provenance": [
+      "SEEDED_literature_v2_filler_between",
+      "SEEDED_netbox_v3_reordered",
+      "SEEDED_featurefuzz_v2_filler",
+      "NATURAL_arm_a_pool_1_trace_0",
+      "NATURAL_arm_a_pool_1_trace_1"
+    ],
+    "trace_hashes": [
+      "bdd815549ba06f96",
+      "7e08ce6d49e7ddae",
+      "9a421ffa9eff2427",
+      "98f9ab32cd9eb3ed",
+      "d3ecadf9b5457c4c"
+    ]
+  },
+  {
+    "ensemble_name": "lit_v3_net_v2_ff_v1",
+    "provenance": [
+      "SEEDED_literature_v3_filler_ends",
+      "SEEDED_netbox_v2_filler_between",
+      "SEEDED_featurefuzz_v1_canonical_stage453",
+      "NATURAL_arm_a_pool_2_trace_0",
+      "NATURAL_arm_a_pool_2_trace_1"
+    ],
+    "trace_hashes": [
+      "52459ce4672e98f7",
+      "ac608c918931bebd",
+      "a552da0fcf0a6d97",
+      "35c331c16670580c",
+      "209f430d795fff03"
+    ]
+  }
+]

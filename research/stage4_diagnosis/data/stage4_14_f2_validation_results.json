@@ -1,0 +1,154 @@
+{
+  "positive_1": {
+    "pool": 1,
+    "slot": 0,
+    "legacy_pairs": [
+      [
+        35,
+        38
+      ],
+      [
+        35,
+        56
+      ]
+    ],
+    "corrected_pairs": [],
+    "real_run": {
+      "fault_detected": {
+        "F2": false
+      },
+      "per_trace_detail": {
+        "classification": "NOT_APPLICABLE",
+        "reason": "no precondition pair found"
+      },
+      "infra_errors": [],
+      "elapsed_s": 0.0
+    }
+  },
+  "positive_2": {
+    "pool": 3,
+    "slot": 9,
+    "legacy_pairs": [
+      [
+        11,
+        21
+      ]
+    ],
+    "corrected_pairs": [],
+    "real_run": {
+      "fault_detected": {
+        "F2": false
+      },
+      "per_trace_detail": {
+        "classification": "NOT_APPLICABLE",
+        "reason": "no precondition pair found"
+      },
+      "infra_errors": [],
+      "elapsed_s": 0.0
+    }
+  },
+  "positive_3": {
+    "pool": 7,
+    "slot": 6,
+    "legacy_pairs": [
+      [
+        17,
+        70
+      ],
+      [
+        48,
+        55
+      ]
+    ],
+    "corrected_pairs": [
+      [
+        48,
+        55
+      ]
+    ],
+    "real_run": {
+      "fault_detected": {
+        "F2": true
+      },
+      "per_trace_detail": {
+        "classification": "DETECTED",
+        "precondition_pairs_checked": [
+          [
+            48,
+            55
+          ]
+        ],
+        "evidence": [
+          {
+            "pair": [
+              48,
+              55
+            ],
+            "healthy_body_field": 772155,
+            "faulty_body_field": 954698,
+            "expected_second_actor_real_id": 654119,
+            "first_actor_real_id": 954698
+          }
+        ]
+      },
+      "infra_errors": [],
+      "elapsed_s": 4.71
+    }
+  },
+  "negative_no_trigger": {
+    "pool": 0,
+    "slot": 1,
+    "legacy_pairs": [],
+    "corrected_pairs": [],
+    "real_run": {
+      "fault_detected": {
+        "F2": false
+      },
+      "per_trace_detail": {
+        "classification": "NOT_APPLICABLE",
+        "reason": "no precondition pair found"
+      },
+      "infra_errors": [],
+      "elapsed_s": 0.0
+    }
+  },
+  "negative_never_loaned": {
+    "pool": 0,
+    "slot": 0,
+    "legacy_pairs": [],
+    "corrected_pairs": [],
+    "real_run": {
+      "fault_detected": {
+        "F2": false
+      },
+      "per_trace_detail": {
+        "classification": "NOT_APPLICABLE",
+        "reason": "no precondition pair found"
+      },
+      "infra_errors": [],
+      "elapsed_s": 0.0
+    }
+  },
+  "negative_stale_only": {
+    "pool": 4,
+    "slot": 8,
+    "legacy_pairs": [
+      [
+        43,
+        63
+      ]
+    ],
+    "corrected_pairs": [],
+    "real_run": {
+      "fault_detected": {
+        "F2": false
+      },
+      "per_trace_detail": {
+        "classification": "NOT_APPLICABLE",
+        "reason": "no precondition pair found"
+      },
+      "infra_errors": [],
+      "elapsed_s": 0.0
+    }
+  }
+}

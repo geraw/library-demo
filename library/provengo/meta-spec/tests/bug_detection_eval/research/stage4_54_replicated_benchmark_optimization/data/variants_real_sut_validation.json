@@ -1,0 +1,125 @@
+[
+  {
+    "family": "netbox_gitea",
+    "variant_name": "netbox_v2_filler_between",
+    "hash": "ac608c918931bebd",
+    "detected": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "expected": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "all_expected_confirmed": true,
+    "infra_errors": {
+      "body": [],
+      "state": []
+    }
+  },
+  {
+    "family": "netbox_gitea",
+    "variant_name": "netbox_v3_reordered",
+    "hash": "7e08ce6d49e7ddae",
+    "detected": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "expected": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "all_expected_confirmed": true,
+    "infra_errors": {
+      "body": [],
+      "state": []
+    }
+  },
+  {
+    "family": "featurefuzz",
+    "variant_name": "featurefuzz_v2_filler",
+    "hash": "9a421ffa9eff2427",
+    "detected": [
+      "C1",
+      "C3"
+    ],
+    "expected": [
+      "C1",
+      "C3"
+    ],
+    "all_expected_confirmed": true,
+    "infra_errors": {
+      "state": []
+    }
+  },
+  {
+    "family": "literature_v003",
+    "variant_name": "literature_v2_filler_between",
+    "hash": "bdd815549ba06f96",
+    "detected": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6"
+    ],
+    "expected": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6"
+    ],
+    "all_expected_confirmed": true,
+    "infra_errors": {
+      "b2": null,
+      "b3": null,
+      "b456": []
+    }
+  },
+  {
+    "family": "literature_v003",
+    "variant_name": "literature_v3_filler_ends",
+    "hash": "52459ce4672e98f7",
+    "detected": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6"
+    ],
+    "expected": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6"
+    ],
+    "all_expected_confirmed": true,
+    "infra_errors": {
+      "b2": null,
+      "b3": null,
+      "b456": []
+    }
+  }
+]

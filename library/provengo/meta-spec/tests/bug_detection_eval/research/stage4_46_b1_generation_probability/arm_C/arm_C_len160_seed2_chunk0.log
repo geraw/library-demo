@@ -1,0 +1,17 @@
+        / /
+     /\/ /   ____
+  /\/ /\/ / |  _ \ _ __  _____   __ ___  _ __   __ _  ___
+ /  \/\/\/  | |_) | '__|/ _ \ \ / // _ \| '_ \ / _` |/ _ \
+ \  /\/\/\  |  __/| |  | (_) \ V /|  __/| | | | (_| | (_) |
+  \/\ \/\ \ |_|   |_|   \___/ \_/  \___||_| |_|\__, |\___/
+     \/\ \                                     |___/
+        \ \
+
+01:06:55.659 INFO [SETUP] We'd love to hear from you! hello@provengo.tech or http://feedback.provengo.tech/
+01:06:55.677 INFO [SETUP] Project path: C:\Users\layan\library-demo\library\provengo
+01:06:55.701 INFO [SAMPLER] The content of C:\Users\layan\library-demo\library\provengo\meta-spec\tests\bug_detection_eval\research\stage4_46_b1_generation_probability\arm_C\arm_C_len160_seed2_chunk0_raw.json has been overridden due to the --overwrite flag.
+01:06:55.734 INFO [SAMPLER] Sampling 10 random paths
+01:06:56.079 INFO [SAMPLER>BUILD] dal.js: Library 'Context' summoned automatically. Add "//@provengo summon context" to the top of the file to explicitly summon it. Set the auto-summon configuration key to false to disable this behavior
+01:07:41.138 INFO [SAMPLER] Wrote 10 samples to file.
+01:07:41.142 INFO [SAMPLER] Duration: 45 seconds.
+01:07:41.144 INFO [SAMPLER] Sample file: C:\Users\layan\library-demo\library\provengo\meta-spec\tests\bug_detection_eval\research\stage4_46_b1_generation_probability\arm_C\arm_C_len160_seed2_chunk0_raw.json

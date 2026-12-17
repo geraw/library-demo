@@ -1,0 +1,1944 @@
+{
+  "task1_dedup": {
+    "stage1_6_13_natural_pool_00": {
+      "A": [
+        0,
+        2,
+        4,
+        7,
+        9
+      ],
+      "D": [
+        0,
+        2,
+        3,
+        7,
+        8
+      ],
+      "union": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "both": [
+        0,
+        2,
+        7
+      ],
+      "A_only": [
+        4,
+        9
+      ],
+      "D_only": [
+        3,
+        8
+      ]
+    },
+    "stage1_6_13_natural_pool_01": {
+      "A": [
+        0,
+        5,
+        6,
+        8,
+        9
+      ],
+      "D": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "union": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "both": [
+        0,
+        5,
+        6
+      ],
+      "A_only": [
+        8,
+        9
+      ],
+      "D_only": [
+        1,
+        3
+      ]
+    },
+    "stage1_6_13_natural_pool_07": {
+      "A": [
+        1,
+        2,
+        4,
+        5,
+        8
+      ],
+      "D": [
+        1,
+        4,
+        6,
+        8,
+        9
+      ],
+      "union": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "both": [
+        1,
+        4,
+        8
+      ],
+      "A_only": [
+        2,
+        5
+      ],
+      "D_only": [
+        6,
+        9
+      ]
+    },
+    "stage1_6_13_natural_pool_08": {
+      "A": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "D": [
+        0,
+        3,
+        4,
+        8,
+        9
+      ],
+      "union": [
+        0,
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "both": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "A_only": [
+        2
+      ],
+      "D_only": [
+        0
+      ]
+    },
+    "stage1_6_13_natural_pool_11": {
+      "A": [
+        0,
+        1,
+        2,
+        4,
+        9
+      ],
+      "D": [
+        1,
+        2,
+        3,
+        8,
+        9
+      ],
+      "union": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "both": [
+        1,
+        2,
+        9
+      ],
+      "A_only": [
+        0,
+        4
+      ],
+      "D_only": [
+        3,
+        8
+      ]
+    },
+    "stage2_9_batch_01_d80": {
+      "A": [
+        0,
+        2,
+        3,
+        6,
+        7
+      ],
+      "D": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ],
+      "union": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "both": [
+        0,
+        2,
+        3,
+        7
+      ],
+      "A_only": [
+        6
+      ],
+      "D_only": [
+        4
+      ]
+    },
+    "stage3_0_batch_06_d120": {
+      "A": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "D": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "union": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "both": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "A_only": [
+        5
+      ],
+      "D_only": [
+        4
+      ]
+    }
+  },
+  "union_pairs_count": 46,
+  "both_count": 24,
+  "a_only_count": 11,
+  "d_only_count": 11,
+  "distinct_trace_count": 46,
+  "structural_candidate_totals": {
+    "C1": 43,
+    "F4": 7,
+    "F2": 1,
+    "B4": 0,
+    "B5": 0,
+    "B6": 0
+  },
+  "candidate_bearing_pairs": [
+    {
+      "hash": "9a3295607aa34dad66e378536cff9a1d570c12a8bee0b2405302735a998186b7",
+      "fault": "C1",
+      "candidates": 11,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_00",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "160e0b48f33b5b9cc9dda7fb15fd89aa3d440ffae61cb36b61d27469487ae47f",
+      "fault": "C1",
+      "candidates": 5,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_00",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "32058d66e505c2bd656caf5661ad91c3e3d8da30e931bbb70bc441c9a9b5e951",
+      "fault": "C1",
+      "candidates": 1,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_00",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "0ab716103eb28e1ecd105937687bd459e9414b5f370b1360bcbf63da229c25ad",
+      "fault": "C1",
+      "candidates": 11,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_00",
+          7
+        ]
+      ]
+    },
+    {
+      "hash": "d9c5bc81a11a2d1c83f066a773de8139f8fb873c8a3a697d2a6e27d280ef9441",
+      "fault": "C1",
+      "candidates": 4,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_00",
+          8
+        ]
+      ]
+    },
+    {
+      "hash": "2276946b6bae3f85ae77e40a4822a74d0976b36708c4747f19732413be596075",
+      "fault": "C1",
+      "candidates": 19,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_00",
+          9
+        ]
+      ]
+    },
+    {
+      "hash": "f63e4980d7f21d950bd9703df96dcae1a4ff340f4f96d5e268ff5cafa948dd5f",
+      "fault": "C1",
+      "candidates": 5,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "f63e4980d7f21d950bd9703df96dcae1a4ff340f4f96d5e268ff5cafa948dd5f",
+      "fault": "F4",
+      "candidates": 3,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "017e4876e34ce371c41901323fe52b2614191545aa44dd8c926b50cb7f92a9e1",
+      "fault": "C1",
+      "candidates": 9,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          1
+        ]
+      ]
+    },
+    {
+      "hash": "017e4876e34ce371c41901323fe52b2614191545aa44dd8c926b50cb7f92a9e1",
+      "fault": "F4",
+      "candidates": 1,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          1
+        ]
+      ]
+    },
+    {
+      "hash": "9d5222f8cba690438268df7b53cfd227ae6094d5c33cdfbb88482cd21c5c0892",
+      "fault": "C1",
+      "candidates": 10,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          3
+        ]
+      ]
+    },
+    {
+      "hash": "02c8717e71950a4479869d1d9a7cdabd526ce12aac6a59fe0e1a2b9d098da159",
+      "fault": "C1",
+      "candidates": 6,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          5
+        ]
+      ]
+    },
+    {
+      "hash": "02c8717e71950a4479869d1d9a7cdabd526ce12aac6a59fe0e1a2b9d098da159",
+      "fault": "F4",
+      "candidates": 3,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          5
+        ]
+      ]
+    },
+    {
+      "hash": "b82a7978976f6b4614ea2d240c886885d2508f1bed2c7a1241530ae73c1b2914",
+      "fault": "C1",
+      "candidates": 14,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          6
+        ]
+      ]
+    },
+    {
+      "hash": "3ebb7f7877a0387cfa065c824a27ccb607f483645aaf7f305bed915f69c93df0",
+      "fault": "C1",
+      "candidates": 10,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          8
+        ]
+      ]
+    },
+    {
+      "hash": "5934d6b3950ffba0779ea7ae506c7968b4d8788bb505c7dd783a5b6332bac516",
+      "fault": "C1",
+      "candidates": 13,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          9
+        ]
+      ]
+    },
+    {
+      "hash": "fefcbd00eebcd4deb562c5943959730ee8c45ca573155f174fde3fd251db5cf0",
+      "fault": "C1",
+      "candidates": 14,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          1
+        ]
+      ]
+    },
+    {
+      "hash": "f6abe694f07a60e21b1564f04820b67aab042aff5d3bc6b4f30449b26c5c0109",
+      "fault": "C1",
+      "candidates": 9,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "504d924c5d677049e3a5984a9c0b6de45eb89992fbc554da131c35678fac1a11",
+      "fault": "C1",
+      "candidates": 17,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "504d924c5d677049e3a5984a9c0b6de45eb89992fbc554da131c35678fac1a11",
+      "fault": "F4",
+      "candidates": 1,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "78d70cf6ae4b03c05abe005af1fcd71c3b3388b29a74c438c5388991af158e33",
+      "fault": "C1",
+      "candidates": 2,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          5
+        ]
+      ]
+    },
+    {
+      "hash": "ba6228aad459298e0535eb9fd909bb964629c6de52d882f5ee26a37d6a50abc2",
+      "fault": "C1",
+      "candidates": 6,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          6
+        ]
+      ]
+    },
+    {
+      "hash": "d6091744eca6de9e494e041551aed766d5104f7d190340f8c8b8f4b2a434473b",
+      "fault": "C1",
+      "candidates": 4,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          8
+        ]
+      ]
+    },
+    {
+      "hash": "d4dbfd22fee7b0f19f98809fb4266e2c38221df430c7233a0b25583e5cd76072",
+      "fault": "C1",
+      "candidates": 9,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "4080dbaad816853f6ea29e80d6356f6d8e146f2af782b8471fde4de30b209d9e",
+      "fault": "C1",
+      "candidates": 10,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "65b7c6d3b835d108f89a25bf99e88804dd5bfbbb455179397b7f85db52d20534",
+      "fault": "C1",
+      "candidates": 10,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          3
+        ]
+      ]
+    },
+    {
+      "hash": "cd3284e75e4477b5f2734cfeb582cbe3d05debb1abb7964294ad7cf9efd348a5",
+      "fault": "C1",
+      "candidates": 9,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "17f0fbf9ad696cbcf60e7ab40f794315898f56aa52a1729a05dfa9b80c5e25c2",
+      "fault": "C1",
+      "candidates": 20,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          8
+        ]
+      ]
+    },
+    {
+      "hash": "500e8a2830069e8d2063b2dc7088ff9811ad771dcae3e58f3883f63bc0322e35",
+      "fault": "C1",
+      "candidates": 15,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          9
+        ]
+      ]
+    },
+    {
+      "hash": "500e8a2830069e8d2063b2dc7088ff9811ad771dcae3e58f3883f63bc0322e35",
+      "fault": "F4",
+      "candidates": 1,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          9
+        ]
+      ]
+    },
+    {
+      "hash": "7b011ea21b1c73f06a3fbbfaccdec6873e2a6dbef86f91400b23ab4a73f5a5e0",
+      "fault": "C1",
+      "candidates": 9,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "70e6b5e00d5fe7117077081df6188b801bfe43c8d40581e9879a4350ced5e187",
+      "fault": "C1",
+      "candidates": 14,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          1
+        ]
+      ]
+    },
+    {
+      "hash": "70e6b5e00d5fe7117077081df6188b801bfe43c8d40581e9879a4350ced5e187",
+      "fault": "F2",
+      "candidates": 1,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          1
+        ]
+      ]
+    },
+    {
+      "hash": "85e12ef8226a8b310e5597b3a4d82bdeaef66281e3e20e3b59524d5ac1ee40ae",
+      "fault": "C1",
+      "candidates": 15,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "85e12ef8226a8b310e5597b3a4d82bdeaef66281e3e20e3b59524d5ac1ee40ae",
+      "fault": "F4",
+      "candidates": 1,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "f9aabb819e59a449dfda936be9a6f8f32eee0c02125289286258590c7043f66b",
+      "fault": "C1",
+      "candidates": 5,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          3
+        ]
+      ]
+    },
+    {
+      "hash": "c8ad6444aa5f33be1f9069a4dcb02e9306ed0cbd6702a06dd3e736659b301582",
+      "fault": "C1",
+      "candidates": 4,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "ed533c3aa8bcea96121516b75e7b2970cd40066e53f3791b908e1c4b1bc1934c",
+      "fault": "C1",
+      "candidates": 8,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          8
+        ]
+      ]
+    },
+    {
+      "hash": "a0f9cb44943c7684c2aba6837ad1e5608302888c37ba2c68e25d1b0d0898ba7d",
+      "fault": "C1",
+      "candidates": 10,
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          9
+        ]
+      ]
+    },
+    {
+      "hash": "7c596d141f7cc83d998c404928043cb1671a1c0eb202b4ef176ce9fc4a42f339",
+      "fault": "C1",
+      "candidates": 3,
+      "pairs": [
+        [
+          "stage2_9_batch_01_d80",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "8428e67854923298c7014800fa0db126b29f4e0e3443620b3caee3061e96a158",
+      "fault": "C1",
+      "candidates": 11,
+      "pairs": [
+        [
+          "stage2_9_batch_01_d80",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "c7593e3628362b0eb01207b1e21dc48b817587b7dcd697507f7f43b56ea946e2",
+      "fault": "C1",
+      "candidates": 9,
+      "pairs": [
+        [
+          "stage2_9_batch_01_d80",
+          3
+        ]
+      ]
+    },
+    {
+      "hash": "42e25d0f0d2427d63d784e6ac0d901687657a6d5f8e0357eb9614629412651fe",
+      "fault": "C1",
+      "candidates": 12,
+      "pairs": [
+        [
+          "stage2_9_batch_01_d80",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "0d2b8b7807e9f01096ac9d27807867c59d9062861aa085cb3d72d336ef199a46",
+      "fault": "C1",
+      "candidates": 7,
+      "pairs": [
+        [
+          "stage2_9_batch_01_d80",
+          7
+        ]
+      ]
+    },
+    {
+      "hash": "0d2b8b7807e9f01096ac9d27807867c59d9062861aa085cb3d72d336ef199a46",
+      "fault": "F4",
+      "candidates": 1,
+      "pairs": [
+        [
+          "stage2_9_batch_01_d80",
+          7
+        ]
+      ]
+    },
+    {
+      "hash": "50a7aadb1691541fd01153f40be6dcb087e12747e9a021138f5ee08762a82e3e",
+      "fault": "C1",
+      "candidates": 5,
+      "pairs": [
+        [
+          "stage3_0_batch_06_d120",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "b72590936f856006219e60eb0396d0b41fecf887c86460f4feb99aca621829f1",
+      "fault": "C1",
+      "candidates": 10,
+      "pairs": [
+        [
+          "stage3_0_batch_06_d120",
+          1
+        ]
+      ]
+    },
+    {
+      "hash": "a3dd347ecc78767d3f03d41d94ddfcf46eda29c3225f0b3a5bb054037aacc57e",
+      "fault": "C1",
+      "candidates": 13,
+      "pairs": [
+        [
+          "stage3_0_batch_06_d120",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "2060401b32813a56248fca2bb10dea80b3dfba9bb116727a80c047baddfbeb46",
+      "fault": "C1",
+      "candidates": 13,
+      "pairs": [
+        [
+          "stage3_0_batch_06_d120",
+          3
+        ]
+      ]
+    },
+    {
+      "hash": "0160f5b9c1c7dad6c736813587060d28953dcdd335e110af2f7ef160e894fa61",
+      "fault": "C1",
+      "candidates": 3,
+      "pairs": [
+        [
+          "stage3_0_batch_06_d120",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "0f12d137e1878653a6e7d090b231485c36113adb399718502a449d7f916a8dcd",
+      "fault": "C1",
+      "candidates": 28,
+      "pairs": [
+        [
+          "stage3_0_batch_06_d120",
+          5
+        ]
+      ]
+    }
+  ],
+  "cache_audit": {
+    "stage1_6_13_natural_pool_00|A": {
+      "indices": [
+        0,
+        2,
+        4,
+        7,
+        9
+      ],
+      "hit": false,
+      "source": null,
+      "status_by_fault_C1_F2_F4": null
+    },
+    "stage1_6_13_natural_pool_00|D": {
+      "indices": [
+        0,
+        2,
+        3,
+        7,
+        8
+      ],
+      "hit": false,
+      "source": null,
+      "status_by_fault_C1_F2_F4": null
+    },
+    "stage1_6_13_natural_pool_01|A": {
+      "indices": [
+        0,
+        5,
+        6,
+        8,
+        9
+      ],
+      "hit": true,
+      "source": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_4_1_operational_readiness\\data\\preflight_runs\\93da32ec26794a6089388c3b3e91ba89.out.json",
+      "status_by_fault_C1_F2_F4": {
+        "C1": "NOT_APPLICABLE",
+        "F2": "DETECTED",
+        "F4": "DETECTED"
+      }
+    },
+    "stage1_6_13_natural_pool_01|D": {
+      "indices": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "hit": true,
+      "source": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_4_1_operational_readiness\\data\\preflight_runs\\37af4abf3d744b24b77c09f55fc8e0b7.out.json",
+      "status_by_fault_C1_F2_F4": {
+        "C1": "NOT_APPLICABLE",
+        "F2": "DETECTED",
+        "F4": "DETECTED"
+      }
+    },
+    "stage1_6_13_natural_pool_07|A": {
+      "indices": [
+        1,
+        2,
+        4,
+        5,
+        8
+      ],
+      "hit": false,
+      "source": null,
+      "status_by_fault_C1_F2_F4": null
+    },
+    "stage1_6_13_natural_pool_07|D": {
+      "indices": [
+        1,
+        4,
+        6,
+        8,
+        9
+      ],
+      "hit": true,
+      "source": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_4_1_operational_readiness\\data\\preflight_runs\\798e650b360546fa8b59d2d44585abd0.out.json",
+      "status_by_fault_C1_F2_F4": {
+        "C1": "NOT_APPLICABLE",
+        "F2": "NOT_DETECTED",
+        "F4": "DETECTED"
+      }
+    },
+    "stage1_6_13_natural_pool_08|A": {
+      "indices": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "hit": true,
+      "source": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_4_1_operational_readiness\\data\\preflight_runs\\4fb2adc3e0f84a57bd769926c79acdf7.out.json",
+      "status_by_fault_C1_F2_F4": {
+        "C1": "NOT_APPLICABLE",
+        "F2": "DETECTED",
+        "F4": "DETECTED"
+      }
+    },
+    "stage1_6_13_natural_pool_08|D": {
+      "indices": [
+        0,
+        3,
+        4,
+        8,
+        9
+      ],
+      "hit": true,
+      "source": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_4_1_operational_readiness\\data\\preflight_runs\\3c347899123e4a6d8176021cb43974b2.out.json",
+      "status_by_fault_C1_F2_F4": {
+        "C1": "NOT_APPLICABLE",
+        "F2": "DETECTED",
+        "F4": "DETECTED"
+      }
+    },
+    "stage1_6_13_natural_pool_11|A": {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        9
+      ],
+      "hit": true,
+      "source": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_4_1_operational_readiness\\data\\preflight_runs\\a582dec660d34ed8a5e8e1d643331fab.out.json",
+      "status_by_fault_C1_F2_F4": {
+        "C1": "NOT_APPLICABLE",
+        "F2": "NOT_DETECTED",
+        "F4": "DETECTED"
+      }
+    },
+    "stage1_6_13_natural_pool_11|D": {
+      "indices": [
+        1,
+        2,
+        3,
+        8,
+        9
+      ],
+      "hit": true,
+      "source": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_4_1_operational_readiness\\data\\preflight_runs\\afe2de57f113449eba8639502467bc1c.out.json",
+      "status_by_fault_C1_F2_F4": {
+        "C1": "NOT_APPLICABLE",
+        "F2": "NOT_DETECTED",
+        "F4": "DETECTED"
+      }
+    },
+    "stage2_9_batch_01_d80|A": {
+      "indices": [
+        0,
+        2,
+        3,
+        6,
+        7
+      ],
+      "hit": false,
+      "source": null,
+      "status_by_fault_C1_F2_F4": null
+    },
+    "stage2_9_batch_01_d80|D": {
+      "indices": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ],
+      "hit": false,
+      "source": null,
+      "status_by_fault_C1_F2_F4": null
+    },
+    "stage3_0_batch_06_d120|A": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "hit": true,
+      "source": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_4_1_operational_readiness\\data\\preflight_runs\\bdd741466cf64e0ebe6cafe4a2858887.out.json",
+      "status_by_fault_C1_F2_F4": {
+        "C1": "NOT_APPLICABLE",
+        "F2": "NOT_DETECTED",
+        "F4": "NOT_DETECTED"
+      }
+    },
+    "stage3_0_batch_06_d120|D": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "hit": true,
+      "source": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_4_1_operational_readiness\\data\\preflight_runs\\3924376d25f34049a07ebedd5f49aa06.out.json",
+      "status_by_fault_C1_F2_F4": {
+        "C1": "NOT_APPLICABLE",
+        "F2": "NOT_DETECTED",
+        "F4": "NOT_DETECTED"
+      }
+    }
+  },
+  "cache_hit_provenance_check": "ALL hits show cached C1=NOT_APPLICABLE while the current official find_c1_candidates finds >=1 structural candidate on every member trace of every hit ensemble -- contradiction confirms these records predate the Stage 4.11 C1 promotion and are NOT trustworthy under current finder provenance.",
+  "reduced_queue_pairs": [
+    {
+      "hash": "9a3295607aa34dad66e378536cff9a1d570c12a8bee0b2405302735a998186b7",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_00",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "160e0b48f33b5b9cc9dda7fb15fd89aa3d440ffae61cb36b61d27469487ae47f",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_00",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "32058d66e505c2bd656caf5661ad91c3e3d8da30e931bbb70bc441c9a9b5e951",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_00",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "0ab716103eb28e1ecd105937687bd459e9414b5f370b1360bcbf63da229c25ad",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_00",
+          7
+        ]
+      ]
+    },
+    {
+      "hash": "d9c5bc81a11a2d1c83f066a773de8139f8fb873c8a3a697d2a6e27d280ef9441",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_00",
+          8
+        ]
+      ]
+    },
+    {
+      "hash": "2276946b6bae3f85ae77e40a4822a74d0976b36708c4747f19732413be596075",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_00",
+          9
+        ]
+      ]
+    },
+    {
+      "hash": "f63e4980d7f21d950bd9703df96dcae1a4ff340f4f96d5e268ff5cafa948dd5f",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "f63e4980d7f21d950bd9703df96dcae1a4ff340f4f96d5e268ff5cafa948dd5f",
+      "fault": "F4",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "017e4876e34ce371c41901323fe52b2614191545aa44dd8c926b50cb7f92a9e1",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          1
+        ]
+      ]
+    },
+    {
+      "hash": "017e4876e34ce371c41901323fe52b2614191545aa44dd8c926b50cb7f92a9e1",
+      "fault": "F4",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          1
+        ]
+      ]
+    },
+    {
+      "hash": "9d5222f8cba690438268df7b53cfd227ae6094d5c33cdfbb88482cd21c5c0892",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          3
+        ]
+      ]
+    },
+    {
+      "hash": "02c8717e71950a4479869d1d9a7cdabd526ce12aac6a59fe0e1a2b9d098da159",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          5
+        ]
+      ]
+    },
+    {
+      "hash": "02c8717e71950a4479869d1d9a7cdabd526ce12aac6a59fe0e1a2b9d098da159",
+      "fault": "F4",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          5
+        ]
+      ]
+    },
+    {
+      "hash": "b82a7978976f6b4614ea2d240c886885d2508f1bed2c7a1241530ae73c1b2914",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          6
+        ]
+      ]
+    },
+    {
+      "hash": "3ebb7f7877a0387cfa065c824a27ccb607f483645aaf7f305bed915f69c93df0",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          8
+        ]
+      ]
+    },
+    {
+      "hash": "5934d6b3950ffba0779ea7ae506c7968b4d8788bb505c7dd783a5b6332bac516",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_01",
+          9
+        ]
+      ]
+    },
+    {
+      "hash": "fefcbd00eebcd4deb562c5943959730ee8c45ca573155f174fde3fd251db5cf0",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          1
+        ]
+      ]
+    },
+    {
+      "hash": "f6abe694f07a60e21b1564f04820b67aab042aff5d3bc6b4f30449b26c5c0109",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "504d924c5d677049e3a5984a9c0b6de45eb89992fbc554da131c35678fac1a11",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "504d924c5d677049e3a5984a9c0b6de45eb89992fbc554da131c35678fac1a11",
+      "fault": "F4",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "78d70cf6ae4b03c05abe005af1fcd71c3b3388b29a74c438c5388991af158e33",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          5
+        ]
+      ]
+    },
+    {
+      "hash": "ba6228aad459298e0535eb9fd909bb964629c6de52d882f5ee26a37d6a50abc2",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          6
+        ]
+      ]
+    },
+    {
+      "hash": "d6091744eca6de9e494e041551aed766d5104f7d190340f8c8b8f4b2a434473b",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_07",
+          8
+        ]
+      ]
+    },
+    {
+      "hash": "d4dbfd22fee7b0f19f98809fb4266e2c38221df430c7233a0b25583e5cd76072",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "4080dbaad816853f6ea29e80d6356f6d8e146f2af782b8471fde4de30b209d9e",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "65b7c6d3b835d108f89a25bf99e88804dd5bfbbb455179397b7f85db52d20534",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          3
+        ]
+      ]
+    },
+    {
+      "hash": "cd3284e75e4477b5f2734cfeb582cbe3d05debb1abb7964294ad7cf9efd348a5",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "17f0fbf9ad696cbcf60e7ab40f794315898f56aa52a1729a05dfa9b80c5e25c2",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          8
+        ]
+      ]
+    },
+    {
+      "hash": "500e8a2830069e8d2063b2dc7088ff9811ad771dcae3e58f3883f63bc0322e35",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          9
+        ]
+      ]
+    },
+    {
+      "hash": "500e8a2830069e8d2063b2dc7088ff9811ad771dcae3e58f3883f63bc0322e35",
+      "fault": "F4",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_08",
+          9
+        ]
+      ]
+    },
+    {
+      "hash": "7b011ea21b1c73f06a3fbbfaccdec6873e2a6dbef86f91400b23ab4a73f5a5e0",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "70e6b5e00d5fe7117077081df6188b801bfe43c8d40581e9879a4350ced5e187",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          1
+        ]
+      ]
+    },
+    {
+      "hash": "70e6b5e00d5fe7117077081df6188b801bfe43c8d40581e9879a4350ced5e187",
+      "fault": "F2",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          1
+        ]
+      ]
+    },
+    {
+      "hash": "85e12ef8226a8b310e5597b3a4d82bdeaef66281e3e20e3b59524d5ac1ee40ae",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "85e12ef8226a8b310e5597b3a4d82bdeaef66281e3e20e3b59524d5ac1ee40ae",
+      "fault": "F4",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "f9aabb819e59a449dfda936be9a6f8f32eee0c02125289286258590c7043f66b",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          3
+        ]
+      ]
+    },
+    {
+      "hash": "c8ad6444aa5f33be1f9069a4dcb02e9306ed0cbd6702a06dd3e736659b301582",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "ed533c3aa8bcea96121516b75e7b2970cd40066e53f3791b908e1c4b1bc1934c",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          8
+        ]
+      ]
+    },
+    {
+      "hash": "a0f9cb44943c7684c2aba6837ad1e5608302888c37ba2c68e25d1b0d0898ba7d",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage1_6_13_natural_pool_11",
+          9
+        ]
+      ]
+    },
+    {
+      "hash": "7c596d141f7cc83d998c404928043cb1671a1c0eb202b4ef176ce9fc4a42f339",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage2_9_batch_01_d80",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "8428e67854923298c7014800fa0db126b29f4e0e3443620b3caee3061e96a158",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage2_9_batch_01_d80",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "c7593e3628362b0eb01207b1e21dc48b817587b7dcd697507f7f43b56ea946e2",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage2_9_batch_01_d80",
+          3
+        ]
+      ]
+    },
+    {
+      "hash": "42e25d0f0d2427d63d784e6ac0d901687657a6d5f8e0357eb9614629412651fe",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage2_9_batch_01_d80",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "0d2b8b7807e9f01096ac9d27807867c59d9062861aa085cb3d72d336ef199a46",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage2_9_batch_01_d80",
+          7
+        ]
+      ]
+    },
+    {
+      "hash": "0d2b8b7807e9f01096ac9d27807867c59d9062861aa085cb3d72d336ef199a46",
+      "fault": "F4",
+      "pairs": [
+        [
+          "stage2_9_batch_01_d80",
+          7
+        ]
+      ]
+    },
+    {
+      "hash": "50a7aadb1691541fd01153f40be6dcb087e12747e9a021138f5ee08762a82e3e",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage3_0_batch_06_d120",
+          0
+        ]
+      ]
+    },
+    {
+      "hash": "b72590936f856006219e60eb0396d0b41fecf887c86460f4feb99aca621829f1",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage3_0_batch_06_d120",
+          1
+        ]
+      ]
+    },
+    {
+      "hash": "a3dd347ecc78767d3f03d41d94ddfcf46eda29c3225f0b3a5bb054037aacc57e",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage3_0_batch_06_d120",
+          2
+        ]
+      ]
+    },
+    {
+      "hash": "2060401b32813a56248fca2bb10dea80b3dfba9bb116727a80c047baddfbeb46",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage3_0_batch_06_d120",
+          3
+        ]
+      ]
+    },
+    {
+      "hash": "0160f5b9c1c7dad6c736813587060d28953dcdd335e110af2f7ef160e894fa61",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage3_0_batch_06_d120",
+          4
+        ]
+      ]
+    },
+    {
+      "hash": "0f12d137e1878653a6e7d090b231485c36113adb399718502a449d7f916a8dcd",
+      "fault": "C1",
+      "pairs": [
+        [
+          "stage3_0_batch_06_d120",
+          5
+        ]
+      ]
+    }
+  ],
+  "reduced_queue_count": 51,
+  "per_pool_breakdown": {
+    "stage1_6_13_natural_pool_00": {
+      "A": [
+        0,
+        2,
+        4,
+        7,
+        9
+      ],
+      "D": [
+        0,
+        2,
+        3,
+        7,
+        8
+      ],
+      "both": [
+        0,
+        2,
+        7
+      ],
+      "A_only": [
+        4,
+        9
+      ],
+      "D_only": [
+        3,
+        8
+      ],
+      "A_only_candidates": {
+        "4": {
+          "C1": 1
+        },
+        "9": {
+          "C1": 19
+        }
+      },
+      "D_only_candidates": {
+        "3": {},
+        "8": {
+          "C1": 4
+        }
+      },
+      "both_candidates": {
+        "0": {
+          "C1": 11
+        },
+        "2": {
+          "C1": 5
+        },
+        "7": {
+          "C1": 11
+        }
+      }
+    },
+    "stage1_6_13_natural_pool_01": {
+      "A": [
+        0,
+        5,
+        6,
+        8,
+        9
+      ],
+      "D": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "both": [
+        0,
+        5,
+        6
+      ],
+      "A_only": [
+        8,
+        9
+      ],
+      "D_only": [
+        1,
+        3
+      ],
+      "A_only_candidates": {
+        "8": {
+          "C1": 10
+        },
+        "9": {
+          "C1": 13
+        }
+      },
+      "D_only_candidates": {
+        "1": {
+          "C1": 9,
+          "F4": 1
+        },
+        "3": {
+          "C1": 10
+        }
+      },
+      "both_candidates": {
+        "0": {
+          "C1": 5,
+          "F4": 3
+        },
+        "5": {
+          "C1": 6,
+          "F4": 3
+        },
+        "6": {
+          "C1": 14
+        }
+      }
+    },
+    "stage1_6_13_natural_pool_07": {
+      "A": [
+        1,
+        2,
+        4,
+        5,
+        8
+      ],
+      "D": [
+        1,
+        4,
+        6,
+        8,
+        9
+      ],
+      "both": [
+        1,
+        4,
+        8
+      ],
+      "A_only": [
+        2,
+        5
+      ],
+      "D_only": [
+        6,
+        9
+      ],
+      "A_only_candidates": {
+        "2": {
+          "C1": 9
+        },
+        "5": {
+          "C1": 2
+        }
+      },
+      "D_only_candidates": {
+        "6": {
+          "C1": 6
+        },
+        "9": {}
+      },
+      "both_candidates": {
+        "1": {
+          "C1": 14
+        },
+        "4": {
+          "C1": 17,
+          "F4": 1
+        },
+        "8": {
+          "C1": 4
+        }
+      }
+    },
+    "stage1_6_13_natural_pool_08": {
+      "A": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "D": [
+        0,
+        3,
+        4,
+        8,
+        9
+      ],
+      "both": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "A_only": [
+        2
+      ],
+      "D_only": [
+        0
+      ],
+      "A_only_candidates": {
+        "2": {
+          "C1": 10
+        }
+      },
+      "D_only_candidates": {
+        "0": {
+          "C1": 9
+        }
+      },
+      "both_candidates": {
+        "3": {
+          "C1": 10
+        },
+        "4": {
+          "C1": 9
+        },
+        "8": {
+          "C1": 20
+        },
+        "9": {
+          "C1": 15,
+          "F4": 1
+        }
+      }
+    },
+    "stage1_6_13_natural_pool_11": {
+      "A": [
+        0,
+        1,
+        2,
+        4,
+        9
+      ],
+      "D": [
+        1,
+        2,
+        3,
+        8,
+        9
+      ],
+      "both": [
+        1,
+        2,
+        9
+      ],
+      "A_only": [
+        0,
+        4
+      ],
+      "D_only": [
+        3,
+        8
+      ],
+      "A_only_candidates": {
+        "0": {
+          "C1": 9
+        },
+        "4": {
+          "C1": 4
+        }
+      },
+      "D_only_candidates": {
+        "3": {
+          "C1": 5
+        },
+        "8": {
+          "C1": 8
+        }
+      },
+      "both_candidates": {
+        "1": {
+          "C1": 14,
+          "F2": 1
+        },
+        "2": {
+          "C1": 15,
+          "F4": 1
+        },
+        "9": {
+          "C1": 10
+        }
+      }
+    },
+    "stage2_9_batch_01_d80": {
+      "A": [
+        0,
+        2,
+        3,
+        6,
+        7
+      ],
+      "D": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ],
+      "both": [
+        0,
+        2,
+        3,
+        7
+      ],
+      "A_only": [
+        6
+      ],
+      "D_only": [
+        4
+      ],
+      "A_only_candidates": {
+        "6": {}
+      },
+      "D_only_candidates": {
+        "4": {
+          "C1": 12
+        }
+      },
+      "both_candidates": {
+        "0": {
+          "C1": 3
+        },
+        "2": {
+          "C1": 11
+        },
+        "3": {
+          "C1": 9
+        },
+        "7": {
+          "C1": 7,
+          "F4": 1
+        }
+      }
+    },
+    "stage3_0_batch_06_d120": {
+      "A": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "D": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "both": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "A_only": [
+        5
+      ],
+      "D_only": [
+        4
+      ],
+      "A_only_candidates": {
+        "5": {
+          "C1": 28
+        }
+      },
+      "D_only_candidates": {
+        "4": {
+          "C1": 3
+        }
+      },
+      "both_candidates": {
+        "0": {
+          "C1": 5
+        },
+        "1": {
+          "C1": 10
+        },
+        "2": {
+          "C1": 13
+        },
+        "3": {
+          "C1": 13
+        }
+      }
+    }
+  }
+}

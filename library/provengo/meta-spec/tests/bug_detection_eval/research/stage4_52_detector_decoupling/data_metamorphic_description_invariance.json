@@ -1,0 +1,143 @@
+{
+  "B2": {
+    "1_original_positive": {
+      "case": "original_positive",
+      "n_events": 29,
+      "n_candidates": 1,
+      "candidate": {
+        "deleted_book": "BOOK1",
+        "owner": "USER1",
+        "surviving_book": "BOOK2",
+        "surviving_loan_idx": 22,
+        "delete_idx": 27,
+        "read_idx": 28
+      },
+      "detector": true
+    },
+    "2_description_modified_positive": {
+      "case": "description_modified_positive",
+      "n_events": 29,
+      "n_candidates": 1,
+      "candidate": {
+        "deleted_book": "BOOK1",
+        "owner": "USER1",
+        "surviving_book": "BOOK2",
+        "surviving_loan_idx": 22,
+        "delete_idx": 27,
+        "read_idx": 28
+      },
+      "detector": true
+    },
+    "2_equivalence_check": {
+      "same_candidate_identity": true,
+      "same_candidate_count": true,
+      "same_detector_verdict": true
+    },
+    "3_missing_entity_identity": {
+      "case": "missing_entity_identity",
+      "n_events": 29,
+      "n_candidates": 0,
+      "detector": null
+    },
+    "4_incorrect_target_entity": {
+      "case": "incorrect_target_entity_in_observation",
+      "n_events": 29,
+      "n_candidates": 0,
+      "detector": null,
+      "read_idx_resolved": null
+    },
+    "5_wrong_event_order": {
+      "case": "wrong_event_order",
+      "n_events": 29,
+      "n_candidates": 1,
+      "candidate": {
+        "deleted_book": "BOOK1",
+        "owner": "USER1",
+        "surviving_book": "BOOK2",
+        "surviving_loan_idx": 22,
+        "delete_idx": 26,
+        "read_idx": 27
+      }
+    },
+    "6_missing_final_observation": {
+      "case": "missing_final_observation",
+      "n_events": 28,
+      "n_candidates": 0,
+      "detector": null,
+      "read_idx_resolved": "NO_CANDIDATE"
+    },
+    "7_incomplete_replay": {
+      "case": "incomplete_replay_truncated_before_trigger",
+      "n_events": 16,
+      "n_candidates": 0,
+      "detector": null
+    }
+  },
+  "B3": {
+    "1_original_positive": {
+      "case": "original_positive",
+      "n_events": 23,
+      "n_candidates": 1,
+      "candidate": {
+        "target": "HOLD2",
+        "wrong_victim_if_faulty": "HOLD3",
+        "event_idx": 21,
+        "read_idx": 22
+      },
+      "detector": true
+    },
+    "2_description_modified_positive": {
+      "case": "description_modified_positive",
+      "n_events": 23,
+      "n_candidates": 1,
+      "candidate": {
+        "target": "HOLD2",
+        "wrong_victim_if_faulty": "HOLD3",
+        "event_idx": 21,
+        "read_idx": 22
+      },
+      "detector": true
+    },
+    "2_equivalence_check": {
+      "same_candidate_identity": true,
+      "same_candidate_count": true,
+      "same_detector_verdict": true
+    },
+    "3_missing_entity_identity": {
+      "case": "missing_entity_identity",
+      "n_events": 23,
+      "n_candidates": 0,
+      "detector": null
+    },
+    "4_incorrect_target_entity": {
+      "case": "incorrect_target_entity",
+      "n_events": 23,
+      "n_candidates": 0,
+      "detector": null
+    },
+    "5_wrong_event_order": {
+      "case": "wrong_event_order",
+      "n_events": 23,
+      "n_candidates": 0,
+      "detector": null
+    },
+    "6_missing_final_observation": {
+      "case": "missing_final_observation",
+      "n_events": 22,
+      "n_candidates": 1,
+      "candidate": {
+        "target": "HOLD2",
+        "wrong_victim_if_faulty": "HOLD3",
+        "event_idx": 21,
+        "read_idx": null
+      },
+      "read_idx_resolved": null
+    },
+    "7_incomplete_replay": {
+      "case": "incomplete_replay_truncated_before_trigger",
+      "n_events": 19,
+      "n_candidates": 0,
+      "detector": null
+    }
+  }
+}

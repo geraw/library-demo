@@ -1,0 +1,46 @@
+{
+  "n_events": 117,
+  "meta": {
+    "B1": {
+      "probe_idx": 15,
+      "fresh_user": 4,
+      "book": 1
+    },
+    "B2": {
+      "final_loan_idx": 22,
+      "owner": 101,
+      "deleted_book": 101,
+      "surviving_book": 102,
+      "trigger_idx": 27,
+      "observation_idx": 28
+    },
+    "B3": {
+      "target_hold": 202,
+      "wrong_victim_candidate": 203
+    },
+    "segment_start": {
+      "B1": 0,
+      "B2": 16,
+      "B3": 45,
+      "B4": 68,
+      "B5": 83,
+      "B6": 101
+    },
+    "segment_len": {
+      "B1": 16,
+      "B2": 29,
+      "B3": 23,
+      "B4": 15,
+      "B5": 18,
+      "B6": 16
+    }
+  },
+  "b2_candidates_found": 1,
+  "b2_candidate_matches_expected": true,
+  "b3_candidates_found": 1,
+  "b3_candidate_matches_expected": true,
+  "b4_candidates_found": 1,
+  "b5_candidates_found": 1,
+  "b6_candidates_found": 1,
+  "probe_idx_global": 15
+}

@@ -1,0 +1,1962 @@
+{
+  "total_traces": 120,
+  "n_traces_with_trigger": 26,
+  "n_traces_with_divergence": 4,
+  "traces": [
+    {
+      "pool": 0,
+      "slot": 0,
+      "hash": "3ff3c1ff97af76ef",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 0,
+      "slot": 1,
+      "hash": "3429d9c8f1cc1dad",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 0,
+      "slot": 2,
+      "hash": "02f33854cea3d88a",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 0,
+      "slot": 3,
+      "hash": "1cc6e043f0d57f94",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 0,
+      "slot": 4,
+      "hash": "e013553f57850c58",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 0,
+      "slot": 5,
+      "hash": "3a62a53d128c185c",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 0,
+      "slot": 6,
+      "hash": "c7ebb3e34bf1ce52",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 0,
+      "slot": 7,
+      "hash": "d3ae37aff4aaacfd",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 0,
+      "slot": 8,
+      "hash": "421dc0aac763132e",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 0,
+      "slot": 9,
+      "hash": "4c8f5cc9083f42cf",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 30,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 1,
+      "slot": 0,
+      "hash": "ba6bf336c83c41ef",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 1,
+      "slot": 1,
+      "hash": "836f19e1dfa1b5b9",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 1,
+      "slot": 2,
+      "hash": "6c7312a71e1b1334",
+      "n_triggers": 1,
+      "n_divergences": 2,
+      "trigger_events": [
+        {
+          "event_index": 24,
+          "description": "Verify: User 7 loan state (filler)",
+          "filter": {
+            "userId": 7,
+            "bookId": null
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              7,
+              3
+            ]
+          ]
+        }
+      ],
+      "divergence_events": [
+        {
+          "event_index": 27,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "healthy_result": [
+            [
+              1,
+              2
+            ]
+          ],
+          "faulty_result": []
+        },
+        {
+          "event_index": 29,
+          "description": "Verify: Loan 1/2 state (after)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "healthy_result": [
+            [
+              1,
+              2
+            ]
+          ],
+          "faulty_result": []
+        }
+      ]
+    },
+    {
+      "pool": 1,
+      "slot": 3,
+      "hash": "ab32e93072a89d02",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 1,
+      "slot": 4,
+      "hash": "8d3bd7014ee210fe",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 1,
+      "slot": 5,
+      "hash": "832b7599288c1bae",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 1,
+      "slot": 6,
+      "hash": "49d0dce2cb080f89",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 1,
+      "slot": 7,
+      "hash": "7916e5517ecf6d88",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 1,
+      "slot": 8,
+      "hash": "919b11d15b59e0d3",
+      "n_triggers": 2,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 44,
+          "description": "Verify: Loan 2/4 is listed in loans",
+          "filter": {
+            "userId": 2,
+            "bookId": 4
+          },
+          "faulty_before": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "selected": [
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "event_index": 76,
+          "description": "Verify: Loan 1/3 is listed in loans",
+          "filter": {
+            "userId": 1,
+            "bookId": 3
+          },
+          "faulty_before": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 1,
+      "slot": 9,
+      "hash": "f1cd7e05c7186494",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 2,
+      "slot": 0,
+      "hash": "c031cc97dd01effd",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 2,
+      "slot": 1,
+      "hash": "c646065cfd629b1f",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 27,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 2,
+      "slot": 2,
+      "hash": "1cc6e043f0d57f94",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 2,
+      "slot": 3,
+      "hash": "3a62a53d128c185c",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 2,
+      "slot": 4,
+      "hash": "ab32e93072a89d02",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 2,
+      "slot": 5,
+      "hash": "73aaa829033ad515",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 2,
+      "slot": 6,
+      "hash": "19801793421207b0",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 2,
+      "slot": 7,
+      "hash": "7d64d28f3a01696d",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 2,
+      "slot": 8,
+      "hash": "8724c7d59c7094f2",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 27,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 2,
+      "slot": 9,
+      "hash": "518ac834c45208a7",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 3,
+      "slot": 0,
+      "hash": "eb2a653d04f61baa",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 72,
+          "description": "Verify: Loan 4/1 is listed in loans",
+          "filter": {
+            "userId": 4,
+            "bookId": 1
+          },
+          "faulty_before": [
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "selected": [
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 3,
+      "slot": 1,
+      "hash": "9aa2607d72b9eff3",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 3,
+      "slot": 2,
+      "hash": "84b7f852ccaf3a14",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 3,
+      "slot": 3,
+      "hash": "281e4c9c1cd21ea5",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 3,
+      "slot": 4,
+      "hash": "a4c43507d69f46f2",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 3,
+      "slot": 5,
+      "hash": "c933cc78d1170d9d",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 27,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 3,
+      "slot": 6,
+      "hash": "dd1e77b85c2be8d4",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 3,
+      "slot": 7,
+      "hash": "39c35e1b882f6b7a",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 3,
+      "slot": 8,
+      "hash": "df23fd41118de599",
+      "n_triggers": 1,
+      "n_divergences": 2,
+      "trigger_events": [
+        {
+          "event_index": 24,
+          "description": "Verify: User 3 loan state (filler)",
+          "filter": {
+            "userId": 3,
+            "bookId": null
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "divergence_events": [
+        {
+          "event_index": 27,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "healthy_result": [
+            [
+              1,
+              2
+            ]
+          ],
+          "faulty_result": []
+        },
+        {
+          "event_index": 29,
+          "description": "Verify: Loan 1/2 state (after)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "healthy_result": [
+            [
+              1,
+              2
+            ]
+          ],
+          "faulty_result": []
+        }
+      ]
+    },
+    {
+      "pool": 3,
+      "slot": 9,
+      "hash": "8fa52db5cc68c1bf",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 4,
+      "slot": 0,
+      "hash": "1cc6e043f0d57f94",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 4,
+      "slot": 1,
+      "hash": "c5dcd4ddb7327dd2",
+      "n_triggers": 2,
+      "n_divergences": 1,
+      "trigger_events": [
+        {
+          "event_index": 54,
+          "description": "Verify: Loan 2/2 is listed in loans",
+          "filter": {
+            "userId": 2,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "selected": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "event_index": 68,
+          "description": "Verify: Loan 2/2 is listed in loans",
+          "filter": {
+            "userId": 2,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "selected": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": [
+        {
+          "event_index": 63,
+          "description": "Verify: Loan 1/1 is listed in loans",
+          "filter": {
+            "userId": 1,
+            "bookId": 1
+          },
+          "healthy_result": [
+            [
+              1,
+              1
+            ]
+          ],
+          "faulty_result": []
+        }
+      ]
+    },
+    {
+      "pool": 4,
+      "slot": 2,
+      "hash": "7916e5517ecf6d88",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 4,
+      "slot": 3,
+      "hash": "32b604a2e7fe1b91",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 4,
+      "slot": 4,
+      "hash": "237aeacfc8d58e82",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 4,
+      "slot": 5,
+      "hash": "af94533f21880352",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 4,
+      "slot": 6,
+      "hash": "a99f3135a8f07d86",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 4,
+      "slot": 7,
+      "hash": "2e19cc0d88e7511f",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 4,
+      "slot": 8,
+      "hash": "03a33813c7b6d1b5",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 4,
+      "slot": 9,
+      "hash": "ba6bf336c83c41ef",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 5,
+      "slot": 0,
+      "hash": "bfb952a140491f84",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 5,
+      "slot": 1,
+      "hash": "649c79ba2a642f78",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 5,
+      "slot": 2,
+      "hash": "c3e38bebf24bc57d",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 5,
+      "slot": 3,
+      "hash": "d5ae45c5df64af31",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 5,
+      "slot": 4,
+      "hash": "75cb1481153a6fca",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 5,
+      "slot": 5,
+      "hash": "3fd59bc938569378",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 5,
+      "slot": 6,
+      "hash": "eeb86048ae620791",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 26,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 5,
+      "slot": 7,
+      "hash": "2b68f23313fa2b01",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 5,
+      "slot": 8,
+      "hash": "446421f6c82183f6",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 5,
+      "slot": 9,
+      "hash": "7df4f0ebab2095ad",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 6,
+      "slot": 0,
+      "hash": "0702c25886eb2493",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 6,
+      "slot": 1,
+      "hash": "8635aa9f0270f095",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 6,
+      "slot": 2,
+      "hash": "ba185b16f3468ca9",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 6,
+      "slot": 3,
+      "hash": "050e261edbd43c7c",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 6,
+      "slot": 4,
+      "hash": "c7ebb3e34bf1ce52",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 6,
+      "slot": 5,
+      "hash": "3697cc88000abf49",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 6,
+      "slot": 6,
+      "hash": "e6e49d2f05d97258",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 6,
+      "slot": 7,
+      "hash": "98d614ca376e1c15",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 6,
+      "slot": 8,
+      "hash": "c9ecc3ee94e4fd3c",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 6,
+      "slot": 9,
+      "hash": "0535512e5de21bad",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 78,
+          "description": "Verify: Loan 2/2 is listed in loans",
+          "filter": {
+            "userId": 2,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "selected": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 7,
+      "slot": 0,
+      "hash": "03a33813c7b6d1b5",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 7,
+      "slot": 1,
+      "hash": "545fcdf620f75fa1",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 7,
+      "slot": 2,
+      "hash": "c4104126b4f16bda",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 7,
+      "slot": 3,
+      "hash": "88f3d7b8377fdd36",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 61,
+          "description": "Verify: Loan 1/3 is listed in loans",
+          "filter": {
+            "userId": 1,
+            "bookId": 3
+          },
+          "faulty_before": [
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 7,
+      "slot": 4,
+      "hash": "73aaa829033ad515",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 7,
+      "slot": 5,
+      "hash": "dd1e77b85c2be8d4",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 7,
+      "slot": 6,
+      "hash": "08f1f941a19969fa",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 65,
+          "description": "Verify: Loan 3/4 is listed in loans",
+          "filter": {
+            "userId": 3,
+            "bookId": 4
+          },
+          "faulty_before": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 7,
+      "slot": 7,
+      "hash": "a433334667c5eb64",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 7,
+      "slot": 8,
+      "hash": "c933cc78d1170d9d",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 27,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 7,
+      "slot": 9,
+      "hash": "d1f5a48bf6d2a236",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 8,
+      "slot": 0,
+      "hash": "3a433c19682c7db8",
+      "n_triggers": 2,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 16,
+          "description": "Verify: User 1 loan state (filler)",
+          "filter": {
+            "userId": 1,
+            "bookId": null
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "event_index": 28,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 8,
+      "slot": 1,
+      "hash": "19801793421207b0",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 8,
+      "slot": 2,
+      "hash": "c3e38bebf24bc57d",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 8,
+      "slot": 3,
+      "hash": "649c79ba2a642f78",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 8,
+      "slot": 4,
+      "hash": "fb3135eeba063136",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 8,
+      "slot": 5,
+      "hash": "8d3bd7014ee210fe",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 8,
+      "slot": 6,
+      "hash": "c646065cfd629b1f",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 27,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 8,
+      "slot": 7,
+      "hash": "2e19cc0d88e7511f",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 8,
+      "slot": 8,
+      "hash": "446421f6c82183f6",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 8,
+      "slot": 9,
+      "hash": "c4104126b4f16bda",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 9,
+      "slot": 0,
+      "hash": "0690ce221ee3d4c5",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 28,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 9,
+      "slot": 1,
+      "hash": "237aeacfc8d58e82",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 9,
+      "slot": 2,
+      "hash": "2e19cc0d88e7511f",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 9,
+      "slot": 3,
+      "hash": "c9ce2f5464488475",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 9,
+      "slot": 4,
+      "hash": "a31e8b5472214944",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 9,
+      "slot": 5,
+      "hash": "604c5c7dc56f8870",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 9,
+      "slot": 6,
+      "hash": "575357dca153dc5f",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 9,
+      "slot": 7,
+      "hash": "a4bbe8575c020ede",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 51,
+          "description": "Verify: Loan 4/1 is listed in loans",
+          "filter": {
+            "userId": 4,
+            "bookId": 1
+          },
+          "faulty_before": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "selected": [
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 9,
+      "slot": 8,
+      "hash": "c933cc78d1170d9d",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 27,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 9,
+      "slot": 9,
+      "hash": "83a99bd7e5314e8d",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 17,
+          "description": "Verify: Book 2 loan state (filler)",
+          "filter": {
+            "userId": null,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "selected": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 10,
+      "slot": 0,
+      "hash": "b4692cba9521f418",
+      "n_triggers": 2,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 16,
+          "description": "Verify: Book 1 loan state (filler)",
+          "filter": {
+            "userId": null,
+            "bookId": 1
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "selected": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "event_index": 28,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 10,
+      "slot": 1,
+      "hash": "71734c1ebb172b20",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 27,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 10,
+      "slot": 2,
+      "hash": "ba6bf336c83c41ef",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 10,
+      "slot": 3,
+      "hash": "9709006d94e8070b",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 10,
+      "slot": 4,
+      "hash": "83a99bd7e5314e8d",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 17,
+          "description": "Verify: Book 2 loan state (filler)",
+          "filter": {
+            "userId": null,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "selected": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 10,
+      "slot": 5,
+      "hash": "b6e27accac6ae108",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 10,
+      "slot": 6,
+      "hash": "5e0392387e87e0b5",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 27,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 10,
+      "slot": 7,
+      "hash": "5430fe80e53e7877",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 10,
+      "slot": 8,
+      "hash": "626c8d8f682acb49",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 10,
+      "slot": 9,
+      "hash": "df23fd41118de599",
+      "n_triggers": 1,
+      "n_divergences": 2,
+      "trigger_events": [
+        {
+          "event_index": 24,
+          "description": "Verify: User 3 loan state (filler)",
+          "filter": {
+            "userId": 3,
+            "bookId": null
+          },
+          "faulty_before": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "selected": [
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "divergence_events": [
+        {
+          "event_index": 27,
+          "description": "Verify: Loan 1/2 state (before)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "healthy_result": [
+            [
+              1,
+              2
+            ]
+          ],
+          "faulty_result": []
+        },
+        {
+          "event_index": 29,
+          "description": "Verify: Loan 1/2 state (after)",
+          "filter": {
+            "userId": 1,
+            "bookId": 2
+          },
+          "healthy_result": [
+            [
+              1,
+              2
+            ]
+          ],
+          "faulty_result": []
+        }
+      ]
+    },
+    {
+      "pool": 11,
+      "slot": 0,
+      "hash": "626c8d8f682acb49",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 11,
+      "slot": 1,
+      "hash": "4274a31bd5b7f189",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 11,
+      "slot": 2,
+      "hash": "ab32e93072a89d02",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 11,
+      "slot": 3,
+      "hash": "1a53d37494bf91b1",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 11,
+      "slot": 4,
+      "hash": "de5290f313ad2034",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 11,
+      "slot": 5,
+      "hash": "fb3135eeba063136",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 11,
+      "slot": 6,
+      "hash": "1815e23e99c5f4b9",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 11,
+      "slot": 7,
+      "hash": "afe3363f89b9cf93",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    },
+    {
+      "pool": 11,
+      "slot": 8,
+      "hash": "83a99bd7e5314e8d",
+      "n_triggers": 1,
+      "n_divergences": 0,
+      "trigger_events": [
+        {
+          "event_index": 17,
+          "description": "Verify: Book 2 loan state (filler)",
+          "filter": {
+            "userId": null,
+            "bookId": 2
+          },
+          "faulty_before": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "selected": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ],
+      "divergence_events": []
+    },
+    {
+      "pool": 11,
+      "slot": 9,
+      "hash": "e3e3aeafbbe6bfc4",
+      "n_triggers": 0,
+      "n_divergences": 0,
+      "trigger_events": [],
+      "divergence_events": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "0_baseline_with_codes_present": {
+    "n_candidates": 1,
+    "candidate": {
+      "deleted_book": "BOOK1",
+      "owner": "USER1",
+      "surviving_book": "BOOK2",
+      "surviving_loan_idx": 12,
+      "delete_idx": 16,
+      "read_idx": 17
+    }
+  },
+  "1_failed_creation_of_handoff_successor": {
+    "n_candidates": 0,
+    "candidates": []
+  },
+  "2_failed_deletion_of_retiring_loan": {
+    "n_candidates": 0,
+    "candidates": []
+  },
+  "3_missing_successor": {
+    "n_candidates": 0,
+    "candidates": []
+  },
+  "4_incorrect_target_identity": {
+    "n_candidates": 0,
+    "read_idx": "NO_CANDIDATE"
+  },
+  "5_incomplete_chain": {
+    "n_candidates": 0
+  },
+  "6_missing_final_observation": {
+    "n_candidates": 0,
+    "read_idx": "NO_CANDIDATE"
+  },
+  "7_rejected_write_immediately_before_real_overwrite": {
+    "n_candidates": 1,
+    "same_as_baseline_candidate": true
+  }
+}

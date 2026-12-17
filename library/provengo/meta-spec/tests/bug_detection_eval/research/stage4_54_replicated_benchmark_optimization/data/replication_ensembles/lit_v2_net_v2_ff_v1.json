@@ -1,0 +1,6222 @@
+{
+  "ensemble_name": "lit_v2_net_v2_ff_v1",
+  "pool": [
+    [
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2001,
+            "description": "Create: User 2001"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2001\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2002,
+            "description": "Create: User 2002"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2002\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2003,
+            "description": "Create: User 2003"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2003\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2004,
+            "description": "Create: User 2004"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2004\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2001,
+            "description": "Create: Book 2001"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2001\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2002,
+            "description": "Create: Book 2002"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2002\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2001,
+            "bookId": 2001,
+            "description": "Create: Loan 2001/2001"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2001}\", \"bookId\": \"@{BOOK2001}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2001,
+            "userId": 2002,
+            "bookId": 2001,
+            "description": "Create: Hold 2001"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2002}\", \"bookId\": \"@{BOOK2001}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2002,
+            "userId": 2003,
+            "bookId": 2001,
+            "description": "Create: Hold 2002"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2003}\", \"bookId\": \"@{BOOK2001}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2001}/@{BOOK2001}",
+          "parameters": {
+            "userId": 2001,
+            "bookId": 2001,
+            "description": "Delete: Loan 2001/2001"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/holds/@{HOLD2001}",
+          "parameters": {
+            "id": 2001,
+            "description": "Delete: Hold 2001"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2002,
+            "bookId": 2001,
+            "description": "Create: Loan 2002/2001"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2002}\", \"bookId\": \"@{BOOK2001}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2002}/@{BOOK2001}",
+          "parameters": {
+            "userId": 2002,
+            "bookId": 2001,
+            "description": "Delete: Loan 2002/2001"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2001,
+            "bookId": 2002,
+            "description": "Create: Loan 2001/2002"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2001}\", \"bookId\": \"@{BOOK2002}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/holds/@{HOLD2002}",
+          "parameters": {
+            "id": 2002,
+            "description": "Delete: Hold 2002"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2004,
+            "bookId": 2001,
+            "description": "Create: Loan 2004/2001"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2004}\", \"bookId\": \"@{BOOK2001}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2901,
+            "description": "Create: User 2901"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2901\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2901,
+            "description": "Create: Book 2901"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2901\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2902,
+            "description": "Create: User 2902"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2902\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2902,
+            "description": "Create: Book 2902"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2902\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2101,
+            "description": "Create: User 2101"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2101\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2102,
+            "description": "Create: User 2102"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2102\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2103,
+            "description": "Create: User 2103"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2103\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2104,
+            "description": "Create: User 2104"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2104\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2105,
+            "description": "Create: User 2105"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2105\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2106,
+            "description": "Create: User 2106"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2106\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2107,
+            "description": "Create: User 2107"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2107\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2101,
+            "description": "Create: Book 2101"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2101\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2102,
+            "description": "Create: Book 2102"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2102\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2103,
+            "description": "Create: Book 2103"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2103\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2101,
+            "bookId": 2101,
+            "description": "Create: Loan 2101/2101"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2101}\", \"bookId\": \"@{BOOK2101}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2101,
+            "userId": 2102,
+            "bookId": 2101,
+            "description": "Create: Hold 2101"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2102}\", \"bookId\": \"@{BOOK2101}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2101}/@{BOOK2101}",
+          "parameters": {
+            "userId": 2101,
+            "bookId": 2101,
+            "description": "Delete: Loan 2101/2101"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2101,
+            "bookId": 2102,
+            "description": "Create: Loan 2101/2102"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2101}\", \"bookId\": \"@{BOOK2102}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2103,
+            "bookId": 2101,
+            "description": "Create: Loan 2103/2101"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2103}\", \"bookId\": \"@{BOOK2101}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2102,
+            "userId": 2104,
+            "bookId": 2102,
+            "description": "Create: Hold 2102"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2104}\", \"bookId\": \"@{BOOK2102}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2101}/@{BOOK2102}",
+          "parameters": {
+            "userId": 2101,
+            "bookId": 2102,
+            "description": "Delete: Loan 2101/2102"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2101,
+            "bookId": 2103,
+            "description": "Create: Loan 2101/2103"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2101}\", \"bookId\": \"@{BOOK2103}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2105,
+            "bookId": 2102,
+            "description": "Create: Loan 2105/2102"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2105}\", \"bookId\": \"@{BOOK2102}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2103,
+            "userId": 2106,
+            "bookId": 2103,
+            "description": "Create: Hold 2103"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2106}\", \"bookId\": \"@{BOOK2103}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2101}/@{BOOK2103}",
+          "parameters": {
+            "userId": 2101,
+            "bookId": 2103,
+            "description": "Delete: Loan 2101/2103"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2105}/@{BOOK2102}",
+          "parameters": {
+            "userId": 2105,
+            "bookId": 2102,
+            "description": "Delete: Loan 2105/2102"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2101,
+            "bookId": 2102,
+            "description": "Create: Loan 2101/2102"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2101}\", \"bookId\": \"@{BOOK2102}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2107,
+            "bookId": 2103,
+            "description": "Create: Loan 2107/2103"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2107}\", \"bookId\": \"@{BOOK2103}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/holds/@{HOLD2101}",
+          "parameters": {
+            "id": 2101,
+            "description": "Delete: Hold 2101"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2103}/@{BOOK2101}",
+          "parameters": {
+            "userId": 2103,
+            "bookId": 2101,
+            "description": "Delete: Loan 2103/2101"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": "@{USER2101}",
+            "bookId": "@{BOOK2102}",
+            "description": "Verify: loans filtered read"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/books/@{BOOK2101}",
+          "parameters": {
+            "id": 2101,
+            "description": "Delete: Book 2101"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": "@{USER2101}",
+            "bookId": "@{BOOK2102}",
+            "description": "Verify: loans filtered read"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2911,
+            "description": "Create: User 2911"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2911\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2911,
+            "description": "Create: Book 2911"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2911\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2912,
+            "description": "Create: User 2912"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2912\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2912,
+            "description": "Create: Book 2912"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2912\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2201,
+            "description": "Create: User 2201"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2201\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2201,
+            "description": "Create: Book 2201"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2201\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2201,
+            "userId": 2201,
+            "bookId": 2201,
+            "description": "Create: Hold 2201"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2201}\", \"bookId\": \"@{BOOK2201}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2202,
+            "description": "Create: User 2202"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2202\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2202,
+            "description": "Create: Book 2202"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2202\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2203,
+            "description": "Create: Book 2203"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2203\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2202,
+            "bookId": 2202,
+            "description": "Create: Loan 2202/2202"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2202}\", \"bookId\": \"@{BOOK2202}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2202,
+            "userId": 2202,
+            "bookId": 2202,
+            "description": "Create: Hold 2202"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2202}\", \"bookId\": \"@{BOOK2202}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2203,
+            "userId": 2202,
+            "bookId": 2203,
+            "description": "Create: Hold 2203"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2202}\", \"bookId\": \"@{BOOK2203}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2203,
+            "description": "Create: User 2203"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2203\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2204,
+            "description": "Create: Book 2204"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2204\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2205,
+            "description": "Create: Book 2205"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2205\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2206,
+            "description": "Create: Book 2206"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2206\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2203,
+            "bookId": 2206,
+            "description": "Create: Loan 2203/2206"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2203}\", \"bookId\": \"@{BOOK2206}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2204,
+            "userId": 2203,
+            "bookId": 2204,
+            "description": "Create: Hold 2204"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2203}\", \"bookId\": \"@{BOOK2204}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2205,
+            "userId": 2203,
+            "bookId": 2205,
+            "description": "Create: Hold 2205"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2203}\", \"bookId\": \"@{BOOK2205}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/holds/@{HOLD2201}",
+          "parameters": {
+            "id": 2201,
+            "description": "Delete: Hold 2201"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2202}/@{BOOK2202}",
+          "parameters": {
+            "userId": 2202,
+            "bookId": 2202,
+            "description": "Delete: Loan 2202/2202"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2202,
+            "bookId": 2203,
+            "description": "Create: Loan 2202/2203"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2202}\", \"bookId\": \"@{BOOK2203}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2203}/@{BOOK2206}",
+          "parameters": {
+            "userId": 2203,
+            "bookId": 2206,
+            "description": "Delete: Loan 2203/2206"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2202}/@{BOOK2203}",
+          "parameters": {
+            "userId": 2202,
+            "bookId": 2203,
+            "description": "Delete: Loan 2202/2203"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/holds/@{HOLD2202}",
+          "parameters": {
+            "id": 2202,
+            "description": "Delete: Hold 2202"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "description": "Verify: holds final read"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2921,
+            "description": "Create: User 2921"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2921\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2921,
+            "description": "Create: Book 2921"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2921\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2922,
+            "description": "Create: User 2922"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2922\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2922,
+            "description": "Create: Book 2922"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2922\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2301,
+            "description": "Create: User 2301"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2301\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2302,
+            "description": "Create: User 2302"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2302\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2301,
+            "description": "Create: Book 2301"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2301\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2302,
+            "description": "Create: Book 2302"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2302\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2301,
+            "bookId": 2301,
+            "description": "Create: Loan 2301/2301"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2301}\", \"bookId\": \"@{BOOK2301}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2302,
+            "bookId": 2302,
+            "description": "Create: Loan 2302/2302"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2302}\", \"bookId\": \"@{BOOK2302}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2301,
+            "userId": 2301,
+            "bookId": 2302,
+            "description": "Create: Hold 2301"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2301}\", \"bookId\": \"@{BOOK2302}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2302,
+            "userId": 2302,
+            "bookId": 2301,
+            "description": "Create: Hold 2302"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2302}\", \"bookId\": \"@{BOOK2301}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": "@{USER2301}",
+            "bookId": "@{BOOK2301}",
+            "description": "Verify: loans filtered read"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2301}/@{BOOK2301}",
+          "parameters": {
+            "userId": 2301,
+            "bookId": 2301,
+            "description": "Delete: Loan 2301/2301"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2301,
+            "bookId": 2301,
+            "description": "Create: Loan 2301/2301"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2301}\", \"bookId\": \"@{BOOK2301}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": "@{USER2301}",
+            "bookId": "@{BOOK2301}",
+            "description": "Verify: loans filtered read"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/holds/@{HOLD2301}",
+          "parameters": {
+            "id": 2301,
+            "description": "Delete: Hold 2301"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/holds/@{HOLD2302}",
+          "parameters": {
+            "id": 2302,
+            "description": "Delete: Hold 2302"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": "@{USER2301}",
+            "bookId": "@{BOOK2301}",
+            "description": "Verify: loans filtered read"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2931,
+            "description": "Create: User 2931"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2931\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2931,
+            "description": "Create: Book 2931"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2931\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2932,
+            "description": "Create: User 2932"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2932\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2932,
+            "description": "Create: Book 2932"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2932\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2401,
+            "description": "Create: User 2401"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2401\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2402,
+            "description": "Create: User 2402"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2402\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2403,
+            "description": "Create: User 2403"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2403\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2401,
+            "description": "Create: Book 2401"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2401\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2402,
+            "description": "Create: Book 2402"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2402\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2403,
+            "description": "Create: Book 2403"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2403\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2401,
+            "bookId": 2401,
+            "description": "Create: Loan 2401/2401"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2401}\", \"bookId\": \"@{BOOK2401}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2402,
+            "bookId": 2402,
+            "description": "Create: Loan 2402/2402"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2402}\", \"bookId\": \"@{BOOK2402}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2401,
+            "userId": 2401,
+            "bookId": 2402,
+            "description": "Create: Hold 2401"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2401}\", \"bookId\": \"@{BOOK2402}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2402,
+            "userId": 2402,
+            "bookId": 2401,
+            "description": "Create: Hold 2402"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2402}\", \"bookId\": \"@{BOOK2401}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2401}/@{BOOK2401}",
+          "parameters": {
+            "userId": 2401,
+            "bookId": 2401,
+            "description": "Delete: Loan 2401/2401"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2403,
+            "bookId": 2401,
+            "description": "Create: Loan 2403/2401"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2403}\", \"bookId\": \"@{BOOK2401}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2403}/@{BOOK2401}",
+          "parameters": {
+            "userId": 2403,
+            "bookId": 2401,
+            "description": "Delete: Loan 2403/2401"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2401,
+            "bookId": 2403,
+            "description": "Create: Loan 2401/2403"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2401}\", \"bookId\": \"@{BOOK2403}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2401}/@{BOOK2403}",
+          "parameters": {
+            "userId": 2401,
+            "bookId": 2403,
+            "description": "Delete: Loan 2401/2403"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2401,
+            "bookId": 2401,
+            "description": "Create: Loan 2401/2401"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2401}\", \"bookId\": \"@{BOOK2401}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2401}/@{BOOK2401}",
+          "parameters": {
+            "userId": 2401,
+            "bookId": 2401,
+            "description": "Delete: Loan 2401/2401"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": "@{USER2401}",
+            "bookId": "@{BOOK2401}",
+            "description": "Verify: loans filtered read"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2941,
+            "description": "Create: User 2941"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2941\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2941,
+            "description": "Create: Book 2941"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2941\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2942,
+            "description": "Create: User 2942"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2942\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2942,
+            "description": "Create: Book 2942"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2942\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2501,
+            "description": "Create: User 2501"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2501\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2502,
+            "description": "Create: User 2502"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2502\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2503,
+            "description": "Create: User 2503"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2503\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2501,
+            "description": "Create: Book 2501"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2501\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2502,
+            "description": "Create: Book 2502"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2502\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2501,
+            "bookId": 2501,
+            "description": "Create: Loan 2501/2501"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2501}\", \"bookId\": \"@{BOOK2501}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2502,
+            "bookId": 2502,
+            "description": "Create: Loan 2502/2502"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2502}\", \"bookId\": \"@{BOOK2502}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2501,
+            "userId": 2503,
+            "bookId": 2501,
+            "description": "Create: Hold 2501"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2503}\", \"bookId\": \"@{BOOK2501}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2502,
+            "userId": 2503,
+            "bookId": 2502,
+            "description": "Create: Hold 2502"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2503}\", \"bookId\": \"@{BOOK2502}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "description": "Verify: books read",
+            "q": "@{BOOK2501}"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2501}/@{BOOK2501}",
+          "parameters": {
+            "userId": 2501,
+            "bookId": 2501,
+            "description": "Delete: Loan 2501/2501"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/holds/@{HOLD2501}",
+          "parameters": {
+            "id": 2501,
+            "description": "Delete: Hold 2501"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/books/@{BOOK2501}",
+          "parameters": {
+            "id": 2501,
+            "description": "Delete: Book 2501"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2502}/@{BOOK2502}",
+          "parameters": {
+            "userId": 2502,
+            "bookId": 2502,
+            "description": "Delete: Loan 2502/2502"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/holds/@{HOLD2502}",
+          "parameters": {
+            "id": 2502,
+            "description": "Delete: Hold 2502"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "description": "Verify: books read",
+            "q": "@{BOOK2501}"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2001,
+            "description": "Create: User 2001"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2001\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2001,
+            "description": "Create: Book 2001"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2001\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2002,
+            "description": "Create: Book 2002"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2002\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2001,
+            "userId": 2001,
+            "bookId": 2001,
+            "description": "Create: Hold 2001"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2001}\", \"bookId\": \"@{BOOK2001}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2001,
+            "bookId": 2002,
+            "description": "Create: Loan 2001/2002"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2001}\", \"bookId\": \"@{BOOK2002}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2101,
+            "description": "Create: User 2101"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2101\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2102,
+            "description": "Create: User 2102"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2102\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2103,
+            "description": "Create: User 2103"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2103\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2101,
+            "description": "Create: Book 2101"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2101\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2102,
+            "description": "Create: Book 2102"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2102\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2101,
+            "bookId": 2101,
+            "description": "Create: Loan 2101/2101"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2101}\", \"bookId\": \"@{BOOK2101}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2102,
+            "bookId": 2102,
+            "description": "Create: Loan 2102/2102"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2102}\", \"bookId\": \"@{BOOK2102}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2101,
+            "userId": 2103,
+            "bookId": 2101,
+            "description": "Create: Hold 2101"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2103}\", \"bookId\": \"@{BOOK2101}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2102,
+            "userId": 2103,
+            "bookId": 2102,
+            "description": "Create: Hold 2102"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2103}\", \"bookId\": \"@{BOOK2102}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2901,
+            "description": "Create: User 2901"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2901\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2901,
+            "description": "Create: Book 2901"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2901\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2902,
+            "description": "Create: User 2902"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2902\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2902,
+            "description": "Create: Book 2902"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2902\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2201,
+            "description": "Create: User 2201"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2201\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2202,
+            "description": "Create: User 2202"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2202\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2203,
+            "description": "Create: User 2203"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2203\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2201,
+            "description": "Create: Book 2201"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2201\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2201,
+            "bookId": 2201,
+            "description": "Create: Loan 2201/2201"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2201}\", \"bookId\": \"@{BOOK2201}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2201,
+            "userId": 2202,
+            "bookId": 2201,
+            "description": "Create: Hold 2201"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2202}\", \"bookId\": \"@{BOOK2201}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2202,
+            "userId": 2203,
+            "bookId": 2201,
+            "description": "Create: Hold 2202"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2203}\", \"bookId\": \"@{BOOK2201}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2201}/@{BOOK2201}",
+          "parameters": {
+            "userId": 2201,
+            "bookId": 2201,
+            "description": "Delete: Loan 2201/2201"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/holds/@{HOLD2201}",
+          "parameters": {
+            "id": 2201,
+            "description": "Delete: Hold 2201"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "description": "Verify: holds final read"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2301,
+            "description": "Create: User 2301"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2301\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2302,
+            "description": "Create: User 2302"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2302\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2301,
+            "description": "Create: Book 2301"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2301\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2301,
+            "bookId": 2301,
+            "description": "Create: Loan 2301/2301"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2301}\", \"bookId\": \"@{BOOK2301}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2301}/@{BOOK2301}",
+          "parameters": {
+            "userId": 2301,
+            "bookId": 2301,
+            "description": "Delete: Loan 2301/2301"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2302,
+            "bookId": 2301,
+            "description": "Create: Loan 2302/2301"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2302}\", \"bookId\": \"@{BOOK2301}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": "@{USER2301}",
+            "bookId": "@{BOOK2301}",
+            "description": "Verify: loans filtered read"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2911,
+            "description": "Create: User 2911"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2911\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2911,
+            "description": "Create: Book 2911"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2911\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2912,
+            "description": "Create: User 2912"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2912\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2912,
+            "description": "Create: Book 2912"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2912\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2401,
+            "description": "Create: User 2401"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2401\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2402,
+            "description": "Create: User 2402"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2402\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2401,
+            "description": "Create: Book 2401"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2401\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2401,
+            "userId": 2401,
+            "bookId": 2401,
+            "description": "Create: Hold 2401"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2401}\", \"bookId\": \"@{BOOK2401}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2402,
+            "userId": 2402,
+            "bookId": 2401,
+            "description": "Create: Hold 2402"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2402}\", \"bookId\": \"@{BOOK2401}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2501,
+            "description": "Create: User 2501"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2501\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2502,
+            "description": "Create: User 2502"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2502\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2501,
+            "description": "Create: Book 2501"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2501\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2501,
+            "bookId": 2501,
+            "description": "Create: Loan 2501/2501"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2501}\", \"bookId\": \"@{BOOK2501}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/holds",
+          "parameters": {
+            "id": 2501,
+            "userId": 2502,
+            "bookId": 2501,
+            "description": "Create: Hold 2501"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2502}\", \"bookId\": \"@{BOOK2501}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/loans/@{USER2501}/@{BOOK2501}",
+          "parameters": {
+            "userId": 2501,
+            "bookId": 2501,
+            "description": "Delete: Loan 2501/2501"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 1,
+            "description": "Create: User 1"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User1\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/users",
+          "parameters": {
+            "id": 2,
+            "description": "Create: User 2"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"name\": \"User2\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 1,
+            "description": "Create: Book 1"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book1\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 2,
+            "description": "Create: Book 2"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book2\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 1,
+            "bookId": 1,
+            "description": "Create: Loan 1/1"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": 2,
+            "bookId": 2,
+            "description": "Create: Loan 2/2"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK2}\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "userId": "@{USER1}",
+            "description": "Verify: loans filtered read"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/loans",
+          "parameters": {
+            "description": "Verify: loans filtered read"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 101,
+            "description": "Create: Book 101"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book101\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 102,
+            "description": "Create: Book 102"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book102\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "DELETE",
+          "url": "http://localhost:0/books/@{BOOK101}",
+          "parameters": {
+            "id": 101,
+            "description": "Delete: Book 101"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "POST",
+          "url": "http://localhost:0/books",
+          "parameters": {
+            "id": 103,
+            "description": "Create: Book 103"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "body": "{\"title\": \"Book103\"}"
+        }
+      },
+      {
+        "data": {
+          "lib": "REST",
+          "method": "GET",
+          "url": "http://localhost:0/books/@{BOOK103}",
+          "parameters": {
+            "id": 103,
+            "description": "Verify: book 103 read"
+          },
+          "expectedResponseCodes": [
+            200
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Hold 1000000001 is rejected because the hold does not exist",
+            "id": 1000000001.0
+          },
+          "url": "http://localhost:23242/holds/1000000001"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000001,\"bookId\":1000000002}",
+          "parameters": {
+            "description": "Verify: create Hold for User 1000000001 and Book 1000000002 is rejected because neither the reader nor the book exists",
+            "userId": 1000000001.0,
+            "bookId": 1000000002.0
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete User 1000000001 is rejected because the reader does not exist",
+            "id": 1000000001.0
+          },
+          "url": "http://localhost:23242/users/1000000001"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"name\":\"User name 1\"}",
+          "parameters": {
+            "description": "Create: User 1",
+            "id": 1
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000001,\"bookId\":1000000002}",
+          "parameters": {
+            "description": "Verify: create Loan 1000000001/1000000002 is rejected because neither the reader nor the book exists",
+            "userId": 1000000001.0,
+            "bookId": 1000000002.0
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER1}\",\"bookId\":1000000001}",
+          "parameters": {
+            "description": "Verify: create Hold for User 1 and Book 1000000001 is rejected because the book does not exist",
+            "userId": 1,
+            "bookId": 1000000001.0
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: User 1",
+            "id": 1
+          },
+          "url": "http://localhost:23242/users/@{USER1}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"name\":\"User name 2\"}",
+          "parameters": {
+            "description": "Create: User 2",
+            "id": 2
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: User 2",
+            "id": 2
+          },
+          "url": "http://localhost:23242/users/@{USER2}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER1}",
+            "description": "Verify: User 1 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete User 2 is rejected because the reader no longer exists",
+            "id": 2
+          },
+          "url": "http://localhost:23242/users/@{USER2}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Book 1000000001 is rejected because the book does not exist",
+            "id": 1000000001.0
+          },
+          "url": "http://localhost:23242/books/1000000001"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete User 1 is rejected because the reader no longer exists",
+            "id": 1
+          },
+          "url": "http://localhost:23242/users/@{USER1}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: User 2 is absent from loans",
+            "userId": "@{USER2}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER2}",
+            "description": "Verify: User 2 is absent from users"
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER1}",
+            "description": "Verify: User 1 is absent from users"
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"name\":\"User name 3\"}",
+          "parameters": {
+            "description": "Create: User 3",
+            "id": 3
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: User 1 is absent from loans",
+            "userId": "@{USER1}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"name\":\"User name 4\"}",
+          "parameters": {
+            "description": "Create: User 4",
+            "id": 4
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"title\":\"Book title 1\"}",
+          "parameters": {
+            "description": "Create: Book 1",
+            "id": 1
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Loan 1000000001/1000000002 is rejected because the loan does not exist",
+            "userId": 1000000001.0,
+            "bookId": 1000000002.0
+          },
+          "url": "http://localhost:23242/loans/1000000001/1000000002"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"title\":\"Book title 2\"}",
+          "parameters": {
+            "description": "Create: Book 2",
+            "id": 2
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"title\":\"Book title 3\"}",
+          "parameters": {
+            "description": "Create: Book 3",
+            "id": 3
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000002,\"bookId\":\"@{BOOK2}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 1000000002/2 is rejected because the reader does not exist",
+            "userId": 1000000002.0,
+            "bookId": 2
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER2}",
+            "description": "Verify: User 2 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000001,\"bookId\":\"@{BOOK1}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 1000000001/1 is rejected because the reader does not exist",
+            "userId": 1000000001.0,
+            "bookId": 1
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK3}\"}",
+          "parameters": {
+            "description": "Create: Hold 15 for User 4 and Book 3",
+            "id": 15,
+            "userId": 4,
+            "bookId": 3
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000003,\"bookId\":\"@{BOOK3}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 1000000003/3 is rejected because the reader does not exist",
+            "userId": 1000000003.0,
+            "bookId": 3
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK1}",
+            "description": "Verify: Book 1 is listed in books"
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000003,\"bookId\":\"@{BOOK3}\"}",
+          "parameters": {
+            "description": "Verify: create Hold for User 1000000003 and Book 3 is rejected because the reader does not exist",
+            "userId": 1000000003.0,
+            "bookId": 3
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete User 4 is rejected because the reader has a loan or a hold",
+            "id": 4
+          },
+          "url": "http://localhost:23242/users/@{USER4}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK1}\"}",
+          "parameters": {
+            "description": "Create: Hold 13 for User 4 and Book 1",
+            "id": 13,
+            "userId": 4,
+            "bookId": 1
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "lib": "Ctrl",
+          "verb": "marker",
+          "eventPriority": 1010,
+          "value": "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        },
+        "name": "marker: USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: User 3",
+            "id": 3
+          },
+          "url": "http://localhost:23242/users/@{USER3}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: Hold 13 for User 4 and Book 1",
+            "id": 13,
+            "userId": 4,
+            "bookId": 1
+          },
+          "url": "http://localhost:23242/holds/@{HOLD13}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: Book 2",
+            "id": 2
+          },
+          "url": "http://localhost:23242/books/@{BOOK2}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: Hold 15 for User 4 and Book 3",
+            "id": 15,
+            "userId": 4,
+            "bookId": 3
+          },
+          "url": "http://localhost:23242/holds/@{HOLD15}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: read Book 2 is rejected because the book no longer exists",
+            "id": 2
+          },
+          "url": "http://localhost:23242/books/@{BOOK2}"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{HOLD15}",
+            "description": "Verify: Hold 15 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER3}",
+            "description": "Verify: User 3 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Book 2 is absent from loans",
+            "bookId": "@{BOOK2}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER3}\",\"bookId\":\"@{BOOK3}\"}",
+          "parameters": {
+            "description": "Verify: create Hold for User 3 and Book 3 is rejected because the reader no longer exists",
+            "userId": 3,
+            "bookId": 3
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER3}\",\"bookId\":\"@{BOOK3}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 3/3 is rejected because the reader no longer exists",
+            "userId": 3,
+            "bookId": 3
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":1000000004}",
+          "parameters": {
+            "description": "Verify: create Hold for User 4 and Book 1000000004 is rejected because the book does not exist",
+            "userId": 4,
+            "bookId": 1000000004.0
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK3}\"}",
+          "parameters": {
+            "description": "Create: Loan 4/3",
+            "userId": 4,
+            "bookId": 3
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "lib": "Ctrl",
+          "verb": "marker",
+          "eventPriority": 1010,
+          "value": "LOAN_BLOCKED"
+        },
+        "name": "marker: LOAN_BLOCKED"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Book 3 exists (book detail)",
+            "id": 3
+          },
+          "url": "http://localhost:23242/books/@{BOOK3}"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: User 3 is absent from loans",
+            "userId": "@{USER3}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Hold 13 is rejected because the hold no longer exists",
+            "id": 13
+          },
+          "url": "http://localhost:23242/holds/@{HOLD13}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK3}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 4/3 is rejected because the book or the reader already has a loan",
+            "userId": 4,
+            "bookId": 3
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":1000000004}",
+          "parameters": {
+            "description": "Verify: create Loan 4/1000000004 is rejected because the book does not exist",
+            "userId": 4,
+            "bookId": 1000000004.0
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Book 1 exists (book detail)",
+            "id": 1
+          },
+          "url": "http://localhost:23242/books/@{BOOK1}"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Loan 4/3 is listed in loans",
+            "userId": "@{USER4}",
+            "bookId": "@{BOOK3}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{HOLD13}",
+            "description": "Verify: Hold 13 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"title\":\"Book title 4\"}",
+          "parameters": {
+            "description": "Create: Book 4",
+            "id": 4
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: Loan 4/3",
+            "userId": 4,
+            "bookId": 3
+          },
+          "url": "http://localhost:23242/loans/@{USER4}/@{BOOK3}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK2}",
+            "description": "Verify: Book 2 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Book 4 exists (book detail)",
+            "id": 4
+          },
+          "url": "http://localhost:23242/books/@{BOOK4}"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER4}",
+            "description": "Verify: User 4 is listed in users"
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK4}\"}",
+          "parameters": {
+            "description": "Create: Hold 16 for User 4 and Book 4",
+            "id": 16,
+            "userId": 4,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Hold 15 is rejected because the hold no longer exists",
+            "id": 15
+          },
+          "url": "http://localhost:23242/holds/@{HOLD15}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Loan 4/3 is rejected because the loan no longer exists",
+            "userId": 4,
+            "bookId": 3
+          },
+          "url": "http://localhost:23242/loans/@{USER4}/@{BOOK3}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK1}\"}",
+          "parameters": {
+            "description": "Create: Loan 4/1",
+            "userId": 4,
+            "bookId": 1
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "lib": "Ctrl",
+          "verb": "marker",
+          "eventPriority": 1010,
+          "value": "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        },
+        "name": "marker: USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: Hold 16 for User 4 and Book 4",
+            "id": 16,
+            "userId": 4,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/holds/@{HOLD16}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete User 3 is rejected because the reader no longer exists",
+            "id": 3
+          },
+          "url": "http://localhost:23242/users/@{USER3}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK2}\"}",
+          "parameters": {
+            "description": "Verify: create Hold for User 4 and Book 2 is rejected because the book no longer exists",
+            "userId": 4,
+            "bookId": 2
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK4}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 4/4 is rejected because the book or the reader already has a loan",
+            "userId": 4,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Loan 4/3 is absent from loans",
+            "userId": "@{USER4}",
+            "bookId": "@{BOOK3}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Loan 1/4 is listed in loans",
+            "userId": "@{USER1}",
+            "bookId": "@{BOOK4}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Book 2 is rejected because the book no longer exists",
+            "id": 2
+          },
+          "url": "http://localhost:23242/books/@{BOOK2}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK2}",
+            "description": "Verify: Book 2 is absent from books"
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Book 1 is rejected because the book is on loan or on hold",
+            "id": 1
+          },
+          "url": "http://localhost:23242/books/@{BOOK1}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK4}",
+            "description": "Verify: Book 4 is listed in books"
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK3}",
+            "description": "Verify: Book 3 is listed in books"
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK3}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 4/3 is rejected because the book or the reader already has a loan",
+            "userId": 4,
+            "bookId": 3
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER3}",
+            "description": "Verify: User 3 is absent from users"
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Loan 4/1 is listed in loans",
+            "userId": "@{USER4}",
+            "bookId": "@{BOOK1}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Hold 16 is rejected because the hold no longer exists",
+            "id": 16
+          },
+          "url": "http://localhost:23242/holds/@{HOLD16}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK2}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 4/2 is rejected because the book no longer exists",
+            "userId": 4,
+            "bookId": 2
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      }
+    ],
+    [
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete User 1000000001 is rejected because the reader does not exist",
+            "id": 1000000001.0
+          },
+          "url": "http://localhost:23242/users/1000000001"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Book 1000000001 is rejected because the book does not exist",
+            "id": 1000000001.0
+          },
+          "url": "http://localhost:23242/books/1000000001"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"title\":\"Book title 1\"}",
+          "parameters": {
+            "description": "Create: Book 1",
+            "id": 1
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Book 1 exists (book detail)",
+            "id": 1
+          },
+          "url": "http://localhost:23242/books/@{BOOK1}"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000001,\"bookId\":1000000002}",
+          "parameters": {
+            "description": "Verify: create Loan 1000000001/1000000002 is rejected because neither the reader nor the book exists",
+            "userId": 1000000001.0,
+            "bookId": 1000000002.0
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"name\":\"User name 1\"}",
+          "parameters": {
+            "description": "Create: User 1",
+            "id": 1
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: Book 1",
+            "id": 1
+          },
+          "url": "http://localhost:23242/books/@{BOOK1}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Book 1 is absent from loans",
+            "bookId": "@{BOOK1}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Loan 1000000001/1000000002 is rejected because the loan does not exist",
+            "userId": 1000000001.0,
+            "bookId": 1000000002.0
+          },
+          "url": "http://localhost:23242/loans/1000000001/1000000002"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK1}",
+            "description": "Verify: Book 1 is absent from books"
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER1}\",\"bookId\":\"@{BOOK1}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 1/1 is rejected because the book no longer exists",
+            "userId": 1,
+            "bookId": 1
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK1}",
+            "description": "Verify: Book 1 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"title\":\"Book title 2\"}",
+          "parameters": {
+            "description": "Create: Book 2",
+            "id": 2
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: read Book 1 is rejected because the book no longer exists",
+            "id": 1
+          },
+          "url": "http://localhost:23242/books/@{BOOK1}"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Hold 1000000001 is rejected because the hold does not exist",
+            "id": 1000000001.0
+          },
+          "url": "http://localhost:23242/holds/1000000001"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK2}",
+            "description": "Verify: Book 2 is listed in books"
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Book 1 is rejected because the book no longer exists",
+            "id": 1
+          },
+          "url": "http://localhost:23242/books/@{BOOK1}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER1}",
+            "description": "Verify: User 1 is listed in users"
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: User 1",
+            "id": 1
+          },
+          "url": "http://localhost:23242/users/@{USER1}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000002,\"bookId\":\"@{BOOK2}\"}",
+          "parameters": {
+            "description": "Verify: create Hold for User 1000000002 and Book 2 is rejected because the reader does not exist",
+            "userId": 1000000002.0,
+            "bookId": 2
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete User 1 is rejected because the reader no longer exists",
+            "id": 1
+          },
+          "url": "http://localhost:23242/users/@{USER1}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER1}",
+            "description": "Verify: User 1 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: User 1 is absent from loans",
+            "userId": "@{USER1}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000002,\"bookId\":\"@{BOOK2}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 1000000002/2 is rejected because the reader does not exist",
+            "userId": 1000000002.0,
+            "bookId": 2
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER1}\",\"bookId\":\"@{BOOK2}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 1/2 is rejected because the reader no longer exists",
+            "userId": 1,
+            "bookId": 2
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"title\":\"Book title 3\"}",
+          "parameters": {
+            "description": "Create: Book 3",
+            "id": 3
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000003,\"bookId\":\"@{BOOK3}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 1000000003/3 is rejected because the reader does not exist",
+            "userId": 1000000003.0,
+            "bookId": 3
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER1}",
+            "description": "Verify: User 1 is absent from users"
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Book 2 exists (book detail)",
+            "id": 2
+          },
+          "url": "http://localhost:23242/books/@{BOOK2}"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK3}",
+            "description": "Verify: Book 3 is listed in books"
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Book 3 exists (book detail)",
+            "id": 3
+          },
+          "url": "http://localhost:23242/books/@{BOOK3}"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER1}\",\"bookId\":\"@{BOOK2}\"}",
+          "parameters": {
+            "description": "Verify: create Hold for User 1 and Book 2 is rejected because the reader no longer exists",
+            "userId": 1,
+            "bookId": 2
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: Book 3",
+            "id": 3
+          },
+          "url": "http://localhost:23242/books/@{BOOK3}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"title\":\"Book title 4\"}",
+          "parameters": {
+            "description": "Create: Book 4",
+            "id": 4
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK4}",
+            "description": "Verify: Book 4 is listed in books"
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Book 3 is rejected because the book no longer exists",
+            "id": 3
+          },
+          "url": "http://localhost:23242/books/@{BOOK3}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Book 4 exists (book detail)",
+            "id": 4
+          },
+          "url": "http://localhost:23242/books/@{BOOK4}"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Book 3 is absent from loans",
+            "bookId": "@{BOOK3}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000004,\"bookId\":\"@{BOOK4}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 1000000004/4 is rejected because the reader does not exist",
+            "userId": 1000000004.0,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000001,\"bookId\":1000000002}",
+          "parameters": {
+            "description": "Verify: create Hold for User 1000000001 and Book 1000000002 is rejected because neither the reader nor the book exists",
+            "userId": 1000000001.0,
+            "bookId": 1000000002.0
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER1}\",\"bookId\":\"@{BOOK1}\"}",
+          "parameters": {
+            "description": "Verify: create Hold for User 1 and Book 1 is rejected because the book no longer exists",
+            "userId": 1,
+            "bookId": 1
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"name\":\"User name 2\"}",
+          "parameters": {
+            "description": "Create: User 2",
+            "id": 2
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER2}\",\"bookId\":1000000002}",
+          "parameters": {
+            "description": "Verify: create Hold for User 2 and Book 1000000002 is rejected because the book does not exist",
+            "userId": 2,
+            "bookId": 1000000002.0
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: User 2",
+            "id": 2
+          },
+          "url": "http://localhost:23242/users/@{USER2}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER2}\",\"bookId\":\"@{BOOK4}\"}",
+          "parameters": {
+            "description": "Verify: create Hold for User 2 and Book 4 is rejected because the reader no longer exists",
+            "userId": 2,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER2}",
+            "description": "Verify: User 2 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: User 2 is absent from loans",
+            "userId": "@{USER2}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: Book 2",
+            "id": 2
+          },
+          "url": "http://localhost:23242/books/@{BOOK2}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"name\":\"User name 3\"}",
+          "parameters": {
+            "description": "Create: User 3",
+            "id": 3
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: read Book 2 is rejected because the book no longer exists",
+            "id": 2
+          },
+          "url": "http://localhost:23242/books/@{BOOK2}"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"name\":\"User name 4\"}",
+          "parameters": {
+            "description": "Create: User 4",
+            "id": 4
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER2}\",\"bookId\":\"@{BOOK4}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 2/4 is rejected because the reader no longer exists",
+            "userId": 2,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER4}",
+            "description": "Verify: User 4 is listed in users"
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: User 3",
+            "id": 3
+          },
+          "url": "http://localhost:23242/users/@{USER3}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            201
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK4}\"}",
+          "parameters": {
+            "description": "Create: Loan 4/4",
+            "userId": 4,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK4}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 4/4 is rejected because the book or the reader already has a loan",
+            "userId": 4,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK3}",
+            "description": "Verify: Book 3 is absent from books"
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER3}\",\"bookId\":\"@{BOOK4}\"}",
+          "parameters": {
+            "description": "Verify: create Hold for User 3 and Book 4 is rejected because the reader no longer exists",
+            "userId": 3,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: read Book 3 is rejected because the book no longer exists",
+            "id": 3
+          },
+          "url": "http://localhost:23242/books/@{BOOK3}"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":1000000004}",
+          "parameters": {
+            "description": "Verify: create Loan 4/1000000004 is rejected because the book does not exist",
+            "userId": 4,
+            "bookId": 1000000004.0
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete User 2 is rejected because the reader no longer exists",
+            "id": 2
+          },
+          "url": "http://localhost:23242/users/@{USER2}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":1000000004,\"bookId\":\"@{BOOK4}\"}",
+          "parameters": {
+            "description": "Verify: create Hold for User 1000000004 and Book 4 is rejected because the reader does not exist",
+            "userId": 1000000004.0,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Book 4 is rejected because the book is on loan or on hold",
+            "id": 4
+          },
+          "url": "http://localhost:23242/books/@{BOOK4}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER3}\",\"bookId\":\"@{BOOK4}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 3/4 is rejected because the reader no longer exists",
+            "userId": 3,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK3}",
+            "description": "Verify: Book 3 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER3}",
+            "description": "Verify: User 3 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{USER3}",
+            "description": "Verify: User 3 is absent from users"
+          },
+          "url": "http://localhost:23242/users"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Book 2 is rejected because the book no longer exists",
+            "id": 2
+          },
+          "url": "http://localhost:23242/books/@{BOOK2}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: Loan 4/4",
+            "userId": 4,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/loans/@{USER4}/@{BOOK4}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK2}",
+            "description": "Verify: Book 2 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":1000000004}",
+          "parameters": {
+            "description": "Verify: create Hold for User 4 and Book 1000000004 is rejected because the book does not exist",
+            "userId": 4,
+            "bookId": 1000000004.0
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete User 3 is rejected because the reader no longer exists",
+            "id": 3
+          },
+          "url": "http://localhost:23242/users/@{USER3}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: User 3 is absent from loans",
+            "userId": "@{USER3}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Delete: Book 4",
+            "id": 4
+          },
+          "url": "http://localhost:23242/books/@{BOOK4}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK4}",
+            "description": "Verify: Book 4 is absent from holds"
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            404
+          ],
+          "lib": "REST",
+          "method": "DELETE",
+          "parameters": {
+            "description": "Verify: delete Book 4 is rejected because the book no longer exists",
+            "id": 4
+          },
+          "url": "http://localhost:23242/books/@{BOOK4}"
+        },
+        "name": "DELETE"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK4}\"}",
+          "parameters": {
+            "description": "Verify: create Loan 4/4 is rejected because the book no longer exists",
+            "userId": 4,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "q": "@{BOOK2}",
+            "description": "Verify: Book 2 is absent from books"
+          },
+          "url": "http://localhost:23242/books"
+        },
+        "name": "GET"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            400
+          ],
+          "lib": "REST",
+          "method": "POST",
+          "body": "{\"userId\":\"@{USER4}\",\"bookId\":\"@{BOOK4}\"}",
+          "parameters": {
+            "description": "Verify: create Hold for User 4 and Book 4 is rejected because the book no longer exists",
+            "userId": 4,
+            "bookId": 4
+          },
+          "url": "http://localhost:23242/holds"
+        },
+        "name": "POST"
+      },
+      {
+        "data": {
+          "headers": {
+            "api_key": "special-key",
+            "Content-Type": "application/json"
+          },
+          "expectedResponseCodes": [
+            200
+          ],
+          "lib": "REST",
+          "method": "GET",
+          "parameters": {
+            "description": "Verify: Loan 4/4 is absent from loans",
+            "userId": "@{USER4}",
+            "bookId": "@{BOOK4}"
+          },
+          "url": "http://localhost:23242/loans"
+        },
+        "name": "GET"
+      }
+    ]
+  ],
+  "provenance": [
+    "SEEDED_literature_v2_filler_between",
+    "SEEDED_netbox_v2_filler_between",
+    "SEEDED_featurefuzz_v1_canonical_stage453",
+    "NATURAL_arm_a_pool_2_trace_0",
+    "NATURAL_arm_a_pool_2_trace_1"
+  ],
+  "trace_hashes": [
+    "bdd815549ba06f96",
+    "ac608c918931bebd",
+    "a552da0fcf0a6d97",
+    "35c331c16670580c",
+    "209f430d795fff03"
+  ],
+  "lit_variant": "v2",
+  "net_variant": "v2",
+  "ff_variant": "v1",
+  "natural_pair_idx": 1
+}

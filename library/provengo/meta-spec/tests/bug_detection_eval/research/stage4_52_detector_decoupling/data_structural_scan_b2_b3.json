@@ -1,0 +1,297 @@
+{
+  "A": {
+    "n_traces": 50,
+    "b2_structural_candidate_traces": 0,
+    "b2_hits": [],
+    "b3_structural_candidate_traces": 0,
+    "b3_hits": []
+  },
+  "B": {
+    "n_traces": 50,
+    "b2_structural_candidate_traces": 0,
+    "b2_hits": [],
+    "b3_structural_candidate_traces": 0,
+    "b3_hits": []
+  },
+  "C": {
+    "n_traces": 50,
+    "b2_structural_candidate_traces": 9,
+    "b2_hits": [
+      {
+        "pool": 1,
+        "trace_idx": 1,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "deleted_book": "BOOK1",
+            "owner": "USER1",
+            "surviving_book": "BOOK2",
+            "surviving_loan_idx": 23,
+            "delete_idx": 29,
+            "read_idx": 30
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 1,
+        "trace_idx": 7,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "deleted_book": "BOOK1",
+            "owner": "USER1",
+            "surviving_book": "BOOK2",
+            "surviving_loan_idx": 23,
+            "delete_idx": 28,
+            "read_idx": 29
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 2,
+        "trace_idx": 3,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "deleted_book": "BOOK1",
+            "owner": "USER1",
+            "surviving_book": "BOOK2",
+            "surviving_loan_idx": 22,
+            "delete_idx": 27,
+            "read_idx": 28
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 2,
+        "trace_idx": 9,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "deleted_book": "BOOK1",
+            "owner": "USER1",
+            "surviving_book": "BOOK2",
+            "surviving_loan_idx": 23,
+            "delete_idx": 28,
+            "read_idx": 29
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 3,
+        "trace_idx": 5,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "deleted_book": "BOOK1",
+            "owner": "USER1",
+            "surviving_book": "BOOK2",
+            "surviving_loan_idx": 23,
+            "delete_idx": 28,
+            "read_idx": 29
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 4,
+        "trace_idx": 1,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "deleted_book": "BOOK1",
+            "owner": "USER1",
+            "surviving_book": "BOOK2",
+            "surviving_loan_idx": 26,
+            "delete_idx": 31,
+            "read_idx": 32
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 4,
+        "trace_idx": 7,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "deleted_book": "BOOK1",
+            "owner": "USER1",
+            "surviving_book": "BOOK2",
+            "surviving_loan_idx": 25,
+            "delete_idx": 31,
+            "read_idx": 32
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 5,
+        "trace_idx": 3,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "deleted_book": "BOOK1",
+            "owner": "USER1",
+            "surviving_book": "BOOK2",
+            "surviving_loan_idx": 24,
+            "delete_idx": 29,
+            "read_idx": 30
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 5,
+        "trace_idx": 9,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "deleted_book": "BOOK1",
+            "owner": "USER1",
+            "surviving_book": "BOOK2",
+            "surviving_loan_idx": 23,
+            "delete_idx": 28,
+            "read_idx": 29
+          }
+        ],
+        "n_with_read_idx": 1
+      }
+    ],
+    "b3_structural_candidate_traces": 8,
+    "b3_hits": [
+      {
+        "pool": 1,
+        "trace_idx": 2,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "target": "HOLD2",
+            "buggy_pos": 1,
+            "true_idx": 0,
+            "wrong_victim_if_faulty": "HOLD3",
+            "event_idx": 24,
+            "read_idx": 25
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 1,
+        "trace_idx": 8,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "target": "HOLD2",
+            "buggy_pos": 1,
+            "true_idx": 0,
+            "wrong_victim_if_faulty": "HOLD3",
+            "event_idx": 22,
+            "read_idx": 23
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 2,
+        "trace_idx": 4,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "target": "HOLD2",
+            "buggy_pos": 1,
+            "true_idx": 0,
+            "wrong_victim_if_faulty": "HOLD3",
+            "event_idx": 21,
+            "read_idx": 22
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 3,
+        "trace_idx": 0,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "target": "HOLD2",
+            "buggy_pos": 1,
+            "true_idx": 0,
+            "wrong_victim_if_faulty": "HOLD3",
+            "event_idx": 22,
+            "read_idx": 23
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 3,
+        "trace_idx": 6,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "target": "HOLD2",
+            "buggy_pos": 1,
+            "true_idx": 0,
+            "wrong_victim_if_faulty": "HOLD3",
+            "event_idx": 22,
+            "read_idx": 23
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 4,
+        "trace_idx": 2,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "target": "HOLD2",
+            "buggy_pos": 1,
+            "true_idx": 0,
+            "wrong_victim_if_faulty": "HOLD3",
+            "event_idx": 24,
+            "read_idx": 25
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 4,
+        "trace_idx": 8,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "target": "HOLD2",
+            "buggy_pos": 1,
+            "true_idx": 0,
+            "wrong_victim_if_faulty": "HOLD3",
+            "event_idx": 24,
+            "read_idx": 25
+          }
+        ],
+        "n_with_read_idx": 1
+      },
+      {
+        "pool": 5,
+        "trace_idx": 4,
+        "n_candidates": 1,
+        "candidates": [
+          {
+            "target": "HOLD2",
+            "buggy_pos": 1,
+            "true_idx": 0,
+            "wrong_victim_if_faulty": "HOLD3",
+            "event_idx": 23,
+            "read_idx": 24
+          }
+        ],
+        "n_with_read_idx": 1
+      }
+    ]
+  }
+}

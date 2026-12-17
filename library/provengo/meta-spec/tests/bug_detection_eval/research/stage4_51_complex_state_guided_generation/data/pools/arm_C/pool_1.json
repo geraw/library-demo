@@ -1,0 +1,3437 @@
+[
+[
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 1,
+"description": "Create: User 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U0\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 2,
+"description": "Create: User 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 3,
+"description": "Create: User 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 4,
+"description": "Create: User 4"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U3\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 1,
+"description": "Create: Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 2,
+"description": "Create: Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Loan 1/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 1,
+"userId": 2,
+"bookId": 1,
+"description": "Create: Hold 1 for User 2 and Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"bookId": "@{BOOK1}",
+"description": "Verify: Book 1 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 2,
+"userId": 3,
+"bookId": 1,
+"description": "Create: Hold 2 for User 3 and Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK1}",
+"parameters": {
+"userId": 1,
+"bookId": 1,
+"description": "Delete: Loan 1/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD1}",
+"parameters": {
+"id": 1,
+"description": "Delete: Hold 1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 2,
+"userId": 2,
+"bookId": 1,
+"description": "Create: Loan 2/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER2}/@{BOOK1}",
+"parameters": {
+"userId": 2,
+"bookId": 1,
+"description": "Delete: Loan 2/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"userId": "@{USER1}",
+"description": "Verify: User 1 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"userId": "@{USER4}",
+"description": "Verify: User 4 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 3,
+"userId": 1,
+"bookId": 2,
+"description": "Create: Loan 1/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD2}",
+"parameters": {
+"id": 2,
+"description": "Delete: Hold 2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 4,
+"userId": 4,
+"bookId": 1,
+"description": "Create: Loan 4/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER4}\", \"bookId\": \"@{BOOK1}\"}"
+}
+}
+],
+[
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 1,
+"description": "Create: User 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/holds",
+"parameters": {
+"q": "@{USER1}",
+"description": "Verify: User 1 hold state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 2,
+"description": "Create: User 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 3,
+"description": "Create: User 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U3\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 4,
+"description": "Create: User 4"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U4\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 5,
+"description": "Create: User 5"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U5\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 6,
+"description": "Create: User 6"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U6\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 7,
+"description": "Create: User 7"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U7\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 1,
+"description": "Create: Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 2,
+"description": "Create: Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 3,
+"description": "Create: Book 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B3\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Loan 1/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 1,
+"userId": 2,
+"bookId": 1,
+"description": "Create: Hold 1 for User 2 and Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK1}",
+"parameters": {
+"userId": 1,
+"bookId": 1,
+"description": "Delete: Loan 1/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 2,
+"userId": 1,
+"bookId": 2,
+"description": "Create: Loan 1/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 3,
+"userId": 3,
+"bookId": 1,
+"description": "Create: Loan 3/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 2,
+"userId": 4,
+"bookId": 2,
+"description": "Create: Hold 2 for User 4 and Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER4}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK2}",
+"parameters": {
+"userId": 1,
+"bookId": 2,
+"description": "Delete: Loan 1/2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 4,
+"userId": 1,
+"bookId": 3,
+"description": "Create: Loan 1/3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK3}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 5,
+"userId": 5,
+"bookId": 2,
+"description": "Create: Loan 5/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER5}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 3,
+"userId": 6,
+"bookId": 3,
+"description": "Create: Hold 3 for User 6 and Book 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER6}\", \"bookId\": \"@{BOOK3}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK3}",
+"parameters": {
+"userId": 1,
+"bookId": 3,
+"description": "Delete: Loan 1/3"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER5}/@{BOOK2}",
+"parameters": {
+"userId": 5,
+"bookId": 2,
+"description": "Delete: Loan 5/2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 6,
+"userId": 1,
+"bookId": 2,
+"description": "Create: Loan 1/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 7,
+"userId": 7,
+"bookId": 3,
+"description": "Create: Loan 7/3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER7}\", \"bookId\": \"@{BOOK3}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/holds",
+"parameters": {
+"q": "@{USER7}",
+"description": "Verify: User 7 hold state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD1}",
+"parameters": {
+"id": 1,
+"description": "Delete: Hold 1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER3}/@{BOOK1}",
+"parameters": {
+"userId": 3,
+"bookId": 1,
+"description": "Delete: Loan 3/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/loans",
+"parameters": {
+"userId": "@{USER1}",
+"bookId": "@{BOOK2}",
+"description": "Verify: Loan 1/2 state (before)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/books/@{BOOK1}",
+"parameters": {
+"id": 1,
+"description": "Delete: Book 1 (trigger)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/loans",
+"parameters": {
+"userId": "@{USER1}",
+"bookId": "@{BOOK2}",
+"description": "Verify: Loan 1/2 state (after)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"userId": "@{USER7}",
+"description": "Verify: User 7 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+}
+],
+[
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 1,
+"description": "Create: User 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"SHIM\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 1,
+"description": "Create: Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"BS\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Hold 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 2,
+"description": "Create: User 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 2,
+"description": "Create: Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 3,
+"description": "Create: Book 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"userId": 2,
+"bookId": 2,
+"description": "Create: Loan 2/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 2,
+"userId": 2,
+"bookId": 2,
+"description": "Create: Hold 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"bookId": "@{BOOK1}",
+"description": "Verify: Book 1 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 3,
+"userId": 2,
+"bookId": 3,
+"description": "Create: Hold 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK3}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 3,
+"description": "Create: User 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 4,
+"description": "Create: Book 4"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B3\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 5,
+"description": "Create: Book 5"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B4\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 6,
+"description": "Create: Book 6"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B5\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"userId": "@{USER1}",
+"description": "Verify: User 1 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"bookId": "@{BOOK1}",
+"description": "Verify: Book 1 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"userId": 3,
+"bookId": 6,
+"description": "Create: Loan 3/6"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK6}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 4,
+"userId": 3,
+"bookId": 4,
+"description": "Create: Hold 4"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK4}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 5,
+"userId": 3,
+"bookId": 5,
+"description": "Create: Hold 5"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK5}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD1}",
+"parameters": {
+"id": 1,
+"description": "Delete: Hold 1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER2}/@{BOOK2}",
+"parameters": {
+"userId": 2,
+"bookId": 2,
+"description": "Delete: Loan 2/2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"userId": 2,
+"bookId": 3,
+"description": "Create: Loan 2/3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK3}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER3}/@{BOOK6}",
+"parameters": {
+"userId": 3,
+"bookId": 6,
+"description": "Delete: Loan 3/6"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER2}/@{BOOK3}",
+"parameters": {
+"userId": 2,
+"bookId": 3,
+"description": "Delete: Loan 2/3"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD2}",
+"parameters": {
+"id": 2,
+"description": "Delete: Hold 2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/holds",
+"parameters": {
+"description": "Verify: holds final read"
+},
+"expectedResponseCodes": [
+200
+]
+}
+}
+],
+[
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 1,
+"description": "Create: User 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 2,
+"description": "Create: User 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 1,
+"description": "Create: Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 2,
+"description": "Create: Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Loan 1/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 2,
+"userId": 2,
+"bookId": 2,
+"description": "Create: Loan 2/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 2,
+"description": "Create: Hold 1 for User 1 and Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 2,
+"userId": 2,
+"bookId": 1,
+"description": "Create: Hold 2 for User 2 and Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"bookId": "@{BOOK1}",
+"description": "Verify: Book 1 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/loans",
+"parameters": {
+"description": "Read: Loans filtered",
+"userId": "@{USER1}",
+"bookId": "@{BOOK1}"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK1}",
+"parameters": {
+"userId": 1,
+"bookId": 1,
+"description": "Delete: Loan 1/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 3,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Loan 1/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/loans",
+"parameters": {
+"description": "Read: Loans filtered",
+"userId": "@{USER1}",
+"bookId": "@{BOOK1}"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD1}",
+"parameters": {
+"id": 1,
+"description": "Delete: Hold 1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"userId": "@{USER1}",
+"description": "Verify: User 1 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/holds",
+"parameters": {
+"q": "@{USER2}",
+"description": "Verify: User 2 hold state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD2}",
+"parameters": {
+"id": 2,
+"description": "Delete: Hold 2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/loans",
+"parameters": {
+"description": "Read: Loans filtered",
+"userId": "@{USER1}",
+"bookId": "@{BOOK1}"
+},
+"expectedResponseCodes": [
+200
+]
+}
+}
+],
+[
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 1,
+"description": "Create: User 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 2,
+"description": "Create: User 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 3,
+"description": "Create: User 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U3\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 1,
+"description": "Create: Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 2,
+"description": "Create: Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 3,
+"description": "Create: Book 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B3\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Loan 1/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 2,
+"userId": 2,
+"bookId": 2,
+"description": "Create: Loan 2/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"bookId": "@{BOOK3}",
+"description": "Verify: Book 3 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 2,
+"description": "Create: Hold 1 for User 1 and Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 2,
+"userId": 2,
+"bookId": 1,
+"description": "Create: Hold 2 for User 2 and Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK1}",
+"parameters": {
+"userId": 1,
+"bookId": 1,
+"description": "Delete: Loan 1/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 3,
+"userId": 3,
+"bookId": 1,
+"description": "Create: Loan 3/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER3}/@{BOOK1}",
+"parameters": {
+"userId": 3,
+"bookId": 1,
+"description": "Delete: Loan 3/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"userId": "@{USER1}",
+"description": "Verify: User 1 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"bookId": "@{BOOK1}",
+"description": "Verify: Book 1 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 4,
+"userId": 1,
+"bookId": 3,
+"description": "Create: Loan 1/3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK3}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK3}",
+"parameters": {
+"userId": 1,
+"bookId": 3,
+"description": "Delete: Loan 1/3"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 5,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Loan 1/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK1}",
+"parameters": {
+"userId": 1,
+"bookId": 1,
+"description": "Delete: Loan 1/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/loans",
+"parameters": {
+"description": "Read: Loans filtered",
+"userId": "@{USER1}",
+"bookId": "@{BOOK1}"
+},
+"expectedResponseCodes": [
+200
+]
+}
+}
+],
+[
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 1,
+"description": "Create: User 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"A\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 2,
+"description": "Create: User 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"B\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 3,
+"description": "Create: User 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 1,
+"description": "Create: Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 2,
+"description": "Create: Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Loan 1/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 2,
+"userId": 2,
+"bookId": 2,
+"description": "Create: Loan 2/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 1,
+"userId": 3,
+"bookId": 1,
+"description": "Create: Hold 1 for User 3 and Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"bookId": "@{BOOK2}",
+"description": "Verify: Book 2 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 2,
+"userId": 3,
+"bookId": 2,
+"description": "Create: Hold 2 for User 3 and Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/books",
+"parameters": {
+"description": "Read: Books search",
+"q": "@{BOOK1}"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK1}",
+"parameters": {
+"userId": 1,
+"bookId": 1,
+"description": "Delete: Loan 1/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"userId": "@{USER3}",
+"description": "Verify: User 3 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD1}",
+"parameters": {
+"id": 1,
+"description": "Delete: Hold 1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/books/@{BOOK1}",
+"parameters": {
+"id": 1,
+"description": "Delete: Book 1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"userId": "@{USER1}",
+"description": "Verify: User 1 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER2}/@{BOOK2}",
+"parameters": {
+"userId": 2,
+"bookId": 2,
+"description": "Delete: Loan 2/2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD2}",
+"parameters": {
+"id": 2,
+"description": "Delete: Hold 2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/books",
+"parameters": {
+"description": "Read: Books search",
+"q": "@{BOOK1}"
+},
+"expectedResponseCodes": [
+200
+]
+}
+}
+],
+[
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 1,
+"description": "Create: User 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U0\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 2,
+"description": "Create: User 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"userId": "@{USER2}",
+"description": "Verify: User 2 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 3,
+"description": "Create: User 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 4,
+"description": "Create: User 4"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U3\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 1,
+"description": "Create: Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 2,
+"description": "Create: Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Loan 1/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 1,
+"userId": 2,
+"bookId": 1,
+"description": "Create: Hold 1 for User 2 and Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 2,
+"userId": 3,
+"bookId": 1,
+"description": "Create: Hold 2 for User 3 and Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK1}",
+"parameters": {
+"userId": 1,
+"bookId": 1,
+"description": "Delete: Loan 1/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD1}",
+"parameters": {
+"id": 1,
+"description": "Delete: Hold 1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 2,
+"userId": 2,
+"bookId": 1,
+"description": "Create: Loan 2/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER2}/@{BOOK1}",
+"parameters": {
+"userId": 2,
+"bookId": 1,
+"description": "Delete: Loan 2/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 3,
+"userId": 1,
+"bookId": 2,
+"description": "Create: Loan 1/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD2}",
+"parameters": {
+"id": 2,
+"description": "Delete: Hold 2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 4,
+"userId": 4,
+"bookId": 1,
+"description": "Create: Loan 4/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER4}\", \"bookId\": \"@{BOOK1}\"}"
+}
+}
+],
+[
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 1,
+"description": "Create: User 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 2,
+"description": "Create: User 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 3,
+"description": "Create: User 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U3\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 4,
+"description": "Create: User 4"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U4\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 5,
+"description": "Create: User 5"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U5\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 6,
+"description": "Create: User 6"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U6\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 7,
+"description": "Create: User 7"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U7\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 1,
+"description": "Create: Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 2,
+"description": "Create: Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 3,
+"description": "Create: Book 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B3\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Loan 1/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 1,
+"userId": 2,
+"bookId": 1,
+"description": "Create: Hold 1 for User 2 and Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK1}",
+"parameters": {
+"userId": 1,
+"bookId": 1,
+"description": "Delete: Loan 1/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 2,
+"userId": 1,
+"bookId": 2,
+"description": "Create: Loan 1/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 3,
+"userId": 3,
+"bookId": 1,
+"description": "Create: Loan 3/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 2,
+"userId": 4,
+"bookId": 2,
+"description": "Create: Hold 2 for User 4 and Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER4}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK2}",
+"parameters": {
+"userId": 1,
+"bookId": 2,
+"description": "Delete: Loan 1/2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 4,
+"userId": 1,
+"bookId": 3,
+"description": "Create: Loan 1/3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK3}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"userId": "@{USER2}",
+"description": "Verify: User 2 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 5,
+"userId": 5,
+"bookId": 2,
+"description": "Create: Loan 5/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER5}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 3,
+"userId": 6,
+"bookId": 3,
+"description": "Create: Hold 3 for User 6 and Book 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER6}\", \"bookId\": \"@{BOOK3}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK3}",
+"parameters": {
+"userId": 1,
+"bookId": 3,
+"description": "Delete: Loan 1/3"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER5}/@{BOOK2}",
+"parameters": {
+"userId": 5,
+"bookId": 2,
+"description": "Delete: Loan 5/2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 6,
+"userId": 1,
+"bookId": 2,
+"description": "Create: Loan 1/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 7,
+"userId": 7,
+"bookId": 3,
+"description": "Create: Loan 7/3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER7}\", \"bookId\": \"@{BOOK3}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD1}",
+"parameters": {
+"id": 1,
+"description": "Delete: Hold 1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER3}/@{BOOK1}",
+"parameters": {
+"userId": 3,
+"bookId": 1,
+"description": "Delete: Loan 3/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/loans",
+"parameters": {
+"userId": "@{USER1}",
+"bookId": "@{BOOK2}",
+"description": "Verify: Loan 1/2 state (before)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/books/@{BOOK1}",
+"parameters": {
+"id": 1,
+"description": "Delete: Book 1 (trigger)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/loans",
+"parameters": {
+"userId": "@{USER1}",
+"bookId": "@{BOOK2}",
+"description": "Verify: Loan 1/2 state (after)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+}
+],
+[
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 1,
+"description": "Create: User 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"SHIM\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 1,
+"description": "Create: Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"BS\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Hold 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 2,
+"description": "Create: User 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 2,
+"description": "Create: Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 3,
+"description": "Create: Book 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"userId": 2,
+"bookId": 2,
+"description": "Create: Loan 2/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 2,
+"userId": 2,
+"bookId": 2,
+"description": "Create: Hold 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 3,
+"userId": 2,
+"bookId": 3,
+"description": "Create: Hold 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK3}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 3,
+"description": "Create: User 3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 4,
+"description": "Create: Book 4"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B3\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 5,
+"description": "Create: Book 5"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B4\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 6,
+"description": "Create: Book 6"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B5\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"userId": 3,
+"bookId": 6,
+"description": "Create: Loan 3/6"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK6}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 4,
+"userId": 3,
+"bookId": 4,
+"description": "Create: Hold 4"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK4}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 5,
+"userId": 3,
+"bookId": 5,
+"description": "Create: Hold 5"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER3}\", \"bookId\": \"@{BOOK5}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD1}",
+"parameters": {
+"id": 1,
+"description": "Delete: Hold 1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER2}/@{BOOK2}",
+"parameters": {
+"userId": 2,
+"bookId": 2,
+"description": "Delete: Loan 2/2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/holds",
+"parameters": {
+"q": "@{USER1}",
+"description": "Verify: User 1 hold state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"userId": 2,
+"bookId": 3,
+"description": "Create: Loan 2/3"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK3}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER3}/@{BOOK6}",
+"parameters": {
+"userId": 3,
+"bookId": 6,
+"description": "Delete: Loan 3/6"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER2}/@{BOOK3}",
+"parameters": {
+"userId": 2,
+"bookId": 3,
+"description": "Delete: Loan 2/3"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD2}",
+"parameters": {
+"id": 2,
+"description": "Delete: Hold 2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/holds",
+"parameters": {
+"description": "Verify: holds final read"
+},
+"expectedResponseCodes": [
+200
+]
+}
+}
+],
+[
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 1,
+"description": "Create: User 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/users",
+"parameters": {
+"id": 2,
+"description": "Create: User 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"name\": \"U2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://x/loans",
+"parameters": {
+"userId": "@{USER2}",
+"description": "Verify: User 2 loan state (filler)"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 1,
+"description": "Create: Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B1\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/books",
+"parameters": {
+"id": 2,
+"description": "Create: Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"title\": \"B2\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Loan 1/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 2,
+"userId": 2,
+"bookId": 2,
+"description": "Create: Loan 2/2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 1,
+"userId": 1,
+"bookId": 2,
+"description": "Create: Hold 1 for User 1 and Book 2"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK2}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/holds",
+"parameters": {
+"id": 2,
+"userId": 2,
+"bookId": 1,
+"description": "Create: Hold 2 for User 2 and Book 1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER2}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/loans",
+"parameters": {
+"description": "Read: Loans filtered",
+"userId": "@{USER1}",
+"bookId": "@{BOOK1}"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/loans/@{USER1}/@{BOOK1}",
+"parameters": {
+"userId": 1,
+"bookId": 1,
+"description": "Delete: Loan 1/1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "POST",
+"url": "http://localhost:0/loans",
+"parameters": {
+"id": 3,
+"userId": 1,
+"bookId": 1,
+"description": "Create: Loan 1/1"
+},
+"expectedResponseCodes": [
+201
+],
+"body": "{\"userId\": \"@{USER1}\", \"bookId\": \"@{BOOK1}\"}"
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/loans",
+"parameters": {
+"description": "Read: Loans filtered",
+"userId": "@{USER1}",
+"bookId": "@{BOOK1}"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD1}",
+"parameters": {
+"id": 1,
+"description": "Delete: Hold 1"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "DELETE",
+"url": "http://localhost:0/holds/@{HOLD2}",
+"parameters": {
+"id": 2,
+"description": "Delete: Hold 2"
+},
+"expectedResponseCodes": [
+200
+]
+}
+},
+{
+"data": {
+"lib": "REST",
+"method": "GET",
+"url": "http://localhost:0/loans",
+"parameters": {
+"description": "Read: Loans filtered",
+"userId": "@{USER1}",
+"bookId": "@{BOOK1}"
+},
+"expectedResponseCodes": [
+200
+]
+}
+}
+]
+]

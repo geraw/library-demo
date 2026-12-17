@@ -1,0 +1,330 @@
+{
+  "positive_1": {
+    "pool": 1,
+    "slot": 4,
+    "legacy_candidate_count": 4,
+    "new_candidate_count": 1,
+    "legacy_candidates": [
+      {
+        "book": "BOOK3",
+        "old_user": "USER2",
+        "new_user": "USER3",
+        "read_idx": 66
+      },
+      {
+        "book": "BOOK3",
+        "old_user": "USER2",
+        "new_user": "USER3",
+        "read_idx": 66
+      },
+      {
+        "book": "BOOK3",
+        "old_user": "USER2",
+        "new_user": "USER3",
+        "read_idx": 66
+      },
+      {
+        "book": "BOOK3",
+        "old_user": "USER2",
+        "new_user": "USER3",
+        "read_idx": 66
+      }
+    ],
+    "new_candidates": [
+      {
+        "book": "BOOK3",
+        "old_user": "USER2",
+        "new_user": "USER3",
+        "read_idx": 66
+      }
+    ],
+    "real_run": {
+      "fault_detected": {
+        "F4": true
+      },
+      "per_trace_detail": {
+        "classification": "DETECTED",
+        "candidates_checked": 1,
+        "results": [
+          {
+            "candidate": {
+              "book": "BOOK3",
+              "old_user": "USER2",
+              "new_user": "USER3",
+              "read_idx": 66
+            },
+            "verdict": true
+          }
+        ]
+      },
+      "infra_errors": [],
+      "elapsed_s": 3.97
+    }
+  },
+  "positive_2": {
+    "pool": 4,
+    "slot": 1,
+    "legacy_candidate_count": 6,
+    "new_candidate_count": 0,
+    "legacy_candidates": [
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER2",
+        "read_idx": 58
+      },
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER3",
+        "read_idx": 58
+      },
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER3",
+        "read_idx": 58
+      },
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER2",
+        "read_idx": 58
+      },
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER3",
+        "read_idx": 58
+      },
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER3",
+        "read_idx": 58
+      }
+    ],
+    "new_candidates": [],
+    "real_run": {
+      "fault_detected": {
+        "F4": false
+      },
+      "per_trace_detail": {
+        "classification": "NOT_APPLICABLE",
+        "reason": "no precondition shape found"
+      },
+      "infra_errors": [],
+      "elapsed_s": 0.0
+    }
+  },
+  "positive_3": {
+    "pool": 10,
+    "slot": 7,
+    "legacy_candidate_count": 1,
+    "new_candidate_count": 1,
+    "legacy_candidates": [
+      {
+        "book": "BOOK2",
+        "old_user": "USER3",
+        "new_user": "USER4",
+        "read_idx": 53
+      }
+    ],
+    "new_candidates": [
+      {
+        "book": "BOOK2",
+        "old_user": "USER3",
+        "new_user": "USER4",
+        "read_idx": 53
+      }
+    ],
+    "real_run": {
+      "fault_detected": {
+        "F4": true
+      },
+      "per_trace_detail": {
+        "classification": "DETECTED",
+        "candidates_checked": 1,
+        "results": [
+          {
+            "candidate": {
+              "book": "BOOK2",
+              "old_user": "USER3",
+              "new_user": "USER4",
+              "read_idx": 53
+            },
+            "verdict": true
+          }
+        ]
+      },
+      "infra_errors": [],
+      "elapsed_s": 3.96
+    }
+  },
+  "negative_no_trigger": {
+    "pool": 3,
+    "slot": 4,
+    "legacy_candidate_count": 0,
+    "new_candidate_count": 0,
+    "legacy_candidates": [],
+    "new_candidates": [],
+    "real_run": {
+      "fault_detected": {
+        "F4": false
+      },
+      "per_trace_detail": {
+        "classification": "NOT_APPLICABLE",
+        "reason": "no precondition shape found"
+      },
+      "infra_errors": [],
+      "elapsed_s": 0.0
+    }
+  },
+  "negative_activation_only_1": {
+    "pool": 1,
+    "slot": 2,
+    "legacy_candidate_count": 2,
+    "new_candidate_count": 0,
+    "legacy_candidates": [
+      {
+        "book": "BOOK2",
+        "old_user": "USER1",
+        "new_user": "USER5",
+        "read_idx": 27
+      },
+      {
+        "book": "BOOK2",
+        "old_user": "USER1",
+        "new_user": "USER5",
+        "read_idx": 29
+      }
+    ],
+    "new_candidates": [],
+    "real_run": {
+      "fault_detected": {
+        "F4": false
+      },
+      "per_trace_detail": {
+        "classification": "NOT_APPLICABLE",
+        "reason": "no precondition shape found"
+      },
+      "infra_errors": [],
+      "elapsed_s": 0.0
+    }
+  },
+  "negative_activation_only_2": {
+    "pool": 0,
+    "slot": 9,
+    "legacy_candidate_count": 2,
+    "new_candidate_count": 0,
+    "legacy_candidates": [
+      {
+        "book": "BOOK2",
+        "old_user": "USER1",
+        "new_user": "USER5",
+        "read_idx": 30
+      },
+      {
+        "book": "BOOK2",
+        "old_user": "USER1",
+        "new_user": "USER5",
+        "read_idx": 32
+      }
+    ],
+    "new_candidates": [],
+    "real_run": {
+      "fault_detected": {
+        "F4": false
+      },
+      "per_trace_detail": {
+        "classification": "NOT_APPLICABLE",
+        "reason": "no precondition shape found"
+      },
+      "infra_errors": [],
+      "elapsed_s": 0.0
+    }
+  },
+  "infra_diagnostic": {
+    "pool": 3,
+    "slot": 0,
+    "legacy_candidate_count": 8,
+    "new_candidate_count": 1,
+    "legacy_candidates": [
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER3",
+        "read_idx": 70
+      },
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER4",
+        "read_idx": 70
+      },
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER4",
+        "read_idx": 70
+      },
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER4",
+        "read_idx": 70
+      },
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER3",
+        "read_idx": 70
+      },
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER4",
+        "read_idx": 70
+      },
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER4",
+        "read_idx": 70
+      },
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER4",
+        "read_idx": 70
+      }
+    ],
+    "new_candidates": [
+      {
+        "book": "BOOK1",
+        "old_user": "USER1",
+        "new_user": "USER4",
+        "read_idx": 70
+      }
+    ],
+    "real_run": {
+      "fault_detected": {
+        "F4": false
+      },
+      "per_trace_detail": {
+        "classification": "REPLAY_INCOMPLETE",
+        "healthy_infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3",
+        "faulty_infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3"
+      },
+      "infra_errors": [
+        {
+          "fault": "F4",
+          "trace": 0,
+          "healthy_err": "UnmappedIdError: Unmapped placeholder referenced: BOOK3",
+          "faulty_err": "UnmappedIdError: Unmapped placeholder referenced: BOOK3"
+        }
+      ],
+      "elapsed_s": 3.31
+    }
+  }
+}

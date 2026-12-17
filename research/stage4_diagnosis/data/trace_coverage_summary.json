@@ -1,0 +1,40 @@
+{
+  "provenance": {
+    "producing_scripts": ["overnight_research_campaign/scripts/eval_ctd_only.py", "overnight_research_campaign/scripts/eval_phase9_retest.py"],
+    "wrapper": "stage1_4_1_operational_readiness/scripts/cached_evaluate_v4.py",
+    "underlying_evaluator": "full_15_fault_reassessment/scripts/evaluate_selected_ensemble_v4.py (summarize_counts-based)",
+    "version_tag_mechanism": "FAULT_INVENTORY_VERSION = EVALUATOR_VERSION (live import, not hardcoded)",
+    "conclusion": "TIER2 entries are an EARLIER REVISION of the same v4/summarize_counts lineage, predating fault_evidence/replay_diagnostics/evidence_schema_version and the _evidence_2 version suffix. NOT the older v1/v3 _ensemble_status_from_adapter_result rollup.",
+    "confidence": "moderate-high, not certain",
+    "confidence_caveat": "bug_detection_eval tree is untracked in git; no commit history exists to directly confirm historical code (git log on replay_protocol.py returns nothing)",
+    "evidence": "direct inspection of overnight_research_campaign/data/ctd_only_eval/pool_0.json: keys are exactly label,indices,status_by_fault,detected,applicable_evaluated,notes,elapsed_s,fault_inventory_version,approach,rank_score,num_exact_ties -- matches evaluate_ensemble_full_v4()+main() minus the 3 later-added fields"
+  },
+  "pool_identity_correction": {
+    "finding": "ranking_framework_v4/data/pools_v4/pool_0.json and overnight_research_campaign/data/pools/pool_0.json have ZERO overlapping trace content hashes -- NOT the same physical file, contradicting the earlier Stage 4 repo-map claim",
+    "authoritative_source_for_tier2": "overnight_research_campaign/data/pools/pool_{0..11}.json (confirmed by eval_ctd_only.py line 32: CAMPAIGN/data/pools/pool_{p}.json)",
+    "pools_v4_status": "only has pool_0.json, pool_1.json, pool_2.json on disk (no pool_3..pool_11); irrelevant to TIER2 evidence since TIER2 never read from it",
+    "trace_hashes_file": "research/stage4_diagnosis/data/pool_trace_hashes.json"
+  },
+  "per_pool_coverage": {
+    "pool_0": {"touched_slots": [0,1,2,3,4,6,7,8,9], "untested_slots": [5], "touched_count": 9, "ensembles_tested": 5},
+    "pool_1": {"touched_slots": [0,1,2,3,4,8,9], "untested_slots": [5,6,7], "touched_count": 7, "ensembles_tested": 3},
+    "pool_2": {"touched_slots": [0,1,2,3,4,7,8,9], "untested_slots": [5,6], "touched_count": 8, "ensembles_tested": 4},
+    "pool_3": {"touched_slots": [0,1,2,3,4,5,6,9], "untested_slots": [7,8], "touched_count": 8, "ensembles_tested": 4},
+    "pool_4": {"touched_slots": [0,1,2,3,4,7,8,9], "untested_slots": [5,6], "touched_count": 8, "ensembles_tested": 4},
+    "pool_5": {"touched_slots": [0,1,2,3,4,5,6,7,8], "untested_slots": [9], "touched_count": 9, "ensembles_tested": 7},
+    "pool_6": {"touched_slots": [0,1,2,3,4,6,8,9], "untested_slots": [5,7], "touched_count": 8, "ensembles_tested": 5},
+    "pool_7": {"touched_slots": [0,1,2,3,4,5,6,7,8], "untested_slots": [9], "touched_count": 9, "ensembles_tested": 5},
+    "pool_8": {"touched_slots": [0,1,2,3,4,5,7,8], "untested_slots": [6,9], "touched_count": 8, "ensembles_tested": 4},
+    "pool_9": {"touched_slots": [0,1,2,3,4,6,7], "untested_slots": [5,8,9], "touched_count": 7, "ensembles_tested": 5},
+    "pool_10": {"touched_slots": [0,1,2,3,4,7], "untested_slots": [5,6,8,9], "touched_count": 6, "ensembles_tested": 2},
+    "pool_11": {"touched_slots": [0,1,2,3,4,6,7], "untested_slots": [5,8,9], "touched_count": 7, "ensembles_tested": 4}
+  },
+  "max_touched_slots_any_pool": 9,
+  "any_pool_fully_touched": false,
+  "defensible_full_upper_bound_exists_anywhere": false,
+  "not_applicable_rollup_inference": {
+    "applies_to": "touched slots only, never untouched slots",
+    "confidence": "probable, inherits provenance confidence (moderate-high, not certain)",
+    "strongest_cross_pool_signal": "B4, B5, B6, C1 are NOT_APPLICABLE on every touched slot in all 12 pools, with no exception"
+  }
+}

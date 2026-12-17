@@ -1,0 +1,17 @@
+{
+  "arm": "B_motif_guided",
+  "label": "Selected from 100-trace natural source pool by combined motif A+B+C + structural (revisit_depth, fanout) score. No fault-outcome signal used.",
+  "pool_index": 2,
+  "selected_source_indices": [
+    20,
+    64,
+    25,
+    96,
+    47,
+    50,
+    29,
+    39,
+    5,
+    57
+  ]
+}

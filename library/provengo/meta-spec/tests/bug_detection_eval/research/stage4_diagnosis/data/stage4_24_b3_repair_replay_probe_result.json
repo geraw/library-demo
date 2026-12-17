@@ -1,0 +1,29 @@
+{
+  "healthy": {
+    "hold_y_id": 245963,
+    "hold_z_id": 567640,
+    "delete_hold_y_status": 200,
+    "y_present_before": true,
+    "z_present_before": true,
+    "y_present_after": false,
+    "z_present_after": true,
+    "correct_deletion": true,
+    "wrong_hold_deleted": false
+  },
+  "faulty": {
+    "hold_y_id": 856268,
+    "hold_z_id": 276149,
+    "delete_hold_y_status": 200,
+    "y_present_before": true,
+    "z_present_before": true,
+    "y_present_after": true,
+    "z_present_after": false,
+    "correct_deletion": false,
+    "wrong_hold_deleted": true
+  },
+  "conclusion": {
+    "healthy_correct_deletion": true,
+    "faulty_wrong_hold_deleted": true,
+    "real_divergence_observed": true
+  }
+}

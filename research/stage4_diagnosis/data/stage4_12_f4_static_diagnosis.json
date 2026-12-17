@@ -1,0 +1,2787 @@
+{
+  "n_pool_slot_entries": 120,
+  "n_distinct_traces": 91,
+  "n_duplicates": 29,
+  "activation": [
+    {
+      "pool": 0,
+      "slot": 0,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 0,
+      "slot": 1,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 0,
+      "slot": 2,
+      "num_candidates": 1,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER3",
+          "new_user": "USER2",
+          "read_idx": 68
+        }
+      ]
+    },
+    {
+      "pool": 0,
+      "slot": 3,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 0,
+      "slot": 4,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 0,
+      "slot": 5,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 0,
+      "slot": 6,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 0,
+      "slot": 7,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 0,
+      "slot": 8,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 0,
+      "slot": 9,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 30
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 32
+        }
+      ]
+    },
+    {
+      "pool": 1,
+      "slot": 0,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 1,
+      "slot": 1,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 1,
+      "slot": 2,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 27
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 29
+        }
+      ]
+    },
+    {
+      "pool": 1,
+      "slot": 3,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 1,
+      "slot": 4,
+      "num_candidates": 4,
+      "candidates": [
+        {
+          "book": "BOOK3",
+          "old_user": "USER2",
+          "new_user": "USER3",
+          "read_idx": 66
+        },
+        {
+          "book": "BOOK3",
+          "old_user": "USER2",
+          "new_user": "USER3",
+          "read_idx": 66
+        },
+        {
+          "book": "BOOK3",
+          "old_user": "USER2",
+          "new_user": "USER3",
+          "read_idx": 66
+        },
+        {
+          "book": "BOOK3",
+          "old_user": "USER2",
+          "new_user": "USER3",
+          "read_idx": 66
+        }
+      ]
+    },
+    {
+      "pool": 1,
+      "slot": 5,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 1,
+      "slot": 6,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 1,
+      "slot": 7,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 1,
+      "slot": 8,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 1,
+      "slot": 9,
+      "num_candidates": 9,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER2",
+          "new_user": "USER3",
+          "read_idx": 54
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER2",
+          "new_user": "USER3",
+          "read_idx": 73
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER2",
+          "new_user": "USER4",
+          "read_idx": 73
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER2",
+          "new_user": "USER4",
+          "read_idx": 73
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER2",
+          "new_user": "USER3",
+          "read_idx": 54
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER2",
+          "new_user": "USER3",
+          "read_idx": 73
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER2",
+          "new_user": "USER4",
+          "read_idx": 73
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER2",
+          "new_user": "USER4",
+          "read_idx": 73
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER2",
+          "new_user": "USER4",
+          "read_idx": 73
+        }
+      ]
+    },
+    {
+      "pool": 2,
+      "slot": 0,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 2,
+      "slot": 1,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 27
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 29
+        }
+      ]
+    },
+    {
+      "pool": 2,
+      "slot": 5,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 2,
+      "slot": 6,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 2,
+      "slot": 7,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 2,
+      "slot": 8,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 27
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 29
+        }
+      ]
+    },
+    {
+      "pool": 2,
+      "slot": 9,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 3,
+      "slot": 0,
+      "num_candidates": 8,
+      "candidates": [
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER3",
+          "read_idx": 70
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 70
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 70
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 70
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER3",
+          "read_idx": 70
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 70
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 70
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 70
+        }
+      ]
+    },
+    {
+      "pool": 3,
+      "slot": 1,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 3,
+      "slot": 2,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 3,
+      "slot": 3,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 3,
+      "slot": 4,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 3,
+      "slot": 5,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 27
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 29
+        }
+      ]
+    },
+    {
+      "pool": 3,
+      "slot": 6,
+      "num_candidates": 4,
+      "candidates": [
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 52
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 65
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 52
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 65
+        }
+      ]
+    },
+    {
+      "pool": 3,
+      "slot": 7,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 3,
+      "slot": 8,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 27
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 29
+        }
+      ]
+    },
+    {
+      "pool": 3,
+      "slot": 9,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 4,
+      "slot": 1,
+      "num_candidates": 6,
+      "candidates": [
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER2",
+          "read_idx": 58
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER3",
+          "read_idx": 58
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER3",
+          "read_idx": 58
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER2",
+          "read_idx": 58
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER3",
+          "read_idx": 58
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER3",
+          "read_idx": 58
+        }
+      ]
+    },
+    {
+      "pool": 4,
+      "slot": 3,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 4,
+      "slot": 4,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 4,
+      "slot": 5,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 4,
+      "slot": 6,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 4,
+      "slot": 7,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 4,
+      "slot": 8,
+      "num_candidates": 10,
+      "candidates": [
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 76
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 76
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 76
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 76
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 76
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 76
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 76
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 76
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 76
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 76
+        }
+      ]
+    },
+    {
+      "pool": 5,
+      "slot": 0,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 5,
+      "slot": 1,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 5,
+      "slot": 2,
+      "num_candidates": 3,
+      "candidates": [
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER2",
+          "read_idx": 31
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER1",
+          "read_idx": 31
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER3",
+          "new_user": "USER1",
+          "read_idx": 31
+        }
+      ]
+    },
+    {
+      "pool": 5,
+      "slot": 3,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 5,
+      "slot": 4,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 5,
+      "slot": 5,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 5,
+      "slot": 6,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 26
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 28
+        }
+      ]
+    },
+    {
+      "pool": 5,
+      "slot": 7,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 5,
+      "slot": 8,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 5,
+      "slot": 9,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 6,
+      "slot": 0,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK3",
+          "old_user": "USER4",
+          "new_user": "USER3",
+          "read_idx": 72
+        },
+        {
+          "book": "BOOK3",
+          "old_user": "USER4",
+          "new_user": "USER3",
+          "read_idx": 72
+        }
+      ]
+    },
+    {
+      "pool": 6,
+      "slot": 1,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 6,
+      "slot": 2,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 6,
+      "slot": 3,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 6,
+      "slot": 5,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 6,
+      "slot": 6,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK4",
+          "old_user": "USER1",
+          "new_user": "USER2",
+          "read_idx": 45
+        },
+        {
+          "book": "BOOK4",
+          "old_user": "USER1",
+          "new_user": "USER2",
+          "read_idx": 45
+        }
+      ]
+    },
+    {
+      "pool": 6,
+      "slot": 7,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 6,
+      "slot": 8,
+      "num_candidates": 29,
+      "candidates": [
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER2",
+          "read_idx": 22
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER2",
+          "read_idx": 45
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER2",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 45
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 45
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 45
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 45
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 45
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 45
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 45
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        },
+        {
+          "book": "BOOK1",
+          "old_user": "USER1",
+          "new_user": "USER4",
+          "read_idx": 57
+        }
+      ]
+    },
+    {
+      "pool": 6,
+      "slot": 9,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 7,
+      "slot": 1,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 7,
+      "slot": 2,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 7,
+      "slot": 3,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 7,
+      "slot": 6,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 7,
+      "slot": 7,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 7,
+      "slot": 9,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 8,
+      "slot": 0,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 28
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 30
+        }
+      ]
+    },
+    {
+      "pool": 8,
+      "slot": 4,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 9,
+      "slot": 0,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 28
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 31
+        }
+      ]
+    },
+    {
+      "pool": 9,
+      "slot": 3,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 9,
+      "slot": 4,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 9,
+      "slot": 5,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 9,
+      "slot": 6,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 9,
+      "slot": 7,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 9,
+      "slot": 9,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 10,
+      "slot": 0,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 28
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 30
+        }
+      ]
+    },
+    {
+      "pool": 10,
+      "slot": 1,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 27
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 29
+        }
+      ]
+    },
+    {
+      "pool": 10,
+      "slot": 3,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 10,
+      "slot": 5,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 10,
+      "slot": 6,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 27
+        },
+        {
+          "book": "BOOK2",
+          "old_user": "USER1",
+          "new_user": "USER5",
+          "read_idx": 30
+        }
+      ]
+    },
+    {
+      "pool": 10,
+      "slot": 7,
+      "num_candidates": 1,
+      "candidates": [
+        {
+          "book": "BOOK2",
+          "old_user": "USER3",
+          "new_user": "USER4",
+          "read_idx": 53
+        }
+      ]
+    },
+    {
+      "pool": 10,
+      "slot": 8,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 11,
+      "slot": 1,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 11,
+      "slot": 3,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 11,
+      "slot": 4,
+      "num_candidates": 2,
+      "candidates": [
+        {
+          "book": "BOOK4",
+          "old_user": "USER1",
+          "new_user": "USER2",
+          "read_idx": 77
+        },
+        {
+          "book": "BOOK4",
+          "old_user": "USER1",
+          "new_user": "USER2",
+          "read_idx": 77
+        }
+      ]
+    },
+    {
+      "pool": 11,
+      "slot": 6,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 11,
+      "slot": 7,
+      "num_candidates": 0,
+      "candidates": []
+    },
+    {
+      "pool": 11,
+      "slot": 9,
+      "num_candidates": 0,
+      "candidates": []
+    }
+  ],
+  "manifestation_prediction": [
+    {
+      "hash": "3aacc62e192fdf0b",
+      "pool": 0,
+      "slot": 2,
+      "num_candidates": 1,
+      "predicted_manifests": [
+        true
+      ],
+      "any_predicted_manifest": true
+    },
+    {
+      "hash": "4c8f5cc9083f42cf",
+      "pool": 0,
+      "slot": 9,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "6c7312a71e1b1334",
+      "pool": 1,
+      "slot": 2,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "bdd9aa3adfb2f7e1",
+      "pool": 1,
+      "slot": 4,
+      "num_candidates": 4,
+      "predicted_manifests": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "any_predicted_manifest": true
+    },
+    {
+      "hash": "21c67c99be9bea55",
+      "pool": 1,
+      "slot": 9,
+      "num_candidates": 9,
+      "predicted_manifests": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "any_predicted_manifest": true
+    },
+    {
+      "hash": "c646065cfd629b1f",
+      "pool": 2,
+      "slot": 1,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "8724c7d59c7094f2",
+      "pool": 2,
+      "slot": 8,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "b864dc35d1e926ae",
+      "pool": 3,
+      "slot": 0,
+      "num_candidates": 8,
+      "predicted_manifests": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "any_predicted_manifest": true
+    },
+    {
+      "hash": "c933cc78d1170d9d",
+      "pool": 3,
+      "slot": 5,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "43beeb1a6c0af92f",
+      "pool": 3,
+      "slot": 6,
+      "num_candidates": 4,
+      "predicted_manifests": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "df23fd41118de599",
+      "pool": 3,
+      "slot": 8,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "6f8cf8e7e603ff6c",
+      "pool": 4,
+      "slot": 1,
+      "num_candidates": 6,
+      "predicted_manifests": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "any_predicted_manifest": true
+    },
+    {
+      "hash": "50e0daf5eb8e24f9",
+      "pool": 4,
+      "slot": 8,
+      "num_candidates": 10,
+      "predicted_manifests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "any_predicted_manifest": true
+    },
+    {
+      "hash": "5913a0b680bfa21c",
+      "pool": 5,
+      "slot": 2,
+      "num_candidates": 3,
+      "predicted_manifests": [
+        false,
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "eeb86048ae620791",
+      "pool": 5,
+      "slot": 6,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "daa1c8991210c20e",
+      "pool": 6,
+      "slot": 0,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "5d17ea5c1d436f89",
+      "pool": 6,
+      "slot": 6,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        true,
+        true
+      ],
+      "any_predicted_manifest": true
+    },
+    {
+      "hash": "a6149b54e3fde7b4",
+      "pool": 6,
+      "slot": 8,
+      "num_candidates": 29,
+      "predicted_manifests": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "any_predicted_manifest": true
+    },
+    {
+      "hash": "3a433c19682c7db8",
+      "pool": 8,
+      "slot": 0,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "0690ce221ee3d4c5",
+      "pool": 9,
+      "slot": 0,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "b4692cba9521f418",
+      "pool": 10,
+      "slot": 0,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "71734c1ebb172b20",
+      "pool": 10,
+      "slot": 1,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "5e0392387e87e0b5",
+      "pool": 10,
+      "slot": 6,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    },
+    {
+      "hash": "ab5dc8464d259f06",
+      "pool": 10,
+      "slot": 7,
+      "num_candidates": 1,
+      "predicted_manifests": [
+        true
+      ],
+      "any_predicted_manifest": true
+    },
+    {
+      "hash": "0a4afe6913121ce8",
+      "pool": 11,
+      "slot": 4,
+      "num_candidates": 2,
+      "predicted_manifests": [
+        false,
+        false
+      ],
+      "any_predicted_manifest": false
+    }
+  ],
+  "validity": [
+    {
+      "pool": 0,
+      "slot": 0,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 0,
+      "slot": 1,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 0,
+      "slot": 2,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 34,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 40,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 46,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 59,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 10
+        },
+        {
+          "event_index": 61,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 10
+        }
+      ]
+    },
+    {
+      "pool": 0,
+      "slot": 3,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 0,
+      "slot": 4,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 0,
+      "slot": 5,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 0,
+      "slot": 6,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 51,
+          "placeholder": "@{HOLD14}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 59,
+          "placeholder": "@{HOLD14}",
+          "created_so_far": 6
+        },
+        {
+          "event_index": 66,
+          "placeholder": "@{HOLD14}",
+          "created_so_far": 8
+        },
+        {
+          "event_index": 69,
+          "placeholder": "@{HOLD14}",
+          "created_so_far": 8
+        },
+        {
+          "event_index": 71,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 8
+        }
+      ]
+    },
+    {
+      "pool": 0,
+      "slot": 7,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 73,
+          "placeholder": "@{HOLD12}",
+          "created_so_far": 10
+        },
+        {
+          "event_index": 77,
+          "placeholder": "@{HOLD12}",
+          "created_so_far": 10
+        }
+      ]
+    },
+    {
+      "pool": 0,
+      "slot": 8,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 0,
+      "slot": 9,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 1,
+      "slot": 0,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 1,
+      "slot": 1,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 55,
+          "placeholder": "@{HOLD11}",
+          "created_so_far": 6
+        },
+        {
+          "event_index": 67,
+          "placeholder": "@{HOLD12}",
+          "created_so_far": 9
+        },
+        {
+          "event_index": 79,
+          "placeholder": "@{HOLD12}",
+          "created_so_far": 9
+        }
+      ]
+    },
+    {
+      "pool": 1,
+      "slot": 2,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 1,
+      "slot": 3,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 1,
+      "slot": 4,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 66,
+          "placeholder": "@{HOLD11}",
+          "created_so_far": 8
+        }
+      ]
+    },
+    {
+      "pool": 1,
+      "slot": 5,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 44,
+          "placeholder": "@{HOLD12}",
+          "created_so_far": 6
+        },
+        {
+          "event_index": 54,
+          "placeholder": "@{HOLD12}",
+          "created_so_far": 8
+        },
+        {
+          "event_index": 63,
+          "placeholder": "@{HOLD12}",
+          "created_so_far": 9
+        }
+      ]
+    },
+    {
+      "pool": 1,
+      "slot": 6,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 1,
+      "slot": 7,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 1,
+      "slot": 8,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 48,
+          "placeholder": "@{HOLD7}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 50,
+          "placeholder": "@{HOLD7}",
+          "created_so_far": 5
+        }
+      ]
+    },
+    {
+      "pool": 1,
+      "slot": 9,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 2,
+      "slot": 0,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 2,
+      "slot": 1,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 2,
+      "slot": 5,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 2,
+      "slot": 6,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 2,
+      "slot": 7,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 66,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 9
+        },
+        {
+          "event_index": 67,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 9
+        }
+      ]
+    },
+    {
+      "pool": 2,
+      "slot": 8,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 2,
+      "slot": 9,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 3,
+      "slot": 0,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 56,
+          "placeholder": "@{BOOK3}",
+          "created_so_far": 2
+        },
+        {
+          "event_index": 63,
+          "placeholder": "@{HOLD14}",
+          "created_so_far": 9
+        },
+        {
+          "event_index": 70,
+          "placeholder": "@{HOLD14}",
+          "created_so_far": 10
+        },
+        {
+          "event_index": 73,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 10
+        }
+      ]
+    },
+    {
+      "pool": 3,
+      "slot": 1,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 18,
+          "placeholder": "@{HOLD6}",
+          "created_so_far": 2
+        },
+        {
+          "event_index": 21,
+          "placeholder": "@{HOLD6}",
+          "created_so_far": 3
+        },
+        {
+          "event_index": 22,
+          "placeholder": "@{HOLD6}",
+          "created_so_far": 3
+        },
+        {
+          "event_index": 23,
+          "placeholder": "@{HOLD6}",
+          "created_so_far": 3
+        }
+      ]
+    },
+    {
+      "pool": 3,
+      "slot": 2,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 25,
+          "placeholder": "@{HOLD6}",
+          "created_so_far": 3
+        },
+        {
+          "event_index": 49,
+          "placeholder": "@{HOLD6}",
+          "created_so_far": 5
+        }
+      ]
+    },
+    {
+      "pool": 3,
+      "slot": 3,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 3,
+      "slot": 4,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 14,
+          "placeholder": "@{HOLD2}",
+          "created_so_far": 1
+        },
+        {
+          "event_index": 47,
+          "placeholder": "@{USER3}",
+          "created_so_far": 1
+        }
+      ]
+    },
+    {
+      "pool": 3,
+      "slot": 5,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 3,
+      "slot": 6,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 33,
+          "placeholder": "@{HOLD9}",
+          "created_so_far": 3
+        },
+        {
+          "event_index": 58,
+          "placeholder": "@{HOLD9}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 59,
+          "placeholder": "@{BOOK3}",
+          "created_so_far": 2
+        },
+        {
+          "event_index": 65,
+          "placeholder": "@{HOLD9}",
+          "created_so_far": 6
+        },
+        {
+          "event_index": 67,
+          "placeholder": "@{HOLD9}",
+          "created_so_far": 6
+        }
+      ]
+    },
+    {
+      "pool": 3,
+      "slot": 7,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 3,
+      "slot": 8,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 3,
+      "slot": 9,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 15,
+          "placeholder": "@{HOLD5}",
+          "created_so_far": 1
+        },
+        {
+          "event_index": 31,
+          "placeholder": "@{HOLD5}",
+          "created_so_far": 4
+        }
+      ]
+    },
+    {
+      "pool": 4,
+      "slot": 1,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 57,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 10
+        }
+      ]
+    },
+    {
+      "pool": 4,
+      "slot": 3,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 4,
+      "slot": 4,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 4,
+      "slot": 5,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 4,
+      "slot": 6,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 4,
+      "slot": 7,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 34,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 4
+        },
+        {
+          "event_index": 40,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 55,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 61,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 8
+        },
+        {
+          "event_index": 64,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 8
+        },
+        {
+          "event_index": 67,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 8
+        },
+        {
+          "event_index": 73,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 8
+        },
+        {
+          "event_index": 74,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 8
+        }
+      ]
+    },
+    {
+      "pool": 4,
+      "slot": 8,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 38,
+          "placeholder": "@{HOLD9}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 42,
+          "placeholder": "@{HOLD9}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 72,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 10
+        }
+      ]
+    },
+    {
+      "pool": 5,
+      "slot": 0,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 5,
+      "slot": 1,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 77,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 13
+        }
+      ]
+    },
+    {
+      "pool": 5,
+      "slot": 2,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 11,
+          "placeholder": "@{HOLD9}",
+          "created_so_far": 2
+        },
+        {
+          "event_index": 29,
+          "placeholder": "@{HOLD9}",
+          "created_so_far": 4
+        },
+        {
+          "event_index": 41,
+          "placeholder": "@{HOLD9}",
+          "created_so_far": 5
+        }
+      ]
+    },
+    {
+      "pool": 5,
+      "slot": 3,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 5,
+      "slot": 4,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 35,
+          "placeholder": "@{HOLD7}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 39,
+          "placeholder": "@{HOLD7}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 41,
+          "placeholder": "@{HOLD7}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 74,
+          "placeholder": "@{HOLD12}",
+          "created_so_far": 11
+        },
+        {
+          "event_index": 76,
+          "placeholder": "@{USER4}",
+          "created_so_far": 3
+        }
+      ]
+    },
+    {
+      "pool": 5,
+      "slot": 5,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 5,
+      "slot": 6,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 5,
+      "slot": 7,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 37,
+          "placeholder": "@{HOLD12}",
+          "created_so_far": 2
+        },
+        {
+          "event_index": 45,
+          "placeholder": "@{HOLD12}",
+          "created_so_far": 4
+        },
+        {
+          "event_index": 63,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 6
+        },
+        {
+          "event_index": 67,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 70,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 7
+        }
+      ]
+    },
+    {
+      "pool": 5,
+      "slot": 8,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 41,
+          "placeholder": "@{HOLD9}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 59,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 9
+        }
+      ]
+    },
+    {
+      "pool": 5,
+      "slot": 9,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 36,
+          "placeholder": "@{HOLD7}",
+          "created_so_far": 3
+        },
+        {
+          "event_index": 44,
+          "placeholder": "@{HOLD7}",
+          "created_so_far": 4
+        },
+        {
+          "event_index": 49,
+          "placeholder": "@{HOLD7}",
+          "created_so_far": 4
+        }
+      ]
+    },
+    {
+      "pool": 6,
+      "slot": 0,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 66,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 8
+        },
+        {
+          "event_index": 71,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 8
+        },
+        {
+          "event_index": 77,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 9
+        }
+      ]
+    },
+    {
+      "pool": 6,
+      "slot": 1,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 6,
+      "slot": 2,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 6,
+      "slot": 3,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 6,
+      "slot": 5,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 6,
+      "slot": 6,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 54,
+          "placeholder": "@{HOLD8}",
+          "created_so_far": 6
+        },
+        {
+          "event_index": 56,
+          "placeholder": "@{HOLD8}",
+          "created_so_far": 6
+        },
+        {
+          "event_index": 60,
+          "placeholder": "@{USER4}",
+          "created_so_far": 2
+        },
+        {
+          "event_index": 68,
+          "placeholder": "@{HOLD8}",
+          "created_so_far": 7
+        }
+      ]
+    },
+    {
+      "pool": 6,
+      "slot": 7,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 6,
+      "slot": 8,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 38,
+          "placeholder": "@{HOLD9}",
+          "created_so_far": 6
+        },
+        {
+          "event_index": 46,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 9
+        },
+        {
+          "event_index": 69,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 10
+        },
+        {
+          "event_index": 72,
+          "placeholder": "@{BOOK4}",
+          "created_so_far": 2
+        }
+      ]
+    },
+    {
+      "pool": 6,
+      "slot": 9,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 19,
+          "placeholder": "@{HOLD6}",
+          "created_so_far": 3
+        },
+        {
+          "event_index": 24,
+          "placeholder": "@{HOLD6}",
+          "created_so_far": 3
+        },
+        {
+          "event_index": 25,
+          "placeholder": "@{HOLD6}",
+          "created_so_far": 3
+        },
+        {
+          "event_index": 51,
+          "placeholder": "@{HOLD11}",
+          "created_so_far": 8
+        },
+        {
+          "event_index": 59,
+          "placeholder": "@{HOLD11}",
+          "created_so_far": 9
+        }
+      ]
+    },
+    {
+      "pool": 7,
+      "slot": 1,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 7,
+      "slot": 2,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 7,
+      "slot": 3,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 67,
+          "placeholder": "@{HOLD11}",
+          "created_so_far": 10
+        }
+      ]
+    },
+    {
+      "pool": 7,
+      "slot": 6,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 40,
+          "placeholder": "@{HOLD7}",
+          "created_so_far": 6
+        },
+        {
+          "event_index": 56,
+          "placeholder": "@{HOLD16}",
+          "created_so_far": 11
+        }
+      ]
+    },
+    {
+      "pool": 7,
+      "slot": 7,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 79,
+          "placeholder": "@{USER3}",
+          "created_so_far": 2
+        }
+      ]
+    },
+    {
+      "pool": 7,
+      "slot": 9,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 8,
+      "slot": 0,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 8,
+      "slot": 4,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 9,
+      "slot": 0,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 9,
+      "slot": 3,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 54,
+          "placeholder": "@{HOLD11}",
+          "created_so_far": 6
+        },
+        {
+          "event_index": 56,
+          "placeholder": "@{HOLD11}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 57,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 65,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 8
+        },
+        {
+          "event_index": 66,
+          "placeholder": "@{HOLD16}",
+          "created_so_far": 8
+        }
+      ]
+    },
+    {
+      "pool": 9,
+      "slot": 4,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 31,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 3
+        },
+        {
+          "event_index": 34,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 3
+        },
+        {
+          "event_index": 57,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 5
+        }
+      ]
+    },
+    {
+      "pool": 9,
+      "slot": 5,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 31,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 4
+        },
+        {
+          "event_index": 44,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 6
+        },
+        {
+          "event_index": 50,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 6
+        }
+      ]
+    },
+    {
+      "pool": 9,
+      "slot": 6,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 58,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 12
+        }
+      ]
+    },
+    {
+      "pool": 9,
+      "slot": 7,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 28,
+          "placeholder": "@{HOLD13}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 42,
+          "placeholder": "@{HOLD14}",
+          "created_so_far": 10
+        },
+        {
+          "event_index": 57,
+          "placeholder": "@{BOOK4}",
+          "created_so_far": 3
+        },
+        {
+          "event_index": 68,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 13
+        },
+        {
+          "event_index": 76,
+          "placeholder": "@{HOLD14}",
+          "created_so_far": 13
+        }
+      ]
+    },
+    {
+      "pool": 9,
+      "slot": 9,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 10,
+      "slot": 0,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 10,
+      "slot": 1,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 10,
+      "slot": 3,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 10,
+      "slot": 5,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 10,
+      "slot": 6,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 10,
+      "slot": 7,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 33,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 45,
+          "placeholder": "@{HOLD11}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 46,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 49,
+          "placeholder": "@{HOLD11}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 52,
+          "placeholder": "@{HOLD10}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 66,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 9
+        }
+      ]
+    },
+    {
+      "pool": 10,
+      "slot": 8,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "pool": 11,
+      "slot": 1,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 49,
+          "placeholder": "@{HOLD6}",
+          "created_so_far": 4
+        },
+        {
+          "event_index": 51,
+          "placeholder": "@{HOLD11}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 52,
+          "placeholder": "@{HOLD6}",
+          "created_so_far": 5
+        }
+      ]
+    },
+    {
+      "pool": 11,
+      "slot": 3,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 28,
+          "placeholder": "@{HOLD5}",
+          "created_so_far": 4
+        },
+        {
+          "event_index": 31,
+          "placeholder": "@{HOLD7}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 32,
+          "placeholder": "@{HOLD7}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 37,
+          "placeholder": "@{HOLD7}",
+          "created_so_far": 5
+        },
+        {
+          "event_index": 72,
+          "placeholder": "@{USER4}",
+          "created_so_far": 3
+        }
+      ]
+    },
+    {
+      "pool": 11,
+      "slot": 4,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 70,
+          "placeholder": "@{HOLD16}",
+          "created_so_far": 8
+        }
+      ]
+    },
+    {
+      "pool": 11,
+      "slot": 6,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 35,
+          "placeholder": "@{HOLD3}",
+          "created_so_far": 2
+        },
+        {
+          "event_index": 43,
+          "placeholder": "@{HOLD3}",
+          "created_so_far": 2
+        },
+        {
+          "event_index": 44,
+          "placeholder": "@{HOLD3}",
+          "created_so_far": 2
+        }
+      ]
+    },
+    {
+      "pool": 11,
+      "slot": 7,
+      "valid": false,
+      "violations": [
+        {
+          "event_index": 56,
+          "placeholder": "@{HOLD9}",
+          "created_so_far": 7
+        },
+        {
+          "event_index": 63,
+          "placeholder": "@{HOLD15}",
+          "created_so_far": 9
+        }
+      ]
+    },
+    {
+      "pool": 11,
+      "slot": 9,
+      "valid": true,
+      "violations": []
+    }
+  ],
+  "summary": {
+    "distinct_traces_with_candidate": 25,
+    "total_candidates": 105,
+    "distinct_traces_predicted_manifest": 9,
+    "distinct_traces_activate_only_no_manifest": 16,
+    "distinct_traces_invalid_placeholder_order": 41,
+    "f4_candidate_and_invalid_overlap": 12
+  }
+}

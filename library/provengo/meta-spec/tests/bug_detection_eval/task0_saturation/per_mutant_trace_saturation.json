@@ -1,0 +1,62 @@
+{
+  "M1": {
+    "measurable": true,
+    "trace_detection_rate": 0.3793103448275862,
+    "n_detect": 11,
+    "n_total": 29,
+    "always_detected": false,
+    "never_detected": false
+  },
+  "M2": {
+    "measurable": true,
+    "trace_detection_rate": 0.5517241379310345,
+    "n_detect": 16,
+    "n_total": 29,
+    "always_detected": false,
+    "never_detected": false
+  },
+  "M3": {
+    "measurable": true,
+    "trace_detection_rate": 0.4482758620689655,
+    "n_detect": 13,
+    "n_total": 29,
+    "always_detected": false,
+    "never_detected": false
+  },
+  "M4": {
+    "measurable": true,
+    "trace_detection_rate": 0.3103448275862069,
+    "n_detect": 9,
+    "n_total": 29,
+    "always_detected": false,
+    "never_detected": false
+  },
+  "M5": {
+    "measurable": true,
+    "trace_detection_rate": 0.8275862068965517,
+    "n_detect": 24,
+    "n_total": 29,
+    "always_detected": false,
+    "never_detected": false
+  },
+  "N2": {
+    "measurable": true,
+    "trace_detection_rate": 0.7931034482758621,
+    "n_detect": 23,
+    "n_total": 29,
+    "always_detected": false,
+    "never_detected": false
+  },
+  "N3": {
+    "measurable": true,
+    "trace_detection_rate": 0.5172413793103449,
+    "n_detect": 15,
+    "n_total": 29,
+    "always_detected": false,
+    "never_detected": false
+  },
+  "C1": {
+    "measurable": false,
+    "reason": "status-only oracle cannot observe C1's content-level divergence (list membership under AND vs OR semantics) - see report"
+  }
+}

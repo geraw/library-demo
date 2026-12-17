@@ -1,0 +1,605 @@
+{
+  "trigger_trace_results": [
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 0,
+      "slot": 9,
+      "hash": "4c8f5cc9083f42cf",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": true,
+      "categories": [
+        "A",
+        "C"
+      ],
+      "events": [
+        {
+          "index": 26,
+          "category": "C",
+          "description": "Delete: Loan 3/1",
+          "healthy_status": 200,
+          "faulty_status": 404,
+          "pair": [
+            3,
+            1
+          ]
+        },
+        {
+          "index": 27,
+          "category": "A",
+          "description": "Verify: Loan 1/2 state (before)",
+          "healthy_result": [
+            [
+              1,
+              2
+            ]
+          ],
+          "faulty_result": []
+        },
+        {
+          "index": 29,
+          "category": "A",
+          "description": "Verify: Loan 1/2 state (after)",
+          "healthy_result": [
+            [
+              1,
+              2
+            ]
+          ],
+          "faulty_result": []
+        }
+      ],
+      "pool": 1,
+      "slot": 2,
+      "hash": "6c7312a71e1b1334",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": true,
+      "categories": [
+        "D"
+      ],
+      "events": [
+        {
+          "index": 45,
+          "category": "D",
+          "description": "Verify: create Loan 1/1 is rejected because the book or the reader already has a loan",
+          "healthy_ok": false,
+          "faulty_ok": true,
+          "pair": [
+            1,
+            1
+          ]
+        }
+      ],
+      "pool": 1,
+      "slot": 8,
+      "hash": "919b11d15b59e0d3",
+      "origin": "natural"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 2,
+      "slot": 1,
+      "hash": "c646065cfd629b1f",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 2,
+      "slot": 8,
+      "hash": "8724c7d59c7094f2",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 3,
+      "slot": 0,
+      "hash": "eb2a653d04f61baa",
+      "origin": "natural"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 3,
+      "slot": 5,
+      "hash": "c933cc78d1170d9d",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": true,
+      "categories": [
+        "A"
+      ],
+      "events": [
+        {
+          "index": 27,
+          "category": "A",
+          "description": "Verify: Loan 1/2 state (before)",
+          "healthy_result": [
+            [
+              1,
+              2
+            ]
+          ],
+          "faulty_result": []
+        },
+        {
+          "index": 29,
+          "category": "A",
+          "description": "Verify: Loan 1/2 state (after)",
+          "healthy_result": [
+            [
+              1,
+              2
+            ]
+          ],
+          "faulty_result": []
+        }
+      ],
+      "pool": 3,
+      "slot": 8,
+      "hash": "df23fd41118de599",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": true,
+      "categories": [
+        "A",
+        "C",
+        "D"
+      ],
+      "events": [
+        {
+          "index": 63,
+          "category": "A",
+          "description": "Verify: Loan 1/1 is listed in loans",
+          "healthy_result": [
+            [
+              1,
+              1
+            ]
+          ],
+          "faulty_result": []
+        },
+        {
+          "index": 67,
+          "category": "D",
+          "description": "Verify: create Loan 1/1 is rejected because the book or the reader already has a loan",
+          "healthy_ok": false,
+          "faulty_ok": true,
+          "pair": [
+            1,
+            1
+          ]
+        },
+        {
+          "index": 69,
+          "category": "C",
+          "description": "Delete: Loan 1/1",
+          "healthy_status": 200,
+          "faulty_status": 404,
+          "pair": [
+            1,
+            1
+          ]
+        },
+        {
+          "index": 73,
+          "category": "C",
+          "description": "Delete: Loan 4/4",
+          "healthy_status": 200,
+          "faulty_status": 404,
+          "pair": [
+            4,
+            4
+          ]
+        }
+      ],
+      "pool": 4,
+      "slot": 1,
+      "hash": "c5dcd4ddb7327dd2",
+      "origin": "natural"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 5,
+      "slot": 6,
+      "hash": "eeb86048ae620791",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 6,
+      "slot": 9,
+      "hash": "0535512e5de21bad",
+      "origin": "natural"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 7,
+      "slot": 3,
+      "hash": "88f3d7b8377fdd36",
+      "origin": "natural"
+    },
+    {
+      "triggered": true,
+      "manifestation": true,
+      "categories": [
+        "D"
+      ],
+      "events": [
+        {
+          "index": 67,
+          "category": "D",
+          "description": "Verify: create Loan 2/3 is rejected because the book or the reader already has a loan",
+          "healthy_ok": false,
+          "faulty_ok": true,
+          "pair": [
+            2,
+            3
+          ]
+        },
+        {
+          "index": 77,
+          "category": "D",
+          "description": "Verify: create Loan 4/1 is rejected because the book or the reader already has a loan",
+          "healthy_ok": false,
+          "faulty_ok": true,
+          "pair": [
+            4,
+            1
+          ]
+        }
+      ],
+      "pool": 7,
+      "slot": 6,
+      "hash": "08f1f941a19969fa",
+      "origin": "natural"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 7,
+      "slot": 8,
+      "hash": "c933cc78d1170d9d",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": true,
+      "categories": [
+        "C"
+      ],
+      "events": [
+        {
+          "index": 27,
+          "category": "C",
+          "description": "Delete: Loan 3/1",
+          "healthy_status": 200,
+          "faulty_status": 404,
+          "pair": [
+            3,
+            1
+          ]
+        }
+      ],
+      "pool": 8,
+      "slot": 0,
+      "hash": "3a433c19682c7db8",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 8,
+      "slot": 6,
+      "hash": "c646065cfd629b1f",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 9,
+      "slot": 0,
+      "hash": "0690ce221ee3d4c5",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": true,
+      "categories": [
+        "C",
+        "D"
+      ],
+      "events": [
+        {
+          "index": 54,
+          "category": "D",
+          "description": "Verify: create Loan 3/2 is rejected because the book or the reader already has a loan",
+          "healthy_ok": false,
+          "faulty_ok": true,
+          "pair": [
+            3,
+            2
+          ]
+        },
+        {
+          "index": 73,
+          "category": "D",
+          "description": "Verify: create Loan 2/3 is rejected because the book or the reader already has a loan",
+          "healthy_ok": false,
+          "faulty_ok": true,
+          "pair": [
+            2,
+            3
+          ]
+        },
+        {
+          "index": 78,
+          "category": "C",
+          "description": "Delete: Loan 2/2",
+          "healthy_status": 200,
+          "faulty_status": 404,
+          "pair": [
+            2,
+            2
+          ]
+        }
+      ],
+      "pool": 9,
+      "slot": 7,
+      "hash": "a4bbe8575c020ede",
+      "origin": "natural"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 9,
+      "slot": 8,
+      "hash": "c933cc78d1170d9d",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": true,
+      "categories": [
+        "C"
+      ],
+      "events": [
+        {
+          "index": 22,
+          "category": "C",
+          "description": "Delete: Loan 3/6",
+          "healthy_status": 200,
+          "faulty_status": 404,
+          "pair": [
+            3,
+            6
+          ]
+        }
+      ],
+      "pool": 9,
+      "slot": 9,
+      "hash": "83a99bd7e5314e8d",
+      "origin": "seeded_B3"
+    },
+    {
+      "triggered": true,
+      "manifestation": true,
+      "categories": [
+        "C"
+      ],
+      "events": [
+        {
+          "index": 17,
+          "category": "C",
+          "description": "Delete: Loan 1/2",
+          "healthy_status": 200,
+          "faulty_status": 404,
+          "pair": [
+            1,
+            2
+          ]
+        }
+      ],
+      "pool": 10,
+      "slot": 0,
+      "hash": "b4692cba9521f418",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 10,
+      "slot": 1,
+      "hash": "71734c1ebb172b20",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": true,
+      "categories": [
+        "C"
+      ],
+      "events": [
+        {
+          "index": 22,
+          "category": "C",
+          "description": "Delete: Loan 3/6",
+          "healthy_status": 200,
+          "faulty_status": 404,
+          "pair": [
+            3,
+            6
+          ]
+        }
+      ],
+      "pool": 10,
+      "slot": 4,
+      "hash": "83a99bd7e5314e8d",
+      "origin": "seeded_B3"
+    },
+    {
+      "triggered": true,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 10,
+      "slot": 6,
+      "hash": "5e0392387e87e0b5",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": true,
+      "categories": [
+        "A"
+      ],
+      "events": [
+        {
+          "index": 27,
+          "category": "A",
+          "description": "Verify: Loan 1/2 state (before)",
+          "healthy_result": [
+            [
+              1,
+              2
+            ]
+          ],
+          "faulty_result": []
+        },
+        {
+          "index": 29,
+          "category": "A",
+          "description": "Verify: Loan 1/2 state (after)",
+          "healthy_result": [
+            [
+              1,
+              2
+            ]
+          ],
+          "faulty_result": []
+        }
+      ],
+      "pool": 10,
+      "slot": 9,
+      "hash": "df23fd41118de599",
+      "origin": "seeded_B2"
+    },
+    {
+      "triggered": true,
+      "manifestation": true,
+      "categories": [
+        "C"
+      ],
+      "events": [
+        {
+          "index": 22,
+          "category": "C",
+          "description": "Delete: Loan 3/6",
+          "healthy_status": 200,
+          "faulty_status": 404,
+          "pair": [
+            3,
+            6
+          ]
+        }
+      ],
+      "pool": 11,
+      "slot": 8,
+      "hash": "83a99bd7e5314e8d",
+      "origin": "seeded_B3"
+    }
+  ],
+  "negative_controls": [
+    {
+      "triggered": false,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 0,
+      "slot": 0,
+      "hash": "3ff3c1ff97af76ef",
+      "origin": "natural"
+    },
+    {
+      "triggered": false,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 0,
+      "slot": 1,
+      "hash": "3429d9c8f1cc1dad",
+      "origin": "natural"
+    },
+    {
+      "triggered": false,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 0,
+      "slot": 2,
+      "hash": "02f33854cea3d88a",
+      "origin": "natural"
+    },
+    {
+      "triggered": false,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 0,
+      "slot": 3,
+      "hash": "1cc6e043f0d57f94",
+      "origin": "natural"
+    },
+    {
+      "triggered": false,
+      "manifestation": false,
+      "categories": [],
+      "events": [],
+      "pool": 0,
+      "slot": 4,
+      "hash": "e013553f57850c58",
+      "origin": "natural"
+    }
+  ]
+}

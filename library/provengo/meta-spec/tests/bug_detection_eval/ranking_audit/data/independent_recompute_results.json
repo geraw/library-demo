@@ -1,0 +1,194 @@
+{
+  "source_csv": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\pilot3fault_raw.csv",
+  "identity_check_ws1_vs_V3": {
+    "rows_checked": 132,
+    "max_abs_diff": 1.4210854715202004e-14,
+    "mismatches_over_1e-9": 0,
+    "verdict": "EXACT_MATCH"
+  },
+  "distribution_stats": {
+    "ws1BalancedRankingFunction": {
+      "min": 58.07692307692308,
+      "max": 100.0,
+      "mean": 99.30944055944056,
+      "stdev": 3.9741912804958264,
+      "distinct_values": 6,
+      "n": 132
+    },
+    "mink2RankingFunction": {
+      "min": 58.07692307692308,
+      "max": 100.0,
+      "mean": 96.6958041958042,
+      "stdev": 6.343938043884162,
+      "distinct_values": 11,
+      "n": 132
+    },
+    "mink3RankingFunction": {
+      "min": 54.74358974358975,
+      "max": 100.0,
+      "mean": 92.23873348873349,
+      "stdev": 8.879485268159163,
+      "distinct_values": 18,
+      "n": 132
+    },
+    "mink5RankingFunction": {
+      "min": 52.07692307692307,
+      "max": 100.0,
+      "mean": 79.32459207459208,
+      "stdev": 9.934586639127463,
+      "distinct_values": 29,
+      "n": 132
+    },
+    "iw2ProfileBRankingFunction": {
+      "min": 42.84615384615385,
+      "max": 100.0,
+      "mean": 99.16142191142191,
+      "stdev": 5.5667648007460215,
+      "distinct_values": 7,
+      "n": 132
+    },
+    "hy2ProfileBLinearRankingFunction": {
+      "min": 46.46153846153847,
+      "max": 100.0,
+      "mean": 83.44755244755245,
+      "stdev": 11.43911159132249,
+      "distinct_values": 45,
+      "n": 132
+    },
+    "hy3ProfileALogRankingFunction": {
+      "min": 51.679110578562074,
+      "max": 100.0,
+      "mean": 91.26468994791149,
+      "stdev": 7.327634525088739,
+      "distinct_values": 67,
+      "n": 132
+    },
+    "combinedCoverageFunctionV3": {
+      "min": 58.07692307692308,
+      "max": 100.0,
+      "mean": 99.30944055944056,
+      "stdev": 3.974191280495827,
+      "distinct_values": 6,
+      "n": 132
+    }
+  },
+  "spearman_score_vs_detection_by_cell": {
+    "ws1BalancedRankingFunction": {
+      "track1_natural_size3": 0.158,
+      "track1_natural_size5": 0.197,
+      "track2_fault_relevant_size3": 0.414,
+      "track2_fault_relevant_size5": null
+    },
+    "mink2RankingFunction": {
+      "track1_natural_size3": 0.328,
+      "track1_natural_size5": 0.308,
+      "track2_fault_relevant_size3": 0.388,
+      "track2_fault_relevant_size5": 0.289
+    },
+    "mink3RankingFunction": {
+      "track1_natural_size3": 0.439,
+      "track1_natural_size5": 0.115,
+      "track2_fault_relevant_size3": 0.554,
+      "track2_fault_relevant_size5": 0.419
+    },
+    "mink5RankingFunction": {
+      "track1_natural_size3": 0.445,
+      "track1_natural_size5": 0.327,
+      "track2_fault_relevant_size3": 0.549,
+      "track2_fault_relevant_size5": 0.563
+    },
+    "iw2ProfileBRankingFunction": {
+      "track1_natural_size3": 0.158,
+      "track1_natural_size5": 0.197,
+      "track2_fault_relevant_size3": 0.414,
+      "track2_fault_relevant_size5": null
+    },
+    "hy2ProfileBLinearRankingFunction": {
+      "track1_natural_size3": 0.495,
+      "track1_natural_size5": 0.301,
+      "track2_fault_relevant_size3": 0.559,
+      "track2_fault_relevant_size5": 0.484
+    },
+    "hy3ProfileALogRankingFunction": {
+      "track1_natural_size3": 0.417,
+      "track1_natural_size5": 0.308,
+      "track2_fault_relevant_size3": 0.452,
+      "track2_fault_relevant_size5": 0.539
+    },
+    "combinedCoverageFunctionV3": {
+      "track1_natural_size3": 0.158,
+      "track1_natural_size5": 0.197,
+      "track2_fault_relevant_size3": 0.414,
+      "track2_fault_relevant_size5": null
+    }
+  },
+  "pairwise_spearman_all_functions": {
+    "ws1BalancedRankingFunction__mink2RankingFunction": 0.4215,
+    "ws1BalancedRankingFunction__mink3RankingFunction": 0.3114,
+    "ws1BalancedRankingFunction__mink5RankingFunction": 0.3076,
+    "ws1BalancedRankingFunction__iw2ProfileBRankingFunction": 1.0,
+    "ws1BalancedRankingFunction__hy2ProfileBLinearRankingFunction": 0.2166,
+    "ws1BalancedRankingFunction__hy3ProfileALogRankingFunction": 0.2552,
+    "ws1BalancedRankingFunction__combinedCoverageFunctionV3": 1.0,
+    "mink2RankingFunction__mink3RankingFunction": 0.7615,
+    "mink2RankingFunction__mink5RankingFunction": 0.7251,
+    "mink2RankingFunction__iw2ProfileBRankingFunction": 0.4213,
+    "mink2RankingFunction__hy2ProfileBLinearRankingFunction": 0.5282,
+    "mink2RankingFunction__hy3ProfileALogRankingFunction": 0.6379,
+    "mink2RankingFunction__combinedCoverageFunctionV3": 0.4215,
+    "mink3RankingFunction__mink5RankingFunction": 0.9368,
+    "mink3RankingFunction__iw2ProfileBRankingFunction": 0.3113,
+    "mink3RankingFunction__hy2ProfileBLinearRankingFunction": 0.6273,
+    "mink3RankingFunction__hy3ProfileALogRankingFunction": 0.7252,
+    "mink3RankingFunction__combinedCoverageFunctionV3": 0.3114,
+    "mink5RankingFunction__iw2ProfileBRankingFunction": 0.3075,
+    "mink5RankingFunction__hy2ProfileBLinearRankingFunction": 0.5601,
+    "mink5RankingFunction__hy3ProfileALogRankingFunction": 0.6479,
+    "mink5RankingFunction__combinedCoverageFunctionV3": 0.3076,
+    "iw2ProfileBRankingFunction__hy2ProfileBLinearRankingFunction": 0.2167,
+    "iw2ProfileBRankingFunction__hy3ProfileALogRankingFunction": 0.2548,
+    "iw2ProfileBRankingFunction__combinedCoverageFunctionV3": 1.0,
+    "hy2ProfileBLinearRankingFunction__hy3ProfileALogRankingFunction": 0.9367,
+    "hy2ProfileBLinearRankingFunction__combinedCoverageFunctionV3": 0.2166,
+    "hy3ProfileALogRankingFunction__combinedCoverageFunctionV3": 0.2552
+  },
+  "detection_sanity_checks": {
+    "distinct_detected_B1_values": [
+      0
+    ],
+    "B1_never_detected": true,
+    "F1_detected_count_of_133": 98,
+    "F6_detected_count_of_133": 91,
+    "rows_with_infra_errors": 185
+  },
+  "random_vs_ranking_mean_detected": {
+    "track1_natural_size3": {
+      "n_random": 9,
+      "n_ranking": 24,
+      "random_mean_detected": 1.3333333333333333,
+      "ranking_mean_detected": 1.5833333333333333,
+      "diff_ranking_minus_random": 0.25
+    },
+    "track1_natural_size5": {
+      "n_random": 9,
+      "n_ranking": 24,
+      "random_mean_detected": 1.4444444444444444,
+      "ranking_mean_detected": 1.7083333333333333,
+      "diff_ranking_minus_random": 0.26388888888888884
+    },
+    "track2_fault_relevant_size3": {
+      "n_random": 9,
+      "n_ranking": 24,
+      "random_mean_detected": 0.7777777777777778,
+      "ranking_mean_detected": 0.8333333333333334,
+      "diff_ranking_minus_random": 0.05555555555555558
+    },
+    "track2_fault_relevant_size5": {
+      "n_random": 9,
+      "n_ranking": 24,
+      "random_mean_detected": 1.5555555555555556,
+      "ranking_mean_detected": 1.8333333333333333,
+      "diff_ranking_minus_random": 0.2777777777777777
+    }
+  }
+}

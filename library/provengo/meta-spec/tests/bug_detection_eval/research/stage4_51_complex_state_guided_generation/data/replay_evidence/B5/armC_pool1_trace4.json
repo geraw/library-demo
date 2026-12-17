@@ -1,0 +1,850 @@
+{
+  "fault_id": "B5",
+  "run_label": "armC_pool1_trace4",
+  "n_events": 21,
+  "elapsed_seconds": 1.78,
+  "reachable": true,
+  "healthy_activated": false,
+  "faulty_activated": true,
+  "confirmed_new_real_sut_detection": true,
+  "healthy_evidence": {
+    "actual_body": []
+  },
+  "faulty_evidence": {
+    "actual_body": [
+      {
+        "bookId": 592692,
+        "id": 847330,
+        "userId": 421486
+      }
+    ]
+  },
+  "healthy_full": {
+    "mode": "baseline",
+    "id_map": {
+      "USER1": 518094,
+      "USER2": 172129,
+      "USER3": 270394,
+      "BOOK1": 762307,
+      "BOOK2": 353824,
+      "BOOK3": 674190,
+      "LOAN1": 137741,
+      "LOAN2": 167379,
+      "HOLD1": 849354,
+      "HOLD2": 644451,
+      "LOAN3": 675947,
+      "LOAN4": 373463,
+      "LOAN5": 341646
+    },
+    "log": [
+      {
+        "index": 0,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/users",
+          "sent_body": {
+            "name": "U1"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 518094,
+            "name": "U1"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "USER1": 518094
+          }
+        }
+      },
+      {
+        "index": 1,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/users",
+          "sent_body": {
+            "name": "U2"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 172129,
+            "name": "U2"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "USER2": 172129
+          }
+        }
+      },
+      {
+        "index": 2,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/users",
+          "sent_body": {
+            "name": "U3"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 270394,
+            "name": "U3"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "USER3": 270394
+          }
+        }
+      },
+      {
+        "index": 3,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/books",
+          "sent_body": {
+            "title": "B1"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 762307,
+            "title": "B1"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK1": 762307
+          }
+        }
+      },
+      {
+        "index": 4,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/books",
+          "sent_body": {
+            "title": "B2"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 353824,
+            "title": "B2"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK2": 353824
+          }
+        }
+      },
+      {
+        "index": 5,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/books",
+          "sent_body": {
+            "title": "B3"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 674190,
+            "title": "B3"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK3": 674190
+          }
+        }
+      },
+      {
+        "index": 6,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/loans",
+          "sent_body": {
+            "userId": 518094,
+            "bookId": 762307
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 762307,
+            "id": 137741,
+            "userId": 518094
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "LOAN1": 137741
+          }
+        }
+      },
+      {
+        "index": 7,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/loans",
+          "sent_body": {
+            "userId": 172129,
+            "bookId": 353824
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 353824,
+            "id": 167379,
+            "userId": 172129
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "LOAN2": 167379
+          }
+        }
+      },
+      {
+        "index": 8,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:62639/loans?bookId=674190",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 9,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/holds",
+          "sent_body": {
+            "userId": 518094,
+            "bookId": 353824
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 353824,
+            "id": 849354,
+            "userId": 518094
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD1": 849354
+          }
+        }
+      },
+      {
+        "index": 10,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/holds",
+          "sent_body": {
+            "userId": 172129,
+            "bookId": 762307
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 762307,
+            "id": 644451,
+            "userId": 172129
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD2": 644451
+          }
+        }
+      },
+      {
+        "index": 11,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:62639/loans/518094/762307",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 12,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/loans",
+          "sent_body": {
+            "userId": 270394,
+            "bookId": 762307
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 762307,
+            "id": 675947,
+            "userId": 270394
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "LOAN3": 675947
+          }
+        }
+      },
+      {
+        "index": 13,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:62639/loans/270394/762307",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 14,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:62639/loans?userId=518094",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 15,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:62639/loans?bookId=762307",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 16,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/loans",
+          "sent_body": {
+            "userId": 518094,
+            "bookId": 674190
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 674190,
+            "id": 373463,
+            "userId": 518094
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "LOAN4": 373463
+          }
+        }
+      },
+      {
+        "index": 17,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:62639/loans/518094/674190",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 18,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62639/loans",
+          "sent_body": {
+            "userId": 518094,
+            "bookId": 762307
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 762307,
+            "id": 341646,
+            "userId": 518094
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "LOAN5": 341646
+          }
+        }
+      },
+      {
+        "index": 19,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:62639/loans/518094/762307",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 20,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:62639/loans?userId=518094&bookId=762307",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      }
+    ],
+    "detection": {
+      "fault_id": "B5",
+      "reachable": true,
+      "activated": false,
+      "detected": false,
+      "note": "GET /loans?userId=u1&bookId=b1 must be [] after the 200 delete; still-present means the obsolete-id delete silently failed",
+      "evidence": {
+        "actual_body": []
+      }
+    }
+  },
+  "faulty_full": {
+    "mode": "B5",
+    "id_map": {
+      "USER1": 421486,
+      "USER2": 384454,
+      "USER3": 216200,
+      "BOOK1": 592692,
+      "BOOK2": 690591,
+      "BOOK3": 540558,
+      "LOAN1": 596700,
+      "LOAN2": 644201,
+      "HOLD1": 699250,
+      "HOLD2": 442682,
+      "LOAN3": 494682,
+      "LOAN4": 260658,
+      "LOAN5": 847330
+    },
+    "log": [
+      {
+        "index": 0,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/users",
+          "sent_body": {
+            "name": "U1"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 421486,
+            "name": "U1"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "USER1": 421486
+          }
+        }
+      },
+      {
+        "index": 1,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/users",
+          "sent_body": {
+            "name": "U2"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 384454,
+            "name": "U2"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "USER2": 384454
+          }
+        }
+      },
+      {
+        "index": 2,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/users",
+          "sent_body": {
+            "name": "U3"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 216200,
+            "name": "U3"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "USER3": 216200
+          }
+        }
+      },
+      {
+        "index": 3,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/books",
+          "sent_body": {
+            "title": "B1"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 592692,
+            "title": "B1"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK1": 592692
+          }
+        }
+      },
+      {
+        "index": 4,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/books",
+          "sent_body": {
+            "title": "B2"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 690591,
+            "title": "B2"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK2": 690591
+          }
+        }
+      },
+      {
+        "index": 5,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/books",
+          "sent_body": {
+            "title": "B3"
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "id": 540558,
+            "title": "B3"
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "BOOK3": 540558
+          }
+        }
+      },
+      {
+        "index": 6,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/loans",
+          "sent_body": {
+            "userId": 421486,
+            "bookId": 592692
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 592692,
+            "id": 596700,
+            "userId": 421486
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "LOAN1": 596700
+          }
+        }
+      },
+      {
+        "index": 7,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/loans",
+          "sent_body": {
+            "userId": 384454,
+            "bookId": 690591
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 690591,
+            "id": 644201,
+            "userId": 384454
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "LOAN2": 644201
+          }
+        }
+      },
+      {
+        "index": 8,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:62662/loans?bookId=540558",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 9,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/holds",
+          "sent_body": {
+            "userId": 421486,
+            "bookId": 690591
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 690591,
+            "id": 699250,
+            "userId": 421486
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD1": 699250
+          }
+        }
+      },
+      {
+        "index": 10,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/holds",
+          "sent_body": {
+            "userId": 384454,
+            "bookId": 592692
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 592692,
+            "id": 442682,
+            "userId": 384454
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "HOLD2": 442682
+          }
+        }
+      },
+      {
+        "index": 11,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:62662/loans/421486/592692",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 12,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/loans",
+          "sent_body": {
+            "userId": 216200,
+            "bookId": 592692
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 592692,
+            "id": 494682,
+            "userId": 216200
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "LOAN3": 494682
+          }
+        }
+      },
+      {
+        "index": 13,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:62662/loans/216200/592692",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 14,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:62662/loans?userId=421486",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 15,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:62662/loans?bookId=592692",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [],
+          "infra_error": null
+        }
+      },
+      {
+        "index": 16,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/loans",
+          "sent_body": {
+            "userId": 421486,
+            "bookId": 540558
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 540558,
+            "id": 260658,
+            "userId": 421486
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "LOAN4": 260658
+          }
+        }
+      },
+      {
+        "index": 17,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:62662/loans/421486/540558",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 18,
+        "classification": "replayed",
+        "detail": {
+          "method": "POST",
+          "url": "http://127.0.0.1:62662/loans",
+          "sent_body": {
+            "userId": 421486,
+            "bookId": 592692
+          },
+          "actual_status": 201,
+          "actual_body": {
+            "bookId": 592692,
+            "id": 847330,
+            "userId": 421486
+          },
+          "infra_error": null,
+          "captured_id_mapping": {
+            "LOAN5": 847330
+          }
+        }
+      },
+      {
+        "index": 19,
+        "classification": "replayed",
+        "detail": {
+          "method": "DELETE",
+          "url": "http://127.0.0.1:62662/loans/421486/592692",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": {
+            "message": "Loan deleted"
+          },
+          "infra_error": null
+        }
+      },
+      {
+        "index": 20,
+        "classification": "replayed",
+        "detail": {
+          "method": "GET",
+          "url": "http://127.0.0.1:62662/loans?userId=421486&bookId=592692",
+          "sent_body": null,
+          "actual_status": 200,
+          "actual_body": [
+            {
+              "bookId": 592692,
+              "id": 847330,
+              "userId": 421486
+            }
+          ],
+          "infra_error": null
+        }
+      }
+    ],
+    "detection": {
+      "fault_id": "B5",
+      "reachable": true,
+      "activated": true,
+      "detected": true,
+      "note": "GET /loans?userId=u1&bookId=b1 must be [] after the 200 delete; still-present means the obsolete-id delete silently failed",
+      "evidence": {
+        "actual_body": [
+          {
+            "bookId": 592692,
+            "id": 847330,
+            "userId": 421486
+          }
+        ]
+      }
+    }
+  }
+}
