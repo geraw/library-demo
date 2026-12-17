@@ -2,8 +2,8 @@
 // Parameter Coverage design, redesigned for the single-event-actions event shape (classifyCtdIdValue
 // / classifyCtdStringValue / ctdIdentifyAction / ctdExtractFieldValue / ctdExtractRawValues /
 // classifyCtdCombination / ctdParameterCoverageDetails / ctdParameterCoverageFunction /
-// ctdParameterCoverageBreakdown, and coverageBreakdownV3/combinedCoverageFunctionV3's parameter
-// term) - run via plain Node (not the Provengo CLI), mirrors the other *.test.js harnesses here.
+// ctdParameterCoverageBreakdown, and restR50BestMotifSubsetRankingFunction's CTD term) - run via
+// plain Node (not the Provengo CLI), mirrors the other *.test.js harnesses here.
 // Run with: node ctd-parameter-coverage.test.js
 const fs = require("fs");
 const vm = require("vm");
@@ -205,7 +205,8 @@ const BASE = "http://localhost:23242";
 }
 
 // ---------------------------------------------------------------------------------------------
-// 8. The combined ranking actually uses the new CTD Parameter Coverage implementation.
+// 8. The active ranking function (G2 / restR50BestMotifSubsetRankingFunction) actually uses the
+//    CTD Parameter Coverage implementation for its CTD term.
 // ---------------------------------------------------------------------------------------------
 {
   const oneUnit = [[restEvent("POST", BASE + "/loans", { description: "Create: Loan 1/1", userId: 1, bookId: 1 }, { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201])]];
@@ -213,13 +214,15 @@ const BASE = "http://localhost:23242";
     restEvent("POST", BASE + "/loans", { description: "Create: Loan 1/1", userId: 1, bookId: 1 }, { userId: "@{USER1}", bookId: "@{BOOK1}" }, [201]),
     restEvent("POST", BASE + "/loans", { description: "Verify: create Loan 1/1000000002 is rejected because the book does not exist", userId: 1, bookId: 1000000002 }, { userId: "@{USER1}", bookId: 1000000002 }, [400])
   ]];
-  const b1 = sandbox.coverageBreakdownV3(oneUnit);
-  const b2 = sandbox.coverageBreakdownV3(twoUnits);
-  assertEqual(b1.parameter, sandbox.ctdParameterCoverageFunction(oneUnit) / 100, "T8a: coverageBreakdownV3.parameter matches ctdParameterCoverageFunction/100 exactly");
-  assertEqual(sandbox.combinedCoverageFunctionV3(oneUnit), b1.combined, "T8b: combinedCoverageFunctionV3 matches coverageBreakdownV3(...).combined exactly");
-  assertTrue(b2.parameter > b1.parameter, "T8c: hitting one more CTD unit strictly increases the parameter sub-score");
-  assertTrue(sandbox.combinedCoverageFunctionV3(twoUnits) > sandbox.combinedCoverageFunctionV3(oneUnit),
-    "T8d: the ACTIVE combined ranking function (combinedCoverageFunctionV3) is strictly higher when more CTD combinations are hit, with identical State Coverage (0 markers in both)");
+  // Neither ensemble ever fires a Snapshot State (4/5/9) or a Motif (B/C), so G2's Business
+  // Coverage term is 0 in both cases -- isolating the comparison to the CTD term alone.
+  const ctd1 = sandbox.ctdParameterCoverageFunction(oneUnit) / 100;
+  const ctd2 = sandbox.ctdParameterCoverageFunction(twoUnits) / 100;
+  const g1 = sandbox.restR50BestMotifSubsetRankingFunction(oneUnit);
+  const g2 = sandbox.restR50BestMotifSubsetRankingFunction(twoUnits);
+  assertEqual(g1, 100 * (0.5 * 0 + 0.5 * ctd1), "T8a: G2's score matches 100*(0.5*0 + 0.5*ctdParameterCoverageFunction/100) exactly when Business Coverage is 0");
+  assertTrue(ctd2 > ctd1, "T8b: hitting one more CTD unit strictly increases the parameter sub-score");
+  assertTrue(g2 > g1, "T8c: the ACTIVE ranking function (G2) is strictly higher when more CTD combinations are hit, with identical Business Coverage (0 in both)");
 }
 
 // ---------------------------------------------------------------------------------------------

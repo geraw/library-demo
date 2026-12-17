@@ -1,0 +1,551 @@
+{
+  "section_E_structural": {
+    "C1_GENERALIZED_absent_from_FINDERS": true,
+    "C1_GENERALIZED_absent_from_DETECTORS": true,
+    "C1_GENERALIZED_absent_from_FAULT_FAMILY": true,
+    "ARM_FOR_FAULT_absent": true,
+    "FINDERS_C1_is_promoted_function": true,
+    "DETECTORS_C1_is_promoted_function": true,
+    "legacy_functions_distinct_from_official": true,
+    "STATE_FAULTS_V4_C1_count": 1,
+    "v4_FINDERS_V4_C1_is_promoted": true,
+    "v4_DETECTORS_V4_C1_is_promoted": true
+  },
+  "section_B_C_official_C1": {
+    "positive_1_seededB2": {
+      "pool": 1,
+      "slot": 2,
+      "fault_detected": {
+        "C1": true
+      },
+      "per_trace": [
+        {
+          "trace_index": 0,
+          "faults": {
+            "C1": {
+              "classification": "DETECTED",
+              "candidates_checked": 3,
+              "results": [
+                {
+                  "candidate": {
+                    "trigger_idx": 24,
+                    "obs_idx": 26,
+                    "category": "C"
+                  },
+                  "verdict": true
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 24,
+                    "obs_idx": 27,
+                    "category": "A"
+                  },
+                  "verdict": true
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 24,
+                    "obs_idx": 29,
+                    "category": "A"
+                  },
+                  "verdict": true
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "infra_errors": [],
+      "elapsed_s": 2.52
+    },
+    "positive_2_seededB2": {
+      "pool": 3,
+      "slot": 8,
+      "fault_detected": {
+        "C1": true
+      },
+      "per_trace": [
+        {
+          "trace_index": 0,
+          "faults": {
+            "C1": {
+              "classification": "DETECTED",
+              "candidates_checked": 3,
+              "results": [
+                {
+                  "candidate": {
+                    "trigger_idx": 24,
+                    "obs_idx": 26,
+                    "category": "C"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 24,
+                    "obs_idx": 27,
+                    "category": "A"
+                  },
+                  "verdict": true
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 24,
+                    "obs_idx": 29,
+                    "category": "A"
+                  },
+                  "verdict": true
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "infra_errors": [],
+      "elapsed_s": 2.54
+    },
+    "positive_3_natural": {
+      "pool": 4,
+      "slot": 1,
+      "fault_detected": {
+        "C1": true
+      },
+      "per_trace": [
+        {
+          "trace_index": 0,
+          "faults": {
+            "C1": {
+              "classification": "DETECTED",
+              "candidates_checked": 11,
+              "results": [
+                {
+                  "candidate": {
+                    "trigger_idx": 50,
+                    "obs_idx": 55,
+                    "category": "D"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 50,
+                    "obs_idx": 58,
+                    "category": "A"
+                  },
+                  "verdict": true
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 50,
+                    "obs_idx": 61,
+                    "category": "D"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 50,
+                    "obs_idx": 62,
+                    "category": "D"
+                  },
+                  "verdict": true
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 50,
+                    "obs_idx": 63,
+                    "category": "A"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 50,
+                    "obs_idx": 64,
+                    "category": "C"
+                  },
+                  "verdict": true
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 50,
+                    "obs_idx": 67,
+                    "category": "D"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 50,
+                    "obs_idx": 68,
+                    "category": "C"
+                  },
+                  "verdict": true
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 50,
+                    "obs_idx": 71,
+                    "category": "D"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 50,
+                    "obs_idx": 72,
+                    "category": "D"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 50,
+                    "obs_idx": 73,
+                    "category": "D"
+                  },
+                  "verdict": false
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "infra_errors": [],
+      "elapsed_s": 3.24
+    },
+    "negative_no_trigger": {
+      "pool": 0,
+      "slot": 0,
+      "fault_detected": {
+        "C1": false
+      },
+      "per_trace": [
+        {
+          "trace_index": 0,
+          "faults": {
+            "C1": {
+              "classification": "NOT_DETECTED",
+              "candidates_checked": 14,
+              "results": [
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 35,
+                    "category": "A"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 39,
+                    "category": "A"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 41,
+                    "category": "D"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 46,
+                    "category": "C"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 52,
+                    "category": "D"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 56,
+                    "category": "D"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 64,
+                    "category": "A"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 65,
+                    "category": "C"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 67,
+                    "category": "A"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 70,
+                    "category": "D"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 71,
+                    "category": "D"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 72,
+                    "category": "A"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 74,
+                    "category": "A"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 27,
+                    "obs_idx": 76,
+                    "category": "D"
+                  },
+                  "verdict": false
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "infra_errors": [],
+      "elapsed_s": 3.92
+    },
+    "negative_trigger_no_manifestation": {
+      "pool": 0,
+      "slot": 9,
+      "fault_detected": {
+        "C1": false
+      },
+      "per_trace": [
+        {
+          "trace_index": 0,
+          "faults": {
+            "C1": {
+              "classification": "NOT_DETECTED",
+              "candidates_checked": 7,
+              "results": [
+                {
+                  "candidate": {
+                    "trigger_idx": 23,
+                    "obs_idx": 24,
+                    "category": "C"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 23,
+                    "obs_idx": 25,
+                    "category": "A"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 23,
+                    "obs_idx": 26,
+                    "category": "D"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 23,
+                    "obs_idx": 27,
+                    "category": "D"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 23,
+                    "obs_idx": 29,
+                    "category": "C"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 23,
+                    "obs_idx": 30,
+                    "category": "A"
+                  },
+                  "verdict": false
+                },
+                {
+                  "candidate": {
+                    "trigger_idx": 23,
+                    "obs_idx": 32,
+                    "category": "A"
+                  },
+                  "verdict": false
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "infra_errors": [],
+      "elapsed_s": 1.96
+    }
+  },
+  "section_A_legacy_C1": {
+    "positive_1_seededB2": {
+      "pool": 1,
+      "slot": 2,
+      "num_candidates": 0,
+      "detected": false,
+      "classification": "NOT_APPLICABLE"
+    },
+    "positive_2_seededB2": {
+      "pool": 3,
+      "slot": 8,
+      "num_candidates": 0,
+      "detected": false,
+      "classification": "NOT_APPLICABLE"
+    },
+    "positive_3_natural": {
+      "pool": 4,
+      "slot": 1,
+      "num_candidates": 0,
+      "detected": false,
+      "classification": "NOT_APPLICABLE"
+    },
+    "negative_no_trigger": {
+      "pool": 0,
+      "slot": 0,
+      "num_candidates": 0,
+      "detected": false,
+      "classification": "NOT_APPLICABLE"
+    },
+    "negative_trigger_no_manifestation": {
+      "pool": 0,
+      "slot": 9,
+      "num_candidates": 0,
+      "detected": false,
+      "classification": "NOT_APPLICABLE"
+    }
+  },
+  "section_D_other_faults": {
+    "positive_1_seededB2": {
+      "pool": 1,
+      "slot": 2,
+      "fault_detected": {
+        "F3": false,
+        "F4": false,
+        "C3": false,
+        "B2": false
+      },
+      "infra_errors": [],
+      "elapsed_s": 2.6
+    },
+    "positive_2_seededB2": {
+      "pool": 3,
+      "slot": 8,
+      "fault_detected": {
+        "F3": false,
+        "F4": false,
+        "C3": false,
+        "B2": false
+      },
+      "infra_errors": [],
+      "elapsed_s": 2.04
+    },
+    "positive_3_natural": {
+      "pool": 4,
+      "slot": 1,
+      "fault_detected": {
+        "F3": false,
+        "F4": false,
+        "C3": false,
+        "B2": false
+      },
+      "infra_errors": [],
+      "elapsed_s": 3.37
+    },
+    "negative_no_trigger": {
+      "pool": 0,
+      "slot": 0,
+      "fault_detected": {
+        "F3": false,
+        "F4": false,
+        "C3": false,
+        "B2": false
+      },
+      "infra_errors": [],
+      "elapsed_s": 4.36
+    },
+    "negative_trigger_no_manifestation": {
+      "pool": 0,
+      "slot": 9,
+      "fault_detected": {
+        "F3": false,
+        "F4": false,
+        "C3": false,
+        "B2": false
+      },
+      "infra_errors": [],
+      "elapsed_s": 2.54
+    }
+  },
+  "old_vs_new_comparison": {
+    "positive_1_seededB2": {
+      "legacy_detected": false,
+      "official_detected": true
+    },
+    "positive_2_seededB2": {
+      "legacy_detected": false,
+      "official_detected": true
+    },
+    "positive_3_natural": {
+      "legacy_detected": false,
+      "official_detected": true
+    },
+    "negative_no_trigger": {
+      "legacy_detected": false,
+      "official_detected": false
+    },
+    "negative_trigger_no_manifestation": {
+      "legacy_detected": false,
+      "official_detected": false
+    }
+  }
+}

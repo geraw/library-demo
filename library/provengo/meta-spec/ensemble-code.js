@@ -1,89 +1,44 @@
 // @provengo summon ctrl
 
-/**
- * Events "of interest" that a selected suite should cover. Every event of this model is named
- * after its HTTP verb, so goals are expressed over the trace description in
- * data.parameters.description (see interfaces.library.js).
- */
-function described(pattern) {
-    return bp.EventSet("Goal " + pattern, function (e) {
-        var parameters = e.data && e.data.parameters;
-        return !!(parameters && parameters.description && pattern.test(String(parameters.description)));
-    });
-}
+// ============================================================
+// Ranking Implementations
+// ============================================================
+// G2 (Section 5 onward) is the sole active ranking implementation and the default Provengo entry
+// point (`rankingFunction`, below `restR50BestMotifSubsetRankingFunction`). The superseded R50 Log
+// ranking function (State Coverage + CTD, native-marker-only) was removed from this file -- see
+// MERGE_RECONCILIATION_REPORT.md / the Stage 4.60-4.61 session notes for what it was and why.
+// Its historical results and the scripts that produced them remain archived, unmodified, under
+// tests/advisor_ranking_comparison, tests/ranking_function_screening, tests/bug_detection_eval,
+// tests/ranking_eval_*, and tests/discrepancy_investigation -- those scripts call the removed
+// functions directly via their own vm-loaded sandbox and will no longer execute against this file;
+// they are kept as a historical record only, not as live/maintained code.
 
-const GOALS = [
-    described(/^Create: Loan/),
-    described(/^Delete: Loan/),
-    described(/^Create: Hold/),
-    described(/^Delete: Hold/),
-    described(/^Verify: create Loan .* is rejected because the book is on loan/),
-    described(/^Verify: delete (User|Book) .* is rejected because the (reader|book) (has|is)/),
-    described(/^Verify: (delete|read) .* no longer exists/),
-    described(/^Verify: Book \d+ exists/)
+// ============================================================
+// Section 1: Snapshot-State Feature List (G2's Business Coverage states)
+// ============================================================
+// Native Ctrl marker lookup - lib_stories.js (markStateFeatureOnce -> Ctrl.doMark) is the single
+// source of truth for when each state is reached; this file only reads the marker back out of
+// the trace.
+
+const STATE_FEATURES = [
+    "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+    "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
 ];
 
-
-/**
- * Counts how many goals are met by the passed test suite.
- * @param {Event[][]} ensemble Test suite to be ranked.
- * @param {EventSet[]} goals Goals to be covered by the test suite.
- * @returns How many goals were met by the test suite.
- */
-function countMetGoals(ensemble, goals) {
-    let metGoals = 0;
-    goalLoop: for (let goal of goals) {
-        for ( let test of ensemble ) {
-            for (let event of test) {
-                if ( goal.contains(event) ) {
-                    metGoals++;
-                    continue goalLoop;
-                }
-            }
+/** Whether a trace carries the native Ctrl marker for the given feature name. */
+function traceHasStateFeature(trace, feature) {
+    for (var j = 0; j < trace.length; j++) {
+        var event = trace[j];
+        if (event && event.data && event.data.lib === "Ctrl" && event.data.verb === "marker" && event.data.value === feature) {
+            return true;
         }
     }
-    return metGoals;
+    return false;
 }
 
 // ============================================================
-// State Coverage
-// ============================================================
-// Measures how many distinct, hand-picked "suspicious state features" an ensemble reaches. Each
-// feature corresponds to an interesting business-rule state in the SUT. Coverage is a Set of
-// distinct features hit, so reaching the same state multiple times does not increase the score.
-//
-// HOLD_CREATABLE is excluded because it has no restricting condition and cannot discriminate
-// between scenarios.
-const STATE_FEATURES = [
-    "LOAN_BLOCKED",
-    "BOOK_LOANED_WITH_ACTIVE_HOLD", "LOAN_AND_HOLD_SAME_PAIR",
-    "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS", "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
-];
-
-// Counts how many distinct STATE_FEATURES markers were observed anywhere in the ensemble.
-function distinctStateFeaturesHit(ensemble) {
-    let hit = new Set();
-    for (let test of ensemble)
-        for (let event of test)
-            if (event.data && event.data.lib === "Ctrl" && event.data.verb === "marker" && STATE_FEATURES.indexOf(event.data.value) !== -1)
-                hit.add(event.data.value);
-    return hit.size;
-}
-
-/**
- * State Coverage ranking function: the fraction of STATE_FEATURES reached by this ensemble. A
- * score below 100 reflects the marker not being observed, not necessarily that the underlying
- * state never occurred.
- *
- * @param {Event[][]} ensemble Test suite to be ranked.
- * @returns State-feature coverage, 0-100.
- */
-function rankingFunction(ensemble) {
-    return (distinctStateFeaturesHit(ensemble) / STATE_FEATURES.length) * 100;
-}
-
-// ============================================================
-// CTD Parameter Coverage (combinatorial, symmetry-reduced)
+// Section 2: CTD Parameter Coverage — 26 units
 // ============================================================
 // Measures combinations of parameter equivalence classes submitted to create/delete actions,
 // rather than raw values, outcomes, or persistent state. Symmetry reduction treats user/book ids
@@ -382,7 +337,7 @@ function ctdParameterCoverageFunction(ensemble) {
 /**
  * Reporting breakdown, NOT the ranking score itself - per-action hit/missing combination lists
  * plus outside-universe classifications. Not used by ctdParameterCoverageFunction; call
- * separately for inspection (same relationship coverageBreakdownV3 has to rankingFunction).
+ * separately for inspection.
  *
  * @param {Event[][]} ensemble Test suite to be measured.
  * @returns {{unitsHit:number, universeSize:number, perAction:Object<string,{hit:string[],
@@ -413,254 +368,506 @@ function ctdParameterCoverageBreakdown(ensemble) {
 }
 
 // ============================================================
-// Combined Ranking (active)
+// Section 3: Ranking Entry Point
 // ============================================================
-// Combines State Coverage and CTD Parameter Coverage into a single weighted score. This is the
-// active ranking function for `provengo ensemble --ranking-function=combinedCoverageFunctionV3`.
-
-var COVERAGE_WEIGHTS_V3 = {
-    state: 0.50,
-    parameter: 0.50
-};
-
-function validateCoverageWeightsV3(weights) {
-    if (!weights || typeof weights !== "object") {
-        throw new Error("combinedCoverageFunctionV3: weights must be an object");
-    }
-    const state = weights.state;
-    if (typeof state !== "number" || isNaN(state) || state < 0 || state > 1) {
-        throw new Error("combinedCoverageFunctionV3: weight 'state' must be a number in [0,1], got " + state);
-    }
-    const parameter = weights.parameter;
-    if (typeof parameter !== "number" || isNaN(parameter) || parameter < 0 || parameter > 1) {
-        throw new Error("combinedCoverageFunctionV3: weight 'parameter' must be a number in [0,1], got " + parameter);
-    }
-    if (Math.abs(state + parameter - 1) > 1e-9) {
-        throw new Error("combinedCoverageFunctionV3: weights.state + weights.parameter must sum to 1, got " + (state + parameter));
-    }
-}
 
 /**
- * @param {Event[][]} ensemble Test suite to be measured.
- * @param {{state:number, parameter:number}} [weights] Defaults to COVERAGE_WEIGHTS_V3.
- * @returns {{state:number, parameter:number, combined:number}} state/parameter in [0,1];
- *   combined in [0,100].
- */
-function coverageBreakdownV3(ensemble, weights) {
-    weights = weights || COVERAGE_WEIGHTS_V3;
-    validateCoverageWeightsV3(weights);
-
-    const state = distinctStateFeaturesHit(ensemble) / STATE_FEATURES.length;
-    const parameter = ctdParameterCoverageFunction(ensemble) / 100;
-
-    return {
-        state: state,
-        parameter: parameter,
-        combined: 100 * (weights.state * state + weights.parameter * parameter)
-    };
-}
-
-/**
- * Ranking-function entry point for
- * `provengo ensemble --ranking-function=combinedCoverageFunctionV3`.
+ * Ranking entry point (Provengo's implicit default when no --ranking-function is given).
+ * Delegates to G2 (Section 6 below) -- the sole ranking implementation in this file. See this
+ * file's header comment and Section 6 for the supporting evidence.
  *
  * @param {Event[][]} ensemble Test suite to be ranked.
- * @returns {number} Combined coverage (V3), 0-100.
+ * @returns {number} Combined G2 coverage, 0-100.
  */
-function combinedCoverageFunctionV3(ensemble) {
-    return coverageBreakdownV3(ensemble, COVERAGE_WEIGHTS_V3).combined;
+function rankingFunction(ensemble) {
+    return restR50BestMotifSubsetRankingFunction(ensemble);
 }
 
 // ============================================================
-// Pilot Ranking Functions (screening study, 2026-11)
+// Section 4: REST-Based Snapshot State Reconstruction (States 4, 5, 9)
 // ============================================================
-// Seven candidate ranking functions chosen by the ranking-function screening pilot and its
-// robustness follow-up (see meta-spec/tests/ranking_function_screening/). Each reuses
-// distinctStateFeaturesHit/STATE_FEATURES and ctdParameterCoverageDetails/CTD_UNIVERSE_SIZE
-// above unmodified - no new State/CTD classification logic. combinedCoverageFunctionV3 above
-// remains the default production ranking function; these are additional, independently
-// selectable candidates for `provengo ensemble --ranking-function=<name>`.
+// JS port of Stage 4.51's official_states_detector.py (read, not modified), validated at 100%
+// TP/FP/FN/TN parity against native Ctrl markers on the 50-trace Arm A natural corpus -- see
+// research/stage4_55_coverage_guided_ensemble_selection/data/rest_state_parity_validation.json.
+// Reuses the same STATE_FEATURES names declared in Section 1 -- these are the same three
+// business-rule states, just observed a different way: directly from the REST events in a
+// trace, by reconstructing hold/loan open/close lifecycles, rather than from a native Ctrl
+// marker. This exists so that hand-built or REST-only traces, which never carry a native marker
+// event, are not scored zero on State Coverage purely because of how they were produced -- and
+// is what G2 (Section 6) uses, so that all five of its signals (3 states + 2 motifs below) are
+// measured the same way.
 //
-// None of these are claimed to detect more bugs - that evaluation is a separate, later step
-// (see the pilot/robustness reports). This section only makes the seven selected candidates
-// usable by a real Provengo run.
+// Each detector does ONE single forward pass over the trace, checking its condition immediately
+// after every successful Hold/Loan mutation -- mirroring a generator's yield-right-after-a-
+// mutation semantics WITHOUT ever materializing a timeline of cloned snapshots. An earlier
+// version that cloned a snapshot object per qualifying event (via Object.assign) was found to
+// make the real Provengo CLI (Rhino JS engine) hang indefinitely on a 117-event trace (killed
+// after 18+ minutes, versus ~6.5 minutes for the pre-clone version on the same input) -- this
+// inline-check form avoids per-event object cloning entirely and must be preserved as-is.
 
-/**
- * Per-trace state-feature set - same marker-matching rule as distinctStateFeaturesHit, but kept
- * per trace rather than unioned across the ensemble, so pilotObservationRecord can count how many
- * of the ensemble's traces independently reach each feature (at most once per trace, regardless
- * of how many times that trace's marker fires - mirrors markStateFeatureOnce's own per-trace
- * dedup in lib_stories.js).
- *
- * @param {Event[]} trace
- * @returns {Set<string>}
- */
-function pilotStateFeaturesHitByTrace(trace) {
-    const hit = new Set();
-    for (let event of trace)
-        if (event.data && event.data.lib === "Ctrl" && event.data.verb === "marker" && STATE_FEATURES.indexOf(event.data.value) !== -1)
-            hit.add(event.data.value);
-    return hit;
+function restPathOf(event) {
+    var url = event && event.data && event.data.url;
+    if (!url) return null;
+    try {
+        var afterScheme = url.split("://")[1] || url;
+        var afterHost = afterScheme.split("/").slice(1).join("/");
+        return "/" + afterHost.split("?")[0];
+    } catch (e) { return null; }
 }
 
-/**
- * Builds the {state, ctd, perFeatureTraceCount} observation record the seven pilot ranking
- * functions below are defined over. Reuses ctdParameterCoverageDetails and the per-trace state
- * reconstruction above - no new classification logic.
- *
- * @param {Event[][]} ensemble
- * @returns {{state:number, ctd:number, perFeatureTraceCount:Object<string,number>, size:number}}
- *   state/ctd in [0,1]; perFeatureTraceCount[f] is how many of the ensemble's traces reach
- *   feature f (0..ensemble.length); size is the ensemble's trace count.
- */
-function pilotObservationRecord(ensemble) {
-    const stateUnion = new Set();
-    const perFeatureTraceCount = {};
-    // Per-trace processing is factored into its own function, called once per trace, rather
-    // than using an intermediate `const traceFeatures = ...` read by a nested forEach - same
-    // Rhino per-iteration-binding issue as ctdParameterCoverageDetails above: left as a loop-body
-    // local, it silently reprocesses only the first trace's feature set on every iteration.
-    function recordTrace(trace) {
-        const traceFeatures = pilotStateFeaturesHitByTrace(trace);
-        traceFeatures.forEach(function (f) {
-            stateUnion.add(f);
-            perFeatureTraceCount[f] = (perFeatureTraceCount[f] || 0) + 1;
-        });
+function restExpectsSuccess(data) {
+    var codes = data && data.expectedResponseCodes;
+    if (!codes || typeof codes.length !== "number" || codes.length === 0) return false;
+    for (var i = 0; i < codes.length; i++) {
+        var c = codes[i];
+        if (typeof c !== "number" || c < 200 || c >= 300) return false;
     }
-    for (let trace of ensemble) recordTrace(trace);
-    const ctdHit = ctdParameterCoverageDetails(ensemble).hit;
-    return {
-        state: stateUnion.size / STATE_FEATURES.length,
-        ctd: ctdHit.size / CTD_UNIVERSE_SIZE,
-        perFeatureTraceCount: perFeatureTraceCount,
-        size: ensemble.length
-    };
+    return true;
 }
 
-function pilotFeatureCount(record, feature) {
-    return record.perFeatureTraceCount[feature] || 0;
+function restClassifyEntityType(path) {
+    if (!path) return null;
+    if (path.indexOf("/books") !== -1) return "Book";
+    if (path.indexOf("/users") !== -1) return "User";
+    if (path.indexOf("/holds") !== -1) return "Hold";
+    if (path.indexOf("/loans") !== -1) return "Loan";
+    return null;
 }
 
-// MIN-k state term: each feature's credit saturates at k distinct traces reaching it. Bounded in
-// [0,1] for any k>=1 regardless of record.size, since min(count,k) <= k always.
-function pilotMinKState(record, k) {
-    let sum = 0;
-    for (let i = 0; i < STATE_FEATURES.length; i++) {
-        sum += Math.min(pilotFeatureCount(record, STATE_FEATURES[i]), k) / k;
+// State 4 -- BOOK_WITH_MULTIPLE_ACTIVE_HOLDS: some book has 2+ concurrently open holds.
+function restDetectState4(trace) {
+    var openHolds = {}; // holdId -> {userId, bookId}
+    for (var idx = 0; idx < trace.length; idx++) {
+        var ev = trace[idx];
+        var data = ev && ev.data;
+        if (!data || data.lib !== "REST") continue;
+        var etype = restClassifyEntityType(restPathOf(ev));
+        if (etype !== "Hold") continue;
+        if (!restExpectsSuccess(data)) continue;
+        var params = data.parameters || {};
+        if (data.method === "POST") {
+            var hid = params.id, hu = params.userId, hb = params.bookId;
+            if (hid !== undefined && hu !== undefined && hb !== undefined) {
+                openHolds[hid] = { userId: hu, bookId: hb };
+            }
+        } else if (data.method === "DELETE") {
+            delete openHolds[params.id];
+        } else {
+            continue;
+        }
+        var byBook = {};
+        for (var k in openHolds) {
+            var b = openHolds[k].bookId;
+            byBook[b] = (byBook[b] || 0) + 1;
+            if (byBook[b] >= 2) return true;
+        }
     }
-    return sum / STATE_FEATURES.length;
+    return false;
 }
 
-// Importance-weighted presence: feature counts only as hit/not-hit, weighted by a SUBJECTIVE
-// importance profile (not empirically validated against bug-detection data).
-// `f`/`w` use `var`, not `const`/`let` - see pilotHybridFrequencyImportance's comment below for why.
-function pilotImportanceWeightedPresence(record, weights) {
-    let num = 0, den = 0;
-    for (let i = 0; i < STATE_FEATURES.length; i++) {
-        var f = STATE_FEATURES[i], w = weights[f];
-        den += w;
-        if (pilotFeatureCount(record, f) >= 1) num += w;
+// State 5 -- USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS: some user simultaneously holds an active loan
+// on one book and an active hold on a *different* book.
+function restDetectState5(trace) {
+    var openHolds = {};      // holdId -> {userId, bookId}
+    var openLoanBook = {};   // userId -> bookId (first match, mirrors Python dict.setdefault)
+    for (var idx = 0; idx < trace.length; idx++) {
+        var ev = trace[idx];
+        var data = ev && ev.data;
+        if (!data || data.lib !== "REST") continue;
+        var etype = restClassifyEntityType(restPathOf(ev));
+        if (etype !== "Hold" && etype !== "Loan") continue;
+        if (!restExpectsSuccess(data)) continue;
+        var params = data.parameters || {};
+        var changed = false;
+        if (etype === "Hold") {
+            if (data.method === "POST") {
+                var hid = params.id, hu = params.userId, hb = params.bookId;
+                if (hid !== undefined && hu !== undefined && hb !== undefined) {
+                    openHolds[hid] = { userId: hu, bookId: hb };
+                    changed = true;
+                }
+            } else if (data.method === "DELETE") {
+                if (openHolds[params.id] !== undefined) changed = true;
+                delete openHolds[params.id];
+            }
+        } else {
+            if (data.method === "POST") {
+                var lu = params.userId, lb = params.bookId;
+                if (lu !== undefined && lb !== undefined) {
+                    if (!(String(lu) in openLoanBook)) openLoanBook[String(lu)] = lb;
+                    changed = true;
+                }
+            } else if (data.method === "DELETE") {
+                var du = params.userId;
+                if (du !== undefined && String(du) in openLoanBook) {
+                    delete openLoanBook[String(du)];
+                    changed = true;
+                }
+            }
+        }
+        if (!changed) continue;
+        for (var k in openHolds) {
+            var hUser = String(openHolds[k].userId), hBook = String(openHolds[k].bookId);
+            if (hUser in openLoanBook && String(openLoanBook[hUser]) !== hBook) return true;
+        }
     }
-    return num / den;
+    return false;
 }
 
-// Per-feature trace-frequency normalized to [0,1] by the ENSEMBLE'S ACTUAL trace count (not a
-// hardcoded constant), so this stays bounded for any `provengo ensemble --size=N`, not only the
-// N=5 the pilot study happened to use throughout.
-function pilotLinearFreq(count, size) { return size > 0 ? count / size : 0; }
-function pilotLogFreq(count, size) { return size > 0 ? Math.log(1 + count) / Math.log(1 + size) : 0; }
-
-// Hybrid state term: full per-feature trace-frequency (not just presence), weighted by a
-// subjective importance profile and damped by freqFn.
-// `f`/`w` are declared with `var`, not `const`/`let` - a `const`/`let` declared directly in a
-// loop body here does not reliably get a fresh value per iteration under Rhino once read inside
-// a function call (same root cause as the two fixes above); `var` has no per-iteration binding to
-// get stuck, so it is not affected.
-function pilotHybridFrequencyImportance(record, weights, freqFn) {
-    let num = 0, den = 0;
-    for (let i = 0; i < STATE_FEATURES.length; i++) {
-        var f = STATE_FEATURES[i], w = weights[f];
-        den += w;
-        num += w * freqFn(pilotFeatureCount(record, f), record.size);
+// State 9 -- USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS: some user holds active holds on
+// 2+ distinct books at once.
+function restDetectState9(trace) {
+    var openHolds = {}; // holdId -> {userId, bookId}
+    for (var idx = 0; idx < trace.length; idx++) {
+        var ev = trace[idx];
+        var data = ev && ev.data;
+        if (!data || data.lib !== "REST") continue;
+        var etype = restClassifyEntityType(restPathOf(ev));
+        if (etype !== "Hold") continue;
+        if (!restExpectsSuccess(data)) continue;
+        var params = data.parameters || {};
+        if (data.method === "POST") {
+            var hid = params.id, hu = params.userId, hb = params.bookId;
+            if (hid !== undefined && hu !== undefined && hb !== undefined) {
+                openHolds[hid] = { userId: hu, bookId: hb };
+            }
+        } else if (data.method === "DELETE") {
+            delete openHolds[params.id];
+        } else {
+            continue;
+        }
+        var booksByUser = {};
+        for (var k in openHolds) {
+            var u = String(openHolds[k].userId), b = String(openHolds[k].bookId);
+            if (!booksByUser[u]) booksByUser[u] = {};
+            booksByUser[u][b] = true;
+            var distinctCount = 0;
+            for (var bb in booksByUser[u]) distinctCount++;
+            if (distinctCount >= 2) return true;
+        }
     }
-    return num / den;
+    return false;
 }
 
-// Subjective state-importance profiles (judgment calls, not derived from bug-detection evidence -
-// see the pilot report for the full rationale and the two profiles not carried into production,
-// A/C/D, which were excluded as redundant with each other and with the WS/NL family).
-var PILOT_PROFILE_B = {
-    LOAN_BLOCKED: 2, BOOK_LOANED_WITH_ACTIVE_HOLD: 1, LOAN_AND_HOLD_SAME_PAIR: 2,
-    BOOK_WITH_MULTIPLE_ACTIVE_HOLDS: 1, USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS: 4
+var REST_STATE_DETECTORS = {
+    "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": restDetectState4,
+    "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": restDetectState5,
+    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": restDetectState9
 };
-var PILOT_PROFILE_A = {
-    LOAN_BLOCKED: 1, BOOK_LOANED_WITH_ACTIVE_HOLD: 3, LOAN_AND_HOLD_SAME_PAIR: 3,
-    BOOK_WITH_MULTIPLE_ACTIVE_HOLDS: 3, USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS: 1
+
+/**
+ * Whether a single trace reaches the given STATE_FEATURES state via the REST-reconstructed
+ * observer. Used by G2 (Section 6) -- the Section 1 traceHasStateFeature (native-marker-only) is
+ * untouched and still backs the superseded combinedCoverageFunctionV3 (R50 Log).
+ */
+function traceHasStateFeatureREST(trace, feature) {
+    var detector = REST_STATE_DETECTORS[feature];
+    if (!detector) return false;
+    return detector(trace);
+}
+
+// ============================================================
+// Section 5: Temporal State Detection -- Motif B and Motif C
+// ============================================================
+// JS ports of Stage 4.51's motif present() predicates (motifs/motif_b_deferred_effect.py,
+// motif_c_reuse_after_release.py -- read, not modified), each validated at 100% parity against
+// the Python originals on a 58-trace mixed population before being wired into any ranking
+// function. Unlike the Snapshot States in Section 5, these cannot be decided from any single
+// point in the trace -- they are statements about the *order* in which holds and loans on a
+// book, or on a (user, book) pair, open and close. A third candidate motif ("Motif A",
+// relationship-chain) was evaluated in research but found to be present in nearly every ensemble
+// regardless of selection pressure (Stage 4.56 Part 10 analysis) -- i.e. saturated and
+// non-discriminating on this population -- and is deliberately NOT implemented here; G2 uses
+// only Motif B and Motif C (the "best motif subset", Stage 4.57 Arm G2).
+//
+// ES5-only throughout (no Object.assign, no let/const/arrow functions, no Set/Map, no
+// Array.from) -- Section 5 above found that Object.assign made the real CLI's Rhino engine hang
+// for 18+ minutes on a 117-event trace; this code avoids every construct implicated in that.
+
+function motifPathOf(event) {
+    var url = event && event.data && event.data.url;
+    if (!url) return null;
+    try {
+        var afterScheme = url.split("://")[1] || url;
+        var afterHost = afterScheme.split("/").slice(1).join("/");
+        return "/" + afterHost.split("?")[0];
+    } catch (e) { return null; }
+}
+
+function motifExpectsSuccess(data) {
+    var codes = data && data.expectedResponseCodes;
+    if (!codes || typeof codes.length !== "number" || codes.length === 0) return false;
+    for (var i = 0; i < codes.length; i++) {
+        var c = codes[i];
+        if (typeof c !== "number" || c < 200 || c >= 300) return false;
+    }
+    return true;
+}
+
+function motifClassifyEntityType(path) {
+    if (!path) return null;
+    if (path.indexOf("/books") !== -1) return "Book";
+    if (path.indexOf("/users") !== -1) return "User";
+    if (path.indexOf("/holds") !== -1) return "Hold";
+    if (path.indexOf("/loans") !== -1) return "Loan";
+    return null;
+}
+
+/** All Hold intervals: {holdId, userId, bookId, startIdx, endIdx (-1 if never closed)}. */
+function motifHoldIntervals(trace) {
+    var openHolds = {}; // holdId -> interval object (mutated in place, then closed)
+    var intervals = [];
+    for (var idx = 0; idx < trace.length; idx++) {
+        var ev = trace[idx];
+        var data = ev && ev.data;
+        if (!data || data.lib !== "REST") continue;
+        if (motifClassifyEntityType(motifPathOf(ev)) !== "Hold") continue;
+        if (!motifExpectsSuccess(data)) continue;
+        var params = data.parameters || {};
+        if (data.method === "POST") {
+            var hid = params.id, hu = params.userId, hb = params.bookId;
+            if (hid === undefined || hu === undefined || hb === undefined) continue;
+            var rec = { holdId: hid, userId: hu, bookId: hb, startIdx: idx, endIdx: -1 };
+            openHolds[hid] = rec;
+            intervals.push(rec);
+        } else if (data.method === "DELETE") {
+            var did = params.id;
+            if (openHolds[did] !== undefined) {
+                openHolds[did].endIdx = idx;
+                delete openHolds[did];
+            }
+        }
+    }
+    return intervals;
+}
+
+/** All Loan intervals, keyed by (userId,bookId) pair -- matches real API semantics. */
+function motifLoanIntervals(trace) {
+    var openLoans = {}; // "userId,bookId" -> interval object
+    var intervals = [];
+    for (var idx = 0; idx < trace.length; idx++) {
+        var ev = trace[idx];
+        var data = ev && ev.data;
+        if (!data || data.lib !== "REST") continue;
+        if (motifClassifyEntityType(motifPathOf(ev)) !== "Loan") continue;
+        if (!motifExpectsSuccess(data)) continue;
+        var params = data.parameters || {};
+        if (data.method === "POST") {
+            var lu = params.userId, lb = params.bookId;
+            if (lu === undefined || lb === undefined) continue;
+            var key = lu + "," + lb;
+            var rec = { userId: lu, bookId: lb, startIdx: idx, endIdx: -1 };
+            openLoans[key] = rec;
+            intervals.push(rec);
+        } else if (data.method === "DELETE") {
+            var du = params.userId, db = params.bookId;
+            if (du === undefined || db === undefined) continue;
+            var dkey = du + "," + db;
+            if (openLoans[dkey] !== undefined) {
+                openLoans[dkey].endIdx = idx;
+                delete openLoans[dkey];
+            }
+        }
+    }
+    return intervals;
+}
+
+function motifBookReferencingEventIdxs(trace, bookId) {
+    var out = [];
+    var bookIdStr = String(bookId);
+    for (var idx = 0; idx < trace.length; idx++) {
+        var data = trace[idx] && trace[idx].data;
+        if (!data || data.lib !== "REST") continue;
+        var params = data.parameters || {};
+        if (String(params.bookId) === bookIdStr || String(params.q) === bookIdStr || String(params.id) === bookIdStr) out.push(idx);
+    }
+    return out;
+}
+
+function motifOpenCountAt(intervals, idx, endDefault) {
+    var count = 0;
+    for (var i = 0; i < intervals.length; i++) {
+        var end = intervals[i].endIdx === -1 ? endDefault : intervals[i].endIdx;
+        if (intervals[i].startIdx <= idx && idx < end) count++;
+    }
+    return count;
+}
+
+// Motif B -- DEFERRED_EFFECT_ON_LAST_RELEASE: a book is blocked by 2+ concurrent holds/loans at
+// once (a "multi-blocked window"); while blocked, some successful request referencing that book
+// is captured (gated by motifExpectsSuccess, so a rejected probe does not count); later, every
+// blocking relationship on that book is released (motifOpenCountAt(...) === 0 at the final
+// release); and finally, a request referencing the book is observed strictly after that last
+// release. All four conditions must hold on the same book for the motif to be present on a
+// trace. userId/bookId flow through unchanged (numeric or string) via String() coercion
+// throughout, so either representation is handled.
+function motifBPresent(trace) {
+    var holds = motifHoldIntervals(trace);
+    var loans = motifLoanIntervals(trace);
+    var byBook = {};
+    var i;
+    for (i = 0; i < holds.length; i++) {
+        var hb = holds[i].bookId;
+        if (!byBook[hb]) byBook[hb] = [];
+        byBook[hb].push(holds[i]);
+    }
+    for (i = 0; i < loans.length; i++) {
+        var lb = loans[i].bookId;
+        if (!byBook[lb]) byBook[lb] = [];
+        byBook[lb].push(loans[i]);
+    }
+    var endDefault = trace.length;
+    for (var bookId in byBook) {
+        var intervals = byBook[bookId];
+        var multiWindow = false;
+        var idx;
+        for (idx = 0; idx < endDefault; idx++) {
+            if (motifOpenCountAt(intervals, idx, endDefault) >= 2) { multiWindow = true; break; }
+        }
+        if (!multiWindow) continue;
+
+        var bookEventIdxs = motifBookReferencingEventIdxs(trace, bookId);
+        // multi-blocked window set, for capture lookup
+        var inMultiWindow = {};
+        for (idx = 0; idx < endDefault; idx++) {
+            if (motifOpenCountAt(intervals, idx, endDefault) >= 2) inMultiWindow[idx] = true;
+        }
+        var captureIdx = -1;
+        for (i = 0; i < bookEventIdxs.length; i++) {
+            if (inMultiWindow[bookEventIdxs[i]]) { captureIdx = bookEventIdxs[i]; break; }
+        }
+        if (captureIdx === -1) continue;
+
+        var releaseIdxs = [];
+        for (i = 0; i < intervals.length; i++) {
+            if (intervals[i].endIdx !== -1) releaseIdxs.push(intervals[i].endIdx);
+        }
+        releaseIdxs.sort(function (a, b) { return a - b; });
+        if (releaseIdxs.length === 0) continue;
+        var finalRelease = releaseIdxs[releaseIdxs.length - 1];
+        var intermediateCount = releaseIdxs.length - 1; // all but the last
+        if (intermediateCount < 1) continue;
+        if (motifOpenCountAt(intervals, finalRelease, endDefault) !== 0) continue;
+
+        var observationIdx = -1;
+        for (i = 0; i < bookEventIdxs.length; i++) {
+            if (bookEventIdxs[i] > finalRelease) { observationIdx = bookEventIdxs[i]; break; }
+        }
+        if (observationIdx === -1) continue;
+
+        return true; // this book qualifies -- motif present
+    }
+    return false;
+}
+
+// Motif C -- REUSE_AFTER_RELEASE: the SAME logical (userId, bookId) pair -- not merely the same
+// numeric entity id reused for an unrelated pair -- is released (hold or loan closed) and then a
+// later interval opens again for that identical pair. Loan and hold reuse are checked
+// independently and either is sufficient.
+function motifPairReuseCyclePresent(intervals) {
+    var byPair = {};
+    for (var i = 0; i < intervals.length; i++) {
+        var key = intervals[i].userId + "," + intervals[i].bookId;
+        if (!byPair[key]) byPair[key] = [];
+        byPair[key].push(intervals[i]);
+    }
+    for (var pairKey in byPair) {
+        var ivs = byPair[pairKey].slice().sort(function (a, b) { return a.startIdx - b.startIdx; });
+        for (var j = 0; j < ivs.length - 1; j++) {
+            if (ivs[j].endIdx !== -1) return true; // released, then a later create exists for the same pair
+        }
+    }
+    return false;
+}
+
+function motifCPresent(trace) {
+    var holds = motifHoldIntervals(trace);
+    var loans = motifLoanIntervals(trace);
+    return motifPairReuseCyclePresent(loans) || motifPairReuseCyclePresent(holds);
+}
+
+var MOTIF_DETECTORS = {
+    "MOTIF_B_PRESENT": motifBPresent,
+    "MOTIF_C_PRESENT": motifCPresent
 };
 
-/**
- * Balanced 50/50 State+CTD. Mirrors combinedCoverageFunctionV3's weights; kept as an
- * independently-selectable, differently-named candidate for the pilot's own comparisons.
- * `provengo ensemble --ranking-function=ws1BalancedRankingFunction`.
- */
-function ws1BalancedRankingFunction(ensemble) {
-    const r = pilotObservationRecord(ensemble);
-    return 100 * (0.5 * r.state + 0.5 * r.ctd);
+function traceHasMotif(trace, motifName) {
+    var fn = MOTIF_DETECTORS[motifName];
+    if (!fn) return false;
+    return fn(trace);
 }
 
-/** MIN-2 state redundancy + CTD, 50/50. `--ranking-function=mink2RankingFunction`. */
-function mink2RankingFunction(ensemble) {
-    const r = pilotObservationRecord(ensemble);
-    return 100 * (0.5 * pilotMinKState(r, 2) + 0.5 * r.ctd);
-}
-
-/** MIN-3 state redundancy + CTD, 50/50. `--ranking-function=mink3RankingFunction`. */
-function mink3RankingFunction(ensemble) {
-    const r = pilotObservationRecord(ensemble);
-    return 100 * (0.5 * pilotMinKState(r, 3) + 0.5 * r.ctd);
-}
-
-/**
- * MIN-5 state redundancy (unanimous) + CTD, 50/50. `--ranking-function=mink5RankingFunction`.
- * Validated at ensemble size 5 (this repo's production default); below size 5 the k=5 threshold
- * cannot saturate (min(count,5) is capped at the ensemble's own trace count), so it degrades
- * toward plain per-feature frequency - see the robustness report's documented ceiling effect.
- */
-function mink5RankingFunction(ensemble) {
-    const r = pilotObservationRecord(ensemble);
-    return 100 * (0.5 * pilotMinKState(r, 5) + 0.5 * r.ctd);
-}
-
-/**
- * Cross-entity importance profile (Profile B) + CTD, 70/30. `--ranking-function=iw2ProfileBRankingFunction`.
- * Flagged in the robustness report as the least-robust of the seven: its independence from the
- * balanced baseline did not replicate within single independent trace pools, only across a mix
- * of pools with different characteristics. Kept because no alternative importance profile tested
- * was any less redundant with the baseline.
- */
-function iw2ProfileBRankingFunction(ensemble) {
-    const r = pilotObservationRecord(ensemble);
-    return 100 * (0.7 * pilotImportanceWeightedPresence(r, PILOT_PROFILE_B) + 0.3 * r.ctd);
-}
+// ============================================================
+// Section 6: G2 -- Final Combined Ranking Function (current production default)
+// ============================================================
+//
+// Current production configuration ("G2"):
+//
+// Business Coverage (3 Snapshot States + Motif B + Motif C, equally weighted): 50%
+// CTD Parameter Coverage:                                                     50%
+//
+// Snapshot States: 4, 5, 9 (REST-reconstructed, Section 5)
+// Temporal States: Motif B, Motif C (REST-reconstructed, Section 5)
+// Equal signal weighting: 1/5 each
+// Signal aggregation: Logarithmic (same log(1+count)/log(1+|E|) damping as R50 Log)
+// CTD universe: 26 feasible combinations (Section 2, unchanged)
+//
+// This is the active ranking function for
+// `provengo ensemble --ranking-function=restR50BestMotifSubsetRankingFunction`, and is also what
+// the default `rankingFunction()` entry point above now calls.
+//
+// Evidence (Stage 4.57 ablation, "armG2_mixed_bestmotifs_repl", 12 real-SUT-validated
+// ensembles): mean 13.25/14 known faults detected, median 13/14, stdev ~0.72, basic faults
+// B1-B6 detected in 12/12 ensembles. Beat REST-R50 alone (no motifs: mean 10.08/14) and either
+// motif alone (Motif B alone: mean 13.00/14; Motif C alone: mean 11.67/14). A further attempt to
+// upweight Motif C's contribution (Stage 4.58) was started but left incomplete (partial
+// validation only, no comparison summary) and is therefore NOT implemented here -- this section
+// is the last fully completed, real-SUT-validated configuration.
+// ============================================================
 
 /**
- * Profile B importance + linear per-feature frequency + CTD, 60/40.
- * `--ranking-function=hy2ProfileBLinearRankingFunction`. The most robustly independent of all
- * 20 pilot candidates relative to the balanced baseline, confirmed across ensemble sizes 3-5 and
- * all 4 independent trace pools tested.
+ * Averages the per-signal log-damped trace-frequency g_i(E) equally across however many signals
+ * are passed in. G2 below calls this with exactly 5 signals: the 3 Snapshot States (Section 5)
+ * plus Motif B and Motif C (Section 5).
+ *
+ * @param {Event[][]} ensemble Test suite to be ranked.
+ * @param {string[]} signals Signal names, each either a STATE_FEATURES entry or "MOTIF_B_PRESENT"/"MOTIF_C_PRESENT".
+ * @returns {number} Business Coverage in [0,1].
  */
-function hy2ProfileBLinearRankingFunction(ensemble) {
-    const r = pilotObservationRecord(ensemble);
-    return 100 * (0.6 * pilotHybridFrequencyImportance(r, PILOT_PROFILE_B, pilotLinearFreq) + 0.4 * r.ctd);
+function stateMotifLogScore(ensemble, signals) {
+    if (!ensemble || ensemble.length === 0) return 0;
+    var denominator = Math.log(1 + ensemble.length);
+    if (denominator === 0) return 0;
+    var total = 0;
+    for (var s = 0; s < signals.length; s++) {
+        var signal = signals[s];
+        var count = 0;
+        for (var t = 0; t < ensemble.length; t++) {
+            var trace = ensemble[t];
+            var hit;
+            if (signal === "MOTIF_B_PRESENT" || signal === "MOTIF_C_PRESENT") {
+                hit = traceHasMotif(trace, signal);
+            } else {
+                hit = traceHasStateFeatureREST(trace, signal);
+            }
+            if (hit) count++;
+        }
+        total += Math.log(1 + count) / denominator;
+    }
+    return total / signals.length;
 }
 
 /**
- * Profile A importance + log-dampened per-feature frequency + CTD, 50/50.
- * `--ranking-function=hy3ProfileALogRankingFunction`. Second most robustly independent candidate;
- * uses diminishing returns per extra trace reaching a feature, a different damping mechanism
- * than hy2ProfileBLinearRankingFunction's linear credit.
+ * G2 -- the current production-default Ranking Function. "Best motif subset" refers to the
+ * Stage 4.56 finding that a third candidate motif (relationship-chain) added no real
+ * discriminating signal and is correctly excluded.
+ * Use with: provengo ensemble --ranking-function=restR50BestMotifSubsetRankingFunction
+ *
+ * @param {Event[][]} ensemble Test suite to be ranked.
+ * @returns {number} Combined G2 coverage, 0-100.
  */
-function hy3ProfileALogRankingFunction(ensemble) {
-    const r = pilotObservationRecord(ensemble);
-    return 100 * (0.5 * pilotHybridFrequencyImportance(r, PILOT_PROFILE_A, pilotLogFreq) + 0.5 * r.ctd);
+function restR50BestMotifSubsetRankingFunction(ensemble) {
+    var businessCoverage = stateMotifLogScore(ensemble, STATE_FEATURES.concat(["MOTIF_B_PRESENT", "MOTIF_C_PRESENT"]));
+    var ctdCoverage = ctdParameterCoverageFunction(ensemble) / 100;
+    return 100 * (0.5 * businessCoverage + 0.5 * ctdCoverage);
 }

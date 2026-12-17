@@ -1,0 +1,5427 @@
+[
+  {
+    "name": "pool_1_slot_2_seededB2",
+    "pool_file": "pool_1.json",
+    "slot": 2,
+    "steps_healthy": [
+      {
+        "index": 0,
+        "description": "Create: User 1",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U1\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 365535,
+          "name": "U1"
+        }
+      },
+      {
+        "index": 1,
+        "description": "Create: User 2",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U2\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 194435,
+          "name": "U2"
+        }
+      },
+      {
+        "index": 2,
+        "description": "Create: User 3",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U3\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 889277,
+          "name": "U3"
+        }
+      },
+      {
+        "index": 3,
+        "description": "Create: User 4",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U4\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 449019,
+          "name": "U4"
+        }
+      },
+      {
+        "index": 4,
+        "description": "Create: User 5",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U5\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 812956,
+          "name": "U5"
+        }
+      },
+      {
+        "index": 5,
+        "description": "Create: User 6",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U6\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 489408,
+          "name": "U6"
+        }
+      },
+      {
+        "index": 6,
+        "description": "Create: User 7",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U7\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 517090,
+          "name": "U7"
+        }
+      },
+      {
+        "index": 7,
+        "description": "Create: Book 1",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\": \"B1\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 199198,
+          "title": "B1"
+        }
+      },
+      {
+        "index": 8,
+        "description": "Create: Book 2",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\": \"B2\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 393397,
+          "title": "B2"
+        }
+      },
+      {
+        "index": 9,
+        "description": "Create: Book 3",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\": \"B3\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 960166,
+          "title": "B3"
+        }
+      },
+      {
+        "index": 10,
+        "description": "Create: Loan 1/1",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"365535\", \"bookId\": \"199198\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 199198,
+          "id": 757819,
+          "userId": 365535
+        }
+      },
+      {
+        "index": 11,
+        "description": "Create: Hold 1 for User 2 and Book 1",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\": \"194435\", \"bookId\": \"199198\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 199198,
+          "id": 123660,
+          "userId": 194435
+        }
+      },
+      {
+        "index": 12,
+        "description": "Delete: Loan 1/1",
+        "method": "DELETE",
+        "path": "/loans/365535/199198",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 13,
+        "description": "Create: Loan 1/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"365535\", \"bookId\": \"393397\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 393397,
+          "id": 535431,
+          "userId": 365535
+        }
+      },
+      {
+        "index": 14,
+        "description": "Create: Loan 3/1",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"889277\", \"bookId\": \"199198\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 199198,
+          "id": 732383,
+          "userId": 889277
+        }
+      },
+      {
+        "index": 15,
+        "description": "Create: Hold 2 for User 4 and Book 2",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\": \"449019\", \"bookId\": \"393397\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 393397,
+          "id": 729367,
+          "userId": 449019
+        }
+      },
+      {
+        "index": 16,
+        "description": "Delete: Loan 1/2",
+        "method": "DELETE",
+        "path": "/loans/365535/393397",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 17,
+        "description": "Create: Loan 1/3",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"365535\", \"bookId\": \"960166\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 960166,
+          "id": 306481,
+          "userId": 365535
+        }
+      },
+      {
+        "index": 18,
+        "description": "Create: Loan 5/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"812956\", \"bookId\": \"393397\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 393397,
+          "id": 259695,
+          "userId": 812956
+        }
+      },
+      {
+        "index": 19,
+        "description": "Create: Hold 3 for User 6 and Book 3",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\": \"489408\", \"bookId\": \"960166\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 960166,
+          "id": 390902,
+          "userId": 489408
+        }
+      },
+      {
+        "index": 20,
+        "description": "Delete: Loan 1/3",
+        "method": "DELETE",
+        "path": "/loans/365535/960166",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 21,
+        "description": "Delete: Loan 5/2",
+        "method": "DELETE",
+        "path": "/loans/812956/393397",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 22,
+        "description": "Create: Loan 1/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"365535\", \"bookId\": \"393397\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 393397,
+          "id": 100806,
+          "userId": 365535
+        }
+      },
+      {
+        "index": 23,
+        "description": "Create: Loan 7/3",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"517090\", \"bookId\": \"960166\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 960166,
+          "id": 749975,
+          "userId": 517090
+        }
+      },
+      {
+        "index": 24,
+        "description": "Verify: User 7 loan state (filler)",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 517090
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 960166,
+            "id": 749975,
+            "userId": 517090
+          }
+        ]
+      },
+      {
+        "index": 25,
+        "description": "Delete: Hold 1",
+        "method": "DELETE",
+        "path": "/holds/123660",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Hold deleted"
+        }
+      },
+      {
+        "index": 26,
+        "description": "Delete: Loan 3/1",
+        "method": "DELETE",
+        "path": "/loans/889277/199198",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 27,
+        "description": "Verify: Loan 1/2 state (before)",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 365535,
+          "bookId": 393397
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 393397,
+            "id": 100806,
+            "userId": 365535
+          }
+        ]
+      },
+      {
+        "index": 28,
+        "description": "Delete: Book 1 (trigger)",
+        "method": "DELETE",
+        "path": "/books/199198",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Book deleted"
+        }
+      },
+      {
+        "index": 29,
+        "description": "Verify: Loan 1/2 state (after)",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 365535,
+          "bookId": 393397
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 393397,
+            "id": 100806,
+            "userId": 365535
+          }
+        ]
+      }
+    ],
+    "steps_mutant": [
+      {
+        "index": 0,
+        "description": "Create: User 1",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U1\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 185060,
+          "name": "U1"
+        }
+      },
+      {
+        "index": 1,
+        "description": "Create: User 2",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U2\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 493421,
+          "name": "U2"
+        }
+      },
+      {
+        "index": 2,
+        "description": "Create: User 3",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U3\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 608574,
+          "name": "U3"
+        }
+      },
+      {
+        "index": 3,
+        "description": "Create: User 4",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U4\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 722576,
+          "name": "U4"
+        }
+      },
+      {
+        "index": 4,
+        "description": "Create: User 5",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U5\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 341014,
+          "name": "U5"
+        }
+      },
+      {
+        "index": 5,
+        "description": "Create: User 6",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U6\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 553307,
+          "name": "U6"
+        }
+      },
+      {
+        "index": 6,
+        "description": "Create: User 7",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U7\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 263875,
+          "name": "U7"
+        }
+      },
+      {
+        "index": 7,
+        "description": "Create: Book 1",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\": \"B1\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 247921,
+          "title": "B1"
+        }
+      },
+      {
+        "index": 8,
+        "description": "Create: Book 2",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\": \"B2\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 432542,
+          "title": "B2"
+        }
+      },
+      {
+        "index": 9,
+        "description": "Create: Book 3",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\": \"B3\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 279458,
+          "title": "B3"
+        }
+      },
+      {
+        "index": 10,
+        "description": "Create: Loan 1/1",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"185060\", \"bookId\": \"247921\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 247921,
+          "id": 782735,
+          "userId": 185060
+        }
+      },
+      {
+        "index": 11,
+        "description": "Create: Hold 1 for User 2 and Book 1",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\": \"493421\", \"bookId\": \"247921\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 247921,
+          "id": 808279,
+          "userId": 493421
+        }
+      },
+      {
+        "index": 12,
+        "description": "Delete: Loan 1/1",
+        "method": "DELETE",
+        "path": "/loans/185060/247921",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 13,
+        "description": "Create: Loan 1/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"185060\", \"bookId\": \"432542\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 432542,
+          "id": 408292,
+          "userId": 185060
+        }
+      },
+      {
+        "index": 14,
+        "description": "Create: Loan 3/1",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"608574\", \"bookId\": \"247921\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 247921,
+          "id": 215490,
+          "userId": 608574
+        }
+      },
+      {
+        "index": 15,
+        "description": "Create: Hold 2 for User 4 and Book 2",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\": \"722576\", \"bookId\": \"432542\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 432542,
+          "id": 992949,
+          "userId": 722576
+        }
+      },
+      {
+        "index": 16,
+        "description": "Delete: Loan 1/2",
+        "method": "DELETE",
+        "path": "/loans/185060/432542",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 17,
+        "description": "Create: Loan 1/3",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"185060\", \"bookId\": \"279458\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 279458,
+          "id": 705009,
+          "userId": 185060
+        }
+      },
+      {
+        "index": 18,
+        "description": "Create: Loan 5/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"341014\", \"bookId\": \"432542\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 432542,
+          "id": 178974,
+          "userId": 341014
+        }
+      },
+      {
+        "index": 19,
+        "description": "Create: Hold 3 for User 6 and Book 3",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\": \"553307\", \"bookId\": \"279458\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 279458,
+          "id": 228274,
+          "userId": 553307
+        }
+      },
+      {
+        "index": 20,
+        "description": "Delete: Loan 1/3",
+        "method": "DELETE",
+        "path": "/loans/185060/279458",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 21,
+        "description": "Delete: Loan 5/2",
+        "method": "DELETE",
+        "path": "/loans/341014/432542",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 22,
+        "description": "Create: Loan 1/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"185060\", \"bookId\": \"432542\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 432542,
+          "id": 583049,
+          "userId": 185060
+        }
+      },
+      {
+        "index": 23,
+        "description": "Create: Loan 7/3",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"263875\", \"bookId\": \"279458\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 279458,
+          "id": 608846,
+          "userId": 263875
+        }
+      },
+      {
+        "index": 24,
+        "description": "Verify: User 7 loan state (filler)",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 263875
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 279458,
+            "id": 608846,
+            "userId": 263875
+          }
+        ]
+      },
+      {
+        "index": 25,
+        "description": "Delete: Hold 1",
+        "method": "DELETE",
+        "path": "/holds/808279",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Hold deleted"
+        }
+      },
+      {
+        "index": 26,
+        "description": "Delete: Loan 3/1",
+        "method": "DELETE",
+        "path": "/loans/608574/247921",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 404,
+        "actual_body": {
+          "error": "Loan not found"
+        }
+      },
+      {
+        "index": 27,
+        "description": "Verify: Loan 1/2 state (before)",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 185060,
+          "bookId": 432542
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": []
+      },
+      {
+        "index": 28,
+        "description": "Delete: Book 1 (trigger)",
+        "method": "DELETE",
+        "path": "/books/247921",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Book deleted"
+        }
+      },
+      {
+        "index": 29,
+        "description": "Verify: Loan 1/2 state (after)",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 185060,
+          "bookId": 432542
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": []
+      }
+    ],
+    "diffs": [
+      {
+        "index": 0,
+        "description": "Create: User 1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 365535,
+            "name": "U1"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 185060,
+            "name": "U1"
+          }
+        }
+      },
+      {
+        "index": 1,
+        "description": "Create: User 2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 194435,
+            "name": "U2"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 493421,
+            "name": "U2"
+          }
+        }
+      },
+      {
+        "index": 2,
+        "description": "Create: User 3",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 889277,
+            "name": "U3"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 608574,
+            "name": "U3"
+          }
+        }
+      },
+      {
+        "index": 3,
+        "description": "Create: User 4",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 449019,
+            "name": "U4"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 722576,
+            "name": "U4"
+          }
+        }
+      },
+      {
+        "index": 4,
+        "description": "Create: User 5",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 812956,
+            "name": "U5"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 341014,
+            "name": "U5"
+          }
+        }
+      },
+      {
+        "index": 5,
+        "description": "Create: User 6",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 489408,
+            "name": "U6"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 553307,
+            "name": "U6"
+          }
+        }
+      },
+      {
+        "index": 6,
+        "description": "Create: User 7",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 517090,
+            "name": "U7"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 263875,
+            "name": "U7"
+          }
+        }
+      },
+      {
+        "index": 7,
+        "description": "Create: Book 1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 199198,
+            "title": "B1"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 247921,
+            "title": "B1"
+          }
+        }
+      },
+      {
+        "index": 8,
+        "description": "Create: Book 2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 393397,
+            "title": "B2"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 432542,
+            "title": "B2"
+          }
+        }
+      },
+      {
+        "index": 9,
+        "description": "Create: Book 3",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 960166,
+            "title": "B3"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 279458,
+            "title": "B3"
+          }
+        }
+      },
+      {
+        "index": 10,
+        "description": "Create: Loan 1/1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 199198,
+            "id": 757819,
+            "userId": 365535
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 247921,
+            "id": 782735,
+            "userId": 185060
+          }
+        }
+      },
+      {
+        "index": 11,
+        "description": "Create: Hold 1 for User 2 and Book 1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 199198,
+            "id": 123660,
+            "userId": 194435
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 247921,
+            "id": 808279,
+            "userId": 493421
+          }
+        }
+      },
+      {
+        "index": 13,
+        "description": "Create: Loan 1/2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 393397,
+            "id": 535431,
+            "userId": 365535
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 432542,
+            "id": 408292,
+            "userId": 185060
+          }
+        }
+      },
+      {
+        "index": 14,
+        "description": "Create: Loan 3/1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 199198,
+            "id": 732383,
+            "userId": 889277
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 247921,
+            "id": 215490,
+            "userId": 608574
+          }
+        }
+      },
+      {
+        "index": 15,
+        "description": "Create: Hold 2 for User 4 and Book 2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 393397,
+            "id": 729367,
+            "userId": 449019
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 432542,
+            "id": 992949,
+            "userId": 722576
+          }
+        }
+      },
+      {
+        "index": 17,
+        "description": "Create: Loan 1/3",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 960166,
+            "id": 306481,
+            "userId": 365535
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 279458,
+            "id": 705009,
+            "userId": 185060
+          }
+        }
+      },
+      {
+        "index": 18,
+        "description": "Create: Loan 5/2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 393397,
+            "id": 259695,
+            "userId": 812956
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 432542,
+            "id": 178974,
+            "userId": 341014
+          }
+        }
+      },
+      {
+        "index": 19,
+        "description": "Create: Hold 3 for User 6 and Book 3",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 960166,
+            "id": 390902,
+            "userId": 489408
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 279458,
+            "id": 228274,
+            "userId": 553307
+          }
+        }
+      },
+      {
+        "index": 22,
+        "description": "Create: Loan 1/2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 393397,
+            "id": 100806,
+            "userId": 365535
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 432542,
+            "id": 583049,
+            "userId": 185060
+          }
+        }
+      },
+      {
+        "index": 23,
+        "description": "Create: Loan 7/3",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 960166,
+            "id": 749975,
+            "userId": 517090
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 279458,
+            "id": 608846,
+            "userId": 263875
+          }
+        }
+      },
+      {
+        "index": 24,
+        "description": "Verify: User 7 loan state (filler)",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 960166,
+              "id": 749975,
+              "userId": 517090
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 279458,
+              "id": 608846,
+              "userId": 263875
+            }
+          ]
+        }
+      },
+      {
+        "index": 26,
+        "description": "Delete: Loan 3/1",
+        "healthy": {
+          "status": 200,
+          "body": {
+            "message": "Loan deleted"
+          }
+        },
+        "mutant": {
+          "status": 404,
+          "body": {
+            "error": "Loan not found"
+          }
+        }
+      },
+      {
+        "index": 27,
+        "description": "Verify: Loan 1/2 state (before)",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 393397,
+              "id": 100806,
+              "userId": 365535
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": []
+        }
+      },
+      {
+        "index": 29,
+        "description": "Verify: Loan 1/2 state (after)",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 393397,
+              "id": 100806,
+              "userId": 365535
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": []
+        }
+      }
+    ]
+  },
+  {
+    "name": "pool_3_slot_8_seededB2",
+    "pool_file": "pool_3.json",
+    "slot": 8,
+    "steps_healthy": [
+      {
+        "index": 0,
+        "description": "Create: User 1",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U1\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 331015,
+          "name": "U1"
+        }
+      },
+      {
+        "index": 1,
+        "description": "Create: User 2",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U2\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 353568,
+          "name": "U2"
+        }
+      },
+      {
+        "index": 2,
+        "description": "Create: User 3",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U3\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 199364,
+          "name": "U3"
+        }
+      },
+      {
+        "index": 3,
+        "description": "Create: User 4",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U4\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 831075,
+          "name": "U4"
+        }
+      },
+      {
+        "index": 4,
+        "description": "Create: User 5",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U5\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 445578,
+          "name": "U5"
+        }
+      },
+      {
+        "index": 5,
+        "description": "Create: User 6",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U6\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 245252,
+          "name": "U6"
+        }
+      },
+      {
+        "index": 6,
+        "description": "Create: User 7",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U7\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 827706,
+          "name": "U7"
+        }
+      },
+      {
+        "index": 7,
+        "description": "Create: Book 1",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\": \"B1\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 897094,
+          "title": "B1"
+        }
+      },
+      {
+        "index": 8,
+        "description": "Create: Book 2",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\": \"B2\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 247891,
+          "title": "B2"
+        }
+      },
+      {
+        "index": 9,
+        "description": "Create: Book 3",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\": \"B3\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 500277,
+          "title": "B3"
+        }
+      },
+      {
+        "index": 10,
+        "description": "Create: Loan 1/1",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"331015\", \"bookId\": \"897094\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 897094,
+          "id": 107533,
+          "userId": 331015
+        }
+      },
+      {
+        "index": 11,
+        "description": "Create: Hold 1 for User 2 and Book 1",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\": \"353568\", \"bookId\": \"897094\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 897094,
+          "id": 861168,
+          "userId": 353568
+        }
+      },
+      {
+        "index": 12,
+        "description": "Delete: Loan 1/1",
+        "method": "DELETE",
+        "path": "/loans/331015/897094",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 13,
+        "description": "Create: Loan 1/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"331015\", \"bookId\": \"247891\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 247891,
+          "id": 555856,
+          "userId": 331015
+        }
+      },
+      {
+        "index": 14,
+        "description": "Create: Loan 3/1",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"199364\", \"bookId\": \"897094\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 897094,
+          "id": 721716,
+          "userId": 199364
+        }
+      },
+      {
+        "index": 15,
+        "description": "Create: Hold 2 for User 4 and Book 2",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\": \"831075\", \"bookId\": \"247891\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 247891,
+          "id": 647281,
+          "userId": 831075
+        }
+      },
+      {
+        "index": 16,
+        "description": "Delete: Loan 1/2",
+        "method": "DELETE",
+        "path": "/loans/331015/247891",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 17,
+        "description": "Create: Loan 1/3",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"331015\", \"bookId\": \"500277\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 500277,
+          "id": 864767,
+          "userId": 331015
+        }
+      },
+      {
+        "index": 18,
+        "description": "Create: Loan 5/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"445578\", \"bookId\": \"247891\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 247891,
+          "id": 742180,
+          "userId": 445578
+        }
+      },
+      {
+        "index": 19,
+        "description": "Create: Hold 3 for User 6 and Book 3",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\": \"245252\", \"bookId\": \"500277\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 500277,
+          "id": 352357,
+          "userId": 245252
+        }
+      },
+      {
+        "index": 20,
+        "description": "Delete: Loan 1/3",
+        "method": "DELETE",
+        "path": "/loans/331015/500277",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 21,
+        "description": "Delete: Loan 5/2",
+        "method": "DELETE",
+        "path": "/loans/445578/247891",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 22,
+        "description": "Create: Loan 1/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"331015\", \"bookId\": \"247891\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 247891,
+          "id": 965900,
+          "userId": 331015
+        }
+      },
+      {
+        "index": 23,
+        "description": "Create: Loan 7/3",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"827706\", \"bookId\": \"500277\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 500277,
+          "id": 348555,
+          "userId": 827706
+        }
+      },
+      {
+        "index": 24,
+        "description": "Verify: User 3 loan state (filler)",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 199364
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 897094,
+            "id": 721716,
+            "userId": 199364
+          }
+        ]
+      },
+      {
+        "index": 25,
+        "description": "Delete: Hold 1",
+        "method": "DELETE",
+        "path": "/holds/861168",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Hold deleted"
+        }
+      },
+      {
+        "index": 26,
+        "description": "Delete: Loan 3/1",
+        "method": "DELETE",
+        "path": "/loans/199364/897094",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 27,
+        "description": "Verify: Loan 1/2 state (before)",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 331015,
+          "bookId": 247891
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 247891,
+            "id": 965900,
+            "userId": 331015
+          }
+        ]
+      },
+      {
+        "index": 28,
+        "description": "Delete: Book 1 (trigger)",
+        "method": "DELETE",
+        "path": "/books/897094",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Book deleted"
+        }
+      },
+      {
+        "index": 29,
+        "description": "Verify: Loan 1/2 state (after)",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 331015,
+          "bookId": 247891
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 247891,
+            "id": 965900,
+            "userId": 331015
+          }
+        ]
+      }
+    ],
+    "steps_mutant": [
+      {
+        "index": 0,
+        "description": "Create: User 1",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U1\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 954142,
+          "name": "U1"
+        }
+      },
+      {
+        "index": 1,
+        "description": "Create: User 2",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U2\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 546051,
+          "name": "U2"
+        }
+      },
+      {
+        "index": 2,
+        "description": "Create: User 3",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U3\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 759987,
+          "name": "U3"
+        }
+      },
+      {
+        "index": 3,
+        "description": "Create: User 4",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U4\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 141197,
+          "name": "U4"
+        }
+      },
+      {
+        "index": 4,
+        "description": "Create: User 5",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U5\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 945461,
+          "name": "U5"
+        }
+      },
+      {
+        "index": 5,
+        "description": "Create: User 6",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U6\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 809197,
+          "name": "U6"
+        }
+      },
+      {
+        "index": 6,
+        "description": "Create: User 7",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\": \"U7\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 227122,
+          "name": "U7"
+        }
+      },
+      {
+        "index": 7,
+        "description": "Create: Book 1",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\": \"B1\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 685057,
+          "title": "B1"
+        }
+      },
+      {
+        "index": 8,
+        "description": "Create: Book 2",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\": \"B2\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 813360,
+          "title": "B2"
+        }
+      },
+      {
+        "index": 9,
+        "description": "Create: Book 3",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\": \"B3\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 416840,
+          "title": "B3"
+        }
+      },
+      {
+        "index": 10,
+        "description": "Create: Loan 1/1",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"954142\", \"bookId\": \"685057\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 685057,
+          "id": 818280,
+          "userId": 954142
+        }
+      },
+      {
+        "index": 11,
+        "description": "Create: Hold 1 for User 2 and Book 1",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\": \"546051\", \"bookId\": \"685057\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 685057,
+          "id": 124047,
+          "userId": 546051
+        }
+      },
+      {
+        "index": 12,
+        "description": "Delete: Loan 1/1",
+        "method": "DELETE",
+        "path": "/loans/954142/685057",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 13,
+        "description": "Create: Loan 1/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"954142\", \"bookId\": \"813360\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 813360,
+          "id": 145835,
+          "userId": 954142
+        }
+      },
+      {
+        "index": 14,
+        "description": "Create: Loan 3/1",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"759987\", \"bookId\": \"685057\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 685057,
+          "id": 822940,
+          "userId": 759987
+        }
+      },
+      {
+        "index": 15,
+        "description": "Create: Hold 2 for User 4 and Book 2",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\": \"141197\", \"bookId\": \"813360\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 813360,
+          "id": 240962,
+          "userId": 141197
+        }
+      },
+      {
+        "index": 16,
+        "description": "Delete: Loan 1/2",
+        "method": "DELETE",
+        "path": "/loans/954142/813360",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 17,
+        "description": "Create: Loan 1/3",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"954142\", \"bookId\": \"416840\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 416840,
+          "id": 248620,
+          "userId": 954142
+        }
+      },
+      {
+        "index": 18,
+        "description": "Create: Loan 5/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"945461\", \"bookId\": \"813360\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 813360,
+          "id": 269813,
+          "userId": 945461
+        }
+      },
+      {
+        "index": 19,
+        "description": "Create: Hold 3 for User 6 and Book 3",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\": \"809197\", \"bookId\": \"416840\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 416840,
+          "id": 398621,
+          "userId": 809197
+        }
+      },
+      {
+        "index": 20,
+        "description": "Delete: Loan 1/3",
+        "method": "DELETE",
+        "path": "/loans/954142/416840",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 21,
+        "description": "Delete: Loan 5/2",
+        "method": "DELETE",
+        "path": "/loans/945461/813360",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 22,
+        "description": "Create: Loan 1/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"954142\", \"bookId\": \"813360\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 813360,
+          "id": 349955,
+          "userId": 954142
+        }
+      },
+      {
+        "index": 23,
+        "description": "Create: Loan 7/3",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\": \"227122\", \"bookId\": \"416840\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 416840,
+          "id": 944905,
+          "userId": 227122
+        }
+      },
+      {
+        "index": 24,
+        "description": "Verify: User 3 loan state (filler)",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 759987
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 685057,
+            "id": 822940,
+            "userId": 759987
+          }
+        ]
+      },
+      {
+        "index": 25,
+        "description": "Delete: Hold 1",
+        "method": "DELETE",
+        "path": "/holds/124047",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Hold deleted"
+        }
+      },
+      {
+        "index": 26,
+        "description": "Delete: Loan 3/1",
+        "method": "DELETE",
+        "path": "/loans/759987/685057",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 27,
+        "description": "Verify: Loan 1/2 state (before)",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 954142,
+          "bookId": 813360
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": []
+      },
+      {
+        "index": 28,
+        "description": "Delete: Book 1 (trigger)",
+        "method": "DELETE",
+        "path": "/books/685057",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Book deleted"
+        }
+      },
+      {
+        "index": 29,
+        "description": "Verify: Loan 1/2 state (after)",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 954142,
+          "bookId": 813360
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": []
+      }
+    ],
+    "diffs": [
+      {
+        "index": 0,
+        "description": "Create: User 1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 331015,
+            "name": "U1"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 954142,
+            "name": "U1"
+          }
+        }
+      },
+      {
+        "index": 1,
+        "description": "Create: User 2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 353568,
+            "name": "U2"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 546051,
+            "name": "U2"
+          }
+        }
+      },
+      {
+        "index": 2,
+        "description": "Create: User 3",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 199364,
+            "name": "U3"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 759987,
+            "name": "U3"
+          }
+        }
+      },
+      {
+        "index": 3,
+        "description": "Create: User 4",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 831075,
+            "name": "U4"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 141197,
+            "name": "U4"
+          }
+        }
+      },
+      {
+        "index": 4,
+        "description": "Create: User 5",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 445578,
+            "name": "U5"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 945461,
+            "name": "U5"
+          }
+        }
+      },
+      {
+        "index": 5,
+        "description": "Create: User 6",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 245252,
+            "name": "U6"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 809197,
+            "name": "U6"
+          }
+        }
+      },
+      {
+        "index": 6,
+        "description": "Create: User 7",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 827706,
+            "name": "U7"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 227122,
+            "name": "U7"
+          }
+        }
+      },
+      {
+        "index": 7,
+        "description": "Create: Book 1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 897094,
+            "title": "B1"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 685057,
+            "title": "B1"
+          }
+        }
+      },
+      {
+        "index": 8,
+        "description": "Create: Book 2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 247891,
+            "title": "B2"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 813360,
+            "title": "B2"
+          }
+        }
+      },
+      {
+        "index": 9,
+        "description": "Create: Book 3",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 500277,
+            "title": "B3"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 416840,
+            "title": "B3"
+          }
+        }
+      },
+      {
+        "index": 10,
+        "description": "Create: Loan 1/1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 897094,
+            "id": 107533,
+            "userId": 331015
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 685057,
+            "id": 818280,
+            "userId": 954142
+          }
+        }
+      },
+      {
+        "index": 11,
+        "description": "Create: Hold 1 for User 2 and Book 1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 897094,
+            "id": 861168,
+            "userId": 353568
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 685057,
+            "id": 124047,
+            "userId": 546051
+          }
+        }
+      },
+      {
+        "index": 13,
+        "description": "Create: Loan 1/2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 247891,
+            "id": 555856,
+            "userId": 331015
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 813360,
+            "id": 145835,
+            "userId": 954142
+          }
+        }
+      },
+      {
+        "index": 14,
+        "description": "Create: Loan 3/1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 897094,
+            "id": 721716,
+            "userId": 199364
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 685057,
+            "id": 822940,
+            "userId": 759987
+          }
+        }
+      },
+      {
+        "index": 15,
+        "description": "Create: Hold 2 for User 4 and Book 2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 247891,
+            "id": 647281,
+            "userId": 831075
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 813360,
+            "id": 240962,
+            "userId": 141197
+          }
+        }
+      },
+      {
+        "index": 17,
+        "description": "Create: Loan 1/3",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 500277,
+            "id": 864767,
+            "userId": 331015
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 416840,
+            "id": 248620,
+            "userId": 954142
+          }
+        }
+      },
+      {
+        "index": 18,
+        "description": "Create: Loan 5/2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 247891,
+            "id": 742180,
+            "userId": 445578
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 813360,
+            "id": 269813,
+            "userId": 945461
+          }
+        }
+      },
+      {
+        "index": 19,
+        "description": "Create: Hold 3 for User 6 and Book 3",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 500277,
+            "id": 352357,
+            "userId": 245252
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 416840,
+            "id": 398621,
+            "userId": 809197
+          }
+        }
+      },
+      {
+        "index": 22,
+        "description": "Create: Loan 1/2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 247891,
+            "id": 965900,
+            "userId": 331015
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 813360,
+            "id": 349955,
+            "userId": 954142
+          }
+        }
+      },
+      {
+        "index": 23,
+        "description": "Create: Loan 7/3",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 500277,
+            "id": 348555,
+            "userId": 827706
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 416840,
+            "id": 944905,
+            "userId": 227122
+          }
+        }
+      },
+      {
+        "index": 24,
+        "description": "Verify: User 3 loan state (filler)",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 897094,
+              "id": 721716,
+              "userId": 199364
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 685057,
+              "id": 822940,
+              "userId": 759987
+            }
+          ]
+        }
+      },
+      {
+        "index": 27,
+        "description": "Verify: Loan 1/2 state (before)",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 247891,
+              "id": 965900,
+              "userId": 331015
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": []
+        }
+      },
+      {
+        "index": 29,
+        "description": "Verify: Loan 1/2 state (after)",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 247891,
+              "id": 965900,
+              "userId": 331015
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": []
+        }
+      }
+    ]
+  },
+  {
+    "name": "pool_4_slot_1_natural",
+    "pool_file": "pool_4.json",
+    "slot": 1,
+    "steps_healthy": [
+      {
+        "index": 0,
+        "description": "Verify: delete User 1000000001 is rejected because the reader does not exist",
+        "method": "DELETE",
+        "path": "/users/1000000001",
+        "query_or_body": null,
+        "expected_codes": [
+          404
+        ],
+        "actual_status": 404,
+        "actual_body": {
+          "error": "User not found"
+        }
+      },
+      {
+        "index": 1,
+        "description": "Verify: create Loan 1000000001/1000000002 is rejected because neither the reader nor the book exists",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":1000000001,\"bookId\":1000000002}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000001 does not exist"
+        }
+      },
+      {
+        "index": 2,
+        "description": "Create: User 1",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\":\"User name 1\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 870168,
+          "name": "User name 1"
+        }
+      },
+      {
+        "index": 3,
+        "description": "Verify: create Hold for User 1000000001 and Book 1000000002 is rejected because neither the reader nor the book exists",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":1000000001,\"bookId\":1000000002}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000001 does not exist"
+        }
+      },
+      {
+        "index": 4,
+        "description": "Verify: delete Loan 1000000001/1000000002 is rejected because the loan does not exist",
+        "method": "DELETE",
+        "path": "/loans/1000000001/1000000002",
+        "query_or_body": null,
+        "expected_codes": [
+          404
+        ],
+        "actual_status": 404,
+        "actual_body": {
+          "error": "Loan not found"
+        }
+      },
+      {
+        "index": 5,
+        "description": "Verify: create Loan 1/1000000001 is rejected because the book does not exist",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"870168\",\"bookId\":1000000001}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book 1000000001 does not exist"
+        }
+      },
+      {
+        "index": 6,
+        "description": "Verify: delete Hold 1000000001 is rejected because the hold does not exist",
+        "method": "DELETE",
+        "path": "/holds/1000000001",
+        "query_or_body": null,
+        "expected_codes": [
+          404
+        ],
+        "actual_status": 404,
+        "actual_body": {
+          "error": "Hold not found"
+        }
+      },
+      {
+        "index": 7,
+        "description": "Verify: User 1 is listed in users",
+        "method": "GET",
+        "path": "/users",
+        "query_or_body": {
+          "q": 870168
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "id": 870168,
+            "name": "User name 1"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "description": "Create: Book 1",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\":\"Book title 1\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 742165,
+          "title": "Book title 1"
+        }
+      },
+      {
+        "index": 9,
+        "description": "Verify: delete Book 1000000001 is rejected because the book does not exist",
+        "method": "DELETE",
+        "path": "/books/1000000001",
+        "query_or_body": null,
+        "expected_codes": [
+          404
+        ],
+        "actual_status": 404,
+        "actual_body": {
+          "error": "Book not found"
+        }
+      },
+      {
+        "index": 10,
+        "description": "Create: Book 2",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\":\"Book title 2\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 742024,
+          "title": "Book title 2"
+        }
+      },
+      {
+        "index": 11,
+        "description": "Verify: create Hold for User 1 and Book 1000000001 is rejected because the book does not exist",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"870168\",\"bookId\":1000000001}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book 1000000001 does not exist"
+        }
+      },
+      {
+        "index": 12,
+        "description": "Verify: create Hold for User 1000000001 and Book 1 is rejected because the reader does not exist",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":1000000001,\"bookId\":\"742165\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000001 does not exist"
+        }
+      },
+      {
+        "index": 13,
+        "description": "Verify: create Hold for User 1000000002 and Book 2 is rejected because the reader does not exist",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":1000000002,\"bookId\":\"742024\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000002 does not exist"
+        }
+      },
+      {
+        "index": 14,
+        "description": "Verify: create Loan 1000000002/2 is rejected because the reader does not exist",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":1000000002,\"bookId\":\"742024\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000002 does not exist"
+        }
+      },
+      {
+        "index": 15,
+        "description": "Create: Loan 1/1",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"870168\",\"bookId\":\"742165\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 742165,
+          "id": 124355,
+          "userId": 870168
+        }
+      },
+      {
+        "index": 17,
+        "description": "Verify: Book 2 exists (book detail)",
+        "method": "GET",
+        "path": "/books/742024",
+        "query_or_body": {
+          "id": 2
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "id": 742024,
+          "title": "Book title 2"
+        }
+      },
+      {
+        "index": 18,
+        "description": "Create: Hold 2 for User 1 and Book 2",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"870168\",\"bookId\":\"742024\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 742024,
+          "id": 901273,
+          "userId": 870168
+        }
+      },
+      {
+        "index": 20,
+        "description": "Verify: Loan 1/1 is listed in loans",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 870168,
+          "bookId": 742165
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 742165,
+            "id": 124355,
+            "userId": 870168
+          }
+        ]
+      },
+      {
+        "index": 21,
+        "description": "Verify: create Loan 1/2 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"870168\",\"bookId\":\"742024\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User already has an active loan"
+        }
+      },
+      {
+        "index": 22,
+        "description": "Verify: create Loan 1/1 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"870168\",\"bookId\":\"742165\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User already has an active loan"
+        }
+      },
+      {
+        "index": 23,
+        "description": "Create: Hold 1 for User 1 and Book 1",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"870168\",\"bookId\":\"742165\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 742165,
+          "id": 150181,
+          "userId": 870168
+        }
+      },
+      {
+        "index": 26,
+        "description": "Create: User 2",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\":\"User name 2\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 295649,
+          "name": "User name 2"
+        }
+      },
+      {
+        "index": 27,
+        "description": "Verify: create Hold for User 2 and Book 1000000002 is rejected because the book does not exist",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"295649\",\"bookId\":1000000002}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book 1000000002 does not exist"
+        }
+      },
+      {
+        "index": 28,
+        "description": "Delete: Hold 1 for User 1 and Book 1",
+        "method": "DELETE",
+        "path": "/holds/150181",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Hold deleted"
+        }
+      },
+      {
+        "index": 29,
+        "description": "Delete: Hold 2 for User 1 and Book 2",
+        "method": "DELETE",
+        "path": "/holds/901273",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Hold deleted"
+        }
+      },
+      {
+        "index": 30,
+        "description": "Delete: Loan 1/1",
+        "method": "DELETE",
+        "path": "/loans/870168/742165",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 31,
+        "description": "Create: User 3",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\":\"User name 3\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 446955,
+          "name": "User name 3"
+        }
+      },
+      {
+        "index": 32,
+        "description": "Create: Loan 1/1",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"870168\",\"bookId\":\"742165\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 742165,
+          "id": 728177,
+          "userId": 870168
+        }
+      },
+      {
+        "index": 33,
+        "description": "Verify: create Loan 1000000001/1 is rejected because the reader does not exist",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":1000000001,\"bookId\":\"742165\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000001 does not exist"
+        }
+      },
+      {
+        "index": 34,
+        "description": "Verify: delete User 1 is rejected because the reader has a loan or a hold",
+        "method": "DELETE",
+        "path": "/users/870168",
+        "query_or_body": null,
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Cannot delete user with active loans or holds"
+        }
+      },
+      {
+        "index": 35,
+        "description": "Verify: Hold 2 is absent from holds",
+        "method": "GET",
+        "path": "/holds",
+        "query_or_body": {
+          "q": 901273
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": []
+      },
+      {
+        "index": 36,
+        "description": "Verify: create Loan 2/1 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"295649\",\"bookId\":\"742165\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book already has an active loan"
+        }
+      },
+      {
+        "index": 37,
+        "description": "Verify: create Loan 3/1000000003 is rejected because the book does not exist",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"446955\",\"bookId\":1000000003}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book 1000000003 does not exist"
+        }
+      },
+      {
+        "index": 38,
+        "description": "Create: User 4",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\":\"User name 4\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 264051,
+          "name": "User name 4"
+        }
+      },
+      {
+        "index": 39,
+        "description": "Verify: create Loan 3/1 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"446955\",\"bookId\":\"742165\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book already has an active loan"
+        }
+      },
+      {
+        "index": 40,
+        "description": "Verify: create Loan 1/2 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"870168\",\"bookId\":\"742024\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User already has an active loan"
+        }
+      },
+      {
+        "index": 41,
+        "description": "Verify: create Loan 2/1000000002 is rejected because the book does not exist",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"295649\",\"bookId\":1000000002}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book 1000000002 does not exist"
+        }
+      },
+      {
+        "index": 42,
+        "description": "Verify: delete Book 1 is rejected because the book is on loan or on hold",
+        "method": "DELETE",
+        "path": "/books/742165",
+        "query_or_body": null,
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Cannot delete book with active loans or holds"
+        }
+      },
+      {
+        "index": 43,
+        "description": "Create: Hold 13 for User 4 and Book 1",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"264051\",\"bookId\":\"742165\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 742165,
+          "id": 163365,
+          "userId": 264051
+        }
+      },
+      {
+        "index": 44,
+        "description": "Verify: delete User 1 is rejected because the reader has a loan or a hold",
+        "method": "DELETE",
+        "path": "/users/870168",
+        "query_or_body": null,
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Cannot delete user with active loans or holds"
+        }
+      },
+      {
+        "index": 45,
+        "description": "Create: Book 3",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\":\"Book title 3\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 872756,
+          "title": "Book title 3"
+        }
+      },
+      {
+        "index": 46,
+        "description": "Verify: create Loan 1/3 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"870168\",\"bookId\":\"872756\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User already has an active loan"
+        }
+      },
+      {
+        "index": 47,
+        "description": "Create: Loan 2/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"295649\",\"bookId\":\"742024\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 742024,
+          "id": 960050,
+          "userId": 295649
+        }
+      },
+      {
+        "index": 48,
+        "description": "Create: Book 4",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\":\"Book title 4\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 144698,
+          "title": "Book title 4"
+        }
+      },
+      {
+        "index": 49,
+        "description": "Verify: Book 1 is listed in books",
+        "method": "GET",
+        "path": "/books",
+        "query_or_body": {
+          "q": 742165
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "id": 742165,
+            "title": "Book title 1"
+          }
+        ]
+      },
+      {
+        "index": 50,
+        "description": "Verify: User 3 is listed in users",
+        "method": "GET",
+        "path": "/users",
+        "query_or_body": {
+          "q": 446955
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "id": 446955,
+            "name": "User name 3"
+          }
+        ]
+      },
+      {
+        "index": 51,
+        "description": "Verify: Book 1 exists (book detail)",
+        "method": "GET",
+        "path": "/books/742165",
+        "query_or_body": {
+          "id": 1
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "id": 742165,
+          "title": "Book title 1"
+        }
+      },
+      {
+        "index": 52,
+        "description": "Verify: create Loan 3/1 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"446955\",\"bookId\":\"742165\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book already has an active loan"
+        }
+      },
+      {
+        "index": 53,
+        "description": "Verify: create Hold for User 1000000004 and Book 4 is rejected because the reader does not exist",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":1000000004,\"bookId\":\"144698\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000004 does not exist"
+        }
+      },
+      {
+        "index": 54,
+        "description": "Verify: Loan 2/2 is listed in loans",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 295649,
+          "bookId": 742024
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 742024,
+            "id": 960050,
+            "userId": 295649
+          }
+        ]
+      },
+      {
+        "index": 55,
+        "description": "Create: Hold 9 for User 3 and Book 1",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"446955\",\"bookId\":\"742165\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 742165,
+          "id": 450406,
+          "userId": 446955
+        }
+      },
+      {
+        "index": 57,
+        "description": "Delete: Hold 13 for User 4 and Book 1",
+        "method": "DELETE",
+        "path": "/holds/163365",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Hold deleted"
+        }
+      },
+      {
+        "index": 58,
+        "description": "Verify: Hold 9 is listed in holds",
+        "method": "GET",
+        "path": "/holds",
+        "query_or_body": {
+          "q": 450406
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 742165,
+            "id": 450406,
+            "userId": 446955
+          }
+        ]
+      },
+      {
+        "index": 59,
+        "description": "Verify: Hold 1 is absent from holds",
+        "method": "GET",
+        "path": "/holds",
+        "query_or_body": {
+          "q": 150181
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": []
+      },
+      {
+        "index": 60,
+        "description": "Create: Loan 4/4",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"264051\",\"bookId\":\"144698\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 144698,
+          "id": 926263,
+          "userId": 264051
+        }
+      },
+      {
+        "index": 61,
+        "description": "Create: Hold 16 for User 4 and Book 4",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"264051\",\"bookId\":\"144698\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 144698,
+          "id": 740325,
+          "userId": 264051
+        }
+      },
+      {
+        "index": 62,
+        "description": "Verify: Book 2 is listed in books",
+        "method": "GET",
+        "path": "/books",
+        "query_or_body": {
+          "q": 742024
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "id": 742024,
+            "title": "Book title 2"
+          }
+        ]
+      },
+      {
+        "index": 63,
+        "description": "Verify: Loan 1/1 is listed in loans",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 870168,
+          "bookId": 742165
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 742165,
+            "id": 728177,
+            "userId": 870168
+          }
+        ]
+      },
+      {
+        "index": 64,
+        "description": "Create: Hold 4 for User 1 and Book 4",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"870168\",\"bookId\":\"144698\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 144698,
+          "id": 355317,
+          "userId": 870168
+        }
+      },
+      {
+        "index": 65,
+        "description": "Verify: Book 3 is listed in books",
+        "method": "GET",
+        "path": "/books",
+        "query_or_body": {
+          "q": 872756
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "id": 872756,
+            "title": "Book title 3"
+          }
+        ]
+      },
+      {
+        "index": 66,
+        "description": "Verify: create Loan 1000000003/3 is rejected because the reader does not exist",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":1000000003,\"bookId\":\"872756\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000003 does not exist"
+        }
+      },
+      {
+        "index": 67,
+        "description": "Verify: create Loan 1/1 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"870168\",\"bookId\":\"742165\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User already has an active loan"
+        }
+      },
+      {
+        "index": 68,
+        "description": "Verify: Loan 2/2 is listed in loans",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 295649,
+          "bookId": 742024
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 742024,
+            "id": 960050,
+            "userId": 295649
+          }
+        ]
+      },
+      {
+        "index": 69,
+        "description": "Delete: Loan 1/1",
+        "method": "DELETE",
+        "path": "/loans/870168/742165",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      }
+    ],
+    "steps_mutant": [
+      {
+        "index": 0,
+        "description": "Verify: delete User 1000000001 is rejected because the reader does not exist",
+        "method": "DELETE",
+        "path": "/users/1000000001",
+        "query_or_body": null,
+        "expected_codes": [
+          404
+        ],
+        "actual_status": 404,
+        "actual_body": {
+          "error": "User not found"
+        }
+      },
+      {
+        "index": 1,
+        "description": "Verify: create Loan 1000000001/1000000002 is rejected because neither the reader nor the book exists",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":1000000001,\"bookId\":1000000002}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000001 does not exist"
+        }
+      },
+      {
+        "index": 2,
+        "description": "Create: User 1",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\":\"User name 1\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 672372,
+          "name": "User name 1"
+        }
+      },
+      {
+        "index": 3,
+        "description": "Verify: create Hold for User 1000000001 and Book 1000000002 is rejected because neither the reader nor the book exists",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":1000000001,\"bookId\":1000000002}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000001 does not exist"
+        }
+      },
+      {
+        "index": 4,
+        "description": "Verify: delete Loan 1000000001/1000000002 is rejected because the loan does not exist",
+        "method": "DELETE",
+        "path": "/loans/1000000001/1000000002",
+        "query_or_body": null,
+        "expected_codes": [
+          404
+        ],
+        "actual_status": 404,
+        "actual_body": {
+          "error": "Loan not found"
+        }
+      },
+      {
+        "index": 5,
+        "description": "Verify: create Loan 1/1000000001 is rejected because the book does not exist",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"672372\",\"bookId\":1000000001}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book 1000000001 does not exist"
+        }
+      },
+      {
+        "index": 6,
+        "description": "Verify: delete Hold 1000000001 is rejected because the hold does not exist",
+        "method": "DELETE",
+        "path": "/holds/1000000001",
+        "query_or_body": null,
+        "expected_codes": [
+          404
+        ],
+        "actual_status": 404,
+        "actual_body": {
+          "error": "Hold not found"
+        }
+      },
+      {
+        "index": 7,
+        "description": "Verify: User 1 is listed in users",
+        "method": "GET",
+        "path": "/users",
+        "query_or_body": {
+          "q": 672372
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "id": 672372,
+            "name": "User name 1"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "description": "Create: Book 1",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\":\"Book title 1\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 674342,
+          "title": "Book title 1"
+        }
+      },
+      {
+        "index": 9,
+        "description": "Verify: delete Book 1000000001 is rejected because the book does not exist",
+        "method": "DELETE",
+        "path": "/books/1000000001",
+        "query_or_body": null,
+        "expected_codes": [
+          404
+        ],
+        "actual_status": 404,
+        "actual_body": {
+          "error": "Book not found"
+        }
+      },
+      {
+        "index": 10,
+        "description": "Create: Book 2",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\":\"Book title 2\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 918227,
+          "title": "Book title 2"
+        }
+      },
+      {
+        "index": 11,
+        "description": "Verify: create Hold for User 1 and Book 1000000001 is rejected because the book does not exist",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"672372\",\"bookId\":1000000001}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book 1000000001 does not exist"
+        }
+      },
+      {
+        "index": 12,
+        "description": "Verify: create Hold for User 1000000001 and Book 1 is rejected because the reader does not exist",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":1000000001,\"bookId\":\"674342\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000001 does not exist"
+        }
+      },
+      {
+        "index": 13,
+        "description": "Verify: create Hold for User 1000000002 and Book 2 is rejected because the reader does not exist",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":1000000002,\"bookId\":\"918227\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000002 does not exist"
+        }
+      },
+      {
+        "index": 14,
+        "description": "Verify: create Loan 1000000002/2 is rejected because the reader does not exist",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":1000000002,\"bookId\":\"918227\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000002 does not exist"
+        }
+      },
+      {
+        "index": 15,
+        "description": "Create: Loan 1/1",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"672372\",\"bookId\":\"674342\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 674342,
+          "id": 561686,
+          "userId": 672372
+        }
+      },
+      {
+        "index": 17,
+        "description": "Verify: Book 2 exists (book detail)",
+        "method": "GET",
+        "path": "/books/918227",
+        "query_or_body": {
+          "id": 2
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "id": 918227,
+          "title": "Book title 2"
+        }
+      },
+      {
+        "index": 18,
+        "description": "Create: Hold 2 for User 1 and Book 2",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"672372\",\"bookId\":\"918227\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 918227,
+          "id": 539145,
+          "userId": 672372
+        }
+      },
+      {
+        "index": 20,
+        "description": "Verify: Loan 1/1 is listed in loans",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 672372,
+          "bookId": 674342
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 674342,
+            "id": 561686,
+            "userId": 672372
+          }
+        ]
+      },
+      {
+        "index": 21,
+        "description": "Verify: create Loan 1/2 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"672372\",\"bookId\":\"918227\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User already has an active loan"
+        }
+      },
+      {
+        "index": 22,
+        "description": "Verify: create Loan 1/1 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"672372\",\"bookId\":\"674342\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User already has an active loan"
+        }
+      },
+      {
+        "index": 23,
+        "description": "Create: Hold 1 for User 1 and Book 1",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"672372\",\"bookId\":\"674342\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 674342,
+          "id": 454626,
+          "userId": 672372
+        }
+      },
+      {
+        "index": 26,
+        "description": "Create: User 2",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\":\"User name 2\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 578304,
+          "name": "User name 2"
+        }
+      },
+      {
+        "index": 27,
+        "description": "Verify: create Hold for User 2 and Book 1000000002 is rejected because the book does not exist",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"578304\",\"bookId\":1000000002}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book 1000000002 does not exist"
+        }
+      },
+      {
+        "index": 28,
+        "description": "Delete: Hold 1 for User 1 and Book 1",
+        "method": "DELETE",
+        "path": "/holds/454626",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Hold deleted"
+        }
+      },
+      {
+        "index": 29,
+        "description": "Delete: Hold 2 for User 1 and Book 2",
+        "method": "DELETE",
+        "path": "/holds/539145",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Hold deleted"
+        }
+      },
+      {
+        "index": 30,
+        "description": "Delete: Loan 1/1",
+        "method": "DELETE",
+        "path": "/loans/672372/674342",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Loan deleted"
+        }
+      },
+      {
+        "index": 31,
+        "description": "Create: User 3",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\":\"User name 3\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 259946,
+          "name": "User name 3"
+        }
+      },
+      {
+        "index": 32,
+        "description": "Create: Loan 1/1",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"672372\",\"bookId\":\"674342\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 674342,
+          "id": 987799,
+          "userId": 672372
+        }
+      },
+      {
+        "index": 33,
+        "description": "Verify: create Loan 1000000001/1 is rejected because the reader does not exist",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":1000000001,\"bookId\":\"674342\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000001 does not exist"
+        }
+      },
+      {
+        "index": 34,
+        "description": "Verify: delete User 1 is rejected because the reader has a loan or a hold",
+        "method": "DELETE",
+        "path": "/users/672372",
+        "query_or_body": null,
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Cannot delete user with active loans or holds"
+        }
+      },
+      {
+        "index": 35,
+        "description": "Verify: Hold 2 is absent from holds",
+        "method": "GET",
+        "path": "/holds",
+        "query_or_body": {
+          "q": 539145
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": []
+      },
+      {
+        "index": 36,
+        "description": "Verify: create Loan 2/1 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"578304\",\"bookId\":\"674342\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book already has an active loan"
+        }
+      },
+      {
+        "index": 37,
+        "description": "Verify: create Loan 3/1000000003 is rejected because the book does not exist",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"259946\",\"bookId\":1000000003}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book 1000000003 does not exist"
+        }
+      },
+      {
+        "index": 38,
+        "description": "Create: User 4",
+        "method": "POST",
+        "path": "/users",
+        "query_or_body": "{\"name\":\"User name 4\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 249435,
+          "name": "User name 4"
+        }
+      },
+      {
+        "index": 39,
+        "description": "Verify: create Loan 3/1 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"259946\",\"bookId\":\"674342\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book already has an active loan"
+        }
+      },
+      {
+        "index": 40,
+        "description": "Verify: create Loan 1/2 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"672372\",\"bookId\":\"918227\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User already has an active loan"
+        }
+      },
+      {
+        "index": 41,
+        "description": "Verify: create Loan 2/1000000002 is rejected because the book does not exist",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"578304\",\"bookId\":1000000002}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book 1000000002 does not exist"
+        }
+      },
+      {
+        "index": 42,
+        "description": "Verify: delete Book 1 is rejected because the book is on loan or on hold",
+        "method": "DELETE",
+        "path": "/books/674342",
+        "query_or_body": null,
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Cannot delete book with active loans or holds"
+        }
+      },
+      {
+        "index": 43,
+        "description": "Create: Hold 13 for User 4 and Book 1",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"249435\",\"bookId\":\"674342\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 674342,
+          "id": 961330,
+          "userId": 249435
+        }
+      },
+      {
+        "index": 44,
+        "description": "Verify: delete User 1 is rejected because the reader has a loan or a hold",
+        "method": "DELETE",
+        "path": "/users/672372",
+        "query_or_body": null,
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Cannot delete user with active loans or holds"
+        }
+      },
+      {
+        "index": 45,
+        "description": "Create: Book 3",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\":\"Book title 3\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 647063,
+          "title": "Book title 3"
+        }
+      },
+      {
+        "index": 46,
+        "description": "Verify: create Loan 1/3 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"672372\",\"bookId\":\"647063\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User already has an active loan"
+        }
+      },
+      {
+        "index": 47,
+        "description": "Create: Loan 2/2",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"578304\",\"bookId\":\"918227\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 918227,
+          "id": 697092,
+          "userId": 578304
+        }
+      },
+      {
+        "index": 48,
+        "description": "Create: Book 4",
+        "method": "POST",
+        "path": "/books",
+        "query_or_body": "{\"title\":\"Book title 4\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "id": 464804,
+          "title": "Book title 4"
+        }
+      },
+      {
+        "index": 49,
+        "description": "Verify: Book 1 is listed in books",
+        "method": "GET",
+        "path": "/books",
+        "query_or_body": {
+          "q": 674342
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "id": 674342,
+            "title": "Book title 1"
+          }
+        ]
+      },
+      {
+        "index": 50,
+        "description": "Verify: User 3 is listed in users",
+        "method": "GET",
+        "path": "/users",
+        "query_or_body": {
+          "q": 259946
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "id": 259946,
+            "name": "User name 3"
+          }
+        ]
+      },
+      {
+        "index": 51,
+        "description": "Verify: Book 1 exists (book detail)",
+        "method": "GET",
+        "path": "/books/674342",
+        "query_or_body": {
+          "id": 1
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "id": 674342,
+          "title": "Book title 1"
+        }
+      },
+      {
+        "index": 52,
+        "description": "Verify: create Loan 3/1 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"259946\",\"bookId\":\"674342\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "Book already has an active loan"
+        }
+      },
+      {
+        "index": 53,
+        "description": "Verify: create Hold for User 1000000004 and Book 4 is rejected because the reader does not exist",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":1000000004,\"bookId\":\"464804\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000004 does not exist"
+        }
+      },
+      {
+        "index": 54,
+        "description": "Verify: Loan 2/2 is listed in loans",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 578304,
+          "bookId": 918227
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 918227,
+            "id": 697092,
+            "userId": 578304
+          }
+        ]
+      },
+      {
+        "index": 55,
+        "description": "Create: Hold 9 for User 3 and Book 1",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"259946\",\"bookId\":\"674342\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 674342,
+          "id": 863534,
+          "userId": 259946
+        }
+      },
+      {
+        "index": 57,
+        "description": "Delete: Hold 13 for User 4 and Book 1",
+        "method": "DELETE",
+        "path": "/holds/961330",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": {
+          "message": "Hold deleted"
+        }
+      },
+      {
+        "index": 58,
+        "description": "Verify: Hold 9 is listed in holds",
+        "method": "GET",
+        "path": "/holds",
+        "query_or_body": {
+          "q": 863534
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 674342,
+            "id": 863534,
+            "userId": 259946
+          }
+        ]
+      },
+      {
+        "index": 59,
+        "description": "Verify: Hold 1 is absent from holds",
+        "method": "GET",
+        "path": "/holds",
+        "query_or_body": {
+          "q": 454626
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": []
+      },
+      {
+        "index": 60,
+        "description": "Create: Loan 4/4",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"249435\",\"bookId\":\"464804\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 464804,
+          "id": 109440,
+          "userId": 249435
+        }
+      },
+      {
+        "index": 61,
+        "description": "Create: Hold 16 for User 4 and Book 4",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"249435\",\"bookId\":\"464804\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 464804,
+          "id": 648218,
+          "userId": 249435
+        }
+      },
+      {
+        "index": 62,
+        "description": "Verify: Book 2 is listed in books",
+        "method": "GET",
+        "path": "/books",
+        "query_or_body": {
+          "q": 918227
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "id": 918227,
+            "title": "Book title 2"
+          }
+        ]
+      },
+      {
+        "index": 63,
+        "description": "Verify: Loan 1/1 is listed in loans",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 672372,
+          "bookId": 674342
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": []
+      },
+      {
+        "index": 64,
+        "description": "Create: Hold 4 for User 1 and Book 4",
+        "method": "POST",
+        "path": "/holds",
+        "query_or_body": "{\"userId\":\"672372\",\"bookId\":\"464804\"}",
+        "expected_codes": [
+          201
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 464804,
+          "id": 454841,
+          "userId": 672372
+        }
+      },
+      {
+        "index": 65,
+        "description": "Verify: Book 3 is listed in books",
+        "method": "GET",
+        "path": "/books",
+        "query_or_body": {
+          "q": 647063
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "id": 647063,
+            "title": "Book title 3"
+          }
+        ]
+      },
+      {
+        "index": 66,
+        "description": "Verify: create Loan 1000000003/3 is rejected because the reader does not exist",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":1000000003,\"bookId\":\"647063\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 400,
+        "actual_body": {
+          "error": "User 1000000003 does not exist"
+        }
+      },
+      {
+        "index": 67,
+        "description": "Verify: create Loan 1/1 is rejected because the book or the reader already has a loan",
+        "method": "POST",
+        "path": "/loans",
+        "query_or_body": "{\"userId\":\"672372\",\"bookId\":\"674342\"}",
+        "expected_codes": [
+          400
+        ],
+        "actual_status": 201,
+        "actual_body": {
+          "bookId": 674342,
+          "id": 526427,
+          "userId": 672372
+        }
+      },
+      {
+        "index": 68,
+        "description": "Verify: Loan 2/2 is listed in loans",
+        "method": "GET",
+        "path": "/loans",
+        "query_or_body": {
+          "userId": 578304,
+          "bookId": 918227
+        },
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 200,
+        "actual_body": [
+          {
+            "bookId": 918227,
+            "id": 697092,
+            "userId": 578304
+          }
+        ]
+      },
+      {
+        "index": 69,
+        "description": "Delete: Loan 1/1",
+        "method": "DELETE",
+        "path": "/loans/672372/674342",
+        "query_or_body": null,
+        "expected_codes": [
+          200
+        ],
+        "actual_status": 404,
+        "actual_body": {
+          "error": "Loan not found"
+        }
+      }
+    ],
+    "diffs": [
+      {
+        "index": 2,
+        "description": "Create: User 1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 870168,
+            "name": "User name 1"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 672372,
+            "name": "User name 1"
+          }
+        }
+      },
+      {
+        "index": 7,
+        "description": "Verify: User 1 is listed in users",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "id": 870168,
+              "name": "User name 1"
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": [
+            {
+              "id": 672372,
+              "name": "User name 1"
+            }
+          ]
+        }
+      },
+      {
+        "index": 8,
+        "description": "Create: Book 1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 742165,
+            "title": "Book title 1"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 674342,
+            "title": "Book title 1"
+          }
+        }
+      },
+      {
+        "index": 10,
+        "description": "Create: Book 2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 742024,
+            "title": "Book title 2"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 918227,
+            "title": "Book title 2"
+          }
+        }
+      },
+      {
+        "index": 15,
+        "description": "Create: Loan 1/1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 742165,
+            "id": 124355,
+            "userId": 870168
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 674342,
+            "id": 561686,
+            "userId": 672372
+          }
+        }
+      },
+      {
+        "index": 17,
+        "description": "Verify: Book 2 exists (book detail)",
+        "healthy": {
+          "status": 200,
+          "body": {
+            "id": 742024,
+            "title": "Book title 2"
+          }
+        },
+        "mutant": {
+          "status": 200,
+          "body": {
+            "id": 918227,
+            "title": "Book title 2"
+          }
+        }
+      },
+      {
+        "index": 18,
+        "description": "Create: Hold 2 for User 1 and Book 2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 742024,
+            "id": 901273,
+            "userId": 870168
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 918227,
+            "id": 539145,
+            "userId": 672372
+          }
+        }
+      },
+      {
+        "index": 20,
+        "description": "Verify: Loan 1/1 is listed in loans",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 742165,
+              "id": 124355,
+              "userId": 870168
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 674342,
+              "id": 561686,
+              "userId": 672372
+            }
+          ]
+        }
+      },
+      {
+        "index": 23,
+        "description": "Create: Hold 1 for User 1 and Book 1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 742165,
+            "id": 150181,
+            "userId": 870168
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 674342,
+            "id": 454626,
+            "userId": 672372
+          }
+        }
+      },
+      {
+        "index": 26,
+        "description": "Create: User 2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 295649,
+            "name": "User name 2"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 578304,
+            "name": "User name 2"
+          }
+        }
+      },
+      {
+        "index": 31,
+        "description": "Create: User 3",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 446955,
+            "name": "User name 3"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 259946,
+            "name": "User name 3"
+          }
+        }
+      },
+      {
+        "index": 32,
+        "description": "Create: Loan 1/1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 742165,
+            "id": 728177,
+            "userId": 870168
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 674342,
+            "id": 987799,
+            "userId": 672372
+          }
+        }
+      },
+      {
+        "index": 38,
+        "description": "Create: User 4",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 264051,
+            "name": "User name 4"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 249435,
+            "name": "User name 4"
+          }
+        }
+      },
+      {
+        "index": 43,
+        "description": "Create: Hold 13 for User 4 and Book 1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 742165,
+            "id": 163365,
+            "userId": 264051
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 674342,
+            "id": 961330,
+            "userId": 249435
+          }
+        }
+      },
+      {
+        "index": 45,
+        "description": "Create: Book 3",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 872756,
+            "title": "Book title 3"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 647063,
+            "title": "Book title 3"
+          }
+        }
+      },
+      {
+        "index": 47,
+        "description": "Create: Loan 2/2",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 742024,
+            "id": 960050,
+            "userId": 295649
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 918227,
+            "id": 697092,
+            "userId": 578304
+          }
+        }
+      },
+      {
+        "index": 48,
+        "description": "Create: Book 4",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "id": 144698,
+            "title": "Book title 4"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "id": 464804,
+            "title": "Book title 4"
+          }
+        }
+      },
+      {
+        "index": 49,
+        "description": "Verify: Book 1 is listed in books",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "id": 742165,
+              "title": "Book title 1"
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": [
+            {
+              "id": 674342,
+              "title": "Book title 1"
+            }
+          ]
+        }
+      },
+      {
+        "index": 50,
+        "description": "Verify: User 3 is listed in users",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "id": 446955,
+              "name": "User name 3"
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": [
+            {
+              "id": 259946,
+              "name": "User name 3"
+            }
+          ]
+        }
+      },
+      {
+        "index": 51,
+        "description": "Verify: Book 1 exists (book detail)",
+        "healthy": {
+          "status": 200,
+          "body": {
+            "id": 742165,
+            "title": "Book title 1"
+          }
+        },
+        "mutant": {
+          "status": 200,
+          "body": {
+            "id": 674342,
+            "title": "Book title 1"
+          }
+        }
+      },
+      {
+        "index": 54,
+        "description": "Verify: Loan 2/2 is listed in loans",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 742024,
+              "id": 960050,
+              "userId": 295649
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 918227,
+              "id": 697092,
+              "userId": 578304
+            }
+          ]
+        }
+      },
+      {
+        "index": 55,
+        "description": "Create: Hold 9 for User 3 and Book 1",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 742165,
+            "id": 450406,
+            "userId": 446955
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 674342,
+            "id": 863534,
+            "userId": 259946
+          }
+        }
+      },
+      {
+        "index": 58,
+        "description": "Verify: Hold 9 is listed in holds",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 742165,
+              "id": 450406,
+              "userId": 446955
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 674342,
+              "id": 863534,
+              "userId": 259946
+            }
+          ]
+        }
+      },
+      {
+        "index": 60,
+        "description": "Create: Loan 4/4",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 144698,
+            "id": 926263,
+            "userId": 264051
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 464804,
+            "id": 109440,
+            "userId": 249435
+          }
+        }
+      },
+      {
+        "index": 61,
+        "description": "Create: Hold 16 for User 4 and Book 4",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 144698,
+            "id": 740325,
+            "userId": 264051
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 464804,
+            "id": 648218,
+            "userId": 249435
+          }
+        }
+      },
+      {
+        "index": 62,
+        "description": "Verify: Book 2 is listed in books",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "id": 742024,
+              "title": "Book title 2"
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": [
+            {
+              "id": 918227,
+              "title": "Book title 2"
+            }
+          ]
+        }
+      },
+      {
+        "index": 63,
+        "description": "Verify: Loan 1/1 is listed in loans",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 742165,
+              "id": 728177,
+              "userId": 870168
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": []
+        }
+      },
+      {
+        "index": 64,
+        "description": "Create: Hold 4 for User 1 and Book 4",
+        "healthy": {
+          "status": 201,
+          "body": {
+            "bookId": 144698,
+            "id": 355317,
+            "userId": 870168
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 464804,
+            "id": 454841,
+            "userId": 672372
+          }
+        }
+      },
+      {
+        "index": 65,
+        "description": "Verify: Book 3 is listed in books",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "id": 872756,
+              "title": "Book title 3"
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": [
+            {
+              "id": 647063,
+              "title": "Book title 3"
+            }
+          ]
+        }
+      },
+      {
+        "index": 67,
+        "description": "Verify: create Loan 1/1 is rejected because the book or the reader already has a loan",
+        "healthy": {
+          "status": 400,
+          "body": {
+            "error": "User already has an active loan"
+          }
+        },
+        "mutant": {
+          "status": 201,
+          "body": {
+            "bookId": 674342,
+            "id": 526427,
+            "userId": 672372
+          }
+        }
+      },
+      {
+        "index": 68,
+        "description": "Verify: Loan 2/2 is listed in loans",
+        "healthy": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 742024,
+              "id": 960050,
+              "userId": 295649
+            }
+          ]
+        },
+        "mutant": {
+          "status": 200,
+          "body": [
+            {
+              "bookId": 918227,
+              "id": 697092,
+              "userId": 578304
+            }
+          ]
+        }
+      },
+      {
+        "index": 69,
+        "description": "Delete: Loan 1/1",
+        "healthy": {
+          "status": 200,
+          "body": {
+            "message": "Loan deleted"
+          }
+        },
+        "mutant": {
+          "status": 404,
+          "body": {
+            "error": "Loan not found"
+          }
+        }
+      }
+    ]
+  }
+]

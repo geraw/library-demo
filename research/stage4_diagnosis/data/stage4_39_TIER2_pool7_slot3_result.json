@@ -1,0 +1,44 @@
+{
+  "entry_key": "TIER2_pool7_slot3",
+  "result": {
+    "num_traces": 1,
+    "fault_ids": [
+      "F3"
+    ],
+    "fault_detected": {
+      "F3": true
+    },
+    "fault_applicable_traces": {
+      "F3": [
+        0
+      ]
+    },
+    "per_trace": [
+      {
+        "trace_index": 0,
+        "faults": {
+          "F3": {
+            "classification": "DETECTED",
+            "candidates_checked": 1,
+            "results": [
+              {
+                "candidate": {
+                  "book": "BOOK2",
+                  "deleted_hold": "HOLD6",
+                  "read_idx": 52,
+                  "filtered": true
+                },
+                "verdict": true
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "infra_errors": [],
+    "elapsed_s": 3.11
+  },
+  "elapsed_s": 3.1124069690704346,
+  "disk_free_gb_before": 21.191,
+  "disk_free_gb_after": 21.191
+}

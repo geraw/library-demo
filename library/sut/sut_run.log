@@ -1,0 +1,57 @@
+INFO:__main__:Starting server on localhost:23242
+ * Serving Flask app 'sut'
+ * Debug mode: on
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://localhost:23242
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with watchdog (windowsapi)
+INFO:__main__:Starting server on localhost:23242
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 898-325-927
+INFO:werkzeug:127.0.0.1 - - [25/Oct/2026 12:05:52] "GET /users HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [25/Oct/2026 12:21:48] "GET /users HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [25/Oct/2026 12:27:22] "GET /users HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [25/Oct/2026 23:42:21] "GET /users HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'C:\\Users\\layan\\library-demo\\library\\sut\\library_sut_buggy.py', reloading
+INFO:werkzeug: * Restarting with watchdog (windowsapi)
+INFO:__main__:Starting server on localhost:23242
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 898-325-927
+INFO:werkzeug: * Detected change in 'C:\\Users\\layan\\library-demo\\library\\sut\\library_sut_buggy.py', reloading
+INFO:werkzeug: * Restarting with watchdog (windowsapi)
+INFO:__main__:Starting server on localhost:23242
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 898-325-927
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:13:40] "POST /reset HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:27] "POST /reset HTTP/1.1" 200 -
+INFO:__main__:Added new user: {'id': 909219, 'name': 'User name 823483'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:30] "[35m[1mPOST /users?description=Create:+User+2&id=2.0 HTTP/1.1[0m" 201 -
+INFO:__main__:Added new book: {'id': 266148, 'title': ' Book title 280968'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:31] "[35m[1mPOST /books?description=Create:+Book+3&id=3.0 HTTP/1.1[0m" 201 -
+INFO:__main__:Added new book: {'id': 774065, 'title': ' Book title 844834'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:31] "[35m[1mPOST /books?description=Create:+Book+4&id=4.0 HTTP/1.1[0m" 201 -
+INFO:__main__:Added new book: {'id': 494055, 'title': ' Book title 407838'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:32] "[35m[1mPOST /books?description=Create:+Book+5&id=5.0 HTTP/1.1[0m" 201 -
+INFO:__main__:Added new book: {'id': 706108, 'title': ' Book title 237058'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:32] "[35m[1mPOST /books?description=Create:+Book+6&id=6.0 HTTP/1.1[0m" 201 -
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:32] "[31m[1mPOST /loans?description=Create:+Loan+2/3+number+1&loanNumber=1.0&userId=2.0&bookId=3.0 HTTP/1.1[0m" 400 -
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:33] "POST /reset HTTP/1.1" 200 -
+INFO:__main__:Added new user: {'id': 715643, 'name': 'User name 849535'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:33] "[35m[1mPOST /users?description=Create:+User+2&id=2.0 HTTP/1.1[0m" 201 -
+INFO:__main__:Added new book: {'id': 216586, 'title': 'Book title 264028'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:33] "[35m[1mPOST /books?description=Create:+Book+3&id=3.0 HTTP/1.1[0m" 201 -
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:33] "[31m[1mPOST /loans?description=Create:+Loan+2/3+number+1&loanNumber=1.0&userId=2.0&bookId=3.0 HTTP/1.1[0m" 400 -
+INFO:__main__:Added new book: {'id': 117584, 'title': 'Book title 471647'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:33] "[35m[1mPOST /books?description=Create:+Book+4&id=4.0 HTTP/1.1[0m" 201 -
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:20:58] "POST /reset HTTP/1.1" 200 -
+INFO:__main__:Added new user: {'id': 860308, 'name': ' User name 850767'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:21:01] "[35m[1mPOST /users?description=Create:+User+1&id=1.0 HTTP/1.1[0m" 201 -
+INFO:__main__:Added new book: {'id': 653509, 'title': ' Book title 156645'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:21:01] "[35m[1mPOST /books?description=Create:+Book+2&id=2.0 HTTP/1.1[0m" 201 -
+INFO:__main__:Added new book: {'id': 244138, 'title': ' Book title 672892'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:21:02] "[35m[1mPOST /books?description=Create:+Book+4&id=4.0 HTTP/1.1[0m" 201 -
+INFO:__main__:Added new book: {'id': 682728, 'title': 'Book title 64397'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:21:02] "[35m[1mPOST /books?description=Create:+Book+5&id=5.0 HTTP/1.1[0m" 201 -
+INFO:__main__:Added new book: {'id': 764829, 'title': 'Book title 240793'}
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:21:02] "[35m[1mPOST /books?description=Create:+Book+6&id=6.0 HTTP/1.1[0m" 201 -
+INFO:werkzeug:127.0.0.1 - - [26/Oct/2026 12:21:03] "[31m[1mPOST /loans?description=Create:+Loan+1/2+number+2&loanNumber=2.0&userId=1.0&bookId=2.0 HTTP/1.1[0m" 400 -

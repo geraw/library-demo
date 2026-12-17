@@ -1,0 +1,8738 @@
+{
+  "pool_0": {
+    "num_ensembles_tested": 5,
+    "num_distinct_trace_slots_touched": 9,
+    "trace_slots_touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "union_of_confirmed_DETECTED_faults_LOWER_BOUND": [
+      "B2",
+      "B3",
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "union_count_out_of_14_LOWER_BOUND": 6,
+    "best_single_tested_5trace_ensemble_detected_count_LOWER_BOUND": 5,
+    "faults_NOT_APPLICABLE_in_every_tested_ensemble_for_this_pool": [
+      "B4",
+      "B5",
+      "B6",
+      "C1",
+      "F2"
+    ],
+    "per_fault_raw_evidence": {
+      "B1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "B2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "B3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ]
+    }
+  },
+  "pool_1": {
+    "num_ensembles_tested": 3,
+    "num_distinct_trace_slots_touched": 7,
+    "trace_slots_touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8,
+      9
+    ],
+    "union_of_confirmed_DETECTED_faults_LOWER_BOUND": [
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "union_count_out_of_14_LOWER_BOUND": 7,
+    "best_single_tested_5trace_ensemble_detected_count_LOWER_BOUND": 6,
+    "faults_NOT_APPLICABLE_in_every_tested_ensemble_for_this_pool": [
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "C1",
+      "F3"
+    ],
+    "per_fault_raw_evidence": {
+      "B1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "B2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ]
+    }
+  },
+  "pool_2": {
+    "num_ensembles_tested": 4,
+    "num_distinct_trace_slots_touched": 8,
+    "trace_slots_touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9
+    ],
+    "union_of_confirmed_DETECTED_faults_LOWER_BOUND": [
+      "B2",
+      "B3",
+      "F1",
+      "F6"
+    ],
+    "union_count_out_of_14_LOWER_BOUND": 4,
+    "best_single_tested_5trace_ensemble_detected_count_LOWER_BOUND": 4,
+    "faults_NOT_APPLICABLE_in_every_tested_ensemble_for_this_pool": [
+      "B4",
+      "B5",
+      "B6",
+      "C1",
+      "F2"
+    ],
+    "per_fault_raw_evidence": {
+      "B1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "B2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "B3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "B4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ]
+    }
+  },
+  "pool_3": {
+    "num_ensembles_tested": 4,
+    "num_distinct_trace_slots_touched": 8,
+    "trace_slots_touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "union_of_confirmed_DETECTED_faults_LOWER_BOUND": [
+      "B2",
+      "C3",
+      "F6"
+    ],
+    "union_count_out_of_14_LOWER_BOUND": 3,
+    "best_single_tested_5trace_ensemble_detected_count_LOWER_BOUND": 2,
+    "faults_NOT_APPLICABLE_in_every_tested_ensemble_for_this_pool": [
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "C1"
+    ],
+    "per_fault_raw_evidence": {
+      "B1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "B2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "REPLAY_ERROR",
+          "per_trace_inference": "NO_DETECTED_present_but_REPLAY_ERROR_somewhere_rest_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "REPLAY_ERROR",
+          "per_trace_inference": "NO_DETECTED_present_but_REPLAY_ERROR_somewhere_rest_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "REPLAY_ERROR",
+          "per_trace_inference": "NO_DETECTED_present_but_REPLAY_ERROR_somewhere_rest_unknown"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "REPLAY_ERROR",
+          "per_trace_inference": "NO_DETECTED_present_but_REPLAY_ERROR_somewhere_rest_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "REPLAY_ERROR",
+          "per_trace_inference": "NO_DETECTED_present_but_REPLAY_ERROR_somewhere_rest_unknown"
+        }
+      ],
+      "F4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "REPLAY_ERROR",
+          "per_trace_inference": "NO_DETECTED_present_but_REPLAY_ERROR_somewhere_rest_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "REPLAY_ERROR",
+          "per_trace_inference": "NO_DETECTED_present_but_REPLAY_ERROR_somewhere_rest_unknown"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "REPLAY_ERROR",
+          "per_trace_inference": "NO_DETECTED_present_but_REPLAY_ERROR_somewhere_rest_unknown"
+        }
+      ],
+      "F5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ]
+    }
+  },
+  "pool_4": {
+    "num_ensembles_tested": 4,
+    "num_distinct_trace_slots_touched": 8,
+    "trace_slots_touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9
+    ],
+    "union_of_confirmed_DETECTED_faults_LOWER_BOUND": [
+      "B3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "union_count_out_of_14_LOWER_BOUND": 4,
+    "best_single_tested_5trace_ensemble_detected_count_LOWER_BOUND": 4,
+    "faults_NOT_APPLICABLE_in_every_tested_ensemble_for_this_pool": [
+      "B2",
+      "B4",
+      "B5",
+      "B6",
+      "C1"
+    ],
+    "per_fault_raw_evidence": {
+      "B1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "B2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ]
+    }
+  },
+  "pool_5": {
+    "num_ensembles_tested": 7,
+    "num_distinct_trace_slots_touched": 9,
+    "trace_slots_touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "union_of_confirmed_DETECTED_faults_LOWER_BOUND": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "union_count_out_of_14_LOWER_BOUND": 6,
+    "best_single_tested_5trace_ensemble_detected_count_LOWER_BOUND": 6,
+    "faults_NOT_APPLICABLE_in_every_tested_ensemble_for_this_pool": [
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "C1",
+      "F2",
+      "F3"
+    ],
+    "per_fault_raw_evidence": {
+      "B1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "B2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ]
+    }
+  },
+  "pool_6": {
+    "num_ensembles_tested": 5,
+    "num_distinct_trace_slots_touched": 8,
+    "trace_slots_touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9
+    ],
+    "union_of_confirmed_DETECTED_faults_LOWER_BOUND": [
+      "C3",
+      "F1",
+      "F5"
+    ],
+    "union_count_out_of_14_LOWER_BOUND": 3,
+    "best_single_tested_5trace_ensemble_detected_count_LOWER_BOUND": 3,
+    "faults_NOT_APPLICABLE_in_every_tested_ensemble_for_this_pool": [
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "C1"
+    ],
+    "per_fault_raw_evidence": {
+      "B1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "B2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ]
+    }
+  },
+  "pool_7": {
+    "num_ensembles_tested": 5,
+    "num_distinct_trace_slots_touched": 9,
+    "trace_slots_touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "union_of_confirmed_DETECTED_faults_LOWER_BOUND": [
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "union_count_out_of_14_LOWER_BOUND": 6,
+    "best_single_tested_5trace_ensemble_detected_count_LOWER_BOUND": 6,
+    "faults_NOT_APPLICABLE_in_every_tested_ensemble_for_this_pool": [
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "C1",
+      "F3"
+    ],
+    "per_fault_raw_evidence": {
+      "B1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "B2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ]
+    }
+  },
+  "pool_8": {
+    "num_ensembles_tested": 4,
+    "num_distinct_trace_slots_touched": 8,
+    "trace_slots_touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "union_of_confirmed_DETECTED_faults_LOWER_BOUND": [
+      "B2",
+      "B3",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "union_count_out_of_14_LOWER_BOUND": 7,
+    "best_single_tested_5trace_ensemble_detected_count_LOWER_BOUND": 7,
+    "faults_NOT_APPLICABLE_in_every_tested_ensemble_for_this_pool": [
+      "B4",
+      "B5",
+      "B6",
+      "C1",
+      "F2",
+      "F3"
+    ],
+    "per_fault_raw_evidence": {
+      "B1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "B2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ]
+    }
+  },
+  "pool_9": {
+    "num_ensembles_tested": 5,
+    "num_distinct_trace_slots_touched": 7,
+    "trace_slots_touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "union_of_confirmed_DETECTED_faults_LOWER_BOUND": [
+      "B2",
+      "B3",
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "union_count_out_of_14_LOWER_BOUND": 6,
+    "best_single_tested_5trace_ensemble_detected_count_LOWER_BOUND": 6,
+    "faults_NOT_APPLICABLE_in_every_tested_ensemble_for_this_pool": [
+      "B4",
+      "B5",
+      "B6",
+      "C1",
+      "F3"
+    ],
+    "per_fault_raw_evidence": {
+      "B1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "B2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "B4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ]
+    }
+  },
+  "pool_10": {
+    "num_ensembles_tested": 2,
+    "num_distinct_trace_slots_touched": 6,
+    "trace_slots_touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+    ],
+    "union_of_confirmed_DETECTED_faults_LOWER_BOUND": [
+      "B2",
+      "B3",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "union_count_out_of_14_LOWER_BOUND": 7,
+    "best_single_tested_5trace_ensemble_detected_count_LOWER_BOUND": 7,
+    "faults_NOT_APPLICABLE_in_every_tested_ensemble_for_this_pool": [
+      "B4",
+      "B5",
+      "B6",
+      "C1",
+      "F3"
+    ],
+    "per_fault_raw_evidence": {
+      "B1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "B2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "B3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "B4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ]
+    }
+  },
+  "pool_11": {
+    "num_ensembles_tested": 4,
+    "num_distinct_trace_slots_touched": 7,
+    "trace_slots_touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "union_of_confirmed_DETECTED_faults_LOWER_BOUND": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "union_count_out_of_14_LOWER_BOUND": 3,
+    "best_single_tested_5trace_ensemble_detected_count_LOWER_BOUND": 3,
+    "faults_NOT_APPLICABLE_in_every_tested_ensemble_for_this_pool": [
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "C1",
+      "F3"
+    ],
+    "per_fault_raw_evidence": {
+      "B1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "B2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "B6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "C3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F1": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F2": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        }
+      ],
+      "F3": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F4": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "NOT_APPLICABLE",
+          "per_trace_inference": "ALL_5_CONFIRMED_NOT_APPLICABLE"
+        }
+      ],
+      "F5": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "NOT_DETECTED",
+          "per_trace_inference": "ALL_5_IN_{NOT_DETECTED,NOT_APPLICABLE}_split_unknown"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ],
+      "F6": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "status": "DETECTED",
+          "per_trace_inference": "AT_LEAST_ONE_OF_5_DETECTED_unknown_which"
+        }
+      ]
+    }
+  }
+}

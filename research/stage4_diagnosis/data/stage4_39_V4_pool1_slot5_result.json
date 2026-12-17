@@ -1,0 +1,39 @@
+{
+  "entry_key": "V4_pool1_slot5",
+  "result": {
+    "num_traces": 1,
+    "fault_ids": [
+      "F3"
+    ],
+    "fault_detected": {
+      "F3": false
+    },
+    "fault_applicable_traces": {
+      "F3": []
+    },
+    "per_trace": [
+      {
+        "trace_index": 0,
+        "faults": {
+          "F3": {
+            "classification": "REPLAY_INCOMPLETE",
+            "healthy_infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK4",
+            "faulty_infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK4"
+          }
+        }
+      }
+    ],
+    "infra_errors": [
+      {
+        "fault": "F3",
+        "trace": 0,
+        "healthy_err": "UnmappedIdError: Unmapped placeholder referenced: BOOK4",
+        "faulty_err": "UnmappedIdError: Unmapped placeholder referenced: BOOK4"
+      }
+    ],
+    "elapsed_s": 2.86
+  },
+  "elapsed_s": 2.857616424560547,
+  "disk_free_gb_before": 21.191,
+  "disk_free_gb_after": 21.191
+}

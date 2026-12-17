@@ -1,0 +1,1871 @@
+{
+  "B4": [
+    {
+      "pool": "pool_0",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 1,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 4,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 0,
+      "checkpoint": 3,
+      "detail": [
+        "USER2",
+        "BOOK1",
+        "USER1",
+        "BOOK2"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 8,
+      "checkpoint": 3,
+      "detail": [
+        "USER1",
+        "BOOK3",
+        "USER2",
+        "BOOK4"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 9,
+      "checkpoint": 2,
+      "detail": [
+        "USER1",
+        "BOOK2",
+        "USER2",
+        "BOOK1"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 0,
+      "checkpoint": 4,
+      "detail": [
+        "USER4",
+        "BOOK1",
+        "USER3",
+        "BOOK2"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 9,
+      "checkpoint": 3,
+      "detail": [
+        "USER1",
+        "BOOK1",
+        "USER2",
+        "BOOK2"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 1,
+      "checkpoint": 2,
+      "detail": [
+        "USER1",
+        "BOOK1",
+        "USER4",
+        "BOOK4"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 9,
+      "checkpoint": 3,
+      "detail": [
+        "USER2",
+        "BOOK1",
+        "USER1",
+        "BOOK2"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 4,
+      "checkpoint": 3,
+      "detail": [
+        "USER1",
+        "BOOK3",
+        "USER2",
+        "BOOK4"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 3,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 5,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 9,
+      "checkpoint": 3,
+      "detail": [
+        "USER2",
+        "BOOK2",
+        "USER3",
+        "BOOK4"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 1,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 3,
+      "checkpoint": 4,
+      "detail": [
+        "USER1",
+        "BOOK3",
+        "USER3",
+        "BOOK2"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 6,
+      "checkpoint": 3,
+      "detail": [
+        "USER3",
+        "BOOK4",
+        "USER4",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 7,
+      "checkpoint": 4,
+      "detail": [
+        "USER2",
+        "BOOK4",
+        "USER1",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 9,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 3,
+      "checkpoint": 2,
+      "detail": [
+        "USER3",
+        "BOOK3",
+        "USER4",
+        "BOOK4"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 6,
+      "checkpoint": 2,
+      "detail": [
+        "USER4",
+        "BOOK2",
+        "USER2",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 7,
+      "checkpoint": 2,
+      "detail": [
+        "USER4",
+        "BOOK1",
+        "USER3",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 2,
+      "checkpoint": 3,
+      "detail": [
+        "USER2",
+        "BOOK1",
+        "USER1",
+        "BOOK2"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 5,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 7,
+      "checkpoint": 2,
+      "detail": [
+        "USER4",
+        "BOOK2",
+        "USER3",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 8,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 0,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    }
+  ],
+  "B5": [
+    {
+      "pool": "pool_0",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 1,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 4,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_0",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 0,
+      "checkpoint": 2,
+      "detail": [
+        "USER1",
+        "BOOK2",
+        "USER2",
+        "BOOK1"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 8,
+      "checkpoint": 2,
+      "detail": [
+        "USER1",
+        "BOOK4",
+        "USER2",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_1",
+      "slot": 9,
+      "checkpoint": 2,
+      "detail": [
+        "USER1",
+        "BOOK2",
+        "USER2",
+        "BOOK1"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_2",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 0,
+      "checkpoint": 3,
+      "detail": [
+        "USER4",
+        "BOOK1",
+        "USER3",
+        "BOOK2"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_3",
+      "slot": 9,
+      "checkpoint": 3,
+      "detail": [
+        "USER1",
+        "BOOK1",
+        "USER2",
+        "BOOK2"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 1,
+      "checkpoint": 3,
+      "detail": [
+        "USER1",
+        "BOOK1",
+        "USER4",
+        "BOOK4"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 8,
+      "checkpoint": 3,
+      "detail": [
+        "USER4",
+        "BOOK1",
+        "USER3",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_4",
+      "slot": 9,
+      "checkpoint": 2,
+      "detail": [
+        "USER1",
+        "BOOK2",
+        "USER2",
+        "BOOK1"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 4,
+      "checkpoint": 2,
+      "detail": [
+        "USER1",
+        "BOOK3",
+        "USER2",
+        "BOOK4"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_5",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 3,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 5,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_6",
+      "slot": 9,
+      "checkpoint": 2,
+      "detail": [
+        "USER1",
+        "BOOK2",
+        "USER3",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 0,
+      "checkpoint": 3,
+      "detail": [
+        "USER4",
+        "BOOK1",
+        "USER3",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 1,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 3,
+      "checkpoint": 3,
+      "detail": [
+        "USER1",
+        "BOOK3",
+        "USER3",
+        "BOOK2"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 6,
+      "checkpoint": 2,
+      "detail": [
+        "USER1",
+        "BOOK1",
+        "USER2",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 7,
+      "checkpoint": 3,
+      "detail": [
+        "USER2",
+        "BOOK2",
+        "USER1",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_7",
+      "slot": 9,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_8",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 3,
+      "checkpoint": 3,
+      "detail": [
+        "USER3",
+        "BOOK3",
+        "USER4",
+        "BOOK4"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_pairs"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 6,
+      "checkpoint": 3,
+      "detail": [
+        "USER4",
+        "BOOK2",
+        "USER2",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 7,
+      "checkpoint": 3,
+      "detail": [
+        "USER2",
+        "BOOK2",
+        "USER4",
+        "BOOK1"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_9",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 0,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 1,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 2,
+      "checkpoint": 2,
+      "detail": [
+        "USER1",
+        "BOOK2",
+        "USER2",
+        "BOOK1"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 5,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 7,
+      "checkpoint": 2,
+      "detail": [
+        "USER3",
+        "BOOK2",
+        "USER4",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 8,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_10",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 0,
+      "checkpoint": 0,
+      "detail": null,
+      "sub": "no_loans"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 1,
+      "checkpoint": 2,
+      "detail": [
+        "USER2",
+        "BOOK2",
+        "USER3",
+        "BOOK3"
+      ],
+      "sub": "ok"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 2,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 3,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 4,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 5,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 6,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 7,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 8,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    },
+    {
+      "pool": "pool_11",
+      "slot": 9,
+      "checkpoint": 1,
+      "detail": null,
+      "sub": "no_cross"
+    }
+  ]
+}

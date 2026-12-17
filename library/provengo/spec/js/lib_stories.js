@@ -479,6 +479,28 @@ function hasUserLoanPlusHoldDifferentBooks(userIdValue) {
   return false;
 }
 
+// One user with two or more active holds spanning different books at once. Only reachable via a
+// new Hold (unlike the pair above, a Loan event cannot change a user's hold-side book count).
+ctx.bthread("markUserWithMultipleActiveHoldsDifferentBooks", "Hold.All", function (hold) {
+  if (hasUserMultipleActiveHoldsDifferentBooks(hold.userid)) {
+    markStateFeatureOnce("USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS");
+  }
+});
+
+function hasUserMultipleActiveHoldsDifferentBooks(userIdValue) {
+  var holds = ctx.runQuery('Hold.All');
+  var distinctBookIds = [];
+  for (var i = 0; i < holds.length; i++) {
+    if (!sameId(holds[i].userid, userIdValue)) continue;
+    var alreadyCounted = false;
+    for (var j = 0; j < distinctBookIds.length; j++) {
+      if (sameId(distinctBookIds[j], holds[i].bookid)) { alreadyCounted = true; break; }
+    }
+    if (!alreadyCounted) distinctBookIds.push(holds[i].bookid);
+  }
+  return distinctBookIds.length >= 2;
+}
+
 // =========================================================================
 // The interface layer contract
 // =========================================================================

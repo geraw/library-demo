@@ -1,0 +1,850 @@
+{
+  "cache_stats_self_reported": {
+    "total_valid_entries": 131,
+    "compatible_with_current_14fault_pipeline": 53,
+    "incompatible_legacy_entries": 78,
+    "invalid_entries_excluded": 14,
+    "hits_this_session": 0,
+    "misses_this_session": 0,
+    "hit_miss_log_length": 0
+  },
+  "summary_by_tier": {
+    "TIER3_phase6_10fault_legacy": 78,
+    "TIER2_legacy_v4_tag_pre_evidence2": 53
+  },
+  "summary_by_tier_and_shape": {
+    "TIER3_phase6_10fault_legacy|fault_evidence=False;trace_counts=False;diag=False": 78,
+    "TIER2_legacy_v4_tag_pre_evidence2|fault_evidence=False;trace_counts=False;diag=False": 53
+  },
+  "pool_ids_seen_by_tier": {
+    "TIER3_phase6_10fault_legacy": [
+      "p4_pool_0",
+      "p4_pool_1",
+      "p4_pool_2",
+      "p4_pool_3",
+      "p4_pool_4",
+      "p4_pool_5",
+      "p4_pool_6",
+      "p4_pool_7",
+      "p4_pool_8",
+      "p4_pool_9",
+      "v4_pool_0",
+      "v4_pool_1",
+      "v4_pool_2",
+      "v5_pool_0",
+      "v5_pool_1",
+      "v5_pool_2",
+      "v5_pool_3",
+      "v5_pool_4",
+      "v5_pool_5",
+      "v5_pool_6",
+      "v5_pool_7"
+    ],
+    "TIER2_legacy_v4_tag_pre_evidence2": [
+      "pool_0",
+      "pool_0_fresh_stage15_seed913171",
+      "pool_1",
+      "pool_10",
+      "pool_11",
+      "pool_2",
+      "pool_3",
+      "pool_4",
+      "pool_5",
+      "pool_6",
+      "pool_7",
+      "pool_8",
+      "pool_9"
+    ]
+  },
+  "raw_preflight_records": [
+    {
+      "file": "09f5359b40079a52bcc58fbdb2f3edcd509571fe2a72405d7dd3bbfa602c441a.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_evidence_2",
+      "tier": "TIER1_current_evaluator_version_exact_match",
+      "pool_id": "stage1_6_13_natural_pool_11",
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": true
+    },
+    {
+      "file": "0b53e0c38c1d3fab43db7c96190119ee19464e6852cb4b825926430bbe3f7b27.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_7_fresh_stage15_seed913171",
+      "indices": [
+        1,
+        3,
+        7,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "1c2b1affc4d49a0f0367c4760582e7f56129f60429ab44ac8b791498434c9741.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_evidence_2",
+      "tier": "TIER1_current_evaluator_version_exact_match",
+      "pool_id": "stage2_9_batch_03_d120",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": true
+    },
+    {
+      "file": "1c2d07fa0ac552445af005135e164333ec02b5a9c86bb842085730201089c978.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_evidence_2",
+      "tier": "TIER1_current_evaluator_version_exact_match",
+      "pool_id": "stage1_6_13_natural_pool_01",
+      "indices": [
+        0,
+        5,
+        6,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": true
+    },
+    {
+      "file": "30146668966d92a03eab642cd4a8826ea2428e3800b9bf3e943944b24b775d7e.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_7_fresh_stage15_seed913171",
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "3943a90f0ce1eab2a942bd608598ace563269acacbbc1c5bc68962fd0b62d88e.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_evidence_2",
+      "tier": "TIER1_current_evaluator_version_exact_match",
+      "pool_id": "stage3_0_batch_06_d120",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": true
+    },
+    {
+      "file": "3b8d60d5f98ce0d7bbb68fad8638498eb2af9cbfd5a96f21f199efe5e5557ef5.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_03",
+      "indices": [
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "3da5f5b2ae6b191222a2193d55fe06dc853688f9078233db2298dc27d034c734.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_11",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "3e76a1f8a134387df3d56ac6411355ef8360f114eb01d5ec51c4f4cf7b2d6e6d.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_11",
+      "indices": [
+        0,
+        1,
+        2,
+        5,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "3ede7e3740ea62b60f43968f779dc1a95efa99df6b7af859f8fb6d5f5abe5fbb.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_4_fresh_stage15_seed913171",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "432316d7fba095e9b111f9d795734d556bb530a3a10f239bb66da7a235c4d885.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_evidence_2",
+      "tier": "TIER1_current_evaluator_version_exact_match",
+      "pool_id": "stage1_6_13_natural_pool_08",
+      "indices": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": true
+    },
+    {
+      "file": "43301f19c90ddbfe3aa6e3c45f53a9decb76e9a4215ef899009b4f5de81e5447.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_2_fresh_stage15_seed913171",
+      "indices": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "474513d86be0c062d74552ad6afd817336aa3ba076fc14279f9daed5631c82ea.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_1_fresh_stage15_seed913171",
+      "indices": [
+        0,
+        3,
+        4,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "4bec0033c7581c9b5a3302741dd89880ef12a9d2e884f70b85182ca50f143251.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_03",
+      "indices": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "5740245c972ff17c0584fbe776883c0efae56e0d58ad242fe2e4cf778deaacdd.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_1_fresh_stage15_seed913171",
+      "indices": [
+        0,
+        3,
+        6,
+        7,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "5a79b77338c2b1a18dae1857c86bfca3fec066399552c3a0974cfa407f5c4234.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_evidence_2",
+      "tier": "TIER1_current_evaluator_version_exact_match",
+      "pool_id": "stage1_6_13_natural_pool_08",
+      "indices": [
+        0,
+        1,
+        4,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": true
+    },
+    {
+      "file": "5d1fb6e51af5d545647ef687ad6904944f28b6e237701a5bb93071fde563b316.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_01",
+      "indices": [
+        0,
+        1,
+        3,
+        7,
+        8
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "5d7f1dccdd6702553e4ed004339b8fcca11862ee4d846a77496457e7a33bdba6.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_01",
+      "indices": [
+        0,
+        2,
+        3,
+        5,
+        6
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "63c059ce0fd4f79bf60cfe7c3f80fa02d78e3299729b83e56322cbeacb1e4322.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_3_fresh_stage15_seed913171",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "6829be8ea16533a0068e39ef4ae4bda082a3646b2a0ba4af8888c8ccf9c61f92.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_evidence_2",
+      "tier": "TIER1_current_evaluator_version_exact_match",
+      "pool_id": "stage1_6_13_natural_pool_07",
+      "indices": [
+        1,
+        4,
+        6,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": true
+    },
+    {
+      "file": "6fc0f10d35dfcc41b77b58ad2e9a2fe20eebb0283dc14560644fdfbfd7b3abef.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_07",
+      "indices": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "710605e6e352b2ec1324ea1368e2e45e7b9d6c891ed90f27028aecdc7a010859.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_08",
+      "indices": [
+        0,
+        2,
+        4,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "748f491908ffd4799aa25f0a710c0e41cb3900486e71c0590c2e8d405dd92b84.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_3_fresh_stage15_seed913171",
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "76117807ef30d8b76eee790e503c26a96f30e34afc390470df1c4f7f50b34109.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_0_fresh_stage15_seed913171",
+      "indices": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "7ef75864b2ddb900f71a433796f59f874bdf8de2c281d91f7a7c53b51ff33b57.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_04",
+      "indices": [
+        0,
+        1,
+        3,
+        7,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "8192636c984191ee00d060d673b10b06c122780d018952884824a9b7ccd80fc1.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_01",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "843421303bafa6c731b0e4a970bc059195c9075596bcc98e60548fb98d3097e8.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_03",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "869c4616bb21d7480664e2dcf215996e463273df60bf757c4db4bb19c12337a4.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_03",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "89df4aa86945624c4131cf2c4b8ba3b18af35365639d09fbb915bfb9714f0960.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_08",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "92f42ea02b00e38e83bb3a081b9a3bad568aa24e0a4203759bd5376fabcbc32d.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_11",
+      "indices": [
+        0,
+        1,
+        2,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "93475c6c8849a13d6a61af67bab6871e724d17afda31a9bf07d196d1b82686be.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_08",
+      "indices": [
+        0,
+        2,
+        4,
+        5,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "940595b7aecd99615eba21c5a3a3a109aea977f58b0f7b4d2245f83488c96874.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_01",
+      "indices": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "9c1c878851a795a75d9fd0e8e76d8ed23e3620fcba14370fe8f7fb6bb58c2b03.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_01",
+      "indices": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "9f5c039c901300b268cdf1a8cb2c37acc6948857c8b4e63db70c0fe6c02740a0.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_evidence_2",
+      "tier": "TIER1_current_evaluator_version_exact_match",
+      "pool_id": "stage1_6_13_natural_pool_11",
+      "indices": [
+        1,
+        2,
+        3,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": true
+    },
+    {
+      "file": "aa38c97caabdd73c20c096eb7289a7eabe999951686b13d8372492a259ca3c92.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_evidence_2",
+      "tier": "TIER1_current_evaluator_version_exact_match",
+      "pool_id": "stage1_6_13_natural_pool_08",
+      "indices": [
+        0,
+        3,
+        4,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": true
+    },
+    {
+      "file": "ad49fe586f8ff09e6d37766948a4fb0fab85d4392e67095e16e7efceaed2f27c.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_03",
+      "indices": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "aeb6a42e8b44b80c7a5e479b18bc615bf94a4743f8551f20c1373381f02dd95a.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_2_fresh_stage15_seed913171",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "b1f3ccd8e678e52ec5a4a54230aa8d221e13bed22a6c24f168d0bfb2cb30ee1b.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_0_fresh_stage15_seed913171",
+      "indices": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "b3dd6ba44585c1d568c1317b19f7cf12bfbe3e757511a756364294716ce91f13.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_00",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        8
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "b3f11145715ebfd1013808456e6f5e9a1e83171031147211ee762b4e38c0670b.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_evidence_2",
+      "tier": "TIER1_current_evaluator_version_exact_match",
+      "pool_id": "stage3_0_batch_06_d120",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": true
+    },
+    {
+      "file": "beb77e53f2c5967afa032797c4ffb7dee0c8b9aa884b5afe570dfec1f51f119c.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_7_fresh_stage15_seed913171",
+      "indices": [
+        1,
+        2,
+        4,
+        7,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "c73ca7a4a529bb4d3ec1c335e03e17d1f6c5b33eb1d76fc0d82d07e5ef1901d6.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_08",
+      "indices": [
+        1,
+        2,
+        4,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "c86e6039fd81dce5b6e65a32baa1d275a67dbbd2ae53c87d20669bc8989b95dd.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_01",
+      "indices": [
+        0,
+        5,
+        6,
+        7,
+        8
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "dc138df004e802b89eef60a0d9132e222ad3aed76a6330fa32b2700140b5fcd0.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_2_fresh_stage15_seed913171",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "e61368a15c1739bd48900e8b89cd5ca31ec9db14ddfe810a31f4ed3efbd7891a.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_3_fresh_stage15_seed913171",
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "ebc5a183bc00ca92f416cb5f4e8b8f3af0f00d1c3989f66abe6cb9f7165bf8f3.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "pool_1_fresh_stage15_seed913171",
+      "indices": [
+        0,
+        3,
+        4,
+        7,
+        8
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    },
+    {
+      "file": "ec141660e68dcda1a7dfa3125b88581413a81fef4b7b00522eba0be524c07db2.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_evidence_2",
+      "tier": "TIER1_current_evaluator_version_exact_match",
+      "pool_id": "stage1_6_13_natural_pool_08",
+      "indices": [
+        0,
+        2,
+        4,
+        5,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": true
+    },
+    {
+      "file": "f50e1755ee00c7caed4def23c988cc3288e94a1b513a021a95a3172df63f1b74.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_evidence_2",
+      "tier": "TIER1_current_evaluator_version_exact_match",
+      "pool_id": "stage1_6_13_natural_pool_01",
+      "indices": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": true
+    },
+    {
+      "file": "f7a4fa0491c1e1f9cb7753b9eb3df45762bb2c18967187436579a71061fd256f.json",
+      "fault_inventory_version": "v4_14fault_plus_b3_preflight_1",
+      "tier": "TIER_UNKNOWN:v4_14fault_plus_b3_preflight_1",
+      "pool_id": "stage1_6_13_natural_pool_03",
+      "indices": [
+        0,
+        4,
+        6,
+        8,
+        9
+      ],
+      "has_fault_evidence": true,
+      "has_replay_diagnostics": false,
+      "passes_valid_result": false
+    }
+  ],
+  "EVALUATOR_VERSION_constant": "v4_14fault_plus_b3_evidence_2"
+}
