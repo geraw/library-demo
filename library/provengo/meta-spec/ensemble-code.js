@@ -3,10 +3,14 @@
 // ============================================================
 // G2 Ranking Function -- reference implementation
 // ============================================================
-// Ranks a candidate ensemble (a set of generated test traces) by how much it exercises this
-// system's real bugs, via two combined signals: Business Coverage (does the ensemble reach the
-// business-rule states/sequences most correlated with real faults?) and CTD Parameter Coverage
-// (does it submit a broad spread of input-value combinations to each create/delete action?).
+// Ranks a candidate ensemble (a set of generated test traces) by a coverage-based proxy for its
+// fault-detection potential, via two combined signals: Business Coverage (does the ensemble reach
+// business-rule states/sequences that, in this system's own evaluation, correlated with where
+// real faults were found?) and CTD Parameter Coverage (does it submit a broad spread of
+// input-value combinations to each create/delete action?). G2 does not measure detected bugs
+// directly -- it measures structural and parameter coverage that was empirically associated with
+// fault detection in this system; on a new system it should be read the same way, as a proxy to
+// validate there, not a guarantee to assume.
 //
 // This file is organized to separate what is generic -- reusable, with no changes, against any
 // REST API built the same way (single-event-actions: one REST call per event, logical ids in
@@ -37,12 +41,15 @@
 // meaningful coverage signals with a weighted sum -- benefits from naming its weights, even when,
 // as here, there happen to be only two and they are equal.
 //
-// Library-specific choice: the validated values below (50/50) are this system's own result
-// (Stage 4.57 ablation -- see Section 7's evidence comment), not a generic default. A new system
-// starting this methodology over would need its own ablation to pick its own split.
+// Library-specific choice: the validated values below (50/50) are this system's own empirical
+// result (Stage 4.57 ablation -- see Section 7's evidence comment), not a derived or universally
+// optimal split.
 //
-// Adaptation requirement: re-run the equivalent ablation for the new system and set these two
-// constants to whatever split it finds, before trusting its own G2-equivalent score.
+// Adaptation requirement: when transferring this methodology to a new system, start from this
+// same 50/50 split as the initial transfer configuration -- it is a reasonable default, not a
+// value to re-derive before a first ranking function can run. Treat re-tuning the split (an
+// ablation over the new system's own ensembles) as a separate, later experiment, not a
+// prerequisite.
 
 var G2_BUSINESS_WEIGHT = 0.5;
 var G2_CTD_WEIGHT = 0.5;
@@ -62,24 +69,37 @@ function rankingFunction(ensemble) {
 // Section 2: REST Event Processing (GENERIC)
 // ============================================================
 // Purpose: turn a raw trace event into the handful of facts every detector in this file actually
-// needs -- its URL path, whether its request was expected to succeed, and (optionally) which
+// needs -- its URL path, whether its request was *expected* to succeed, and (optionally) which
 // kind of entity it addresses -- without each detector re-parsing the event itself.
 //
 // Inputs and outputs: each function takes a single trace event (or its .data) and returns a
 // plain value -- a path, a boolean, or an entity-type string -- or null/false on anything
 // unrecognized or malformed.
 //
-// General principle (fully reusable): this is boilerplate for any REST API whose events carry
-// `data.lib === "REST"`, `data.method`, `data.url`, and `data.expectedResponseCodes` -- the
-// "single-event-actions" convention documented in interfaces.library.js, where one Provengo
-// action sends exactly one REST request and records it as exactly one event. Any system built on
-// that same convention can use these functions completely unchanged.
+// General principle, under this harness's specific assumptions (reusable only where those
+// assumptions hold, not a universally applicable implementation): these functions are boilerplate
+// for any REST API whose events carry `data.lib === "REST"`, `data.method`, a `data.url` in
+// `scheme://host/path?query` form, and `data.expectedResponseCodes` -- the "single-event-actions"
+// convention documented in interfaces.library.js, where one Provengo action sends exactly one
+// REST request and records it as exactly one event. A new system's event schema must match this
+// shape (or be adapted to it) before these functions apply; it is one convention a REST test
+// harness could use, not the only possible one.
+//
+// Expected vs. observed (important for adaptation): restExpectsSuccess reads
+// data.expectedResponseCodes -- the outcome the test generator/oracle *declared* the request
+// should produce, decided when the trace was generated -- not the actual HTTP status code the SUT
+// returned at runtime. A negative test that deliberately provokes a 404 correctly has
+// restExpectsSuccess return false for it, even though the SUT "succeeded" at returning the
+// expected error. A new system whose event schema records only the observed response, with no
+// separate declared-expectation field, needs a different signal here (e.g. the observed status
+// itself, if negative tests are otherwise identifiable) -- the two are not interchangeable.
 //
 // Library-specific implementation: only restClassifyEntityType's actual entity names (/books,
 // /users, /holds, /loans) are Library's own. restPathOf and restExpectsSuccess have no
-// Library-specific content at all.
+// Library-specific content, but both still depend on the schema assumptions above.
 //
-// Adaptation requirement for a new REST API: keep restPathOf/restExpectsSuccess as-is; rewrite
+// Adaptation requirement for a new REST API: confirm the new system's events match the schema
+// assumptions above (or adapt restPathOf/restExpectsSuccess to its actual schema); rewrite
 // restClassifyEntityType's path substrings to the new system's own resource names (or generalize
 // it to read them from the new system's OpenAPI paths directly).
 //
@@ -128,11 +148,15 @@ function restClassifyEntityType(path) {
 // whether that state was ever reached anywhere in the trace. traceHasStateFeatureREST dispatches
 // by feature name via REST_STATE_DETECTORS.
 //
-// General principle (the reusable part): reconstruct which entities are "currently open" purely
+// General principle, under this harness's specific assumptions (reusable where they hold, not a
+// universally applicable implementation): reconstruct which entities are "currently open" purely
 // from REST events (POST opens, DELETE closes), and re-check the target condition after every
-// mutation. This REST-reconstruction approach generalizes to "did the system ever reach business
-// condition X" for any X expressible over currently-open entities, and needs only the
-// single-event-actions convention from Section 2 -- not a native instrumentation marker.
+// mutation. This generalizes to "did the system ever reach business condition X" for any X
+// expressible over currently-open entities, and needs only the single-event-actions convention
+// from Section 2 -- not a native instrumentation marker. It also assumes a POST-creates /
+// DELETE-closes lifecycle; a system that models state transitions via PUT/PATCH, soft-deletes, or
+// non-CRUD operations would need this reconstruction step itself adapted, not just its business
+// conditions swapped in.
 //
 // Library-specific implementation: STATE_FEATURES and restDetectState4/5/9 encode this system's
 // own business rules (what counts as a "Hold", a "Loan", "the same book" vs. "a different book",
@@ -141,10 +165,14 @@ function restClassifyEntityType(path) {
 // tests/bug_detection_eval/research/stage4_55_coverage_guided_ensemble_selection/data/
 // rest_state_parity_validation.json).
 //
-// Adaptation requirement for a new REST API: there is no shortcut here. A new system needs its
-// own fault-correlation study to even identify which business states are worth tracking, then its
-// own detector per state, written the same way (reconstruct open/closed entities from REST
-// events, check the condition after each mutation). STATE_FEATURES, restClassifyEntityType's
+// Adaptation requirement for a new REST API: derive candidate states directly from the new
+// system's own OpenAPI specification -- its entities, their relationships (ownership, mutual
+// exclusion, blocking), cardinality constraints, and operation dependencies (what must exist
+// before an action is valid, what an action invalidates) -- and from whatever business semantics
+// the spec or its documentation makes available. This is a specification-reading exercise; it
+// should not require, and should not wait on, knowledge of which faults were deliberately seeded
+// in the target system. Once candidate states are identified this way, write one detector per
+// state using the same reconstruct-and-recheck mechanism. STATE_FEATURES, restClassifyEntityType's
 // resource names, and restDetectState4/5/9 would all be rewritten from scratch.
 //
 // Native-marker note: traceHasStateFeature (below) is a second, independent way to observe the
@@ -322,12 +350,14 @@ function traceHasStateFeatureREST(trace, feature) {
 // Internally they build "interval" lists -- {entity id or pair, startIdx, endIdx} -- from the
 // trace's own POST (open) / DELETE (close) events, then reason about those intervals.
 //
-// General principle (reusable template): track open/close lifecycles for REST-created entities as
-// start/end index intervals, then look for a temporal pattern over those intervals -- a reusable
-// idiom for any REST API with create/delete semantics. motifOpenCountAt is generic interval
-// arithmetic; motifHoldIntervals/motifLoanIntervals are a reusable mechanism (open on POST, close
-// on DELETE, keyed by id or a composite field key) -- only the "Hold"/"Loan" type names and the
-// userId/bookId field names are Library's own.
+// General principle, under this harness's specific assumptions (reusable where they hold, not a
+// universally applicable implementation): track open/close lifecycles for REST-created entities
+// as start/end index intervals (again assuming a POST-creates / DELETE-closes lifecycle, as in
+// Section 3), then look for a temporal pattern over those intervals. motifOpenCountAt is generic
+// interval arithmetic once given any such intervals; motifHoldIntervals/motifLoanIntervals are a
+// reusable mechanism (open on POST, close on DELETE, keyed by id or a composite field key) under
+// that same lifecycle assumption -- only the "Hold"/"Loan" type names and the userId/bookId field
+// names are Library's own.
 //
 // Library-specific implementation: Motif B ("DEFERRED_EFFECT_ON_LAST_RELEASE") = a book blocked
 // by 2+ concurrent holds/loans, a request referencing it captured during the block, every
@@ -343,14 +373,19 @@ function traceHasStateFeatureREST(trace, feature) {
 //     motifHoldIntervals/motifLoanIntervals, a rejected request referencing the book still counts.
 //   - motifPairReuseCyclePresent (Motif C) sorts a pair's intervals by startIdx and returns true
 //     once an earlier interval was eventually released (`endIdx !== -1`) before a later one for
-//     the same pair -- it does not separately verify endIdx <= the later interval's startIdx.
-//     Real create/delete semantics make genuine overlap for the same pair effectively impossible,
-//     so this holds in intended use, but it is not independently enforced here.
+//     the same pair -- it does not separately verify endIdx <= the later interval's startIdx. In
+//     this system, real create/delete semantics make genuine overlap for the same pair unlikely
+//     in practice, so this has held up in validation here -- but that is a property observed in
+//     this system, not a general guarantee. A new system should NOT assume overlapping intervals
+//     for the same logical pair are impossible; if its semantics permit overlap, this check would
+//     need an explicit endIdx <= next-startIdx verification added before being trusted.
 //
-// Adaptation requirement for a new REST API: identify (via the new system's own fault-correlation
-// research) which temporal patterns are worth tracking, express each as intervals + a condition
-// over those intervals the same way, and rewrite the entity classification / field names
-// (currently Hold/Loan, userId/bookId) to the new system's own.
+// Adaptation requirement for a new REST API: derive candidate temporal patterns the same way as
+// Section 3's states -- from the new system's own OpenAPI specification, entity relationships,
+// operation dependencies, and available business semantics, without requiring knowledge of which
+// faults were seeded in the target system. Express each pattern as intervals plus a condition
+// over those intervals, and rewrite the entity classification / field names (currently Hold/Loan,
+// userId/bookId) to the new system's own.
 //
 // Rhino compatibility (ES5-only throughout this section -- no Object.assign, no let/const/arrow
 // functions, no Set/Map, no Array.from): Section 3's header comment explains why -- Object.assign
@@ -555,25 +590,39 @@ function traceHasMotif(trace, motifName) {
 // /ctdParameterCoverageBreakdown(ensemble) -> the same, broken down for inspection rather than
 // ranking.
 //
-// General principle (reusable): classify each create/delete request's submitted values into a
-// small set of equivalence classes (VALID, VALID_NONEXISTENT, DELETED, MISSING, NULL, WRONG_TYPE,
-// OUT_OF_RANGE/EMPTY), combine them per action into one "action:class1[,class2]" string, enumerate
-// which combinations the test generators can actually reach, and score coverage as the fraction
-// of that declared universe hit by the ensemble. This classify -> combine -> enumerate -> score
-// pipeline is the ENGINE below (classifyCtdIdValue/classifyCtdStringValue, ctdExtractFieldValue/
-// ctdExtractRawValues, ctdIdentifyAction, classifyCtdCombination, ctdParameterCoverage*) and needs
-// no changes for a new system; it is driven entirely by the CONFIG, declared first.
+// General principle (reusable, but under specific assumptions -- see caveat below): classify each
+// create/delete request's submitted values into a small set of equivalence classes (VALID,
+// VALID_NONEXISTENT, DELETED, MISSING, NULL, WRONG_TYPE, OUT_OF_RANGE/EMPTY), combine them per
+// action into one "action:class1[,class2]" string, enumerate which combinations the test
+// generators can actually reach, and score coverage as the fraction of that declared universe hit
+// by the ensemble. This classify -> combine -> enumerate -> score pipeline is the ENGINE below
+// (classifyCtdIdValue/classifyCtdStringValue, ctdExtractFieldValue/ctdExtractRawValues,
+// ctdIdentifyAction, classifyCtdCombination, ctdParameterCoverage*) and needs no changes as long as
+// the new system's own CONFIG (below) fits its actual schema; it is driven entirely by that CONFIG.
+//
+// Reusable-under-assumptions caveat: classifyCtdIdValue's VALID/VALID_NONEXISTENT split assumes
+// ids are integers with a reserved high range meaning "deliberately nonexistent"
+// (CTD_NONEXISTENT_ID_THRESHOLD) and that a Provengo RTV template string is also a valid id
+// (CTD_RTV_TEMPLATE_PATTERN); classifyCtdCombination's DELETED override assumes a deleted entity
+// is distinguishable only via error-description text, not via its own response code or field.
+// None of this is a universal REST convention -- it is specific to how this harness's own
+// generators construct ids and error messages. A new system may use UUIDs, soft-delete flags, or
+// distinct response codes for "deleted" vs. "never existed", any of which would need different
+// classifiers, not just different CTD_ACTION_SPEC values.
 //
 // Library-specific implementation (CONFIG): CTD_ACTION_ROUTES (verb+path -> action name),
 // CTD_ACTION_SPEC (per-action fields, their source and classifier, and the deleted-entity
 // description-text patterns), CTD_FEASIBLE_COMBINATIONS_BY_ACTION/CTD_UNIVERSE (the declared
 // 26-unit universe, enumerated from what this system's generators in interfaces.library.js can
 // actually produce -- not a full theoretical cross-product), and CTD_NONEXISTENT_ID_THRESHOLD/
-// CTD_RTV_TEMPLATE_PATTERN (this system's id/RTV conventions). See each declaration's own comment.
+// CTD_RTV_TEMPLATE_PATTERN (this system's id/RTV conventions, per the caveat above). See each
+// declaration's own comment.
 //
 // Adaptation requirement for a new REST API: rebuild every CONFIG item from the new system's own
-// OpenAPI spec and generator functions; the ENGINE needs no changes, as long as the new system's
-// events are also single-event-actions REST events (Section 2).
+// OpenAPI spec and generator functions, and confirm the ENGINE's id/string classification
+// assumptions above actually fit that system before reusing classifyCtdIdValue/
+// classifyCtdStringValue unchanged; the rest of the ENGINE needs no changes, as long as the new
+// system's events are also single-event-actions REST events (Section 2).
 
 // Numbers below this threshold are treated as real ids; at or above it, as ids known not to
 // exist (VALID_NONEXISTENT). Library-specific convention.
@@ -958,7 +1007,10 @@ function stateMotifLogScore(ensemble, signals) {
 // motif alone (Motif B alone: mean 13.00/14; Motif C alone: mean 11.67/14). A further attempt to
 // upweight Motif C's contribution (Stage 4.58) was started but left incomplete (partial
 // validation only, no comparison summary) and is therefore NOT implemented here -- this section
-// is the last fully completed, real-SUT-validated configuration.
+// is the last fully completed, real-SUT-validated configuration. This evidence is what justifies
+// treating G2's coverage score as a proxy for fault-detection potential in this system; it is not
+// itself a fault count, and how strongly that proxy relationship holds on a new system is an
+// empirical question to validate there, not an assumption to import along with the formula.
 //
 // "Best motif subset" in the function name refers to the Stage 4.56 finding that a third
 // candidate motif (relationship-chain) added no real discriminating signal and is correctly
