@@ -1,380 +1,55 @@
 // @provengo summon ctrl
 
 // ============================================================
-// Ranking Implementations
+// G2 Ranking Function -- reference implementation
 // ============================================================
-// G2 (Section 5 onward) is the sole active ranking implementation and the default Provengo entry
-// point (`rankingFunction`, below `restR50BestMotifSubsetRankingFunction`). The superseded R50 Log
-// ranking function (State Coverage + CTD, native-marker-only) was removed from this file -- see
-// MERGE_RECONCILIATION_REPORT.md / the Stage 4.60-4.61 session notes for what it was and why.
-// Its historical results and the scripts that produced them remain archived, unmodified, under
-// tests/advisor_ranking_comparison, tests/ranking_function_screening, tests/bug_detection_eval,
-// tests/ranking_eval_*, and tests/discrepancy_investigation -- those scripts call the removed
-// functions directly via their own vm-loaded sandbox and will no longer execute against this file;
-// they are kept as a historical record only, not as live/maintained code.
-
-// ============================================================
-// Section 1: Snapshot-State Feature List (G2's Business Coverage states)
-// ============================================================
-// Native Ctrl marker lookup - lib_stories.js (markStateFeatureOnce -> Ctrl.doMark) is the single
-// source of truth for when each state is reached; this file only reads the marker back out of
-// the trace.
-
-const STATE_FEATURES = [
-    "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
-    "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
-    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
-];
-
-/** Whether a trace carries the native Ctrl marker for the given feature name. */
-function traceHasStateFeature(trace, feature) {
-    for (var j = 0; j < trace.length; j++) {
-        var event = trace[j];
-        if (event && event.data && event.data.lib === "Ctrl" && event.data.verb === "marker" && event.data.value === feature) {
-            return true;
-        }
-    }
-    return false;
-}
-
-// ============================================================
-// Section 2: CTD Parameter Coverage — 26 units
-// ============================================================
-// Measures combinations of parameter equivalence classes submitted to create/delete actions,
-// rather than raw values, outcomes, or persistent state. Symmetry reduction treats user/book ids
-// by class rather than numeric identity, so renaming an id does not create a new combination.
+// Ranks a candidate ensemble (a set of generated test traces) by how much it exercises this
+// system's real bugs, via two combined signals: Business Coverage (does the ensemble reach the
+// business-rule states/sequences most correlated with real faults?) and CTD Parameter Coverage
+// (does it submit a broad spread of input-value combinations to each create/delete action?).
 //
-// Parameters are classified by type: string parameters (title/name) via classifyCtdStringValue,
-// id parameters (userId/bookId/id) via classifyCtdIdValue. Id classification distinguishes VALID
-// (a reference to an existing entity) from VALID_NONEXISTENT (a well-formed reference to an
-// entity that was never created).
+// This file is organized to separate what is generic -- reusable, with no changes, against any
+// REST API built the same way (single-event-actions: one REST call per event, logical ids in
+// data.parameters, HTTP verb+URL path identify the action) -- from what is specific to this
+// Library system and would need to be rebuilt from a new system's own OpenAPI spec and business
+// rules. Each major section says explicitly which it is, and what adapting it to a new system
+// would require. The historical ranking function this file once also exposed (a superseded,
+// native-marker-only "R50 Log" design) was removed; see git history for what it was.
 //
-// Classification reads the submitted request body/URL directly rather than the SUT's response,
-// since a single response code cannot reveal whether multiple fields were simultaneously invalid.
-//
-// CTD_FEASIBLE_COMBINATIONS_BY_ACTION enumerates, per action, the combinations its test
-// generators can actually produce, rather than the full cross-product of classes - not every
-// combination is reachable.
-
-// Numbers below this threshold are treated as real ids; at or above it, as ids known not to
-// exist (VALID_NONEXISTENT).
-var CTD_NONEXISTENT_ID_THRESHOLD = 1000000;
-// RTV template referencing a created entity, e.g. "@{USER3}", "@{BOOK12}", "@{HOLD5}".
-var CTD_RTV_TEMPLATE_PATTERN = /^@\{[A-Z]+\d+\}$/;
-
-/**
- * Classifies a submitted id-typed value into MISSING/NULL/WRONG_TYPE/OUT_OF_RANGE/VALID/
- * VALID_NONEXISTENT. See the section comment above for VALID vs VALID_NONEXISTENT.
- *
- * @param {*} raw
- * @returns {string}
- */
-function classifyCtdIdValue(raw) {
-    if (raw === undefined) return "MISSING";
-    if (raw === null) return "NULL";
-    if (typeof raw === "boolean") return "WRONG_TYPE";
-    if (typeof raw === "object") return "WRONG_TYPE"; // plain objects and arrays alike
-    if (typeof raw === "string") {
-        if (CTD_RTV_TEMPLATE_PATTERN.test(raw)) return "VALID";
-        if (/^-?\d+$/.test(raw)) {
-            const n = parseInt(raw, 10);
-            if (n <= 0) return "OUT_OF_RANGE";
-            return n >= CTD_NONEXISTENT_ID_THRESHOLD ? "VALID_NONEXISTENT" : "VALID";
-        }
-        return "WRONG_TYPE"; // non-numeric, non-template string, e.g. "bad-id"
-    }
-    if (typeof raw === "number") {
-        if (isNaN(raw)) return "WRONG_TYPE";
-        if (raw <= 0) return "OUT_OF_RANGE";
-        return raw >= CTD_NONEXISTENT_ID_THRESHOLD ? "VALID_NONEXISTENT" : "VALID";
-    }
-    return "WRONG_TYPE";
-}
-
-/**
- * Classifies a submitted string-typed value into MISSING/NULL/WRONG_TYPE/EMPTY/VALID. No
- * existing/nonexistent distinction - title/name aren't entity references.
- *
- * @param {*} raw
- * @returns {string}
- */
-function classifyCtdStringValue(raw) {
-    if (raw === undefined) return "MISSING";
-    if (raw === null) return "NULL";
-    if (typeof raw !== "string") return "WRONG_TYPE";
-    return raw === "" ? "EMPTY" : "VALID";
-}
-
-// Adapted to single-event-actions (see interfaces.library.js): action identity comes from HTTP
-// verb + URL path (data.model no longer exists), and every action's logical ids live in
-// data.parameters uniformly - title/name are the one exception, carried only in data.body.
-//
-// DELETED is new: a deleted entity's id is numerically identical to a currently-valid one (same
-// small logical id), so it cannot be told apart from VALID by value alone. The only signal is the
-// rejecting story's own data.parameters.description text ("... no longer exists" vs "... does not
-// exist") - written by the specific interface function called (tryTo*WithDeleted* vs
-// tryTo*WithNonexistent*) at construction time, not derived from the SUT's actual response. This
-// keeps classification an event-local, single-event decision (no cross-trace history needed) and
-// keeps classifying the submitted request's intent, not its outcome - same as every other class.
-
-// Library-specific: maps (HTTP verb, URL path shape) to an action name. No data.model to read
-// anymore, so this replaces the old model.name-prefix lookup entirely.
-var CTD_ACTION_ROUTES = [
-    { method: "POST", path: /^\/books$/, action: "createBook" },
-    { method: "POST", path: /^\/users$/, action: "createUser" },
-    { method: "POST", path: /^\/loans$/, action: "createLoan" },
-    { method: "POST", path: /^\/holds$/, action: "createHold" },
-    { method: "DELETE", path: /^\/books\/[^/]+$/, action: "deleteBook" },
-    { method: "DELETE", path: /^\/users\/[^/]+$/, action: "deleteUser" },
-    { method: "DELETE", path: /^\/holds\/[^/]+$/, action: "deleteHold" },
-    { method: "DELETE", path: /^\/loans\/[^/]+\/[^/]+$/, action: "deleteLoan" }
-];
-
-// Per-action factor spec: where to read each field's submitted value from, which generic
-// classifier applies, and (for id fields) the description pattern that means "this field
-// specifically refers to a deleted entity" - library-specific, since the wording is this
-// project's own. deleteLoan is "joint": its (userId, bookId) stand for one loan relationship, not
-// two independently-classifiable fields - confirmed from tryToDeleteNonexistingLoanAndExpectError/
-// tryToDeleteDeletedLoanAndExpectError, which always send both ids the same way (both plain, or
-// both RTV-resolved) - no generator produces "one side deleted, the other fine" for a loan delete.
-var CTD_ACTION_SPEC = {
-    createBook: { fields: [{ name: "title", source: "body", classifier: classifyCtdStringValue }] },
-    createUser: { fields: [{ name: "name", source: "body", classifier: classifyCtdStringValue }] },
-    createLoan: {
-        fields: [
-            { name: "userId", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the reader no longer exists/ },
-            { name: "bookId", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the book no longer exists/ }
-        ]
-    },
-    createHold: {
-        fields: [
-            { name: "userId", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the reader no longer exists/ },
-            { name: "bookId", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the book no longer exists/ }
-        ]
-    },
-    deleteBook: { fields: [{ name: "id", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the book no longer exists/ }] },
-    deleteUser: { fields: [{ name: "id", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the reader no longer exists/ }] },
-    deleteHold: { fields: [{ name: "id", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the hold no longer exists/ }] },
-    deleteLoan: { joint: true, deletedPattern: /the loan no longer exists/, nonexistentPattern: /the loan does not exist/ }
-};
-
-/**
- * Reads one field's raw submitted value per its spec entry's declared source: data.parameters
- * (every single-event action's logical ids, and description) or data.body (JSON-parsed - title/
- * name are not carried in parameters). Returns undefined if the event doesn't carry it.
- *
- * @param {Event} event
- * @param {{name:string, source:string}} fieldSpec
- * @returns {*}
- */
-function ctdExtractFieldValue(event, fieldSpec) {
-    const d = event && event.data;
-    if (!d) return undefined;
-    if (fieldSpec.source === "parameters") {
-        return d.parameters ? d.parameters[fieldSpec.name] : undefined;
-    }
-    if (typeof d.body !== "string") return undefined;
-    let parsed;
-    try { parsed = JSON.parse(d.body); } catch (e) { return undefined; }
-    return parsed && typeof parsed === "object" ? parsed[fieldSpec.name] : undefined;
-}
-
-/**
- * Reads the raw submitted value(s) for a (non-joint) action's fields off the event, in field
- * order. Returns null for a joint spec - those are classified directly from description text, not
- * via per-field raw values.
- *
- * @param {Event} event
- * @param {Object} spec One CTD_ACTION_SPEC entry.
- * @returns {Array<*>|null}
- */
-function ctdExtractRawValues(event, spec) {
-    const d = event && event.data;
-    if (!d || spec.joint) return null;
-    return spec.fields.map(function (f) { return ctdExtractFieldValue(event, f); });
-}
-
-/**
- * Identifies the action an event performs from its HTTP verb + URL path, per CTD_ACTION_ROUTES.
- * Returns null for anything else (reads, unrecognized routes, or malformed/missing method/url).
- *
- * @param {Event} event
- * @returns {string|null}
- */
-function ctdIdentifyAction(event) {
-    const d = event && event.data;
-    if (!d || typeof d.method !== "string" || typeof d.url !== "string") return null;
-    let path;
-    try { path = "/" + d.url.split("://")[1].split("/").slice(1).join("/").split("?")[0]; }
-    catch (e) { return null; }
-    // Indexed directly (not via an intermediate per-iteration const) - Rhino caches that
-    // intermediate binding's first value across the whole loop instead of re-reading it on every
-    // iteration, so every event would otherwise be tested only against CTD_ACTION_ROUTES[0].
-    for (let i = 0; i < CTD_ACTION_ROUTES.length; i++) {
-        if (d.method === CTD_ACTION_ROUTES[i].method && CTD_ACTION_ROUTES[i].path.test(path)) {
-            return CTD_ACTION_ROUTES[i].action;
-        }
-    }
-    return null;
-}
-
-/**
- * Classifies an event into an "action:class1[,class2]" CTD combination string, or null if it's
- * not a recognized create/delete action, isn't in CTD_ACTION_SPEC, or its value(s) can't be read.
- *
- * @param {Event} event
- * @returns {string|null}
- */
-function classifyCtdCombination(event) {
-    const action = ctdIdentifyAction(event);
-    if (!action) return null;
-    const spec = CTD_ACTION_SPEC[action];
-    if (!spec) return null;
-    const d = event.data;
-    const description = (d.parameters && typeof d.parameters.description === "string") ? d.parameters.description : "";
-
-    if (spec.joint) {
-        let cls = "VALID";
-        if (spec.deletedPattern.test(description)) cls = "DELETED";
-        else if (spec.nonexistentPattern.test(description)) cls = "VALID_NONEXISTENT";
-        return action + ":" + cls;
-    }
-
-    const raws = ctdExtractRawValues(event, spec);
-    if (raws === null) return null;
-
-    const classes = raws.map(function (v, i) {
-        const fieldSpec = spec.fields[i];
-        let cls = fieldSpec.classifier(v);
-        if (cls === "VALID" && fieldSpec.deletedPattern && fieldSpec.deletedPattern.test(description)) {
-            cls = "DELETED";
-        }
-        return cls;
-    });
-    return action + ":" + classes.join(",");
-}
-
-// The feasible-combination universe for each action, enumerated directly from the actual
-// generator functions in interfaces.library.js (tryTo*WithNonexistent*/tryTo*WithDeleted* pairs),
-// not a cross-product of theoretical classes - MISSING/NULL/WRONG_TYPE/OUT_OF_RANGE classes are
-// unreachable now that the fuzzing/variant layer is gone (classifyCtdIdValue/classifyCtdStringValue
-// still produce them if given such a value - no generator does, so they stay generic/unused).
-var CTD_FEASIBLE_COMBINATIONS_BY_ACTION = {
-    createBook: ["VALID"],
-    createUser: ["VALID"],
-    // (userId, bookId); DELETED,DELETED and DELETED,VALID_NONEXISTENT are not feasible - no
-    // generator (tryToCreateLoanWithDeletedUserAndBookAndExpectError etc.) produces them.
-    createLoan: [
-        "VALID,VALID", "VALID,VALID_NONEXISTENT", "VALID_NONEXISTENT,VALID", "VALID_NONEXISTENT,VALID_NONEXISTENT",
-        "DELETED,VALID", "VALID,DELETED"
-    ],
-    // (userId, bookId); structurally identical to createLoan.
-    createHold: [
-        "VALID,VALID", "VALID,VALID_NONEXISTENT", "VALID_NONEXISTENT,VALID", "VALID_NONEXISTENT,VALID_NONEXISTENT",
-        "DELETED,VALID", "VALID,DELETED"
-    ],
-    deleteBook: ["VALID", "VALID_NONEXISTENT", "DELETED"],
-    deleteUser: ["VALID", "VALID_NONEXISTENT", "DELETED"],
-    deleteHold: ["VALID", "VALID_NONEXISTENT", "DELETED"],
-    // Joint relationship class - see CTD_ACTION_SPEC.deleteLoan's comment.
-    deleteLoan: ["VALID", "VALID_NONEXISTENT", "DELETED"]
-};
-
-var CTD_UNIVERSE = (function () {
-    const units = [];
-    const actions = Object.keys(CTD_FEASIBLE_COMBINATIONS_BY_ACTION);
-    // Indexed directly (not via an intermediate per-iteration const) - Rhino does not give that
-    // intermediate binding a fresh value per outer-loop iteration when read by a nested loop,
-    // silently rebuilding the whole universe from only the first action's combos.
-    for (let i = 0; i < actions.length; i++) {
-        for (let j = 0; j < CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]].length; j++) {
-            units.push(actions[i] + ":" + CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]][j]);
-        }
-    }
-    return units;
-})();
-var CTD_UNIVERSE_SET = new Set(CTD_UNIVERSE);
-var CTD_UNIVERSE_SIZE = CTD_UNIVERSE.length; // 26
-
-/**
- * Distinct feasible CTD combinations hit (Set - repeats count once), plus any classified
- * combination OUTSIDE the declared universe - diagnostic only, never counted in the score. A
- * non-empty outsideUniverse would mean the enumeration is missing a generator case.
- *
- * @param {Event[][]} ensemble Test suite to be measured.
- * @returns {{hit: Set<string>, outsideUniverse: Set<string>}}
- */
-function ctdParameterCoverageDetails(ensemble) {
-    const hit = new Set();
-    const outsideUniverse = new Set();
-    // classification+recording is factored into its own function, called once per event, rather
-    // than using an intermediate `const combo = ...` declared directly in the loop body - Rhino
-    // does not give that kind of per-iteration binding a fresh value on every pass through a
-    // nested loop (same root cause as the CTD_UNIVERSE fix above), silently classifying every
-    // event in the ensemble as if it were the very first one.
-    function classifyAndRecord(event) {
-        var combo = classifyCtdCombination(event);
-        if (combo === null) return;
-        if (CTD_UNIVERSE_SET.has(combo)) hit.add(combo);
-        else outsideUniverse.add(combo);
-    }
-    for (let test of ensemble) for (let event of test) classifyAndRecord(event);
-    return { hit: hit, outsideUniverse: outsideUniverse };
-}
-
-/**
- * CTD Parameter Coverage, 0-100: fraction of the fixed 26-unit feasible-combination universe
- * attempted by this ensemble (accepted or rejected). Deterministic, monotonic, 0 for an empty
- * ensemble.
- *
- * @param {Event[][]} ensemble Test suite to be ranked.
- * @returns CTD Parameter coverage, 0-100.
- */
-function ctdParameterCoverageFunction(ensemble) {
-    return (ctdParameterCoverageDetails(ensemble).hit.size / CTD_UNIVERSE_SIZE) * 100;
-}
-
-/**
- * Reporting breakdown, NOT the ranking score itself - per-action hit/missing combination lists
- * plus outside-universe classifications. Not used by ctdParameterCoverageFunction; call
- * separately for inspection.
- *
- * @param {Event[][]} ensemble Test suite to be measured.
- * @returns {{unitsHit:number, universeSize:number, perAction:Object<string,{hit:string[],
- *   missing:string[], universeSize:number}>, outsideUniverse:string[]}}
- */
-function ctdParameterCoverageBreakdown(ensemble) {
-    const details = ctdParameterCoverageDetails(ensemble);
-    const actions = Object.keys(CTD_FEASIBLE_COMBINATIONS_BY_ACTION);
-    const perAction = {};
-    // Indexed directly (not via an intermediate per-iteration const) - same Rhino caching issue
-    // as ctdIdentifyAction above: an intermediate const bound to actions[i]/the combos array
-    // would keep its first value for the whole loop instead of being re-read per iteration.
-    for (let i = 0; i < actions.length; i++) {
-        const hitCombos = [];
-        const missingCombos = [];
-        for (let j = 0; j < CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]].length; j++) {
-            const unit = actions[i] + ":" + CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]][j];
-            (details.hit.has(unit) ? hitCombos : missingCombos).push(CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]][j]);
-        }
-        perAction[actions[i]] = { hit: hitCombos, missing: missingCombos, universeSize: CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]].length };
-    }
-    return {
-        unitsHit: details.hit.size,
-        universeSize: CTD_UNIVERSE_SIZE,
-        perAction: perAction,
-        outsideUniverse: Array.from(details.outsideUniverse)
-    };
-}
+// Sections:
+//   1. Ranking Configuration        -- the G2 recipe: what's combined, how much of each.
+//   2. REST Event Processing        -- GENERIC. Parsing/success-gating/action-identification.
+//   3. Snapshot States              -- LIBRARY-SPECIFIC. States 4, 5, 9.
+//   4. Temporal Motifs               -- LIBRARY-SPECIFIC. Motif B, Motif C.
+//   5. CTD Parameter Coverage       -- GENERIC ENGINE + LIBRARY-SPECIFIC CONFIG (clearly split).
+//   6. Logarithmic Aggregation      -- GENERIC.
+//   7. Final G2 Ranking Function    -- combines everything above.
 
 // ============================================================
-// Section 3: Ranking Entry Point
+// Section 1: Ranking Configuration
 // ============================================================
+// Purpose: name the two tunable weights G2 combines, so the formula in Section 7 reads as
+// "G2 = businessWeight*businessCoverage + ctdWeight*ctdCoverage" against named constants instead
+// of inline numbers, and so a future system can see at a glance what is actually configurable
+// here versus computed.
+//
+// General principle (reusable): any ranking function of this shape -- combine M independently-
+// meaningful coverage signals with a weighted sum -- benefits from naming its weights, even when,
+// as here, there happen to be only two and they are equal.
+//
+// Library-specific choice: the validated values below (50/50) are this system's own result
+// (Stage 4.57 ablation -- see Section 7's evidence comment), not a generic default. A new system
+// starting this methodology over would need its own ablation to pick its own split.
+//
+// Adaptation requirement: re-run the equivalent ablation for the new system and set these two
+// constants to whatever split it finds, before trusting its own G2-equivalent score.
+
+var G2_BUSINESS_WEIGHT = 0.5;
+var G2_CTD_WEIGHT = 0.5;
 
 /**
  * Ranking entry point (Provengo's implicit default when no --ranking-function is given).
- * Delegates to G2 (Section 6 below) -- the sole ranking implementation in this file. See this
- * file's header comment and Section 6 for the supporting evidence.
+ * Delegates to G2 (Section 7) -- the sole ranking implementation in this file.
  *
  * @param {Event[][]} ensemble Test suite to be ranked.
  * @returns {number} Combined G2 coverage, 0-100.
@@ -384,26 +59,32 @@ function rankingFunction(ensemble) {
 }
 
 // ============================================================
-// Section 4: REST-Based Snapshot State Reconstruction (States 4, 5, 9)
+// Section 2: REST Event Processing (GENERIC)
 // ============================================================
-// JS port of Stage 4.51's official_states_detector.py (read, not modified), validated at 100%
-// TP/FP/FN/TN parity against native Ctrl markers on the 50-trace Arm A natural corpus -- see
-// research/stage4_55_coverage_guided_ensemble_selection/data/rest_state_parity_validation.json.
-// Reuses the same STATE_FEATURES names declared in Section 1 -- these are the same three
-// business-rule states, just observed a different way: directly from the REST events in a
-// trace, by reconstructing hold/loan open/close lifecycles, rather than from a native Ctrl
-// marker. This exists so that hand-built or REST-only traces, which never carry a native marker
-// event, are not scored zero on State Coverage purely because of how they were produced -- and
-// is what G2 (Section 6) uses, so that all five of its signals (3 states + 2 motifs below) are
-// measured the same way.
+// Purpose: turn a raw trace event into the handful of facts every detector in this file actually
+// needs -- its URL path, whether its request was expected to succeed, and (optionally) which
+// kind of entity it addresses -- without each detector re-parsing the event itself.
 //
-// Each detector does ONE single forward pass over the trace, checking its condition immediately
-// after every successful Hold/Loan mutation -- mirroring a generator's yield-right-after-a-
-// mutation semantics WITHOUT ever materializing a timeline of cloned snapshots. An earlier
-// version that cloned a snapshot object per qualifying event (via Object.assign) was found to
-// make the real Provengo CLI (Rhino JS engine) hang indefinitely on a 117-event trace (killed
-// after 18+ minutes, versus ~6.5 minutes for the pre-clone version on the same input) -- this
-// inline-check form avoids per-event object cloning entirely and must be preserved as-is.
+// Inputs and outputs: each function takes a single trace event (or its .data) and returns a
+// plain value -- a path, a boolean, or an entity-type string -- or null/false on anything
+// unrecognized or malformed.
+//
+// General principle (fully reusable): this is boilerplate for any REST API whose events carry
+// `data.lib === "REST"`, `data.method`, `data.url`, and `data.expectedResponseCodes` -- the
+// "single-event-actions" convention documented in interfaces.library.js, where one Provengo
+// action sends exactly one REST request and records it as exactly one event. Any system built on
+// that same convention can use these functions completely unchanged.
+//
+// Library-specific implementation: only restClassifyEntityType's actual entity names (/books,
+// /users, /holds, /loans) are Library's own. restPathOf and restExpectsSuccess have no
+// Library-specific content at all.
+//
+// Adaptation requirement for a new REST API: keep restPathOf/restExpectsSuccess as-is; rewrite
+// restClassifyEntityType's path substrings to the new system's own resource names (or generalize
+// it to read them from the new system's OpenAPI paths directly).
+//
+// (Consolidated from two near-identical "rest"/"motif"-prefixed copies; confirmed no caller
+// outside this file referenced either name, so merging changed no behavior.)
 
 function restPathOf(event) {
     var url = event && event.data && event.data.url;
@@ -425,6 +106,7 @@ function restExpectsSuccess(data) {
     return true;
 }
 
+// Library-specific: hardcoded resource-name substrings. Adapt per OpenAPI spec (see above).
 function restClassifyEntityType(path) {
     if (!path) return null;
     if (path.indexOf("/books") !== -1) return "Book";
@@ -432,6 +114,69 @@ function restClassifyEntityType(path) {
     if (path.indexOf("/holds") !== -1) return "Hold";
     if (path.indexOf("/loans") !== -1) return "Loan";
     return null;
+}
+
+// ============================================================
+// Section 3: Snapshot States (LIBRARY-SPECIFIC) -- States 4, 5, 9
+// ============================================================
+// Purpose: detect whether a trace reaches one of three business-rule states known (from prior
+// fault-detection research) to correlate strongly with real bugs in this system -- each decidable
+// by looking at the system's state at a single point in time (hence "snapshot"), as opposed to
+// the temporal motifs in Section 4, which are statements about *sequences* of events.
+//
+// Inputs and outputs: each detector takes one trace (an array of events) and returns a boolean --
+// whether that state was ever reached anywhere in the trace. traceHasStateFeatureREST dispatches
+// by feature name via REST_STATE_DETECTORS.
+//
+// General principle (the reusable part): reconstruct which entities are "currently open" purely
+// from REST events (POST opens, DELETE closes), and re-check the target condition after every
+// mutation. This REST-reconstruction approach generalizes to "did the system ever reach business
+// condition X" for any X expressible over currently-open entities, and needs only the
+// single-event-actions convention from Section 2 -- not a native instrumentation marker.
+//
+// Library-specific implementation: STATE_FEATURES and restDetectState4/5/9 encode this system's
+// own business rules (what counts as a "Hold", a "Loan", "the same book" vs. "a different book",
+// and which combinations matter). Ported from Stage 4.51's Python detectors; validated at 100%
+// TP/FP/FN/TN parity against native Ctrl markers on a 50-trace corpus (library/provengo/meta-spec/
+// tests/bug_detection_eval/research/stage4_55_coverage_guided_ensemble_selection/data/
+// rest_state_parity_validation.json).
+//
+// Adaptation requirement for a new REST API: there is no shortcut here. A new system needs its
+// own fault-correlation study to even identify which business states are worth tracking, then its
+// own detector per state, written the same way (reconstruct open/closed entities from REST
+// events, check the condition after each mutation). STATE_FEATURES, restClassifyEntityType's
+// resource names, and restDetectState4/5/9 would all be rewritten from scratch.
+//
+// Native-marker note: traceHasStateFeature (below) is a second, independent way to observe the
+// same three states, via a native Ctrl.doMark marker lib_stories.js emits during generation,
+// rather than REST reconstruction. G2 (Section 7) uses only the REST-reconstructed version
+// (traceHasStateFeatureREST), so traces without a native marker event still score correctly.
+// traceHasStateFeature is kept for existing callers only and plays no role in G2.
+//
+// Rhino compatibility (must be preserved): each detector below does ONE single forward pass over
+// the trace, re-checking its condition immediately after every successful Hold/Loan mutation,
+// rather than building a timeline of cloned per-event snapshots. An earlier version that cloned a
+// snapshot object per qualifying event (via Object.assign) was found to make the real Provengo
+// CLI (Rhino JS engine) hang indefinitely on a 117-event trace (killed after 18+ minutes, versus
+// ~6.5 minutes for the pre-clone version on the same input) -- this inline-check form avoids
+// per-event object cloning entirely and must be preserved as-is, here and in Section 4.
+
+const STATE_FEATURES = [
+    "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+    "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+];
+
+/** Whether a trace carries the native Ctrl marker for the given feature name. See native-marker
+ *  note above -- not used by G2 itself, kept for existing callers only. */
+function traceHasStateFeature(trace, feature) {
+    for (var j = 0; j < trace.length; j++) {
+        var event = trace[j];
+        if (event && event.data && event.data.lib === "Ctrl" && event.data.verb === "marker" && event.data.value === feature) {
+            return true;
+        }
+    }
+    return false;
 }
 
 // State 4 -- BOOK_WITH_MULTIPLE_ACTIVE_HOLDS: some book has 2+ concurrently open holds.
@@ -555,11 +300,8 @@ var REST_STATE_DETECTORS = {
     "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": restDetectState9
 };
 
-/**
- * Whether a single trace reaches the given STATE_FEATURES state via the REST-reconstructed
- * observer. Used by G2 (Section 6) -- the Section 1 traceHasStateFeature (native-marker-only) is
- * untouched and still backs the superseded combinedCoverageFunctionV3 (R50 Log).
- */
+/** Whether a single trace reaches the given STATE_FEATURES state via the REST-reconstructed
+ *  observer. This is what G2 (Section 7) actually uses. */
 function traceHasStateFeatureREST(trace, feature) {
     var detector = REST_STATE_DETECTORS[feature];
     if (!detector) return false;
@@ -567,51 +309,53 @@ function traceHasStateFeatureREST(trace, feature) {
 }
 
 // ============================================================
-// Section 5: Temporal State Detection -- Motif B and Motif C
+// Section 4: Temporal Motifs (LIBRARY-SPECIFIC) -- Motif B, Motif C
 // ============================================================
-// JS ports of Stage 4.51's motif present() predicates (motifs/motif_b_deferred_effect.py,
-// motif_c_reuse_after_release.py -- read, not modified), each validated at 100% parity against
-// the Python originals on a 58-trace mixed population before being wired into any ranking
-// function. Unlike the Snapshot States in Section 5, these cannot be decided from any single
-// point in the trace -- they are statements about the *order* in which holds and loans on a
-// book, or on a (user, book) pair, open and close. A third candidate motif ("Motif A",
-// relationship-chain) was evaluated in research but found to be present in nearly every ensemble
-// regardless of selection pressure (Stage 4.56 Part 10 analysis) -- i.e. saturated and
-// non-discriminating on this population -- and is deliberately NOT implemented here; G2 uses
-// only Motif B and Motif C (the "best motif subset", Stage 4.57 Arm G2).
+// Purpose: detect two sequence-dependent conditions that a single-point-in-time check (Section 3)
+// cannot express, because they are statements about *order*: something closing fully and then
+// being acted on again, and something being released and then reused. Prior research found these
+// two the most fault-correlated of several candidate motifs (a third, "relationship-chain", was
+// evaluated and found saturated/non-discriminating -- Stage 4.56 Part 10 -- and is deliberately
+// not implemented here).
 //
-// ES5-only throughout (no Object.assign, no let/const/arrow functions, no Set/Map, no
-// Array.from) -- Section 5 above found that Object.assign made the real CLI's Rhino engine hang
-// for 18+ minutes on a 117-event trace; this code avoids every construct implicated in that.
-
-function motifPathOf(event) {
-    var url = event && event.data && event.data.url;
-    if (!url) return null;
-    try {
-        var afterScheme = url.split("://")[1] || url;
-        var afterHost = afterScheme.split("/").slice(1).join("/");
-        return "/" + afterHost.split("?")[0];
-    } catch (e) { return null; }
-}
-
-function motifExpectsSuccess(data) {
-    var codes = data && data.expectedResponseCodes;
-    if (!codes || typeof codes.length !== "number" || codes.length === 0) return false;
-    for (var i = 0; i < codes.length; i++) {
-        var c = codes[i];
-        if (typeof c !== "number" || c < 200 || c >= 300) return false;
-    }
-    return true;
-}
-
-function motifClassifyEntityType(path) {
-    if (!path) return null;
-    if (path.indexOf("/books") !== -1) return "Book";
-    if (path.indexOf("/users") !== -1) return "User";
-    if (path.indexOf("/holds") !== -1) return "Hold";
-    if (path.indexOf("/loans") !== -1) return "Loan";
-    return null;
-}
+// Inputs and outputs: motifBPresent/motifCPresent each take one trace and return a boolean.
+// Internally they build "interval" lists -- {entity id or pair, startIdx, endIdx} -- from the
+// trace's own POST (open) / DELETE (close) events, then reason about those intervals.
+//
+// General principle (reusable template): track open/close lifecycles for REST-created entities as
+// start/end index intervals, then look for a temporal pattern over those intervals -- a reusable
+// idiom for any REST API with create/delete semantics. motifOpenCountAt is generic interval
+// arithmetic; motifHoldIntervals/motifLoanIntervals are a reusable mechanism (open on POST, close
+// on DELETE, keyed by id or a composite field key) -- only the "Hold"/"Loan" type names and the
+// userId/bookId field names are Library's own.
+//
+// Library-specific implementation: Motif B ("DEFERRED_EFFECT_ON_LAST_RELEASE") = a book blocked
+// by 2+ concurrent holds/loans, a request referencing it captured during the block, every
+// blocking relationship released, then a later request referencing it observed strictly after
+// that release. Motif C ("REUSE_AFTER_RELEASE") = the identical (userId, bookId) pair released
+// and then reopened. Ported from Stage 4.51's Python predicates (motif_b_deferred_effect.py,
+// motif_c_reuse_after_release.py); validated at 100% parity against those originals on a 58-trace
+// mixed population.
+//
+// Known implementation details (accurate as of this restructuring; deliberately NOT changed):
+//   - motifBookReferencingEventIdxs (Motif B's "capture"/"final observation" check) does not call
+//     restExpectsSuccess -- unlike the success-gated interval-opening events in
+//     motifHoldIntervals/motifLoanIntervals, a rejected request referencing the book still counts.
+//   - motifPairReuseCyclePresent (Motif C) sorts a pair's intervals by startIdx and returns true
+//     once an earlier interval was eventually released (`endIdx !== -1`) before a later one for
+//     the same pair -- it does not separately verify endIdx <= the later interval's startIdx.
+//     Real create/delete semantics make genuine overlap for the same pair effectively impossible,
+//     so this holds in intended use, but it is not independently enforced here.
+//
+// Adaptation requirement for a new REST API: identify (via the new system's own fault-correlation
+// research) which temporal patterns are worth tracking, express each as intervals + a condition
+// over those intervals the same way, and rewrite the entity classification / field names
+// (currently Hold/Loan, userId/bookId) to the new system's own.
+//
+// Rhino compatibility (ES5-only throughout this section -- no Object.assign, no let/const/arrow
+// functions, no Set/Map, no Array.from): Section 3's header comment explains why -- Object.assign
+// per-event cloning made the real CLI's Rhino engine hang for 18+ minutes on a 117-event trace.
+// This section avoids every construct implicated in that and must be preserved as-is.
 
 /** All Hold intervals: {holdId, userId, bookId, startIdx, endIdx (-1 if never closed)}. */
 function motifHoldIntervals(trace) {
@@ -621,8 +365,8 @@ function motifHoldIntervals(trace) {
         var ev = trace[idx];
         var data = ev && ev.data;
         if (!data || data.lib !== "REST") continue;
-        if (motifClassifyEntityType(motifPathOf(ev)) !== "Hold") continue;
-        if (!motifExpectsSuccess(data)) continue;
+        if (restClassifyEntityType(restPathOf(ev)) !== "Hold") continue;
+        if (!restExpectsSuccess(data)) continue;
         var params = data.parameters || {};
         if (data.method === "POST") {
             var hid = params.id, hu = params.userId, hb = params.bookId;
@@ -649,8 +393,8 @@ function motifLoanIntervals(trace) {
         var ev = trace[idx];
         var data = ev && ev.data;
         if (!data || data.lib !== "REST") continue;
-        if (motifClassifyEntityType(motifPathOf(ev)) !== "Loan") continue;
-        if (!motifExpectsSuccess(data)) continue;
+        if (restClassifyEntityType(restPathOf(ev)) !== "Loan") continue;
+        if (!restExpectsSuccess(data)) continue;
         var params = data.parameters || {};
         if (data.method === "POST") {
             var lu = params.userId, lb = params.bookId;
@@ -672,6 +416,7 @@ function motifLoanIntervals(trace) {
     return intervals;
 }
 
+// Not success-gated -- see Section 4's "known implementation details" note above.
 function motifBookReferencingEventIdxs(trace, bookId) {
     var out = [];
     var bookIdStr = String(bookId);
@@ -684,6 +429,7 @@ function motifBookReferencingEventIdxs(trace, bookId) {
     return out;
 }
 
+/** How many of the given intervals are open at trace index idx. Fully generic interval math. */
 function motifOpenCountAt(intervals, idx, endDefault) {
     var count = 0;
     for (var i = 0; i < intervals.length; i++) {
@@ -694,13 +440,13 @@ function motifOpenCountAt(intervals, idx, endDefault) {
 }
 
 // Motif B -- DEFERRED_EFFECT_ON_LAST_RELEASE: a book is blocked by 2+ concurrent holds/loans at
-// once (a "multi-blocked window"); while blocked, some successful request referencing that book
-// is captured (gated by motifExpectsSuccess, so a rejected probe does not count); later, every
-// blocking relationship on that book is released (motifOpenCountAt(...) === 0 at the final
-// release); and finally, a request referencing the book is observed strictly after that last
-// release. All four conditions must hold on the same book for the motif to be present on a
-// trace. userId/bookId flow through unchanged (numeric or string) via String() coercion
-// throughout, so either representation is handled.
+// once (a "multi-blocked window"); while blocked, some request referencing that book is captured
+// (not success-gated here -- see Section 4's note above); later, every blocking relationship on
+// that book is released (motifOpenCountAt(...) === 0 at the final release); and finally, a
+// request referencing the book is observed strictly after that last release. All four conditions
+// must hold on the same book for the motif to be present on a trace. userId/bookId flow through
+// unchanged (numeric or string) via String() coercion throughout, so either representation is
+// handled.
 function motifBPresent(trace) {
     var holds = motifHoldIntervals(trace);
     var loans = motifLoanIntervals(trace);
@@ -763,7 +509,8 @@ function motifBPresent(trace) {
 // Motif C -- REUSE_AFTER_RELEASE: the SAME logical (userId, bookId) pair -- not merely the same
 // numeric entity id reused for an unrelated pair -- is released (hold or loan closed) and then a
 // later interval opens again for that identical pair. Loan and hold reuse are checked
-// independently and either is sufficient.
+// independently and either is sufficient. Does not separately verify end-before-next-start
+// ordering -- see Section 4's note above.
 function motifPairReuseCyclePresent(intervals) {
     var byPair = {};
     for (var i = 0; i < intervals.length; i++) {
@@ -798,42 +545,371 @@ function traceHasMotif(trace, motifName) {
 }
 
 // ============================================================
-// Section 6: G2 -- Final Combined Ranking Function (current production default)
+// Section 5: CTD Parameter Coverage (GENERIC ENGINE + LIBRARY-SPECIFIC CONFIG)
 // ============================================================
+// Purpose: measure how broad a spread of input-value *equivalence classes* (not raw values, not
+// outcomes, not persistent state) an ensemble submitted to each create/delete action -- a
+// combinatorial-testing coverage metric, independent of Business Coverage.
 //
-// Current production configuration ("G2"):
+// Inputs and outputs: ctdParameterCoverageFunction(ensemble) -> 0-100; ctdParameterCoverageDetails
+// /ctdParameterCoverageBreakdown(ensemble) -> the same, broken down for inspection rather than
+// ranking.
 //
-// Business Coverage (3 Snapshot States + Motif B + Motif C, equally weighted): 50%
-// CTD Parameter Coverage:                                                     50%
+// General principle (reusable): classify each create/delete request's submitted values into a
+// small set of equivalence classes (VALID, VALID_NONEXISTENT, DELETED, MISSING, NULL, WRONG_TYPE,
+// OUT_OF_RANGE/EMPTY), combine them per action into one "action:class1[,class2]" string, enumerate
+// which combinations the test generators can actually reach, and score coverage as the fraction
+// of that declared universe hit by the ensemble. This classify -> combine -> enumerate -> score
+// pipeline is the ENGINE below (classifyCtdIdValue/classifyCtdStringValue, ctdExtractFieldValue/
+// ctdExtractRawValues, ctdIdentifyAction, classifyCtdCombination, ctdParameterCoverage*) and needs
+// no changes for a new system; it is driven entirely by the CONFIG, declared first.
 //
-// Snapshot States: 4, 5, 9 (REST-reconstructed, Section 5)
-// Temporal States: Motif B, Motif C (REST-reconstructed, Section 5)
-// Equal signal weighting: 1/5 each
-// Signal aggregation: Logarithmic (same log(1+count)/log(1+|E|) damping as R50 Log)
-// CTD universe: 26 feasible combinations (Section 2, unchanged)
+// Library-specific implementation (CONFIG): CTD_ACTION_ROUTES (verb+path -> action name),
+// CTD_ACTION_SPEC (per-action fields, their source and classifier, and the deleted-entity
+// description-text patterns), CTD_FEASIBLE_COMBINATIONS_BY_ACTION/CTD_UNIVERSE (the declared
+// 26-unit universe, enumerated from what this system's generators in interfaces.library.js can
+// actually produce -- not a full theoretical cross-product), and CTD_NONEXISTENT_ID_THRESHOLD/
+// CTD_RTV_TEMPLATE_PATTERN (this system's id/RTV conventions). See each declaration's own comment.
 //
-// This is the active ranking function for
-// `provengo ensemble --ranking-function=restR50BestMotifSubsetRankingFunction`, and is also what
-// the default `rankingFunction()` entry point above now calls.
-//
-// Evidence (Stage 4.57 ablation, "armG2_mixed_bestmotifs_repl", 12 real-SUT-validated
-// ensembles): mean 13.25/14 known faults detected, median 13/14, stdev ~0.72, basic faults
-// B1-B6 detected in 12/12 ensembles. Beat REST-R50 alone (no motifs: mean 10.08/14) and either
-// motif alone (Motif B alone: mean 13.00/14; Motif C alone: mean 11.67/14). A further attempt to
-// upweight Motif C's contribution (Stage 4.58) was started but left incomplete (partial
-// validation only, no comparison summary) and is therefore NOT implemented here -- this section
-// is the last fully completed, real-SUT-validated configuration.
-// ============================================================
+// Adaptation requirement for a new REST API: rebuild every CONFIG item from the new system's own
+// OpenAPI spec and generator functions; the ENGINE needs no changes, as long as the new system's
+// events are also single-event-actions REST events (Section 2).
+
+// Numbers below this threshold are treated as real ids; at or above it, as ids known not to
+// exist (VALID_NONEXISTENT). Library-specific convention.
+var CTD_NONEXISTENT_ID_THRESHOLD = 1000000;
+// RTV template referencing a created entity, e.g. "@{USER3}", "@{BOOK12}", "@{HOLD5}". Provengo
+// RTV convention, not Library-specific, but a config knob nonetheless.
+var CTD_RTV_TEMPLATE_PATTERN = /^@\{[A-Z]+\d+\}$/;
+
+// Library-specific: maps (HTTP verb, URL path shape) to an action name.
+var CTD_ACTION_ROUTES = [
+    { method: "POST", path: /^\/books$/, action: "createBook" },
+    { method: "POST", path: /^\/users$/, action: "createUser" },
+    { method: "POST", path: /^\/loans$/, action: "createLoan" },
+    { method: "POST", path: /^\/holds$/, action: "createHold" },
+    { method: "DELETE", path: /^\/books\/[^/]+$/, action: "deleteBook" },
+    { method: "DELETE", path: /^\/users\/[^/]+$/, action: "deleteUser" },
+    { method: "DELETE", path: /^\/holds\/[^/]+$/, action: "deleteHold" },
+    { method: "DELETE", path: /^\/loans\/[^/]+\/[^/]+$/, action: "deleteLoan" }
+];
+
+// Library-specific: field names, sources, classifiers and deleted-detection patterns, per action.
+// deleteLoan is "joint": its (userId, bookId) stand for one loan relationship, not two
+// independently-classifiable fields - confirmed from tryToDeleteNonexistingLoanAndExpectError/
+// tryToDeleteDeletedLoanAndExpectError, which always send both ids the same way (both plain, or
+// both RTV-resolved) - no generator produces "one side deleted, the other fine" for a loan delete.
+var CTD_ACTION_SPEC = {
+    createBook: { fields: [{ name: "title", source: "body", classifier: classifyCtdStringValue }] },
+    createUser: { fields: [{ name: "name", source: "body", classifier: classifyCtdStringValue }] },
+    createLoan: {
+        fields: [
+            { name: "userId", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the reader no longer exists/ },
+            { name: "bookId", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the book no longer exists/ }
+        ]
+    },
+    createHold: {
+        fields: [
+            { name: "userId", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the reader no longer exists/ },
+            { name: "bookId", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the book no longer exists/ }
+        ]
+    },
+    deleteBook: { fields: [{ name: "id", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the book no longer exists/ }] },
+    deleteUser: { fields: [{ name: "id", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the reader no longer exists/ }] },
+    deleteHold: { fields: [{ name: "id", source: "parameters", classifier: classifyCtdIdValue, deletedPattern: /the hold no longer exists/ }] },
+    deleteLoan: { joint: true, deletedPattern: /the loan no longer exists/, nonexistentPattern: /the loan does not exist/ }
+};
+
+// Library-specific: enumerated directly from the actual generator functions in
+// interfaces.library.js (tryTo*WithNonexistent*/tryTo*WithDeleted* pairs), not a cross-product of
+// theoretical classes - MISSING/NULL/WRONG_TYPE/OUT_OF_RANGE classes are unreachable now that the
+// fuzzing/variant layer is gone (the classifiers below still produce them if given such a value -
+// no generator does, so they stay generic/unused).
+var CTD_FEASIBLE_COMBINATIONS_BY_ACTION = {
+    createBook: ["VALID"],
+    createUser: ["VALID"],
+    // (userId, bookId); DELETED,DELETED and DELETED,VALID_NONEXISTENT are not feasible - no
+    // generator (tryToCreateLoanWithDeletedUserAndBookAndExpectError etc.) produces them.
+    createLoan: [
+        "VALID,VALID", "VALID,VALID_NONEXISTENT", "VALID_NONEXISTENT,VALID", "VALID_NONEXISTENT,VALID_NONEXISTENT",
+        "DELETED,VALID", "VALID,DELETED"
+    ],
+    // (userId, bookId); structurally identical to createLoan.
+    createHold: [
+        "VALID,VALID", "VALID,VALID_NONEXISTENT", "VALID_NONEXISTENT,VALID", "VALID_NONEXISTENT,VALID_NONEXISTENT",
+        "DELETED,VALID", "VALID,DELETED"
+    ],
+    deleteBook: ["VALID", "VALID_NONEXISTENT", "DELETED"],
+    deleteUser: ["VALID", "VALID_NONEXISTENT", "DELETED"],
+    deleteHold: ["VALID", "VALID_NONEXISTENT", "DELETED"],
+    // Joint relationship class - see CTD_ACTION_SPEC.deleteLoan's comment.
+    deleteLoan: ["VALID", "VALID_NONEXISTENT", "DELETED"]
+};
 
 /**
- * Averages the per-signal log-damped trace-frequency g_i(E) equally across however many signals
- * are passed in. G2 below calls this with exactly 5 signals: the 3 Snapshot States (Section 5)
- * plus Motif B and Motif C (Section 5).
+ * Generic: classifies a submitted id-typed value into MISSING/NULL/WRONG_TYPE/OUT_OF_RANGE/
+ * VALID/VALID_NONEXISTENT, using only the two config constants above.
+ *
+ * @param {*} raw
+ * @returns {string}
+ */
+function classifyCtdIdValue(raw) {
+    if (raw === undefined) return "MISSING";
+    if (raw === null) return "NULL";
+    if (typeof raw === "boolean") return "WRONG_TYPE";
+    if (typeof raw === "object") return "WRONG_TYPE"; // plain objects and arrays alike
+    if (typeof raw === "string") {
+        if (CTD_RTV_TEMPLATE_PATTERN.test(raw)) return "VALID";
+        if (/^-?\d+$/.test(raw)) {
+            const n = parseInt(raw, 10);
+            if (n <= 0) return "OUT_OF_RANGE";
+            return n >= CTD_NONEXISTENT_ID_THRESHOLD ? "VALID_NONEXISTENT" : "VALID";
+        }
+        return "WRONG_TYPE"; // non-numeric, non-template string, e.g. "bad-id"
+    }
+    if (typeof raw === "number") {
+        if (isNaN(raw)) return "WRONG_TYPE";
+        if (raw <= 0) return "OUT_OF_RANGE";
+        return raw >= CTD_NONEXISTENT_ID_THRESHOLD ? "VALID_NONEXISTENT" : "VALID";
+    }
+    return "WRONG_TYPE";
+}
+
+/**
+ * Generic: classifies a submitted string-typed value into MISSING/NULL/WRONG_TYPE/EMPTY/VALID.
+ * No existing/nonexistent distinction - title/name aren't entity references.
+ *
+ * @param {*} raw
+ * @returns {string}
+ */
+function classifyCtdStringValue(raw) {
+    if (raw === undefined) return "MISSING";
+    if (raw === null) return "NULL";
+    if (typeof raw !== "string") return "WRONG_TYPE";
+    return raw === "" ? "EMPTY" : "VALID";
+}
+
+/**
+ * Generic: reads one field's raw submitted value per its spec entry's declared source:
+ * data.parameters (every single-event action's logical ids, and description) or data.body
+ * (JSON-parsed - title/name are not carried in parameters). Returns undefined if the event
+ * doesn't carry it.
+ *
+ * @param {Event} event
+ * @param {{name:string, source:string}} fieldSpec
+ * @returns {*}
+ */
+function ctdExtractFieldValue(event, fieldSpec) {
+    const d = event && event.data;
+    if (!d) return undefined;
+    if (fieldSpec.source === "parameters") {
+        return d.parameters ? d.parameters[fieldSpec.name] : undefined;
+    }
+    if (typeof d.body !== "string") return undefined;
+    let parsed;
+    try { parsed = JSON.parse(d.body); } catch (e) { return undefined; }
+    return parsed && typeof parsed === "object" ? parsed[fieldSpec.name] : undefined;
+}
+
+/**
+ * Generic: reads the raw submitted value(s) for a (non-joint) action's fields off the event, in
+ * field order. Returns null for a joint spec - those are classified directly from description
+ * text, not via per-field raw values.
+ *
+ * @param {Event} event
+ * @param {Object} spec One CTD_ACTION_SPEC entry.
+ * @returns {Array<*>|null}
+ */
+function ctdExtractRawValues(event, spec) {
+    const d = event && event.data;
+    if (!d || spec.joint) return null;
+    return spec.fields.map(function (f) { return ctdExtractFieldValue(event, f); });
+}
+
+/**
+ * Generic engine, library-specific config: identifies the action an event performs from its HTTP
+ * verb + URL path, per CTD_ACTION_ROUTES. Returns null for anything else (reads, unrecognized
+ * routes, or malformed/missing method/url).
+ *
+ * @param {Event} event
+ * @returns {string|null}
+ */
+function ctdIdentifyAction(event) {
+    const d = event && event.data;
+    if (!d || typeof d.method !== "string" || typeof d.url !== "string") return null;
+    let path;
+    try { path = "/" + d.url.split("://")[1].split("/").slice(1).join("/").split("?")[0]; }
+    catch (e) { return null; }
+    // Indexed directly (not via an intermediate per-iteration const) - Rhino caches that
+    // intermediate binding's first value across the whole loop instead of re-reading it on every
+    // iteration, so every event would otherwise be tested only against CTD_ACTION_ROUTES[0]. This
+    // is a Rhino compatibility constraint, not a Library-specific detail - preserve the direct
+    // indexing form in any reuse of this function.
+    for (let i = 0; i < CTD_ACTION_ROUTES.length; i++) {
+        if (d.method === CTD_ACTION_ROUTES[i].method && CTD_ACTION_ROUTES[i].path.test(path)) {
+            return CTD_ACTION_ROUTES[i].action;
+        }
+    }
+    return null;
+}
+
+/**
+ * Generic engine: classifies an event into an "action:class1[,class2]" CTD combination string, or
+ * null if it's not a recognized create/delete action, isn't in CTD_ACTION_SPEC, or its value(s)
+ * can't be read. DELETED is library-specific in origin (see CTD_ACTION_SPEC's deletedPattern
+ * comments) but the override mechanism itself -- description-text signals a class the raw value
+ * alone cannot distinguish -- is a reusable idea for any system with a similar "deleted looks like
+ * valid" ambiguity.
+ *
+ * @param {Event} event
+ * @returns {string|null}
+ */
+function classifyCtdCombination(event) {
+    const action = ctdIdentifyAction(event);
+    if (!action) return null;
+    const spec = CTD_ACTION_SPEC[action];
+    if (!spec) return null;
+    const d = event.data;
+    const description = (d.parameters && typeof d.parameters.description === "string") ? d.parameters.description : "";
+
+    if (spec.joint) {
+        let cls = "VALID";
+        if (spec.deletedPattern.test(description)) cls = "DELETED";
+        else if (spec.nonexistentPattern.test(description)) cls = "VALID_NONEXISTENT";
+        return action + ":" + cls;
+    }
+
+    const raws = ctdExtractRawValues(event, spec);
+    if (raws === null) return null;
+
+    const classes = raws.map(function (v, i) {
+        const fieldSpec = spec.fields[i];
+        let cls = fieldSpec.classifier(v);
+        if (cls === "VALID" && fieldSpec.deletedPattern && fieldSpec.deletedPattern.test(description)) {
+            cls = "DELETED";
+        }
+        return cls;
+    });
+    return action + ":" + classes.join(",");
+}
+
+// Generic derivation from the (library-specific) feasible-combinations table above.
+var CTD_UNIVERSE = (function () {
+    const units = [];
+    const actions = Object.keys(CTD_FEASIBLE_COMBINATIONS_BY_ACTION);
+    // Indexed directly (not via an intermediate per-iteration const) - Rhino does not give that
+    // intermediate binding a fresh value per outer-loop iteration when read by a nested loop,
+    // silently rebuilding the whole universe from only the first action's combos. Rhino
+    // compatibility constraint, not library-specific - preserve in any reuse.
+    for (let i = 0; i < actions.length; i++) {
+        for (let j = 0; j < CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]].length; j++) {
+            units.push(actions[i] + ":" + CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]][j]);
+        }
+    }
+    return units;
+})();
+var CTD_UNIVERSE_SET = new Set(CTD_UNIVERSE);
+var CTD_UNIVERSE_SIZE = CTD_UNIVERSE.length; // 26
+
+/**
+ * Generic: distinct feasible CTD combinations hit (Set - repeats count once), plus any classified
+ * combination OUTSIDE the declared universe - diagnostic only, never counted in the score. A
+ * non-empty outsideUniverse would mean the enumeration is missing a generator case.
+ *
+ * @param {Event[][]} ensemble Test suite to be measured.
+ * @returns {{hit: Set<string>, outsideUniverse: Set<string>}}
+ */
+function ctdParameterCoverageDetails(ensemble) {
+    const hit = new Set();
+    const outsideUniverse = new Set();
+    // classification+recording is factored into its own function, called once per event, rather
+    // than using an intermediate `const combo = ...` declared directly in the loop body - Rhino
+    // does not give that kind of per-iteration binding a fresh value on every pass through a
+    // nested loop (same root cause as the CTD_UNIVERSE fix above), silently classifying every
+    // event in the ensemble as if it were the very first one. Rhino compatibility constraint.
+    function classifyAndRecord(event) {
+        var combo = classifyCtdCombination(event);
+        if (combo === null) return;
+        if (CTD_UNIVERSE_SET.has(combo)) hit.add(combo);
+        else outsideUniverse.add(combo);
+    }
+    for (let test of ensemble) for (let event of test) classifyAndRecord(event);
+    return { hit: hit, outsideUniverse: outsideUniverse };
+}
+
+/**
+ * Generic: CTD Parameter Coverage, 0-100: fraction of the fixed 26-unit feasible-combination
+ * universe attempted by this ensemble (accepted or rejected). Deterministic, monotonic, 0 for an
+ * empty ensemble.
  *
  * @param {Event[][]} ensemble Test suite to be ranked.
- * @param {string[]} signals Signal names, each either a STATE_FEATURES entry or "MOTIF_B_PRESENT"/"MOTIF_C_PRESENT".
- * @returns {number} Business Coverage in [0,1].
+ * @returns CTD Parameter coverage, 0-100.
  */
+function ctdParameterCoverageFunction(ensemble) {
+    return (ctdParameterCoverageDetails(ensemble).hit.size / CTD_UNIVERSE_SIZE) * 100;
+}
+
+/**
+ * Generic: reporting breakdown, NOT the ranking score itself - per-action hit/missing combination
+ * lists plus outside-universe classifications. Not used by ctdParameterCoverageFunction; call
+ * separately for inspection.
+ *
+ * @param {Event[][]} ensemble Test suite to be measured.
+ * @returns {{unitsHit:number, universeSize:number, perAction:Object<string,{hit:string[],
+ *   missing:string[], universeSize:number}>, outsideUniverse:string[]}}
+ */
+function ctdParameterCoverageBreakdown(ensemble) {
+    const details = ctdParameterCoverageDetails(ensemble);
+    const actions = Object.keys(CTD_FEASIBLE_COMBINATIONS_BY_ACTION);
+    const perAction = {};
+    // Indexed directly (not via an intermediate per-iteration const) - same Rhino caching issue
+    // as ctdIdentifyAction above.
+    for (let i = 0; i < actions.length; i++) {
+        const hitCombos = [];
+        const missingCombos = [];
+        for (let j = 0; j < CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]].length; j++) {
+            const unit = actions[i] + ":" + CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]][j];
+            (details.hit.has(unit) ? hitCombos : missingCombos).push(CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]][j]);
+        }
+        perAction[actions[i]] = { hit: hitCombos, missing: missingCombos, universeSize: CTD_FEASIBLE_COMBINATIONS_BY_ACTION[actions[i]].length };
+    }
+    return {
+        unitsHit: details.hit.size,
+        universeSize: CTD_UNIVERSE_SIZE,
+        perAction: perAction,
+        outsideUniverse: Array.from(details.outsideUniverse)
+    };
+}
+
+// ============================================================
+// Section 6: Logarithmic Aggregation (GENERIC, with one important caveat)
+// ============================================================
+// Purpose: combine several independent "did the ensemble ever reach signal X" booleans into one
+// [0,1] Business Coverage number, damping each signal's contribution by how many of the
+// ensemble's traces hit it, relative to the ensemble's own size -- so a signal hit by every trace
+// isn't worth proportionally more than one hit by just one trace out of many.
+//
+// Inputs and outputs: stateMotifLogScore(ensemble, signals) -> a number in [0,1]; signals is an
+// array of signal-name strings.
+//
+// General principle (the aggregation math itself IS fully generic): for each signal, count how
+// many traces in the ensemble hit it, divide its log(1+count) by the ensemble's own
+// log(1+ensemble.length), and average that equally across however many signals were passed in.
+// This formula has no idea what a "state" or a "motif" is and works for any N named signals.
+//
+// The one part that is NOT generic: for each signal name, this function must decide HOW to check
+// whether a given trace hits it -- and that dispatch is currently a hardcoded, explicit string
+// comparison against the two literal motif names ("MOTIF_B_PRESENT"/"MOTIF_C_PRESENT"), routing
+// to traceHasMotif for exactly those two and to traceHasStateFeatureREST for everything else. It
+// does not consult the MOTIF_DETECTORS/REST_STATE_DETECTORS registries themselves to decide which
+// path to take (traceHasMotif does that internally, once dispatch has already been decided here).
+// A new system reusing this aggregation would need to either keep this same two-tier convention
+// (a fixed set of "extra" named signals detected one way, everything else detected another way)
+// or generalize the dispatch - not done in this restructuring.
+//
+// @param {Event[][]} ensemble Test suite to be ranked.
+// @param {string[]} signals Signal names, each either a STATE_FEATURES entry or "MOTIF_B_PRESENT"/"MOTIF_C_PRESENT".
+// @returns {number} Business Coverage in [0,1].
 function stateMotifLogScore(ensemble, signals) {
     if (!ensemble || ensemble.length === 0) return 0;
     var denominator = Math.log(1 + ensemble.length);
@@ -857,17 +933,45 @@ function stateMotifLogScore(ensemble, signals) {
     return total / signals.length;
 }
 
-/**
- * G2 -- the current production-default Ranking Function. "Best motif subset" refers to the
- * Stage 4.56 finding that a third candidate motif (relationship-chain) added no real
- * discriminating signal and is correctly excluded.
- * Use with: provengo ensemble --ranking-function=restR50BestMotifSubsetRankingFunction
- *
- * @param {Event[][]} ensemble Test suite to be ranked.
- * @returns {number} Combined G2 coverage, 0-100.
- */
+// ============================================================
+// Section 7: Final G2 Ranking Function (current production default)
+// ============================================================
+//
+// Current production configuration ("G2"):
+//
+// Business Coverage (3 Snapshot States + Motif B + Motif C, equally weighted): 50% (G2_BUSINESS_WEIGHT)
+// CTD Parameter Coverage:                                                     50% (G2_CTD_WEIGHT)
+//
+// Snapshot States: 4, 5, 9 (REST-reconstructed, Section 3)
+// Temporal Motifs: Motif B, Motif C (REST-reconstructed, Section 4)
+// Equal signal weighting: 1/5 each (stateMotifLogScore divides by signals.length)
+// Signal aggregation: Logarithmic (Section 6)
+// CTD universe: 26 feasible combinations (Section 5, unchanged)
+//
+// This is the active ranking function for
+// `provengo ensemble --ranking-function=restR50BestMotifSubsetRankingFunction`, and is also what
+// the default `rankingFunction()` entry point (Section 1) calls.
+//
+// Evidence (Stage 4.57 ablation, "armG2_mixed_bestmotifs_repl", 12 real-SUT-validated
+// ensembles): mean 13.25/14 known faults detected, median 13/14, stdev ~0.72, basic faults
+// B1-B6 detected in 12/12 ensembles. Beat REST-R50 alone (no motifs: mean 10.08/14) and either
+// motif alone (Motif B alone: mean 13.00/14; Motif C alone: mean 11.67/14). A further attempt to
+// upweight Motif C's contribution (Stage 4.58) was started but left incomplete (partial
+// validation only, no comparison summary) and is therefore NOT implemented here -- this section
+// is the last fully completed, real-SUT-validated configuration.
+//
+// "Best motif subset" in the function name refers to the Stage 4.56 finding that a third
+// candidate motif (relationship-chain) added no real discriminating signal and is correctly
+// excluded (see Section 4).
+//
+// Reusable shape vs. library-specific wiring: combining a Business Coverage aggregate with a CTD
+// Parameter Coverage aggregate via a weighted sum is a reusable template (see Section 1); what's
+// library-specific is the signal list fed to stateMotifLogScore and the validated 50/50 split.
+//
+// @param {Event[][]} ensemble Test suite to be ranked.
+// @returns {number} Combined G2 coverage, 0-100.
 function restR50BestMotifSubsetRankingFunction(ensemble) {
     var businessCoverage = stateMotifLogScore(ensemble, STATE_FEATURES.concat(["MOTIF_B_PRESENT", "MOTIF_C_PRESENT"]));
     var ctdCoverage = ctdParameterCoverageFunction(ensemble) / 100;
-    return 100 * (0.5 * businessCoverage + 0.5 * ctdCoverage);
+    return 100 * (G2_BUSINESS_WEIGHT * businessCoverage + G2_CTD_WEIGHT * ctdCoverage);
 }
