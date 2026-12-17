@@ -1,0 +1,16 @@
+fault_id,evaluable_in_this_campaign,natural_occurrence_before_this_campaign,natural_occurrence_mechanism_this_campaign,notes
+B1,yes,yes,natural,Stable since full_15_fault_reassessment Stage 2
+B2,yes,0/620 traces,seeded (10% population ratio; Stage 3.7-validated generator),"Generalized adapter wired Stage 3.5; real replayable trace only built Stage 3.7. First ever non-manually-inserted appearance in an experimental pool is in this campaign."
+B3,yes,0/1573 traces,seeded (10% population ratio; Stage 3.7-validated generator),"Legitimate 23-event pure-REST trigger found Stage 3.6 (independent branch from the one Stage 3.5 proved unreachable). First ever non-manually-inserted appearance in an experimental pool is in this campaign."
+B4,yes,yes,natural,Integrated into generic pipeline in Stage 3 (previously oracle-valid but unwired)
+B5,yes,yes,natural,Integrated into generic pipeline in Stage 3 (previously oracle-valid but unwired)
+B6,yes,yes,natural,Integrated into generic pipeline in Stage 3 (previously oracle-valid but unwired)
+C1,yes,yes,natural,Counting reconciliation in Stage 3 confirmed zero numerical effect on past results
+C2,NO -- explicitly excluded,n/a,n/a,"Oracle validated, activation proven live via scripted direct-API trigger, but the protected Provengo model's one-shot bthread-per-pair design cannot naturally generate this precondition (0/620 traces) and the user has forbidden model changes. Unresolved pending the user's discussion with their advisor/collaborator. Reported NOT_APPLICABLE in every record, never NOT_DETECTED, never dropped from this table."
+C3,yes,yes,natural,Stable since Stage 2
+F1,yes,yes,natural,Stable since Stage 2
+F2,yes,yes,natural,UnmappedIdError root-caused in final_optimization Phase 3 (pre-dates this sub-campaign)
+F3,yes,yes,natural,Confirmed REPLAY_ERROR reproducibility in Stage 3.5 regression
+F4,yes,yes,natural,Stable since Stage 2
+F5,yes,yes,natural,Stable since Stage 2
+F6,yes,yes,natural,Stable since Stage 2

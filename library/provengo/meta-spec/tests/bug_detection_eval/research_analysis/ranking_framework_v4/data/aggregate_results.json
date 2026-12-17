@@ -1,0 +1,555 @@
+{
+  "rows": [
+    {
+      "pool": 0,
+      "approach": "A",
+      "selected_indices": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "score": 100.0,
+      "num_exact_ties": 1,
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "num_detected": 4,
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "infra_notes": []
+    },
+    {
+      "pool": 0,
+      "approach": "B",
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "score": 55.00000000000001,
+      "num_exact_ties": 90,
+      "detected": [
+        "C3",
+        "F1",
+        "F5"
+      ],
+      "num_detected": 3,
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "NOT_DETECTED",
+        "F2": "NOT_APPLICABLE",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "infra_notes": []
+    },
+    {
+      "pool": 0,
+      "approach": "C",
+      "selected_indices": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "score": 87.14285714285714,
+      "num_exact_ties": 1,
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "num_detected": 4,
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "infra_notes": []
+    },
+    {
+      "pool": 1,
+      "approach": "A",
+      "selected_indices": [
+        0,
+        1,
+        5,
+        8,
+        9
+      ],
+      "score": 92.0,
+      "num_exact_ties": 1,
+      "detected": [
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "num_detected": 3,
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_DETECTED",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "infra_notes": []
+    },
+    {
+      "pool": 1,
+      "approach": "B",
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        9
+      ],
+      "score": 65.0,
+      "num_exact_ties": 21,
+      "detected": [
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "num_detected": 3,
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_DETECTED",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "infra_notes": []
+    },
+    {
+      "pool": 1,
+      "approach": "C",
+      "selected_indices": [
+        0,
+        1,
+        5,
+        8,
+        9
+      ],
+      "score": 84.28571428571429,
+      "num_exact_ties": 1,
+      "detected": [
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "num_detected": 3,
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_DETECTED",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "infra_notes": []
+    },
+    {
+      "pool": 2,
+      "approach": "A",
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "score": 90.0,
+      "num_exact_ties": 6,
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "num_detected": 4,
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "REPLAY_ERROR",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "REPLAY_ERROR",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "infra_notes": []
+    },
+    {
+      "pool": 2,
+      "approach": "B",
+      "selected_indices": [
+        1,
+        2,
+        3,
+        4,
+        9
+      ],
+      "score": 75.0,
+      "num_exact_ties": 1,
+      "detected": [
+        "C3",
+        "F1",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "num_detected": 5,
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_APPLICABLE",
+        "F5": "DETECTED",
+        "F3": "DETECTED",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "infra_notes": []
+    },
+    {
+      "pool": 2,
+      "approach": "C",
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        9
+      ],
+      "score": 84.28571428571429,
+      "num_exact_ties": 2,
+      "detected": [
+        "C3",
+        "F1",
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "num_detected": 5,
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "REPLAY_ERROR",
+        "F5": "DETECTED",
+        "F3": "DETECTED",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "infra_notes": []
+    }
+  ],
+  "discrimination": {
+    "A": {
+      "distinct_selections_across_pools": 3,
+      "mean_exact_ties": 2.6666666666666665,
+      "scores": [
+        100.0,
+        92.0,
+        90.0
+      ]
+    },
+    "B": {
+      "distinct_selections_across_pools": 3,
+      "mean_exact_ties": 37.333333333333336,
+      "scores": [
+        55.00000000000001,
+        65.0,
+        75.0
+      ]
+    },
+    "C": {
+      "distinct_selections_across_pools": 3,
+      "mean_exact_ties": 1.3333333333333333,
+      "scores": [
+        87.14285714285714,
+        84.28571428571429,
+        84.28571428571429
+      ]
+    }
+  },
+  "approach_A_C_selection_identical_per_pool": {
+    "0": true,
+    "1": true,
+    "2": false
+  },
+  "paired_num_detected": {
+    "0": {
+      "A": 4,
+      "B": 3,
+      "C": 4
+    },
+    "1": {
+      "A": 3,
+      "B": 3,
+      "C": 3
+    },
+    "2": {
+      "A": 4,
+      "B": 5,
+      "C": 5
+    }
+  },
+  "paired_diff_B_minus_A": [
+    -1,
+    0,
+    1
+  ],
+  "paired_diff_C_minus_A": [
+    0,
+    0,
+    1
+  ],
+  "per_fault_status_matrix": {
+    "B1": {
+      "pool0_A": "NOT_DETECTED",
+      "pool0_B": "NOT_DETECTED",
+      "pool0_C": "NOT_DETECTED",
+      "pool1_A": "NOT_DETECTED",
+      "pool1_B": "NOT_DETECTED",
+      "pool1_C": "NOT_DETECTED",
+      "pool2_A": "NOT_DETECTED",
+      "pool2_B": "NOT_DETECTED",
+      "pool2_C": "NOT_DETECTED"
+    },
+    "F1": {
+      "pool0_A": "DETECTED",
+      "pool0_B": "DETECTED",
+      "pool0_C": "DETECTED",
+      "pool1_A": "DETECTED",
+      "pool1_B": "DETECTED",
+      "pool1_C": "DETECTED",
+      "pool2_A": "DETECTED",
+      "pool2_B": "DETECTED",
+      "pool2_C": "DETECTED"
+    },
+    "F6": {
+      "pool0_A": "DETECTED",
+      "pool0_B": "NOT_DETECTED",
+      "pool0_C": "DETECTED",
+      "pool1_A": "DETECTED",
+      "pool1_B": "DETECTED",
+      "pool1_C": "DETECTED",
+      "pool2_A": "DETECTED",
+      "pool2_B": "DETECTED",
+      "pool2_C": "DETECTED"
+    },
+    "F2": {
+      "pool0_A": "NOT_DETECTED",
+      "pool0_B": "NOT_APPLICABLE",
+      "pool0_C": "NOT_DETECTED",
+      "pool1_A": "NOT_DETECTED",
+      "pool1_B": "NOT_DETECTED",
+      "pool1_C": "NOT_DETECTED",
+      "pool2_A": "REPLAY_ERROR",
+      "pool2_B": "NOT_APPLICABLE",
+      "pool2_C": "REPLAY_ERROR"
+    },
+    "F5": {
+      "pool0_A": "DETECTED",
+      "pool0_B": "DETECTED",
+      "pool0_C": "DETECTED",
+      "pool1_A": "DETECTED",
+      "pool1_B": "DETECTED",
+      "pool1_C": "DETECTED",
+      "pool2_A": "DETECTED",
+      "pool2_B": "DETECTED",
+      "pool2_C": "DETECTED"
+    },
+    "F3": {
+      "pool0_A": "NOT_APPLICABLE",
+      "pool0_B": "NOT_APPLICABLE",
+      "pool0_C": "NOT_APPLICABLE",
+      "pool1_A": "NOT_DETECTED",
+      "pool1_B": "NOT_DETECTED",
+      "pool1_C": "NOT_DETECTED",
+      "pool2_A": "NOT_APPLICABLE",
+      "pool2_B": "DETECTED",
+      "pool2_C": "DETECTED"
+    },
+    "F4": {
+      "pool0_A": "NOT_DETECTED",
+      "pool0_B": "NOT_DETECTED",
+      "pool0_C": "NOT_DETECTED",
+      "pool1_A": "NOT_DETECTED",
+      "pool1_B": "NOT_DETECTED",
+      "pool1_C": "NOT_DETECTED",
+      "pool2_A": "REPLAY_ERROR",
+      "pool2_B": "NOT_DETECTED",
+      "pool2_C": "NOT_DETECTED"
+    },
+    "C1": {
+      "pool0_A": "NOT_APPLICABLE",
+      "pool0_B": "NOT_APPLICABLE",
+      "pool0_C": "NOT_APPLICABLE",
+      "pool1_A": "NOT_APPLICABLE",
+      "pool1_B": "NOT_APPLICABLE",
+      "pool1_C": "NOT_APPLICABLE",
+      "pool2_A": "NOT_APPLICABLE",
+      "pool2_B": "NOT_APPLICABLE",
+      "pool2_C": "NOT_APPLICABLE"
+    },
+    "C3": {
+      "pool0_A": "DETECTED",
+      "pool0_B": "DETECTED",
+      "pool0_C": "DETECTED",
+      "pool1_A": "NOT_DETECTED",
+      "pool1_B": "NOT_DETECTED",
+      "pool1_C": "NOT_DETECTED",
+      "pool2_A": "DETECTED",
+      "pool2_B": "DETECTED",
+      "pool2_C": "DETECTED"
+    },
+    "B2": {
+      "pool0_A": "NOT_APPLICABLE",
+      "pool0_B": "NOT_APPLICABLE",
+      "pool0_C": "NOT_APPLICABLE",
+      "pool1_A": "NOT_APPLICABLE",
+      "pool1_B": "NOT_APPLICABLE",
+      "pool1_C": "NOT_APPLICABLE",
+      "pool2_A": "NOT_APPLICABLE",
+      "pool2_B": "NOT_APPLICABLE",
+      "pool2_C": "NOT_APPLICABLE"
+    }
+  },
+  "n_pools": 3,
+  "note_on_sample_size": "n=3 independent pools; any difference reported here is PRELIMINARY, not statistically confirmed -- see STATISTICAL_ANALYSIS.md."
+}

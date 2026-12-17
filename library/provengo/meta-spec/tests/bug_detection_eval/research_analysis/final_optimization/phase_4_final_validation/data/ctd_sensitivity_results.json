@@ -1,0 +1,329 @@
+{
+  "subset_pools": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "weights_tested_pct": [
+    25,
+    100
+  ],
+  "results": [
+    {
+      "pool_id": "p4_pool_0",
+      "state_weight_pct": 25,
+      "indices": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "score": 98.612423659599,
+      "num_exact_ties": 2,
+      "detected": [
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_DETECTED"
+      }
+    },
+    {
+      "pool_id": "p4_pool_0",
+      "state_weight_pct": 100,
+      "indices": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "score": 94.44969463839602,
+      "num_exact_ties": 2,
+      "detected": [
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_DETECTED"
+      }
+    },
+    {
+      "pool_id": "p4_pool_1",
+      "state_weight_pct": 25,
+      "indices": [
+        0,
+        1,
+        2,
+        6,
+        8
+      ],
+      "score": 93.53096654837246,
+      "num_exact_ties": 6,
+      "detected": [
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_APPLICABLE",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "pool_id": "p4_pool_1",
+      "state_weight_pct": 100,
+      "indices": [
+        0,
+        1,
+        2,
+        6,
+        8
+      ],
+      "score": 74.12386619348986,
+      "num_exact_ties": 6,
+      "detected": [
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_APPLICABLE",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "pool_id": "p4_pool_2",
+      "state_weight_pct": 25,
+      "indices": [
+        0,
+        2,
+        3,
+        5,
+        6
+      ],
+      "score": 97.36236722340085,
+      "num_exact_ties": 4,
+      "detected": [
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "pool_id": "p4_pool_2",
+      "state_weight_pct": 100,
+      "indices": [
+        0,
+        2,
+        3,
+        5,
+        6
+      ],
+      "score": 89.44946889360341,
+      "num_exact_ties": 4,
+      "detected": [
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "pool_id": "p4_pool_3",
+      "state_weight_pct": 25,
+      "indices": [
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "score": 96.4373163298002,
+      "num_exact_ties": 1,
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "REPLAY_ERROR",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_DETECTED"
+      }
+    },
+    {
+      "pool_id": "p4_pool_3",
+      "state_weight_pct": 100,
+      "indices": [
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "score": 85.74926531920076,
+      "num_exact_ties": 1,
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "REPLAY_ERROR",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_DETECTED"
+      }
+    },
+    {
+      "pool_id": "p4_pool_4",
+      "state_weight_pct": 25,
+      "indices": [
+        0,
+        2,
+        3,
+        6,
+        7
+      ],
+      "score": 97.13110450000069,
+      "num_exact_ties": 10,
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "pool_id": "p4_pool_4",
+      "state_weight_pct": 100,
+      "indices": [
+        0,
+        2,
+        3,
+        6,
+        7
+      ],
+      "score": 88.52441800000275,
+      "num_exact_ties": 10,
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      }
+    }
+  ]
+}

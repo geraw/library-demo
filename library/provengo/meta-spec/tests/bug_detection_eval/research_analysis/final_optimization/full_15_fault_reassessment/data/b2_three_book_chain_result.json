@@ -1,0 +1,43 @@
+{
+  "healthy": {
+    "delete_book_status": 200,
+    "u1_loan_on_b2_before_delete": [
+      {
+        "bookId": 814336,
+        "id": 469990,
+        "userId": 735877
+      }
+    ],
+    "u1_loan_on_b2_after_delete": [
+      {
+        "bookId": 814336,
+        "id": 469990,
+        "userId": 735877
+      }
+    ],
+    "l4_id": 469990,
+    "l4_present_before": true,
+    "l4_present_after": true,
+    "fault_activated": false
+  },
+  "faulty": {
+    "delete_book_status": 200,
+    "u1_loan_on_b2_before_delete": [
+      {
+        "bookId": 484954,
+        "id": 814600,
+        "userId": 989698
+      }
+    ],
+    "u1_loan_on_b2_after_delete": [],
+    "l4_id": 814600,
+    "l4_present_before": true,
+    "l4_present_after": false,
+    "fault_activated": true
+  },
+  "conclusion": {
+    "healthy_loan_survived": true,
+    "faulty_loan_silently_dropped": true,
+    "real_divergence_observed": true
+  }
+}

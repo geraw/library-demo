@@ -1,0 +1,9 @@
+function,n_runs,n_scoreMismatches,state_mean,state_std,ctd_mean,ctd_std,ownScore_mean,ownScore_std,ctdUnitsHit_mean,stateFeaturesHit_mean
+ws1BalancedRankingFunction,9,0,100,0,100,0,100,0,26,5
+mink2RankingFunction,9,0,100,0,100,0,100,0,26,5
+mink3RankingFunction,9,0,100,0,100,0,98.88888888888889,1.5713484026367763,26,5
+mink5RankingFunction,9,0,100,0,100,0,90.66666666666667,2.494438257849294,26,5
+iw2ProfileBRankingFunction,9,0,100,0,100,0,100,0,26,5
+hy2ProfileBLinearRankingFunction,9,0,100,0,100,0,88.39999999999999,5.986651818838308,26,5
+hy3ProfileALogRankingFunction,9,0,100,0,100,0,95.32438553064087,1.6486983019195556,26,5
+combinedCoverageFunctionV3,9,0,100,0,100,0,100,0,26,5

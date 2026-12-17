@@ -1,0 +1,241 @@
+{
+  "total_traces": 955,
+  "features": {
+    "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+      "frequency": 614,
+      "population_fraction": 0.6429319371727749,
+      "discrimination": {
+        "population_frequency": 0.6429319371727749,
+        "saturation_risk": "MODERATE"
+      },
+      "novelty_vs_retained": {
+        "hits": 614,
+        "novel_hits": 52,
+        "novel_fraction": 0.08469055374592833
+      }
+    },
+    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+      "frequency": 412,
+      "population_fraction": 0.431413612565445,
+      "discrimination": {
+        "population_frequency": 0.431413612565445,
+        "saturation_risk": "MODERATE"
+      },
+      "novelty_vs_retained": {
+        "hits": 412,
+        "novel_hits": 6,
+        "novel_fraction": 0.014563106796116505
+      }
+    },
+    "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+      "frequency": 212,
+      "population_fraction": 0.22198952879581152,
+      "discrimination": {
+        "population_frequency": 0.22198952879581152,
+        "saturation_risk": "MODERATE"
+      },
+      "novelty_vs_retained": {
+        "hits": 212,
+        "novel_hits": 31,
+        "novel_fraction": 0.14622641509433962
+      }
+    },
+    "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+      "frequency": 293,
+      "population_fraction": 0.3068062827225131,
+      "discrimination": {
+        "population_frequency": 0.3068062827225131,
+        "saturation_risk": "MODERATE"
+      },
+      "novelty_vs_retained": {
+        "hits": 293,
+        "novel_hits": 17,
+        "novel_fraction": 0.05802047781569966
+      }
+    },
+    "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+      "frequency": 61,
+      "population_fraction": 0.06387434554973823,
+      "discrimination": {
+        "population_frequency": 0.06387434554973823,
+        "saturation_risk": "MODERATE"
+      },
+      "novelty_vs_retained": {
+        "hits": 61,
+        "novel_hits": 5,
+        "novel_fraction": 0.08196721311475409
+      }
+    },
+    "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+      "frequency": 439,
+      "population_fraction": 0.45968586387434557,
+      "discrimination": {
+        "population_frequency": 0.45968586387434557,
+        "saturation_risk": "MODERATE"
+      },
+      "novelty_vs_retained": {
+        "hits": 439,
+        "novel_hits": 0,
+        "novel_fraction": 0
+      }
+    },
+    "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+      "frequency": 418,
+      "population_fraction": 0.437696335078534,
+      "discrimination": {
+        "population_frequency": 0.437696335078534,
+        "saturation_risk": "MODERATE"
+      },
+      "novelty_vs_retained": {
+        "hits": 418,
+        "novel_hits": 0,
+        "novel_fraction": 0
+      }
+    }
+  },
+  "pairwise_correlation_among_new_features": {
+    "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD__vs__USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+      "phi": 0.5255924805736221,
+      "n11": 384,
+      "n10": 230,
+      "n01": 28,
+      "n00": 313
+    },
+    "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD__vs__HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+      "phi": 0.1509168692991677,
+      "n11": 165,
+      "n10": 449,
+      "n01": 47,
+      "n00": 294
+    },
+    "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD__vs__HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+      "phi": 0.35836144324354646,
+      "n11": 264,
+      "n10": 350,
+      "n01": 29,
+      "n00": 312
+    },
+    "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD__vs__ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+      "phi": 0.19466557729365533,
+      "n11": 61,
+      "n10": 553,
+      "n01": 0,
+      "n00": 341
+    },
+    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS__vs__HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+      "phi": 0.13502014510253518,
+      "n11": 118,
+      "n10": 294,
+      "n01": 94,
+      "n00": 449
+    },
+    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS__vs__HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+      "phi": 0.24112553499961167,
+      "n11": 179,
+      "n10": 233,
+      "n01": 114,
+      "n00": 429
+    },
+    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS__vs__ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+      "phi": -0.201594885326568,
+      "n11": 3,
+      "n10": 409,
+      "n01": 58,
+      "n00": 485
+    },
+    "HOLD_CREATED_WHILE_BOOK_ON_LOAN__vs__HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+      "phi": 0.24562705982006405,
+      "n11": 110,
+      "n10": 102,
+      "n01": 183,
+      "n00": 560
+    },
+    "HOLD_CREATED_WHILE_BOOK_ON_LOAN__vs__ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+      "phi": -0.08801049184778512,
+      "n11": 5,
+      "n10": 207,
+      "n01": 56,
+      "n00": 687
+    },
+    "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED__vs__ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+      "phi": -0.13663833599347863,
+      "n11": 4,
+      "n10": 289,
+      "n01": 57,
+      "n00": 605
+    }
+  },
+  "correlation_new_vs_retained": {
+    "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD__vs__BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+      "phi": 0.5733715602302368,
+      "n11": 413,
+      "n10": 201,
+      "n01": 26,
+      "n00": 315
+    },
+    "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD__vs__USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+      "phi": 0.4636680597164277,
+      "n11": 374,
+      "n10": 240,
+      "n01": 44,
+      "n00": 297
+    },
+    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS__vs__BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+      "phi": 0.34620875873703727,
+      "n11": 271,
+      "n10": 141,
+      "n01": 168,
+      "n00": 375
+    },
+    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS__vs__USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+      "phi": 0.7486433408758256,
+      "n11": 356,
+      "n10": 56,
+      "n01": 62,
+      "n00": 481
+    },
+    "HOLD_CREATED_WHILE_BOOK_ON_LOAN__vs__BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+      "phi": 0.24543851484499946,
+      "n11": 146,
+      "n10": 66,
+      "n01": 293,
+      "n00": 450
+    },
+    "HOLD_CREATED_WHILE_BOOK_ON_LOAN__vs__USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+      "phi": 0.275316446121721,
+      "n11": 147,
+      "n10": 65,
+      "n01": 271,
+      "n00": 472
+    },
+    "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED__vs__BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+      "phi": 0.5208053514493445,
+      "n11": 249,
+      "n10": 44,
+      "n01": 190,
+      "n00": 472
+    },
+    "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED__vs__USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+      "phi": 0.07668475538708186,
+      "n11": 145,
+      "n10": 148,
+      "n01": 273,
+      "n00": 389
+    },
+    "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT__vs__BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+      "phi": 0.20586580425600162,
+      "n11": 52,
+      "n10": 9,
+      "n01": 387,
+      "n00": 507
+    },
+    "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT__vs__USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+      "phi": -0.1700392163745835,
+      "n11": 7,
+      "n10": 54,
+      "n01": 411,
+      "n00": 483
+    }
+  },
+  "redundancy_flags": []
+}

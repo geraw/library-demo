@@ -1,0 +1,70 @@
+{
+  "frozen_at": "2026-11-24T16:40:00+09:00",
+  "frozen_before": "any pool generation, any selection, any replay for Phase 5",
+  "git": {"branch": "ranking-framework-improvements", "head": "b1bf56f"},
+  "feature_sets": {
+    "A_original_5": [
+      "LOAN_BLOCKED",
+      "BOOK_LOANED_WITH_ACTIVE_HOLD",
+      "LOAN_AND_HOLD_SAME_PAIR",
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+      "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+    ],
+    "B_new_2": [
+      "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+      "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+    ],
+    "C_combined_7": [
+      "LOAN_BLOCKED",
+      "BOOK_LOANED_WITH_ACTIVE_HOLD",
+      "LOAN_AND_HOLD_SAME_PAIR",
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+      "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+      "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+      "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+    ],
+    "frozen_unchanged_from_phase_4": true
+  },
+  "primary_ranking_function": {
+    "name": "mink5RankingFunction",
+    "reimplementation": "ranking_framework_v4/src/select_ensemble.py",
+    "formula": "100 * (0.5 * mean_f[min(count_f,5)/5] + 0.5 * (ctd_units_hit/26))",
+    "validated_against_real_cli": "92.000 exact match, Approach A, fresh_pool.json, size 5"
+  },
+  "secondary_ranking_function": {
+    "name": "hy3ProfileALogRankingFunction",
+    "reimplementation": "ranking_framework_v5/src/select_ensemble_hy3.py",
+    "formula": "100 * (0.5 * [sum_f w_f*log(1+count_f)/log(1+size)]/[sum_f w_f] + 0.5 * (ctd_units_hit/26))",
+    "weights_profile": "PILOT_PROFILE_A extended with neutral weight 2.2 (mean of original 5) for the 2 new features -- pre-registered before any pool/outcome, documented in select_ensemble_hy3.py module docstring",
+    "validated_against_real_cli": "96.854 exact match (score AND selected indices), Approach A, fresh_pool.json, size 5",
+    "mathematical_distinctness_from_primary": "log-damped (no hard cap) vs. MIN-k (hard cap); importance-weighted vs. unweighted average",
+    "cross_check_scope": "exploratory subset only (brief section 8 fallback) -- pools 0 and 1 of the 5, predefined before any Phase 5 pool was generated, not chosen after seeing results"
+  },
+  "ctd_term": {
+    "formula": "(# distinct CTD units hit across the ensemble's traces) / 26",
+    "identical_across_A_B_C_and_both_ranking_functions": true,
+    "verified_by": "tests/test_select_ensemble_hy3.py::test_ctd_term_identical_function_across_both_ranking_functions, test_ctd_term_unaffected_by_which_ensemble_approach_selected_it_from"
+  },
+  "ensemble_size": 5,
+  "optimizer": "exhaustive enumeration over C(pool_size,5) combinations",
+  "tie_breaking_policy": "deterministic: lowest lexicographic trace-index tuple among exact (1e-12 float-equality) ties",
+  "fault_inventory_10": ["B1", "F1", "F6", "F2", "F5", "F3", "F4", "C1", "C3", "B2"],
+  "fault_inventory_source": "ranking_pilot_3fault/scripts/evaluate_candidate_3fault.py (B1,F1,F6) + ranking_framework_v2/src/fault_pipeline_adapter.py (F2,F5) + ranking_framework_v3/src/state_fault_adapters.py (F3,F4,C1,C3,B2) -- verified against fault_oracles.py's 14-function FAULT_CHECKS dict (adds B3,B4,B5,B6, correctly excluded, see PHASE_4_METHODOLOGICAL_VERIFICATION.md section 3.4)",
+  "evaluation_status_vocabulary": ["DETECTED", "NOT_DETECTED", "NOT_APPLICABLE", "NOT_EVALUATED", "REPLAY_ERROR", "ORACLE_ERROR"],
+  "candidate_pool_generation": {
+    "command": "provengo.bat ensemble is NOT used for pools -- pools generated via: provengo.bat --batch-mode sample --overwrite --size 10 --max-length 80 -o <path> . (run from library/provengo)",
+    "model_revision": "b1bf56f",
+    "trace_count_per_pool": 10,
+    "max_length": 80,
+    "no_seed_flag_exists_in_this_cli_version": true,
+    "pools_planned": 8,
+    "pools_planned_revision_note": "initial plan was 5 pools based on Phase 4's generation timing (~342s/pool); after generating pool_0 (17s) and pool_1 (19s) this phase found generation to be far cheaper than Phase 4's figure (machine/load difference, not a methodology change) -- revised UP to 8 BEFORE running any selection or replay step on any pool, i.e. before observing any outcome. Still below the suggested 10-15, disclosed as a real reduction, bottlenecked by real SUT replay cost (~96-150s per approach-eval x 3 approaches x 8 pools), not generation.",
+    "pools_planned_disclosed_reduction_from_brief_suggestion_of_10_15": "real SUT replay cost (~96-150s per approach-eval x 3 approaches x N pools) makes 10-15 pools infeasible in this phase's time budget; see INDEPENDENT_POOL_GENERATION.md for the concrete timing basis",
+    "second_function_subset_predefined": ["pool_0", "pool_1", "pool_2"],
+    "no_pool_filtered_or_regenerated_based_on_feature_or_fault_content": true
+  },
+  "statistical_unit": "candidate pool (paired across A/B/C within each pool)",
+  "primary_comparison": "C vs A",
+  "secondary_comparisons": ["B vs A", "C vs B", "feature-config effect under hy3ProfileALog (pools 0-1 only, exploratory)"],
+  "development_pool_used_only_for_validation": "real_fault_detection_sprint/data/fresh_pool.json (never one of the 5 independent evaluation pools)"
+}

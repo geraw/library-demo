@@ -1,0 +1,2282 @@
+{
+  "configs": [
+    "A",
+    "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+    "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+    "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+    "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+    "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT",
+    "C",
+    "D"
+  ],
+  "config_features": {
+    "A": [
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+      "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+    ],
+    "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": [
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+      "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+      "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+    ],
+    "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": [
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+      "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+      "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+    ],
+    "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN": [
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+      "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+      "HOLD_CREATED_WHILE_BOOK_ON_LOAN"
+    ],
+    "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": [
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+      "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+      "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED"
+    ],
+    "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": [
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+      "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+      "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+    ],
+    "C": [
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+      "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+      "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+      "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+      "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+      "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+      "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+    ],
+    "D": [
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+      "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+      "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+      "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+    ]
+  },
+  "results": {
+    "v4_pool_0": {
+      "A": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          7,
+          8,
+          9
+        ],
+        "score": 100,
+        "state_term": 1,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 5,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          7,
+          8,
+          9
+        ],
+        "score": 96.13147192765459,
+        "state_term": 0.9226294385530917,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 5,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 2
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          7,
+          8,
+          9
+        ],
+        "score": 98.98244401703927,
+        "state_term": 0.9796488803407855,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 5,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          7,
+          8,
+          9
+        ],
+        "score": 98.98244401703927,
+        "state_term": 0.9796488803407855,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 5,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          7,
+          8,
+          9
+        ],
+        "score": 97.73705614469084,
+        "state_term": 0.9547411228938166,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 5,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          7,
+          8,
+          9
+        ],
+        "score": 90,
+        "state_term": 0.8,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 5,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "C": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          7,
+          8,
+          9
+        ],
+        "score": 89.90745339245775,
+        "state_term": 0.7981490678491551,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 5,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 2,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "D": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          7,
+          8,
+          9
+        ],
+        "score": 94.89044006028784,
+        "state_term": 0.8978088012057569,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 5,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 2
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      }
+    },
+    "v4_pool_1": {
+      "A": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          5,
+          8,
+          9
+        ],
+        "score": 84.22107475000378,
+        "state_term": 0.6844214950000755,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          5,
+          8,
+          9
+        ],
+        "score": 86.35930381704229,
+        "state_term": 0.7271860763408459,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          5,
+          8,
+          9
+        ],
+        "score": 85.11391594469386,
+        "state_term": 0.702278318893877,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 3
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          5,
+          8,
+          9
+        ],
+        "score": 86.35930381704229,
+        "state_term": 0.7271860763408459,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          5,
+          7,
+          8
+        ],
+        "score": 85.11391594469386,
+        "state_term": 0.702278318893877,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 4
+        },
+        "num_exact_ties": 3,
+        "total_combos_searched": 252
+      },
+      "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          5,
+          8,
+          9
+        ],
+        "score": 77.37685980000302,
+        "state_term": 0.5475371960000605,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "C": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          5,
+          8,
+          9
+        ],
+        "score": 83.78658895747957,
+        "state_term": 0.6757317791495914,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "D": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          5,
+          7,
+          9
+        ],
+        "score": 87.59492995391153,
+        "state_term": 0.7518985990782309,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 5
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      }
+    },
+    "v4_pool_2": {
+      "A": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          3,
+          9
+        ],
+        "score": 84.22107475000378,
+        "state_term": 0.6844214950000755,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4
+        },
+        "num_exact_ties": 10,
+        "total_combos_searched": 252
+      },
+      "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          2,
+          3,
+          5,
+          9
+        ],
+        "score": 86.35930381704229,
+        "state_term": 0.7271860763408459,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          3,
+          9
+        ],
+        "score": 86.35930381704229,
+        "state_term": 0.7271860763408459,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          3,
+          9
+        ],
+        "score": 81.24538787234845,
+        "state_term": 0.6249077574469688,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 1
+        },
+        "num_exact_ties": 10,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          3,
+          9
+        ],
+        "score": 83.5083317276576,
+        "state_term": 0.6701666345531521,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 2
+        },
+        "num_exact_ties": 6,
+        "total_combos_searched": 252
+      },
+      "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          3,
+          9
+        ],
+        "score": 77.37685980000302,
+        "state_term": 0.5475371960000605,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 10,
+        "total_combos_searched": 252
+      },
+      "C": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          3,
+          9
+        ],
+        "score": 80.05353331207397,
+        "state_term": 0.6010706662414792,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 3,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 1,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 2,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 2,
+        "total_combos_searched": 252
+      },
+      "D": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          2,
+          3,
+          5,
+          9
+        ],
+        "score": 85.4089797872474,
+        "state_term": 0.7081795957449479,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 2,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 2,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      }
+    },
+    "v5_pool_0": {
+      "A": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        "score": 75.7350352925944,
+        "state_term": 0.514700705851888,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        "score": 80.58802823407551,
+        "state_term": 0.6117605646815104,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 5
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        "score": 76.71950016173011,
+        "state_term": 0.5343900032346021,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 2
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN"
+        ],
+        "selected_indices": [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        "score": 78.32508437876635,
+        "state_term": 0.566501687575327,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 3
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED"
+        ],
+        "selected_indices": [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        "score": 74.45655630642094,
+        "state_term": 0.4891311261284187,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 1
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        "score": 70.58802823407552,
+        "state_term": 0.4117605646815104,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "C": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        "score": 76.84726909931464,
+        "state_term": 0.5369453819862928,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 5,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 2,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 3,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 1,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "D": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        "score": 78.71379692201745,
+        "state_term": 0.574275938440349,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 1,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 1,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 5
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      }
+    },
+    "v5_pool_1": {
+      "A": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          8,
+          9
+        ],
+        "score": 88.68528072345416,
+        "state_term": 0.7737056144690831,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3
+        },
+        "num_exact_ties": 6,
+        "total_combos_searched": 252
+      },
+      "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          3,
+          8,
+          9
+        ],
+        "score": 90.94822457876333,
+        "state_term": 0.8189644915752666,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 5
+        },
+        "num_exact_ties": 3,
+        "total_combos_searched": 252
+      },
+      "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          8,
+          9
+        ],
+        "score": 88.68528072345416,
+        "state_term": 0.7737056144690831,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 3
+        },
+        "num_exact_ties": 6,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          8,
+          9
+        ],
+        "score": 89.9306685958026,
+        "state_term": 0.798613371916052,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4
+        },
+        "num_exact_ties": 6,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          3,
+          8,
+          9
+        ],
+        "score": 89.9306685958026,
+        "state_term": 0.798613371916052,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          8,
+          9
+        ],
+        "score": 80.94822457876333,
+        "state_term": 0.6189644915752666,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 6,
+        "total_combos_searched": 252
+      },
+      "C": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          3,
+          8,
+          9
+        ],
+        "score": 87.0278715319626,
+        "state_term": 0.7405574306392523,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 5,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 4,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "D": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          3,
+          8,
+          9
+        ],
+        "score": 91.60889049650216,
+        "state_term": 0.8321778099300433,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 5
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      }
+    },
+    "v5_pool_2": {
+      "A": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          4,
+          8,
+          9
+        ],
+        "score": 96.18416506389727,
+        "state_term": 0.9236833012779454,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5
+        },
+        "num_exact_ties": 3,
+        "total_combos_searched": 252
+      },
+      "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          4,
+          8,
+          9
+        ],
+        "score": 95.9297760681571,
+        "state_term": 0.9185955213631418,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4
+        },
+        "num_exact_ties": 2,
+        "total_combos_searched": 252
+      },
+      "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          4,
+          8,
+          9
+        ],
+        "score": 94.68438819580865,
+        "state_term": 0.8936877639161729,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 3
+        },
+        "num_exact_ties": 2,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          4,
+          8,
+          9
+        ],
+        "score": 93.0788039787724,
+        "state_term": 0.8615760795754479,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 2
+        },
+        "num_exact_ties": 3,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED"
+        ],
+        "selected_indices": [
+          0,
+          4,
+          5,
+          8,
+          9
+        ],
+        "score": 95.9297760681571,
+        "state_term": 0.9185955213631418,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          4,
+          8,
+          9
+        ],
+        "score": 86.94733205111783,
+        "state_term": 0.7389466410223563,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 3,
+        "total_combos_searched": 252
+      },
+      "C": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          4,
+          5,
+          8,
+          9
+        ],
+        "score": 88.21152675418989,
+        "state_term": 0.7642305350837976,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 2,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 4,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "D": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          4,
+          5,
+          8,
+          9
+        ],
+        "score": 95.7601834043303,
+        "state_term": 0.915203668086606,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      }
+    },
+    "v5_pool_3": {
+      "A": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        "score": 96.80497809822216,
+        "state_term": 0.9745611004259818,
+        "ctd_term": 0.9615384615384616,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 5,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        "score": 97.05936709396235,
+        "state_term": 0.9796488803407855,
+        "ctd_term": 0.9615384615384616,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 5,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 5
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        "score": 94.68438819580865,
+        "state_term": 0.8936877639161729,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 3
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        "score": 96.04181111100162,
+        "state_term": 0.9592977606815708,
+        "ctd_term": 0.9615384615384616,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 5,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        "score": 94.68438819580865,
+        "state_term": 0.8936877639161729,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        "score": 87.05936709396235,
+        "state_term": 0.7796488803407854,
+        "ctd_term": 0.9615384615384616,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 5,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "C": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        "score": 89.66882686529931,
+        "state_term": 0.7933765373059861,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 5,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "D": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        "score": 95.5703234965072,
+        "state_term": 0.9114064699301441,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 5
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      }
+    },
+    "v5_pool_4": {
+      "A": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          1,
+          2,
+          3,
+          7,
+          9
+        ],
+        "score": 90.24201556388971,
+        "state_term": 0.8048403112777941,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          1,
+          2,
+          3,
+          7,
+          9
+        ],
+        "score": 89.9306685958026,
+        "state_term": 0.798613371916052,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 3
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          1,
+          2,
+          3,
+          7,
+          9
+        ],
+        "score": 88.32508437876635,
+        "state_term": 0.766501687575327,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 2
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN"
+        ],
+        "selected_indices": [
+          1,
+          2,
+          3,
+          7,
+          9
+        ],
+        "score": 91.17605646815103,
+        "state_term": 0.8235211293630208,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED"
+        ],
+        "selected_indices": [
+          1,
+          2,
+          3,
+          7,
+          9
+        ],
+        "score": 86.06214052345717,
+        "state_term": 0.7212428104691436,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 1
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          1,
+          2,
+          3,
+          7,
+          9
+        ],
+        "score": 86.06214052345717,
+        "state_term": 0.7212428104691436,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 1
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "C": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          1,
+          2,
+          3,
+          7,
+          9
+        ],
+        "score": 84.87868926954849,
+        "state_term": 0.6975737853909698,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 3,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 2,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 1,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 1
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "D": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          1,
+          2,
+          3,
+          7,
+          9
+        ],
+        "score": 86.49933055679,
+        "state_term": 0.7299866111358001,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 1,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 3
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      }
+    },
+    "v5_pool_5": {
+      "A": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          2,
+          4,
+          8,
+          9
+        ],
+        "score": 86.67830045215885,
+        "state_term": 0.7335660090431769,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 2
+        },
+        "num_exact_ties": 6,
+        "total_combos_searched": 252
+      },
+      "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          1,
+          2,
+          4,
+          8,
+          9
+        ],
+        "score": 88.32508437876635,
+        "state_term": 0.766501687575327,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 2,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          2,
+          4,
+          8,
+          9
+        ],
+        "score": 79.34264036172708,
+        "state_term": 0.5868528072345416,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 2,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 0
+        },
+        "num_exact_ties": 6,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN"
+        ],
+        "selected_indices": [
+          0,
+          2,
+          4,
+          8,
+          9
+        ],
+        "score": 85.47411228938167,
+        "state_term": 0.7094822457876332,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 2,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 2
+        },
+        "num_exact_ties": 6,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED"
+        ],
+        "selected_indices": [
+          1,
+          2,
+          4,
+          8,
+          9
+        ],
+        "score": 87.07969650641792,
+        "state_term": 0.7415939301283582,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 2,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3
+        },
+        "num_exact_ties": 2,
+        "total_combos_searched": 252
+      },
+      "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          2,
+          4,
+          8,
+          9
+        ],
+        "score": 79.34264036172708,
+        "state_term": 0.5868528072345416,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 2,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 6,
+        "total_combos_searched": 252
+      },
+      "C": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          1,
+          2,
+          4,
+          8,
+          9
+        ],
+        "score": 78.99645136172876,
+        "state_term": 0.5799290272345752,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 2,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 0,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 2,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "D": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          1,
+          2,
+          4,
+          8,
+          9
+        ],
+        "score": 88.385117102881,
+        "state_term": 0.7677023420576198,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 2,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      }
+    },
+    "v5_pool_6": {
+      "A": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        "score": 90.24201556388971,
+        "state_term": 0.8048403112777941,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        "score": 91.17605646815103,
+        "state_term": 0.8235211293630208,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        "score": 91.17605646815103,
+        "state_term": 0.8235211293630208,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "score": 89.9306685958026,
+        "state_term": 0.798613371916052,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4
+        },
+        "num_exact_ties": 3,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED"
+        ],
+        "selected_indices": [
+          0,
+          3,
+          4,
+          7,
+          8
+        ],
+        "score": 87.07969650641792,
+        "state_term": 0.7415939301283582,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 2
+        },
+        "num_exact_ties": 2,
+        "total_combos_searched": 252
+      },
+      "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        "score": 82.19361245111176,
+        "state_term": 0.6438722490222353,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "C": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "score": 84.87868926954849,
+        "state_term": 0.6975737853909698,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 5,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 1,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 0
+        },
+        "num_exact_ties": 2,
+        "total_combos_searched": 252
+      },
+      "D": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          0,
+          3,
+          4,
+          7,
+          8
+        ],
+        "score": 88.385117102881,
+        "state_term": 0.7677023420576198,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 2,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      }
+    },
+    "v5_pool_7": {
+      "A": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          2,
+          6,
+          7,
+          8,
+          9
+        ],
+        "score": 96.18416506389727,
+        "state_term": 0.9236833012779454,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          2,
+          6,
+          7,
+          8,
+          9
+        ],
+        "score": 95.9297760681571,
+        "state_term": 0.9185955213631418,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS"
+        ],
+        "selected_indices": [
+          2,
+          6,
+          7,
+          8,
+          9
+        ],
+        "score": 95.9297760681571,
+        "state_term": 0.9185955213631418,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN"
+        ],
+        "selected_indices": [
+          0,
+          2,
+          6,
+          8,
+          9
+        ],
+        "score": 94.91222008519637,
+        "state_term": 0.8982444017039273,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4
+        },
+        "num_exact_ties": 2,
+        "total_combos_searched": 252
+      },
+      "B_HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED"
+        ],
+        "selected_indices": [
+          2,
+          6,
+          7,
+          8,
+          9
+        ],
+        "score": 94.68438819580865,
+        "state_term": 0.8936877639161729,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "B_ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          2,
+          6,
+          8,
+          9
+        ],
+        "score": 89.79830414050251,
+        "state_term": 0.7959660828100501,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 1
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "C": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+        ],
+        "selected_indices": [
+          0,
+          2,
+          6,
+          8,
+          9
+        ],
+        "score": 90.68739136886818,
+        "state_term": 0.8137478273773635,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 4,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4,
+          "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": 3,
+          "HOLD_CREATED_WHILE_BOOK_ON_LOAN": 4,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3,
+          "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": 1
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      },
+      "D": {
+        "subset": [
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD"
+        ],
+        "selected_indices": [
+          2,
+          6,
+          7,
+          8,
+          9
+        ],
+        "score": 94.72236017737326,
+        "state_term": 0.8944472035474652,
+        "ctd_term": 1,
+        "per_feature_trace_count": {
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 4,
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 5,
+          "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": 3,
+          "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": 4
+        },
+        "num_exact_ties": 1,
+        "total_combos_searched": 252
+      }
+    }
+  }
+}

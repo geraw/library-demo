@@ -1,0 +1,226 @@
+[
+  {
+    "mask": 0,
+    "features": "EMPTY",
+    "n_features": 0,
+    "diffFromFull": 11,
+    "meanScore": "50.000"
+  },
+  {
+    "mask": 1,
+    "features": "LOAN_BLOCKED",
+    "n_features": 1,
+    "diffFromFull": 11,
+    "meanScore": "100.000"
+  },
+  {
+    "mask": 2,
+    "features": "BOOK_LOANED_WITH_ACTIVE_HOLD",
+    "n_features": 1,
+    "diffFromFull": 11,
+    "meanScore": "100.000"
+  },
+  {
+    "mask": 3,
+    "features": "LOAN_BLOCKED+BOOK_LOANED_WITH_ACTIVE_HOLD",
+    "n_features": 2,
+    "diffFromFull": 11,
+    "meanScore": "100.000"
+  },
+  {
+    "mask": 4,
+    "features": "LOAN_AND_HOLD_SAME_PAIR",
+    "n_features": 1,
+    "diffFromFull": 11,
+    "meanScore": "100.000"
+  },
+  {
+    "mask": 6,
+    "features": "BOOK_LOANED_WITH_ACTIVE_HOLD+LOAN_AND_HOLD_SAME_PAIR",
+    "n_features": 2,
+    "diffFromFull": 11,
+    "meanScore": "100.000"
+  },
+  {
+    "mask": 5,
+    "features": "LOAN_BLOCKED+LOAN_AND_HOLD_SAME_PAIR",
+    "n_features": 2,
+    "diffFromFull": 10,
+    "meanScore": "100.000"
+  },
+  {
+    "mask": 7,
+    "features": "LOAN_BLOCKED+BOOK_LOANED_WITH_ACTIVE_HOLD+LOAN_AND_HOLD_SAME_PAIR",
+    "n_features": 3,
+    "diffFromFull": 10,
+    "meanScore": "100.000"
+  },
+  {
+    "mask": 16,
+    "features": "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 1,
+    "diffFromFull": 9,
+    "meanScore": "95.363"
+  },
+  {
+    "mask": 17,
+    "features": "LOAN_BLOCKED+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 2,
+    "diffFromFull": 9,
+    "meanScore": "97.681"
+  },
+  {
+    "mask": 18,
+    "features": "BOOK_LOANED_WITH_ACTIVE_HOLD+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 2,
+    "diffFromFull": 9,
+    "meanScore": "98.841"
+  },
+  {
+    "mask": 19,
+    "features": "LOAN_BLOCKED+BOOK_LOANED_WITH_ACTIVE_HOLD+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 3,
+    "diffFromFull": 9,
+    "meanScore": "99.073"
+  },
+  {
+    "mask": 8,
+    "features": "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+    "n_features": 1,
+    "diffFromFull": 8,
+    "meanScore": "88.482"
+  },
+  {
+    "mask": 9,
+    "features": "LOAN_BLOCKED+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+    "n_features": 2,
+    "diffFromFull": 8,
+    "meanScore": "91.318"
+  },
+  {
+    "mask": 10,
+    "features": "BOOK_LOANED_WITH_ACTIVE_HOLD+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+    "n_features": 2,
+    "diffFromFull": 8,
+    "meanScore": "94.153"
+  },
+  {
+    "mask": 11,
+    "features": "LOAN_BLOCKED+BOOK_LOANED_WITH_ACTIVE_HOLD+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+    "n_features": 3,
+    "diffFromFull": 8,
+    "meanScore": "94.964"
+  },
+  {
+    "mask": 20,
+    "features": "LOAN_AND_HOLD_SAME_PAIR+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 2,
+    "diffFromFull": 8,
+    "meanScore": "98.442"
+  },
+  {
+    "mask": 22,
+    "features": "BOOK_LOANED_WITH_ACTIVE_HOLD+LOAN_AND_HOLD_SAME_PAIR+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 3,
+    "diffFromFull": 8,
+    "meanScore": "99.110"
+  },
+  {
+    "mask": 12,
+    "features": "LOAN_AND_HOLD_SAME_PAIR+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+    "n_features": 2,
+    "diffFromFull": 7,
+    "meanScore": "93.691"
+  },
+  {
+    "mask": 14,
+    "features": "BOOK_LOANED_WITH_ACTIVE_HOLD+LOAN_AND_HOLD_SAME_PAIR+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+    "n_features": 3,
+    "diffFromFull": 7,
+    "meanScore": "95.756"
+  },
+  {
+    "mask": 21,
+    "features": "LOAN_BLOCKED+LOAN_AND_HOLD_SAME_PAIR+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 3,
+    "diffFromFull": 7,
+    "meanScore": "98.754"
+  },
+  {
+    "mask": 23,
+    "features": "LOAN_BLOCKED+BOOK_LOANED_WITH_ACTIVE_HOLD+LOAN_AND_HOLD_SAME_PAIR+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 4,
+    "diffFromFull": 7,
+    "meanScore": "99.221"
+  },
+  {
+    "mask": 13,
+    "features": "LOAN_BLOCKED+LOAN_AND_HOLD_SAME_PAIR+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+    "n_features": 3,
+    "diffFromFull": 6,
+    "meanScore": "94.567"
+  },
+  {
+    "mask": 15,
+    "features": "LOAN_BLOCKED+BOOK_LOANED_WITH_ACTIVE_HOLD+LOAN_AND_HOLD_SAME_PAIR+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+    "n_features": 4,
+    "diffFromFull": 6,
+    "meanScore": "96.181"
+  },
+  {
+    "mask": 24,
+    "features": "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 2,
+    "diffFromFull": 4,
+    "meanScore": "89.927"
+  },
+  {
+    "mask": 25,
+    "features": "LOAN_BLOCKED+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 3,
+    "diffFromFull": 3,
+    "meanScore": "91.907"
+  },
+  {
+    "mask": 26,
+    "features": "BOOK_LOANED_WITH_ACTIVE_HOLD+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 3,
+    "diffFromFull": 2,
+    "meanScore": "94.212"
+  },
+  {
+    "mask": 27,
+    "features": "LOAN_BLOCKED+BOOK_LOANED_WITH_ACTIVE_HOLD+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 4,
+    "diffFromFull": 2,
+    "meanScore": "94.935"
+  },
+  {
+    "mask": 28,
+    "features": "LOAN_AND_HOLD_SAME_PAIR+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 3,
+    "diffFromFull": 1,
+    "meanScore": "93.734"
+  },
+  {
+    "mask": 30,
+    "features": "BOOK_LOANED_WITH_ACTIVE_HOLD+LOAN_AND_HOLD_SAME_PAIR+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 4,
+    "diffFromFull": 1,
+    "meanScore": "95.614"
+  },
+  {
+    "mask": 29,
+    "features": "LOAN_BLOCKED+LOAN_AND_HOLD_SAME_PAIR+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 4,
+    "diffFromFull": 0,
+    "meanScore": "94.518"
+  },
+  {
+    "mask": 31,
+    "features": "LOAN_BLOCKED+BOOK_LOANED_WITH_ACTIVE_HOLD+LOAN_AND_HOLD_SAME_PAIR+BOOK_WITH_MULTIPLE_ACTIVE_HOLDS+USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "n_features": 5,
+    "diffFromFull": 0,
+    "meanScore": "96.013"
+  }
+]

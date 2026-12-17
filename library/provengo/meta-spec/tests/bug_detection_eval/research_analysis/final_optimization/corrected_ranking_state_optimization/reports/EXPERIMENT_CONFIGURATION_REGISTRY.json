@@ -1,0 +1,70 @@
+{
+  "campaign": "corrected_ranking_state_optimization",
+  "branch": "ranking-framework-improvements",
+  "frozen_baseline": {
+    "ranking_function": "hy3ProfileALogRankingFunction",
+    "source": "ensemble-code.js:663-666",
+    "ctd_units": 26,
+    "state_ctd_weight": [0.5, 0.5],
+    "ensemble_size": 5,
+    "tie_break": "deterministic_lowest_lexicographic_index_tuple",
+    "state_features_used_by_real_formula": [
+      "LOAN_BLOCKED", "BOOK_LOANED_WITH_ACTIVE_HOLD", "LOAN_AND_HOLD_SAME_PAIR",
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS", "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+    ],
+    "pilot_profile_a_weights": {
+      "LOAN_BLOCKED": 1, "BOOK_LOANED_WITH_ACTIVE_HOLD": 3, "LOAN_AND_HOLD_SAME_PAIR": 3,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 3, "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 1
+    }
+  },
+  "fault_inventory": {
+    "total": 15,
+    "families": ["B1","B2","B3","B4","B5","B6","F1","F2","F3","F4","F5","F6","C1","C2","C3"],
+    "evaluable_this_campaign": 14,
+    "excluded": {
+      "C2": "unresolved, requires a protected-model change the user has not approved; NOT_APPLICABLE in every record, never NOT_DETECTED"
+    },
+    "evaluator": "full_15_fault_reassessment/scripts/evaluate_selected_ensemble_v4.py",
+    "fault_inventory_version_tag": "v4_14fault_plus_b3"
+  },
+  "pool_population": {
+    "source": "overnight_research_campaign/data/pools (12 pools)",
+    "built_by": "Stage 3.7-validated population-mixing + random draw",
+    "composition": "150 natural traces + 19 generated B2-variants + 19 generated B3-variants (10.1% each)",
+    "draw_seed": 777,
+    "independence_caveat": "pools are independently-drawn, not disjoint; Stage 3.7 measured 42.9% pairwise trace overlap on a separate 500-pool draw from the same population shape"
+  },
+  "experiments_this_phase": [
+    {
+      "id": "phase1_integration_audit",
+      "script": null,
+      "type": "source_audit",
+      "finding": "subset_select_7.js/subset_select_9.js/select_phase9_features_on_campaign_pools.js use a custom renormalized-subset scorer, not the real pilotHybridFrequencyImportance over all 5 original features; select_weighted_variants.js is correctly integrated"
+    },
+    {
+      "id": "phase3_corrected_ablation",
+      "script": "scripts/select_corrected_phase9.js",
+      "type": "selection_screening",
+      "pools": 12,
+      "result": "0/12 pools changed selection vs real hy3ProfileALogRankingFunction baseline",
+      "new_replay_count": 0
+    },
+    {
+      "id": "phase6_new_candidate",
+      "script": "scripts/select_new_candidate_formula.js",
+      "type": "selection_screening_plus_replay",
+      "candidate_formula": "complementaryStateCtdRankingFunction: 100*(0.5*stateTerm5 + 0.3*ctd + 0.2*newFeatureBonusTerm)",
+      "pools": 12,
+      "selection_changed": ["pool_0", "pool_2"],
+      "new_replay_count": 2,
+      "replay_results": {
+        "pool_0": {"baseline_detected": ["C3","F1","F5","F6"], "candidate_detected": ["B3","C3","F1","F5","F6"], "outcome": "win_strict_superset"},
+        "pool_2": {"baseline_detected": ["B2","F6"], "candidate_detected": ["B2","B3","F1","F6"], "outcome": "win_strict_superset"}
+      }
+    }
+  ],
+  "new_replays_total_this_phase": 2,
+  "disk_free_gb_start": 23,
+  "disk_free_gb_end": 23,
+  "processes_running_at_end": 0
+}

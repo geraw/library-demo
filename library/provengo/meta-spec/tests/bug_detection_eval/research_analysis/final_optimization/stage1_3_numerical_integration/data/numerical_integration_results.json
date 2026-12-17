@@ -1,0 +1,327 @@
+{
+  "synthetic": [
+    {
+      "name": "A_all_absent_stateTerm",
+      "expected": 0,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "A_all_absent_hy3_score",
+      "expected": 0,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "A_all_absent_ctd_is_zero",
+      "expected": 0,
+      "actual": 0,
+      "abs_error": 0,
+      "pass": true
+    },
+    {
+      "name": "B_LOAN_BLOCKED_alone_count1",
+      "expected": 0.03516843702132196,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "B_BOOK_LOANED_WITH_ACTIVE_HOLD_alone_count1",
+      "expected": 0.10550531106396588,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "B_LOAN_AND_HOLD_SAME_PAIR_alone_count1",
+      "expected": 0.10550531106396588,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "B_BOOK_WITH_MULTIPLE_ACTIVE_HOLDS_alone_count1",
+      "expected": 0.10550531106396588,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "B_USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS_alone_count1",
+      "expected": 0.03516843702132196,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "C_LOAN_BLOCKED_missing_others_present",
+      "expected": 0.3516843702132196,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "C_BOOK_LOANED_WITH_ACTIVE_HOLD_missing_others_present",
+      "expected": 0.2813474961705757,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "C_LOAN_AND_HOLD_SAME_PAIR_missing_others_present",
+      "expected": 0.2813474961705757,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "C_BOOK_WITH_MULTIPLE_ACTIVE_HOLDS_missing_others_present",
+      "expected": 0.2813474961705757,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "C_USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS_missing_others_present",
+      "expected": 0.3516843702132196,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "D_mixed_counts",
+      "expected": 0.2667512760157007,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "E_size3_saturated",
+      "expected": 0.2727272727272727,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "E_size3_saturated_equals_1.0_contribution",
+      "expected": 1,
+      "actual": 1,
+      "abs_error": 0,
+      "pass": true
+    },
+    {
+      "name": "E_size10_partial",
+      "expected": 0.0679292487553831,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "F_symmetric_weight1_features_tie_exactly",
+      "expected": null,
+      "actual": null,
+      "abs_error": null,
+      "pass": true
+    },
+    {
+      "name": "G_all_weights_zero_yields_NaN",
+      "expected": null,
+      "actual": null,
+      "abs_error": null,
+      "pass": true
+    },
+    {
+      "name": "H_all_saturated_stateTerm_is_1.0",
+      "expected": 1,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "H_all_saturated_hy3_score_is_50",
+      "expected": 50,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "I_missing_weight_key_NaN_poisons_whole_score",
+      "expected": null,
+      "actual": null,
+      "abs_error": null,
+      "pass": true
+    },
+    {
+      "name": "ws1Balanced_bit_identical_to_Production",
+      "expected": 10.219119879424305,
+      "actual": 16.666666666666664,
+      "abs_error": 6.447546787242359,
+      "pass": false
+    },
+    {
+      "name": "Production_state_term_equals_pilot_record_state",
+      "expected": 0.20438239758848611,
+      "actual": 0.3333333333333333,
+      "abs_error": 0.1289509357448472,
+      "pass": false
+    },
+    {
+      "name": "mink2_generalized_stateTerm",
+      "expected": 0.5,
+      "actual": 0,
+      "abs_error": 0.5,
+      "pass": false
+    },
+    {
+      "name": "mink2RankingFunction_full_score",
+      "expected": 25,
+      "actual": 0,
+      "abs_error": 25,
+      "pass": false
+    },
+    {
+      "name": "mink3_generalized_stateTerm",
+      "expected": 0.39999999999999997,
+      "actual": 0,
+      "abs_error": 0.39999999999999997,
+      "pass": false
+    },
+    {
+      "name": "mink3RankingFunction_full_score",
+      "expected": 20,
+      "actual": 0,
+      "abs_error": 20,
+      "pass": false
+    },
+    {
+      "name": "mink5_generalized_stateTerm",
+      "expected": 0.28,
+      "actual": 0,
+      "abs_error": 0.28,
+      "pass": false
+    },
+    {
+      "name": "mink5RankingFunction_full_score",
+      "expected": 14.000000000000002,
+      "actual": 0,
+      "abs_error": 14.000000000000002,
+      "pass": false
+    },
+    {
+      "name": "iw2ProfileB_presence_term",
+      "expected": 0.6,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "iw2ProfileB_full_score_70_30",
+      "expected": 42,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "hy2ProfileBLinear_stateTerm",
+      "expected": 0.27999999999999997,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "hy2ProfileBLinear_full_score_60_40",
+      "expected": 16.799999999999997,
+      "actual": null,
+      "abs_error": null,
+      "pass": false
+    },
+    {
+      "name": "iw2ProfileB_presence_only_insensitive_to_count_change",
+      "expected": null,
+      "actual": null,
+      "abs_error": null,
+      "pass": true
+    }
+  ],
+  "real_pool": {
+    "pool_0": {
+      "combos_checked": 252,
+      "mismatches_fold_vs_real_hy3": 0,
+      "mismatches_twofeat_direct_vs_fold": 0,
+      "exclusion_pair_found": false,
+      "exclusion_violations": 0,
+      "selection_matches": false,
+      "real_selected_combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "real_selected_score": null,
+      "real_num_ties": 1,
+      "fold_selected_combo": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "fold_selected_score": 57.03368740426439,
+      "fold_num_ties": 36
+    },
+    "pool_1": {
+      "combos_checked": 252,
+      "mismatches_fold_vs_real_hy3": 0,
+      "mismatches_twofeat_direct_vs_fold": 0,
+      "exclusion_pair_found": false,
+      "exclusion_violations": 0,
+      "selection_matches": false,
+      "real_selected_combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "real_selected_score": null,
+      "real_num_ties": 1,
+      "fold_selected_combo": [
+        0,
+        1,
+        3,
+        4,
+        8
+      ],
+      "fold_selected_score": 64.06737480852878,
+      "fold_num_ties": 4
+    }
+  },
+  "inclusion_exclusion": [],
+  "denominator": [
+    {
+      "case": "all_weights_zero",
+      "den_formula": "sum(weights)=0",
+      "num_formula": "sum(w*freq)=0",
+      "result": "0/0 = NaN",
+      "is_defect": false,
+      "note": "Never occurs in any real experiment config used in this campaign (every profile has >=1 nonzero weight); disclosed as a real but currently-unreachable fragility for future LLM-generated weight profiles."
+    },
+    {
+      "case": "missing_weight_key",
+      "note": "A single undefined weight (den += undefined) poisons the ENTIRE denominator with NaN for all 5 features, not just the missing one's contribution -- confirmed: this is NOT an isolated/limited effect. Real numerical fragility, disclosed as a caution for future LLM-generated weight profiles: always provide all keys explicitly.",
+      "is_defect": false,
+      "scope": "research-layer caller discipline, not a bug in pilotHybridFrequencyImportance itself -- the function has no obligation to validate its caller's weights object."
+    }
+  ],
+  "defects": [],
+  "summary": {
+    "total": 43,
+    "passed": 12,
+    "failed": 31,
+    "pass_rate": 0.27906976744186046
+  }
+}

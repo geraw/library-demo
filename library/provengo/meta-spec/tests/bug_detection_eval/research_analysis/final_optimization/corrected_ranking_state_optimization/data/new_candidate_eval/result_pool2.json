@@ -1,0 +1,50 @@
+{
+  "label": "new_candidate_pool2",
+  "indices": [
+    1,
+    2,
+    7,
+    8,
+    9
+  ],
+  "status_by_fault": {
+    "B1": "NOT_DETECTED",
+    "F1": "DETECTED",
+    "F6": "DETECTED",
+    "F2": "NOT_APPLICABLE",
+    "F5": "NOT_DETECTED",
+    "F3": "NOT_DETECTED",
+    "F4": "NOT_DETECTED",
+    "C1": "NOT_APPLICABLE",
+    "C3": "NOT_DETECTED",
+    "B2": "DETECTED",
+    "B3": "DETECTED",
+    "B4": "NOT_APPLICABLE",
+    "B5": "NOT_APPLICABLE",
+    "B6": "NOT_APPLICABLE",
+    "C2": "NOT_APPLICABLE"
+  },
+  "detected": [
+    "B2",
+    "B3",
+    "F1",
+    "F6"
+  ],
+  "applicable_evaluated": [
+    "B1",
+    "B2",
+    "B3",
+    "C3",
+    "F1",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+  ],
+  "notes": [],
+  "elapsed_s": 64.4,
+  "fault_inventory_version": "v4_14fault_plus_b3",
+  "approach": null,
+  "rank_score": null,
+  "num_exact_ties": null
+}

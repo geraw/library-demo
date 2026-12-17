@@ -1,0 +1,48 @@
+{
+  "label": "stage15_real_pilot",
+  "indices": [
+    0,
+    5,
+    6,
+    7,
+    9
+  ],
+  "status_by_fault": {
+    "B1": "NOT_DETECTED",
+    "F1": "DETECTED",
+    "F6": "DETECTED",
+    "F2": "NOT_APPLICABLE",
+    "F5": "DETECTED",
+    "F3": "NOT_APPLICABLE",
+    "F4": "DETECTED",
+    "C1": "NOT_APPLICABLE",
+    "C3": "DETECTED",
+    "B2": "NOT_APPLICABLE",
+    "B3": "NOT_APPLICABLE",
+    "B4": "NOT_APPLICABLE",
+    "B5": "NOT_APPLICABLE",
+    "B6": "NOT_APPLICABLE",
+    "C2": "NOT_APPLICABLE"
+  },
+  "detected": [
+    "C3",
+    "F1",
+    "F4",
+    "F5",
+    "F6"
+  ],
+  "applicable_evaluated": [
+    "B1",
+    "C3",
+    "F1",
+    "F4",
+    "F5",
+    "F6"
+  ],
+  "notes": [],
+  "elapsed_s": 130.2,
+  "fault_inventory_version": "v4_14fault_plus_b3",
+  "approach": null,
+  "rank_score": null,
+  "num_exact_ties": null
+}

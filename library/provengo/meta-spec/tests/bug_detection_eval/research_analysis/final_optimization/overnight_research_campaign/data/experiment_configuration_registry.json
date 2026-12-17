@@ -1,0 +1,50 @@
+{
+  "campaign": "overnight_research_campaign",
+  "branch": "ranking-framework-improvements",
+  "frozen_baseline": {
+    "ranking_function": "hy3ProfileALogRankingFunction",
+    "ensemble_size": 5,
+    "ctd_universe_size": 26,
+    "state_ctd_weight": "50/50",
+    "intra_state_weighting": "PILOT_PROFILE_A (production default; NOT the 2-feature ablation set -- see BASELINE_VERIFICATION.md)",
+    "tie_breaking": "deterministic (lowest lexicographic index tuple among exact-score ties)",
+    "evaluable_fault_inventory": ["B1","B2","B3","B4","B5","B6","F1","F2","F3","F4","F5","F6","C1","C3"],
+    "excluded_fault": "C2 (unresolved, pending user decision; never NOT_DETECTED)"
+  },
+  "pool_construction": {
+    "mechanism": "sampling_validation.py population + plain random draw, reused unmodified from full_15_fault_reassessment Stage 3.7",
+    "n_pools": 12,
+    "pool_size": 10,
+    "seed": 777,
+    "n_natural_population": 150,
+    "n_seeded_b2_population": 19,
+    "n_seeded_b3_population": 19,
+    "seeding_ratio_target": 0.10,
+    "pools_file": "data/pools/pool_{0..11}.json",
+    "provenance_file": "data/pool_provenance.json"
+  },
+  "ranking_functions_tested": [
+    "combinedCoverageFunctionV3", "ws1BalancedRankingFunction", "mink2RankingFunction",
+    "mink3RankingFunction", "mink5RankingFunction", "iw2ProfileBRankingFunction",
+    "hy2ProfileBLinearRankingFunction", "hy3ProfileALogRankingFunction"
+  ],
+  "selection_script": "research_analysis/final_optimization/phase_2_ranking_comparison/src/select_all_functions.js (unmodified, reused)",
+  "evaluation_script": "research_analysis/final_optimization/full_15_fault_reassessment/scripts/evaluate_selected_ensemble_v4.py (unmodified, reused)",
+  "part7_weight_configs": {
+    "A_50_50": {"BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 0.5, "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 0.5},
+    "B_70_30": {"BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 0.7, "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 0.3},
+    "C_30_70": {"BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 0.3, "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 0.7},
+    "D_80_20": {"BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 0.8, "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 0.2},
+    "E_20_80": {"BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 0.2, "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 0.8}
+  },
+  "part8_state_ctd_ratios": ["100/0", "75/25", "60/40", "50/50", "40/60", "25/75", "0/100"],
+  "part7_part8_script": "scripts/select_weighted_variants.js (vm-sandboxed, calls real ensemble-code.js helper functions, ensemble-code.js never written to)",
+  "outcome_statuses": ["DETECTED", "NOT_DETECTED", "NOT_APPLICABLE", "NOT_EVALUATED", "REPLAY_ERROR", "ORACLE_ERROR"],
+  "disk_free_at_start_gb": 27,
+  "disk_free_at_writeup_gb": 24,
+  "disk_safety_floor_gb": 5,
+  "protected_files_verified_unmodified": [
+    "ensemble-code.js", "dal.js", "interfaces.library.js", "lib_stories.js",
+    "StrictGuidedRun.java", "fault_oracles.py", "sut_launcher.py", "replay_driver.py"
+  ]
+}

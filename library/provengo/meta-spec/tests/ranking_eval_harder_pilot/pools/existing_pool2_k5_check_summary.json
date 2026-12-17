@@ -1,0 +1,58 @@
+{
+  "n": 10,
+  "k": 5,
+  "totalEnsembles": 252,
+  "pctFullStateCoverage": 97.61904761904762,
+  "pctFullCtdCoverage": 100,
+  "pctBothFullCoverage": 97.61904761904762,
+  "perFunction": {
+    "ws1BalancedRankingFunction": {
+      "mean": 99.76190476190476,
+      "std": 1.5245533898649617,
+      "min": 90,
+      "max": 100
+    },
+    "mink2RankingFunction": {
+      "mean": 98.45238095238095,
+      "std": 2.5560607801885586,
+      "min": 90,
+      "max": 100
+    },
+    "mink3RankingFunction": {
+      "mean": 95.63492063492063,
+      "std": 2.8626490153764124,
+      "min": 90,
+      "max": 100
+    },
+    "mink5RankingFunction": {
+      "mean": 88,
+      "std": 3.590109871423002,
+      "min": 82,
+      "max": 94
+    },
+    "iw2ProfileBRankingFunction": {
+      "mean": 99.83333333333333,
+      "std": 1.0671873729054733,
+      "min": 93,
+      "max": 100
+    },
+    "hy2ProfileBLinearRankingFunction": {
+      "mean": 84.99999999999999,
+      "std": 5,
+      "min": 73.6,
+      "max": 96.4
+    },
+    "hy3ProfileALogRankingFunction": {
+      "mean": 91.93225033313344,
+      "std": 3.0749580097292117,
+      "min": 82.55987283951202,
+      "max": 97.58381281627666
+    },
+    "combinedCoverageFunctionV3": {
+      "mean": 99.76190476190476,
+      "std": 1.5245533898649617,
+      "min": 90,
+      "max": 100
+    }
+  }
+}

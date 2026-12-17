@@ -1,0 +1,44 @@
+{
+  "campaign": "final_state_feature_selection",
+  "branch": "ranking-framework-improvements",
+  "frozen_baseline_unchanged": {
+    "ranking_function": "hy3ProfileALogRankingFunction",
+    "ctd_units": 26,
+    "state_ctd_weight": "50/50",
+    "ensemble_size": 5,
+    "tie_breaking": "deterministic (lowest lexicographic index tuple)"
+  },
+  "features_investigated": 12,
+  "pools_used": "the overnight_research_campaign's 12 B2/B3-seeded pools (pool_0..pool_11), development data only",
+  "architectures_screened": ["fold (hy3-style, one normalized sum)", "mink3_generalized", "complementary (reused complementaryStateCtdRankingFunction pattern)"],
+  "exhaustive_subset_sweep": {
+    "total_subsets": 4096,
+    "script": "scripts/exhaustive_subset_sweep.js",
+    "raw_data": "data/exhaustive_subset_sweep.json",
+    "elapsed_sec": 89.713,
+    "replay_launched": false,
+    "note": "compute-only screening; see targeted_configs_analysis for the real-replay follow-up"
+  },
+  "targeted_configs_analysis": {
+    "script": "scripts/targeted_configs_analysis.js",
+    "raw_data": "data/targeted_configs_analysis.json",
+    "covers": ["named historical configs (original_5, phase6_two_retained, seven_feature_D, phase9_two_plus_five_advanced, all_12)", "leave-one-out from full-12 (12 masks)", "single-feature-alone (12 masks)"]
+  },
+  "real_replays_this_campaign": [
+    {"label": "loo_pool0_user_multi_hold", "pool": "pool_0", "indices": [2,3,6,7,9], "purpose": "LOO removing USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS from full-12"},
+    {"label": "full12_pool0", "pool": "pool_0", "indices": [2,3,6,7,8], "purpose": "full-12 baseline for pool_0"},
+    {"label": "loo_pool5_book_loaned_hold_fold", "pool": "pool_5", "indices": [1,2,4,6,8], "purpose": "LOO removing BOOK_LOANED_WITH_ACTIVE_HOLD / LOAN_AND_HOLD_SAME_PAIR (fold arch)"},
+    {"label": "loo_pool5_book_multi_holds", "pool": "pool_5", "indices": [1,4,5,7,8], "purpose": "LOO removing BOOK_WITH_MULTIPLE_ACTIVE_HOLDS (both archs)"},
+    {"label": "full12fold_pool5", "pool": "pool_5", "indices": [1,2,4,5,8], "purpose": "full-12 fold-architecture baseline for pool_5"},
+    {"label": "full12comp_pool5", "pool": "pool_5", "indices": [1,2,4,7,8], "purpose": "full-12 complementary-architecture baseline for pool_5"},
+    {"label": "loo_pool9_hold_while_loan", "pool": "pool_9", "indices": [1,2,3,6,7], "purpose": "LOO removing HOLD_CREATED_WHILE_BOOK_ON_LOAN from full-12"},
+    {"label": "full12_pool9", "pool": "pool_9", "indices": [0,2,3,6,7], "purpose": "full-12 baseline for pool_9"},
+    {"label": "loo_pool10_hold_while_loan", "pool": "pool_10", "indices": [0,2,3,4,7], "purpose": "LOO removing HOLD_CREATED_WHILE_BOOK_ON_LOAN from full-12"},
+    {"label": "full12_pool10", "pool": "pool_10", "indices": [0,1,2,3,7], "purpose": "full-12 baseline for pool_10"}
+  ],
+  "replay_deduplication": "no new replay was launched for any (pool, ensemble) pair that coincided with an already-replayed selection (per the fold/complementary architectures' own LOO sweep flags: fold_changed_vs_full12=false or complementary_changed_vs_full12=false cases reuse the full-12 baseline's own replay)",
+  "evaluator": "evaluate_selected_ensemble_v4.py (14-fault inventory, C2 excluded as NOT_APPLICABLE)",
+  "interpreter_used": "C:/Users/layan/AppData/Local/Programs/Python/Python314/python",
+  "disk_free_start_gb": 20,
+  "disk_free_end_gb": 20
+}

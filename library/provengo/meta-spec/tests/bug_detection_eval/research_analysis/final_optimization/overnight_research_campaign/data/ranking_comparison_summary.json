@@ -1,0 +1,2015 @@
+[
+  {
+    "pool": 0,
+    "function": "combinedCoverageFunctionV3",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ],
+    "n_detected": 4,
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 36
+  },
+  {
+    "pool": 0,
+    "function": "ws1BalancedRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ],
+    "n_detected": 4,
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 36
+  },
+  {
+    "pool": 0,
+    "function": "mink2RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ],
+    "n_detected": 4,
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 90,
+    "num_exact_ties": 36
+  },
+  {
+    "pool": 0,
+    "function": "mink3RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ],
+    "n_detected": 4,
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 86.66666666666667,
+    "num_exact_ties": 36
+  },
+  {
+    "pool": 0,
+    "function": "iw2ProfileBRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ],
+    "n_detected": 4,
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 36
+  },
+  {
+    "pool": 0,
+    "function": "mink5RankingFunction",
+    "indices": [
+      0,
+      2,
+      3,
+      6,
+      7
+    ],
+    "n_detected": 4,
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 80,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 0,
+    "function": "hy2ProfileBLinearRankingFunction",
+    "indices": [
+      0,
+      2,
+      3,
+      6,
+      7
+    ],
+    "n_detected": 4,
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 72.39999999999999,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 0,
+    "function": "hy3ProfileALogRankingFunction",
+    "indices": [
+      0,
+      2,
+      3,
+      6,
+      7
+    ],
+    "n_detected": 4,
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 86.07671654164423,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 1,
+    "function": "combinedCoverageFunctionV3",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 5,
+    "detected": [
+      "B2",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 194
+  },
+  {
+    "pool": 1,
+    "function": "ws1BalancedRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 5,
+    "detected": [
+      "B2",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 194
+  },
+  {
+    "pool": 1,
+    "function": "mink2RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 5,
+    "detected": [
+      "B2",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 80
+  },
+  {
+    "pool": 1,
+    "function": "iw2ProfileBRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 5,
+    "detected": [
+      "B2",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 194
+  },
+  {
+    "pool": 1,
+    "function": "mink3RankingFunction",
+    "indices": [
+      0,
+      1,
+      3,
+      4,
+      8
+    ],
+    "n_detected": 6,
+    "detected": [
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 4
+  },
+  {
+    "pool": 1,
+    "function": "mink5RankingFunction",
+    "indices": [
+      0,
+      1,
+      4,
+      8,
+      9
+    ],
+    "n_detected": 6,
+    "detected": [
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 92,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 1,
+    "function": "hy2ProfileBLinearRankingFunction",
+    "indices": [
+      0,
+      1,
+      4,
+      8,
+      9
+    ],
+    "n_detected": 6,
+    "detected": [
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 88,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 1,
+    "function": "hy3ProfileALogRankingFunction",
+    "indices": [
+      0,
+      1,
+      4,
+      8,
+      9
+    ],
+    "n_detected": 6,
+    "detected": [
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 95.88555662671061,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 2,
+    "function": "combinedCoverageFunctionV3",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 2,
+    "detected": [
+      "B2",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 80,
+    "num_exact_ties": 125
+  },
+  {
+    "pool": 2,
+    "function": "ws1BalancedRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 2,
+    "detected": [
+      "B2",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 80,
+    "num_exact_ties": 125
+  },
+  {
+    "pool": 2,
+    "function": "iw2ProfileBRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 2,
+    "detected": [
+      "B2",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 64.99999999999999,
+    "num_exact_ties": 125
+  },
+  {
+    "pool": 2,
+    "function": "mink2RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 2,
+    "detected": [
+      "B2",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 75,
+    "num_exact_ties": 56
+  },
+  {
+    "pool": 2,
+    "function": "mink3RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 2,
+    "detected": [
+      "B2",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 66.66666666666666,
+    "num_exact_ties": 56
+  },
+  {
+    "pool": 2,
+    "function": "mink5RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 2,
+    "detected": [
+      "B2",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 60,
+    "num_exact_ties": 56
+  },
+  {
+    "pool": 2,
+    "function": "hy2ProfileBLinearRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 2,
+    "detected": [
+      "B2",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 49.6,
+    "num_exact_ties": 56
+  },
+  {
+    "pool": 2,
+    "function": "hy3ProfileALogRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 2,
+    "detected": [
+      "B2",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 68.48061801739678,
+    "num_exact_ties": 56
+  },
+  {
+    "pool": 3,
+    "function": "combinedCoverageFunctionV3",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 1,
+    "detected": [
+      "C3"
+    ],
+    "n_applicable_evaluated": 5,
+    "score": 100,
+    "num_exact_ties": 121
+  },
+  {
+    "pool": 3,
+    "function": "ws1BalancedRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 1,
+    "detected": [
+      "C3"
+    ],
+    "n_applicable_evaluated": 5,
+    "score": 100,
+    "num_exact_ties": 121
+  },
+  {
+    "pool": 3,
+    "function": "mink2RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 1,
+    "detected": [
+      "C3"
+    ],
+    "n_applicable_evaluated": 5,
+    "score": 95,
+    "num_exact_ties": 87
+  },
+  {
+    "pool": 3,
+    "function": "iw2ProfileBRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 1,
+    "detected": [
+      "C3"
+    ],
+    "n_applicable_evaluated": 5,
+    "score": 100,
+    "num_exact_ties": 121
+  },
+  {
+    "pool": 3,
+    "function": "mink3RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      4,
+      9
+    ],
+    "n_detected": 1,
+    "detected": [
+      "C3"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 93.33333333333333,
+    "num_exact_ties": 21
+  },
+  {
+    "pool": 3,
+    "function": "mink5RankingFunction",
+    "indices": [
+      0,
+      2,
+      4,
+      6,
+      9
+    ],
+    "n_detected": 1,
+    "detected": [
+      "C3"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 88,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 3,
+    "function": "hy2ProfileBLinearRankingFunction",
+    "indices": [
+      0,
+      2,
+      4,
+      6,
+      9
+    ],
+    "n_detected": 1,
+    "detected": [
+      "C3"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 85.6,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 3,
+    "function": "hy3ProfileALogRankingFunction",
+    "indices": [
+      0,
+      2,
+      4,
+      6,
+      9
+    ],
+    "n_detected": 1,
+    "detected": [
+      "C3"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 90.6102910735123,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 4,
+    "function": "combinedCoverageFunctionV3",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 4,
+    "detected": [
+      "B3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 146
+  },
+  {
+    "pool": 4,
+    "function": "ws1BalancedRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 4,
+    "detected": [
+      "B3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 146
+  },
+  {
+    "pool": 4,
+    "function": "iw2ProfileBRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 4,
+    "detected": [
+      "B3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 146
+  },
+  {
+    "pool": 4,
+    "function": "mink2RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      9
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 36
+  },
+  {
+    "pool": 4,
+    "function": "mink3RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      9
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 93.33333333333333,
+    "num_exact_ties": 36
+  },
+  {
+    "pool": 4,
+    "function": "mink5RankingFunction",
+    "indices": [
+      0,
+      1,
+      7,
+      8,
+      9
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 88,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 4,
+    "function": "hy2ProfileBLinearRankingFunction",
+    "indices": [
+      0,
+      1,
+      7,
+      8,
+      9
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 82,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 4,
+    "function": "hy3ProfileALogRankingFunction",
+    "indices": [
+      0,
+      1,
+      7,
+      8,
+      9
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 92.9663125957356,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 5,
+    "function": "combinedCoverageFunctionV3",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 100,
+    "num_exact_ties": 111
+  },
+  {
+    "pool": 5,
+    "function": "ws1BalancedRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 100,
+    "num_exact_ties": 111
+  },
+  {
+    "pool": 5,
+    "function": "mink2RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 95,
+    "num_exact_ties": 51
+  },
+  {
+    "pool": 5,
+    "function": "iw2ProfileBRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 100,
+    "num_exact_ties": 111
+  },
+  {
+    "pool": 5,
+    "function": "mink3RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 93.33333333333333,
+    "num_exact_ties": 6
+  },
+  {
+    "pool": 5,
+    "function": "mink5RankingFunction",
+    "indices": [
+      1,
+      2,
+      4,
+      7,
+      8
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 86,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 5,
+    "function": "hy2ProfileBLinearRankingFunction",
+    "indices": [
+      1,
+      2,
+      4,
+      7,
+      8
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 76,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 5,
+    "function": "hy3ProfileALogRankingFunction",
+    "indices": [
+      1,
+      2,
+      4,
+      7,
+      8
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 92.73955843524351,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 6,
+    "function": "combinedCoverageFunctionV3",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "n_detected": 1,
+    "detected": [
+      "C3"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 195
+  },
+  {
+    "pool": 6,
+    "function": "ws1BalancedRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "n_detected": 1,
+    "detected": [
+      "C3"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 195
+  },
+  {
+    "pool": 6,
+    "function": "iw2ProfileBRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "n_detected": 1,
+    "detected": [
+      "C3"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 195
+  },
+  {
+    "pool": 6,
+    "function": "mink2RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      8,
+      9
+    ],
+    "n_detected": 3,
+    "detected": [
+      "C3",
+      "F1",
+      "F5"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 55
+  },
+  {
+    "pool": 6,
+    "function": "mink3RankingFunction",
+    "indices": [
+      0,
+      1,
+      4,
+      8,
+      9
+    ],
+    "n_detected": 3,
+    "detected": [
+      "C3",
+      "F1",
+      "F5"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 96.66666666666666,
+    "num_exact_ties": 21
+  },
+  {
+    "pool": 6,
+    "function": "mink5RankingFunction",
+    "indices": [
+      0,
+      4,
+      6,
+      8,
+      9
+    ],
+    "n_detected": 3,
+    "detected": [
+      "C3",
+      "F1",
+      "F5"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 86,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 6,
+    "function": "hy2ProfileBLinearRankingFunction",
+    "indices": [
+      0,
+      4,
+      6,
+      8,
+      9
+    ],
+    "n_detected": 3,
+    "detected": [
+      "C3",
+      "F1",
+      "F5"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 83.2,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 6,
+    "function": "hy3ProfileALogRankingFunction",
+    "indices": [
+      0,
+      4,
+      6,
+      8,
+      9
+    ],
+    "n_detected": 3,
+    "detected": [
+      "C3",
+      "F1",
+      "F5"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 90.92097092267737,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 7,
+    "function": "combinedCoverageFunctionV3",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 4,
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 196
+  },
+  {
+    "pool": 7,
+    "function": "ws1BalancedRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 4,
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 196
+  },
+  {
+    "pool": 7,
+    "function": "iw2ProfileBRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 4,
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 196
+  },
+  {
+    "pool": 7,
+    "function": "mink2RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 108
+  },
+  {
+    "pool": 7,
+    "function": "mink3RankingFunction",
+    "indices": [
+      0,
+      1,
+      3,
+      6,
+      7
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 15
+  },
+  {
+    "pool": 7,
+    "function": "mink5RankingFunction",
+    "indices": [
+      0,
+      3,
+      5,
+      6,
+      7
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 92,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 7,
+    "function": "hy2ProfileBLinearRankingFunction",
+    "indices": [
+      0,
+      3,
+      5,
+      6,
+      7
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 88,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 7,
+    "function": "hy3ProfileALogRankingFunction",
+    "indices": [
+      0,
+      3,
+      5,
+      6,
+      7
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 95.88555662671061,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 8,
+    "function": "combinedCoverageFunctionV3",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 111
+  },
+  {
+    "pool": 8,
+    "function": "ws1BalancedRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 111
+  },
+  {
+    "pool": 8,
+    "function": "mink2RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 95,
+    "num_exact_ties": 51
+  },
+  {
+    "pool": 8,
+    "function": "iw2ProfileBRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 100,
+    "num_exact_ties": 111
+  },
+  {
+    "pool": 8,
+    "function": "mink3RankingFunction",
+    "indices": [
+      0,
+      2,
+      3,
+      5,
+      8
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 93.33333333333333,
+    "num_exact_ties": 6
+  },
+  {
+    "pool": 8,
+    "function": "mink5RankingFunction",
+    "indices": [
+      2,
+      3,
+      5,
+      7,
+      8
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 86,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 8,
+    "function": "hy2ProfileBLinearRankingFunction",
+    "indices": [
+      2,
+      3,
+      5,
+      7,
+      8
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 76,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 8,
+    "function": "hy3ProfileALogRankingFunction",
+    "indices": [
+      2,
+      3,
+      5,
+      7,
+      8
+    ],
+    "n_detected": 5,
+    "detected": [
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 92.73955843524351,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 9,
+    "function": "combinedCoverageFunctionV3",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 5,
+    "detected": [
+      "B2",
+      "B3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 9,
+    "score": 100,
+    "num_exact_ties": 200
+  },
+  {
+    "pool": 9,
+    "function": "ws1BalancedRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 5,
+    "detected": [
+      "B2",
+      "B3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 9,
+    "score": 100,
+    "num_exact_ties": 200
+  },
+  {
+    "pool": 9,
+    "function": "iw2ProfileBRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_detected": 5,
+    "detected": [
+      "B2",
+      "B3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 9,
+    "score": 100,
+    "num_exact_ties": 200
+  },
+  {
+    "pool": 9,
+    "function": "mink2RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "B3",
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 116
+  },
+  {
+    "pool": 9,
+    "function": "mink3RankingFunction",
+    "indices": [
+      0,
+      1,
+      3,
+      6,
+      7
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "B3",
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 21
+  },
+  {
+    "pool": 9,
+    "function": "mink5RankingFunction",
+    "indices": [
+      0,
+      2,
+      3,
+      6,
+      7
+    ],
+    "n_detected": 5,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 86.00000000000001,
+    "num_exact_ties": 6
+  },
+  {
+    "pool": 9,
+    "function": "hy2ProfileBLinearRankingFunction",
+    "indices": [
+      0,
+      2,
+      3,
+      6,
+      7
+    ],
+    "n_detected": 5,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 82,
+    "num_exact_ties": 6
+  },
+  {
+    "pool": 9,
+    "function": "hy3ProfileALogRankingFunction",
+    "indices": [
+      0,
+      2,
+      3,
+      6,
+      7
+    ],
+    "n_detected": 5,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 92.64787849910829,
+    "num_exact_ties": 6
+  },
+  {
+    "pool": 10,
+    "function": "combinedCoverageFunctionV3",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 56
+  },
+  {
+    "pool": 10,
+    "function": "ws1BalancedRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 56
+  },
+  {
+    "pool": 10,
+    "function": "mink2RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 95,
+    "num_exact_ties": 56
+  },
+  {
+    "pool": 10,
+    "function": "mink3RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 90,
+    "num_exact_ties": 21
+  },
+  {
+    "pool": 10,
+    "function": "mink5RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 74,
+    "num_exact_ties": 21
+  },
+  {
+    "pool": 10,
+    "function": "iw2ProfileBRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 100,
+    "num_exact_ties": 56
+  },
+  {
+    "pool": 10,
+    "function": "hy2ProfileBLinearRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 68.80000000000001,
+    "num_exact_ties": 21
+  },
+  {
+    "pool": 10,
+    "function": "hy3ProfileALogRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 6,
+    "detected": [
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 8,
+    "score": 82.68020416251211,
+    "num_exact_ties": 21
+  },
+  {
+    "pool": 11,
+    "function": "combinedCoverageFunctionV3",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 100,
+    "num_exact_ties": 121
+  },
+  {
+    "pool": 11,
+    "function": "ws1BalancedRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 100,
+    "num_exact_ties": 121
+  },
+  {
+    "pool": 11,
+    "function": "mink2RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 95,
+    "num_exact_ties": 91
+  },
+  {
+    "pool": 11,
+    "function": "iw2ProfileBRankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 100,
+    "num_exact_ties": 121
+  },
+  {
+    "pool": 11,
+    "function": "mink3RankingFunction",
+    "indices": [
+      0,
+      1,
+      2,
+      6,
+      7
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 6,
+    "score": 93.33333333333333,
+    "num_exact_ties": 21
+  },
+  {
+    "pool": 11,
+    "function": "mink5RankingFunction",
+    "indices": [
+      1,
+      3,
+      4,
+      6,
+      7
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 84.00000000000001,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 11,
+    "function": "hy2ProfileBLinearRankingFunction",
+    "indices": [
+      1,
+      3,
+      4,
+      6,
+      7
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 80.80000000000001,
+    "num_exact_ties": 1
+  },
+  {
+    "pool": 11,
+    "function": "hy3ProfileALogRankingFunction",
+    "indices": [
+      1,
+      3,
+      4,
+      6,
+      7
+    ],
+    "n_detected": 3,
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "n_applicable_evaluated": 7,
+    "score": 88.76018928631098,
+    "num_exact_ties": 1
+  }
+]

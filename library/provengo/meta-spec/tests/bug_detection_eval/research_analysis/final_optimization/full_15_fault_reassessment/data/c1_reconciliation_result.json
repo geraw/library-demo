@@ -1,0 +1,67 @@
+{
+  "source_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\phase_6_final_state_validation\\data\\mandatory_results_summary_v2.json",
+  "c1_field_present_in_cells": "110/110",
+  "cells_where_c1_detected": [],
+  "num_cells_where_c1_detected": 0,
+  "original_applicable_faults_9": [
+    "B1",
+    "B2",
+    "C3",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+  ],
+  "corrected_applicable_faults_10": [
+    "B1",
+    "B2",
+    "C1",
+    "C3",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+  ],
+  "original_means_9fault": {
+    "A": 3.818,
+    "B": 3.818,
+    "C": 3.818,
+    "D": 3.818,
+    "E": 3.818,
+    "F": 3.818,
+    "G": 3.364,
+    "H": 3.182,
+    "EMPTY_CTD_ONLY": 3.182,
+    "ALL_SEVEN": 3.818
+  },
+  "corrected_means_10fault": {
+    "A": 3.818,
+    "B": 3.818,
+    "C": 3.818,
+    "D": 3.818,
+    "E": 3.818,
+    "F": 3.818,
+    "G": 3.364,
+    "H": 3.182,
+    "EMPTY_CTD_ONLY": 3.182,
+    "ALL_SEVEN": 3.818
+  },
+  "mean_deltas": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0.0,
+    "D": 0.0,
+    "E": 0.0,
+    "F": 0.0,
+    "G": 0.0,
+    "H": 0.0,
+    "EMPTY_CTD_ONLY": 0.0,
+    "ALL_SEVEN": 0.0
+  },
+  "per_cell_count_deltas": [],
+  "conclusion": "Including C1 changes the per-cell DETECTED count only in cells listed in per_cell_count_deltas; it never changes which configuration (A vs B vs others) is ranked relative to another UNLESS a delta is config-specific and uneven across configs -- see mean_deltas to check whether Phase 6's original configuration comparison (A ties B exactly, etc.) still holds once C1 is counted."
+}

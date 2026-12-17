@@ -1,0 +1,5989 @@
+{
+  "all_12_features": [
+    "LOAN_BLOCKED",
+    "BOOK_LOANED_WITH_ACTIVE_HOLD",
+    "LOAN_AND_HOLD_SAME_PAIR",
+    "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+    "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+    "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+    "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK",
+    "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+    "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+    "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+    "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+    "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT"
+  ],
+  "named_configs": {
+    "original_5": 31,
+    "phase6_two_retained": 24,
+    "seven_feature_D": 127,
+    "phase9_two_plus_five_advanced": 3992,
+    "all_12": 4095
+  },
+  "per_pool": [
+    {
+      "pool": "pool_0",
+      "named": {
+        "original_5": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        "phase6_two_retained": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ]
+        },
+        "seven_feature_D": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ]
+        },
+        "phase9_two_plus_five_advanced": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ]
+        },
+        "all_12": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "leave_one_out_from_full12": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            9
+          ],
+          "fold_changed_vs_full12": true,
+          "complementary_changed_vs_full12": true
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        }
+      },
+      "single_feature_alone": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ]
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            1,
+            3,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            8,
+            9
+          ]
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            2,
+            7,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            7,
+            9
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "pool": "pool_1",
+      "named": {
+        "original_5": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "phase6_two_retained": {
+          "fold": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ]
+        },
+        "seven_feature_D": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "phase9_two_plus_five_advanced": {
+          "fold": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ]
+        },
+        "all_12": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ]
+        }
+      },
+      "leave_one_out_from_full12": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        }
+      },
+      "single_feature_alone": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ]
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            1,
+            2,
+            6,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ]
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            8
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            2,
+            3,
+            4,
+            8
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            4,
+            8
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ]
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "pool": "pool_2",
+      "named": {
+        "original_5": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "phase6_two_retained": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "seven_feature_D": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ]
+        },
+        "phase9_two_plus_five_advanced": {
+          "fold": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ]
+        },
+        "all_12": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "leave_one_out_from_full12": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        }
+      },
+      "single_feature_alone": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ]
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "pool": "pool_3",
+      "named": {
+        "original_5": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ]
+        },
+        "phase6_two_retained": {
+          "fold": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ]
+        },
+        "seven_feature_D": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ]
+        },
+        "phase9_two_plus_five_advanced": {
+          "fold": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            5,
+            6,
+            9
+          ]
+        },
+        "all_12": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ]
+        }
+      },
+      "leave_one_out_from_full12": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        }
+      },
+      "single_feature_alone": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ]
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ]
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            2,
+            4,
+            6,
+            9
+          ]
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            4,
+            9
+          ]
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            4,
+            5,
+            6,
+            8,
+            9
+          ]
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            1,
+            2,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            6,
+            9
+          ]
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            5,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            5,
+            8,
+            9
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "pool": "pool_4",
+      "named": {
+        "original_5": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ]
+        },
+        "phase6_two_retained": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ]
+        },
+        "seven_feature_D": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ]
+        },
+        "phase9_two_plus_five_advanced": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "all_12": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "leave_one_out_from_full12": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        }
+      },
+      "single_feature_alone": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ]
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ]
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ]
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ]
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ]
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            4,
+            6,
+            7,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            7,
+            9
+          ]
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ]
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            4,
+            6,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            6,
+            9
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ]
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "pool": "pool_5",
+      "named": {
+        "original_5": {
+          "fold": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ]
+        },
+        "phase6_two_retained": {
+          "fold": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ]
+        },
+        "seven_feature_D": {
+          "fold": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "phase9_two_plus_five_advanced": {
+          "fold": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "all_12": {
+          "fold": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ]
+        }
+      },
+      "leave_one_out_from_full12": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": true
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": true,
+          "complementary_changed_vs_full12": false
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": true,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": true,
+          "complementary_changed_vs_full12": true
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": true,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        }
+      },
+      "single_feature_alone": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            1,
+            2,
+            4,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            1,
+            2,
+            4,
+            5,
+            7
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            5,
+            7
+          ]
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            1,
+            4,
+            5,
+            7,
+            8
+          ]
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ]
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "complementary": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ]
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            2,
+            4,
+            6
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "pool": "pool_6",
+      "named": {
+        "original_5": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ]
+        },
+        "phase6_two_retained": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "seven_feature_D": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ]
+        },
+        "phase9_two_plus_five_advanced": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "all_12": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ]
+        }
+      },
+      "leave_one_out_from_full12": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        }
+      },
+      "single_feature_alone": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ]
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ]
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ]
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ]
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            9
+          ]
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            1,
+            6,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            6,
+            8,
+            9
+          ]
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ]
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "pool": "pool_7",
+      "named": {
+        "original_5": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        "phase6_two_retained": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        "seven_feature_D": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        "phase9_two_plus_five_advanced": {
+          "fold": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            0,
+            3,
+            6,
+            7,
+            8
+          ]
+        },
+        "all_12": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ]
+        }
+      },
+      "leave_one_out_from_full12": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        }
+      },
+      "single_feature_alone": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ]
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            7,
+            8
+          ]
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            8
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "pool": "pool_8",
+      "named": {
+        "original_5": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ]
+        },
+        "phase6_two_retained": {
+          "fold": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ]
+        },
+        "seven_feature_D": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ]
+        },
+        "phase9_two_plus_five_advanced": {
+          "fold": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ]
+        },
+        "all_12": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ]
+        }
+      },
+      "leave_one_out_from_full12": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        }
+      },
+      "single_feature_alone": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ]
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            2,
+            3,
+            5,
+            7,
+            8
+          ]
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            3,
+            5,
+            7,
+            8
+          ],
+          "complementary": [
+            0,
+            3,
+            5,
+            7,
+            8
+          ]
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            1,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            6,
+            7
+          ]
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            2,
+            3,
+            7,
+            8
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            7,
+            8
+          ]
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            2,
+            5,
+            6
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            5,
+            6
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "pool": "pool_9",
+      "named": {
+        "original_5": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        "phase6_two_retained": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        "seven_feature_D": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        "phase9_two_plus_five_advanced": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        "all_12": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ]
+        }
+      },
+      "leave_one_out_from_full12": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": true,
+          "complementary_changed_vs_full12": true
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        }
+      },
+      "single_feature_alone": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            8,
+            9
+          ]
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ]
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            1,
+            3,
+            6,
+            7,
+            9
+          ],
+          "complementary": [
+            1,
+            3,
+            6,
+            7,
+            9
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            6,
+            7,
+            8
+          ],
+          "complementary": [
+            0,
+            1,
+            6,
+            7,
+            8
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "pool": "pool_10",
+      "named": {
+        "original_5": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "phase6_two_retained": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "seven_feature_D": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "phase9_two_plus_five_advanced": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "all_12": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        }
+      },
+      "leave_one_out_from_full12": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "complementary": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ],
+          "fold_changed_vs_full12": true,
+          "complementary_changed_vs_full12": true
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        }
+      },
+      "single_feature_alone": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            0,
+            1,
+            2,
+            4,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            4,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "pool": "pool_11",
+      "named": {
+        "original_5": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        "phase6_two_retained": {
+          "fold": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ]
+        },
+        "seven_feature_D": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        "phase9_two_plus_five_advanced": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        "all_12": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ]
+        }
+      },
+      "leave_one_out_from_full12": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "fold_changed_vs_full12": false,
+          "complementary_changed_vs_full12": false
+        }
+      },
+      "single_feature_alone": {
+        "LOAN_BLOCKED": {
+          "fold": [
+            0,
+            1,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            4,
+            6,
+            7
+          ]
+        },
+        "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+          "fold": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "complementary": [
+            1,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        "LOAN_AND_HOLD_SAME_PAIR": {
+          "fold": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ]
+        },
+        "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+          "fold": [
+            1,
+            2,
+            5,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            2,
+            5,
+            8,
+            9
+          ]
+        },
+        "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD": {
+          "fold": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ]
+        },
+        "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS": {
+          "fold": [
+            1,
+            3,
+            5,
+            8,
+            9
+          ],
+          "complementary": [
+            1,
+            3,
+            5,
+            8,
+            9
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_ON_LOAN": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT": {
+          "fold": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "complementary": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ]
+        }
+      }
+    }
+  ]
+}

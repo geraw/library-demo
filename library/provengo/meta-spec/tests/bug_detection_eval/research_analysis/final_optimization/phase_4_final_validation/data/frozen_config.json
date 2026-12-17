@@ -1,0 +1,88 @@
+{
+  "frozen_at_utc": "2026-11-29T21:45:42Z",
+  "model_revision": "b1bf56f",
+  "branch": "ranking-framework-improvements",
+  "winner": {
+    "ranking_function": "hy3ProfileALogRankingFunction",
+    "state_features": "A (original 5)",
+    "ctd": "full original 26-unit CTD",
+    "state_ctd_weight_pct": 50,
+    "tie_breaking": "deterministic: lowest lexicographic trace-index tuple among exact (1e-12) score ties",
+    "ensemble_size": 5,
+    "source": "ensemble-code.js, unmodified, called directly via vm sandbox (select_all_functions.js)"
+  },
+  "runner_up": {
+    "ranking_function": "hy2ProfileBLinearRankingFunction",
+    "state_features": "A (original 5)",
+    "ctd": "full original 26-unit CTD",
+    "state_ctd_weight_pct": 60,
+    "tie_breaking": "same as winner",
+    "ensemble_size": 5
+  },
+  "production_reference": {
+    "ranking_function": "combinedCoverageFunctionV3",
+    "ensemble_size": 5,
+    "tie_breaking": "same as winner (no behavior change to production function itself)"
+  },
+  "random_baseline": {
+    "method": "uniform random size-5 subset of the pool, deterministic seed derived from pool id, included for comparison per established practice in every prior phase"
+  },
+  "fault_inventory": {
+    "computed_by_adapter": ["B1", "F1", "F6", "F2", "F5", "F3", "F4", "C1", "C3", "B2"],
+    "primary_metric_applicable_set": ["B1", "F1", "F2", "F3", "F4", "F5", "F6", "C3", "B2"],
+    "excluded_from_primary_metric": ["C1"],
+    "exclusion_reason": "C1 has shown NOT_APPLICABLE on every ensemble examined across all phases to date (251+ prior ensembles); including it in the primary metric denominator would only ever contribute a constant NOT_APPLICABLE with zero information. Re-verified fresh on this phase's own new pools before being relied upon (see FINAL_WINNER_VALIDATION.md). If a future phase finds a natural trigger for C1, it re-enters the inventory with that finding documented, not silently.",
+    "adapters_reused_unmodified": [
+      "ranking_pilot_3fault/scripts/evaluate_candidate_3fault.py (B1,F1,F6)",
+      "ranking_framework_v2/src/fault_pipeline_adapter.py (F2,F5 BODY)",
+      "ranking_framework_v3/src/state_fault_adapters.py (F3,F4,C1,C3,B2 STATE)"
+    ]
+  },
+  "candidate_generation": {
+    "command": "provengo.bat --batch-mode sample --overwrite --size 10 --max-length 80 -o <path> .",
+    "cli_path": "/c/Program Files/Provengo/Provengo Cli/provengo.bat",
+    "project_dir": "/c/Users/layan/library-demo/library/provengo",
+    "seed_flag": "none exists in this CLI version; independence achieved via separate process invocations, verified post-hoc by trace hashing",
+    "traces_per_pool": 10,
+    "pool_count_decided_before_generation": 10,
+    "pool_count_rationale": "meets the brief's 'at least 10' minimum; disk/replay-time budget for this single validation pass does not comfortably support the stretch target of 15 given 3 primary configs + CTD-sensitivity + size-3 sensitivity sub-experiments"
+  },
+  "replay_config": "Phase 2/3 adapters, unmodified, identical fault-id list every run (see fault_inventory.adapters_reused_unmodified)",
+  "primary_metric": "number of distinct validated faults (from primary_metric_applicable_set) detected per selected ensemble",
+  "statistical_plan": {
+    "experimental_unit": "candidate pool (paired across winner/runner-up/production within each pool)",
+    "primary_comparison": "winner vs runner-up, paired, across all N fresh pools",
+    "secondary_comparison": "winner vs production, paired, across all N fresh pools",
+    "tertiary_comparison": "winner vs random baseline, paired, across all N fresh pools",
+    "primary_test": "Wilcoxon signed-rank, two-sided, alpha=0.05 (if N and tie-structure permit; otherwise sign test / exact paired difference reported with explicit inconclusive label)",
+    "stopping_rule": "fixed at the pre-registered 10 pools above; no early stopping on a favorable interim result; no extending the sample if the result is unfavorable",
+    "multiple_comparisons": "3 primary pairwise tests declared above (winner-vs-runnerup, winner-vs-production, winner-vs-random); no additional ad hoc comparisons added after seeing data without being flagged exploratory"
+  },
+  "secondary_tracks": {
+    "ctd_weight_sensitivity": {
+      "scope": "winner (hy3ProfileALog) only, Approach A only, state weight in {25%, 50% (native, reused from primary), 100%}",
+      "predefined_pool_subset": "first 5 of the 10 fresh pools (pool indices 0-4), by generation order, chosen before any pool was generated",
+      "explicitly_secondary": "must not redefine the winner from this validation data; 50/50 remains the frozen winner regardless of this track's outcome"
+    },
+    "ensemble_size_sensitivity": {
+      "size_3": {
+        "scope": "winner, runner-up, production; same predefined pool subset (indices 0-4)",
+        "status": "run separately, not combined with the primary size-5 comparison"
+      },
+      "size_10": {
+        "status": "declared degenerate and NOT run: pools contain exactly 10 traces each, so a size-10 ensemble is the entire pool with zero selection freedom (C(10,10)=1) -- every ranking function necessarily selects the identical ensemble. Running it would produce a true but vacuous result. This is the brief's own explicitly-permitted outcome ('if the current pool generation strategy degenerates at size 10, do not force the experiment; report the limitation')."
+      }
+    }
+  },
+  "unmapped_id_error_policy": {
+    "known_issue": "Phase 3 root-caused F2/F4 REPLAY_ERROR on v4_pool_2 to a reproducible UnmappedIdError: a trace references an RTV placeholder (e.g. @{BOOK3}) before the entity is created, in the same trace.",
+    "investigated_and_rejected": "Built src/trace_validity_filter.py as a candidate pre-filter and validated it against the known-bad v4_pool_2 trace 0 (using only prior, already-published Phase 3 development data -- no Phase 4 pool or outcome had been generated or observed at this point, so revising this policy here does not violate the freeze-before-outcomes discipline). The filter correctly flags the confirmed BOOK3 violation, but also flags additional HOLD-type placeholder references on the same trace that cannot be confidently distinguished from legitimate global (pool-run-wide, not per-trace) placeholder numbering without deeper schema verification this phase does not have time to complete safely. A filter with demonstrated false-positive risk must not be trusted in the one phase where correctness matters most.",
+    "policy_for_this_phase": "No pre-filter is applied. Fresh pools are used as generated, unmodified. If an UnmappedIdError (or any other replay failure) occurs on a fresh pool, the existing validated adapters already correctly report REPLAY_ERROR (never silently miscounted as NOT_DETECTED) -- this phase retains that explicit status as-is, per the brief's own permitted fallback ('If they cannot be evaluated, retain their explicit error status'), and reports its actual incidence rate on the fresh pools as part of the results rather than papering over it with an unverified fix.",
+    "revised_before_fresh_data_observed": true
+  },
+  "protected_files_baseline_confirmed_unchanged": [
+    "interfaces.library.js", "lib_stories.js", "dal.js", "StrictGuidedRun.java",
+    "fault_oracles.py", "sut_launcher.py", "replay_driver.py", "ensemble-code.js"
+  ],
+  "config_sha256": "COMPUTED_BELOW"
+}

@@ -1,0 +1,1695 @@
+{
+  "num_pools": 10,
+  "ensemble_size": 5,
+  "total_method_evaluations_requested": 40,
+  "unique_replays_performed": 34,
+  "reused_from_dedup": 6,
+  "elapsed_s": 2747.0,
+  "results": [
+    {
+      "pool_id": "p4_pool_0",
+      "method": "winner",
+      "ranking_function": "hy3ProfileALogRankingFunction",
+      "indices": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "score": 97.224847319198,
+      "num_exact_ties": 2,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_0",
+      "method": "runner_up",
+      "ranking_function": "hy2ProfileBLinearRankingFunction",
+      "indices": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "score": 96.39999999999999,
+      "num_exact_ties": 2,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_0",
+      "method": "production",
+      "ranking_function": "combinedCoverageFunctionV3",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "score": 100,
+      "num_exact_ties": 230,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_0",
+      "method": "random",
+      "ranking_function": "random",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        8
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_1",
+      "method": "winner",
+      "ranking_function": "hy3ProfileALogRankingFunction",
+      "indices": [
+        0,
+        1,
+        2,
+        6,
+        8
+      ],
+      "score": 87.06193309674492,
+      "num_exact_ties": 6,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_APPLICABLE",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_1",
+      "method": "runner_up",
+      "ranking_function": "hy2ProfileBLinearRankingFunction",
+      "indices": [
+        0,
+        1,
+        2,
+        6,
+        8
+      ],
+      "score": 77.2,
+      "num_exact_ties": 6,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_APPLICABLE",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_1",
+      "method": "production",
+      "ranking_function": "combinedCoverageFunctionV3",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "score": 100,
+      "num_exact_ties": 145,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "NOT_DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_APPLICABLE",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "F1",
+        "F5"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_1",
+      "method": "random",
+      "ranking_function": "random",
+      "indices": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_APPLICABLE",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_2",
+      "method": "winner",
+      "ranking_function": "hy3ProfileALogRankingFunction",
+      "indices": [
+        0,
+        2,
+        3,
+        5,
+        6
+      ],
+      "score": 94.7247344468017,
+      "num_exact_ties": 4,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_2",
+      "method": "runner_up",
+      "ranking_function": "hy2ProfileBLinearRankingFunction",
+      "indices": [
+        0,
+        2,
+        3,
+        5,
+        6
+      ],
+      "score": 96.4,
+      "num_exact_ties": 4,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_2",
+      "method": "production",
+      "ranking_function": "combinedCoverageFunctionV3",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "score": 100,
+      "num_exact_ties": 174,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_2",
+      "method": "random",
+      "ranking_function": "random",
+      "indices": [
+        1,
+        4,
+        5,
+        7,
+        8
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "NOT_DETECTED",
+        "F6": "NOT_DETECTED",
+        "F2": "DETECTED",
+        "F5": "NOT_DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "REPLAY_ERROR",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "REPLAY_ERROR"
+      },
+      "detected": [
+        "C3",
+        "F2"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_3",
+      "method": "winner",
+      "ranking_function": "hy3ProfileALogRankingFunction",
+      "indices": [
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "score": 92.8746326596004,
+      "num_exact_ties": 1,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "REPLAY_ERROR",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_3",
+      "method": "runner_up",
+      "ranking_function": "hy2ProfileBLinearRankingFunction",
+      "indices": [
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "score": 89.19999999999999,
+      "num_exact_ties": 1,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "REPLAY_ERROR",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_3",
+      "method": "production",
+      "ranking_function": "combinedCoverageFunctionV3",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        8
+      ],
+      "score": 100,
+      "num_exact_ties": 181,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "NOT_DETECTED",
+        "F2": "NOT_APPLICABLE",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "F1",
+        "F5"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_3",
+      "method": "random",
+      "ranking_function": "random",
+      "indices": [
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "REPLAY_ERROR",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_APPLICABLE",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_4",
+      "method": "winner",
+      "ranking_function": "hy3ProfileALogRankingFunction",
+      "indices": [
+        0,
+        2,
+        3,
+        6,
+        7
+      ],
+      "score": 94.26220900000138,
+      "num_exact_ties": 10,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_4",
+      "method": "runner_up",
+      "ranking_function": "hy2ProfileBLinearRankingFunction",
+      "indices": [
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "score": 95.19999999999999,
+      "num_exact_ties": 5,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "NOT_DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "NOT_DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "C3",
+        "F1"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_4",
+      "method": "production",
+      "ranking_function": "combinedCoverageFunctionV3",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "score": 100,
+      "num_exact_ties": 196,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_APPLICABLE",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_4",
+      "method": "random",
+      "ranking_function": "random",
+      "indices": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_5",
+      "method": "winner",
+      "ranking_function": "hy3ProfileALogRankingFunction",
+      "indices": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "score": 99.53747455319967,
+      "num_exact_ties": 5,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "REPLAY_ERROR",
+        "F4": "REPLAY_ERROR",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "REPLAY_ERROR"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_5",
+      "method": "runner_up",
+      "ranking_function": "hy2ProfileBLinearRankingFunction",
+      "indices": [
+        0,
+        2,
+        4,
+        8,
+        9
+      ],
+      "score": 98.46153846153847,
+      "num_exact_ties": 1,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "REPLAY_ERROR",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "REPLAY_ERROR"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_5",
+      "method": "production",
+      "ranking_function": "combinedCoverageFunctionV3",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "score": 100,
+      "num_exact_ties": 230,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "REPLAY_ERROR",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "REPLAY_ERROR"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_5",
+      "method": "random",
+      "ranking_function": "random",
+      "indices": [
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "REPLAY_ERROR",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "REPLAY_ERROR"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_6",
+      "method": "winner",
+      "ranking_function": "hy3ProfileALogRankingFunction",
+      "indices": [
+        0,
+        2,
+        4,
+        6,
+        7
+      ],
+      "score": 98.14989821279867,
+      "num_exact_ties": 2,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "REPLAY_ERROR",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_6",
+      "method": "runner_up",
+      "ranking_function": "hy2ProfileBLinearRankingFunction",
+      "indices": [
+        0,
+        2,
+        4,
+        6,
+        7
+      ],
+      "score": 94,
+      "num_exact_ties": 2,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "REPLAY_ERROR",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_6",
+      "method": "production",
+      "ranking_function": "combinedCoverageFunctionV3",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "score": 100,
+      "num_exact_ties": 239,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "REPLAY_ERROR",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_6",
+      "method": "random",
+      "ranking_function": "random",
+      "indices": [
+        0,
+        4,
+        6,
+        7,
+        8
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "REPLAY_ERROR",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_7",
+      "method": "winner",
+      "ranking_function": "hy3ProfileALogRankingFunction",
+      "indices": [
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "score": 89.22271473311132,
+      "num_exact_ties": 1,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "REPLAY_ERROR",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_7",
+      "method": "runner_up",
+      "ranking_function": "hy2ProfileBLinearRankingFunction",
+      "indices": [
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "score": 80.80000000000001,
+      "num_exact_ties": 1,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "REPLAY_ERROR",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_7",
+      "method": "production",
+      "ranking_function": "combinedCoverageFunctionV3",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "score": 100,
+      "num_exact_ties": 122,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "NOT_APPLICABLE",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_7",
+      "method": "random",
+      "ranking_function": "random",
+      "indices": [
+        2,
+        3,
+        6,
+        8,
+        9
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "NOT_DETECTED",
+        "F2": "NOT_APPLICABLE",
+        "F5": "NOT_DETECTED",
+        "F3": "NOT_APPLICABLE",
+        "F4": "REPLAY_ERROR",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_DETECTED"
+      },
+      "detected": [
+        "C3",
+        "F1"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "B2",
+        "C3",
+        "F1",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_8",
+      "method": "winner",
+      "ranking_function": "hy3ProfileALogRankingFunction",
+      "indices": [
+        0,
+        5,
+        7,
+        8,
+        9
+      ],
+      "score": 98.97138915667765,
+      "num_exact_ties": 1,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "NOT_DETECTED",
+        "F6": "DETECTED",
+        "F2": "DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_DETECTED",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "C3",
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_8",
+      "method": "runner_up",
+      "ranking_function": "hy2ProfileBLinearRankingFunction",
+      "indices": [
+        3,
+        5,
+        6,
+        7,
+        9
+      ],
+      "score": 97.6,
+      "num_exact_ties": 1,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_DETECTED",
+        "F4": "NOT_DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_8",
+      "method": "production",
+      "ranking_function": "combinedCoverageFunctionV3",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "score": 100,
+      "num_exact_ties": 194,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "NOT_DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_DETECTED",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "C3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_8",
+      "method": "random",
+      "ranking_function": "random",
+      "indices": [
+        0,
+        1,
+        3,
+        5,
+        8
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "NOT_DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "NOT_DETECTED",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "C3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_9",
+      "method": "winner",
+      "ranking_function": "hy3ProfileALogRankingFunction",
+      "indices": [
+        0,
+        4,
+        5,
+        6,
+        8
+      ],
+      "score": 96.85400180853291,
+      "num_exact_ties": 3,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "DETECTED",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "F1",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_9",
+      "method": "runner_up",
+      "ranking_function": "hy2ProfileBLinearRankingFunction",
+      "indices": [
+        0,
+        1,
+        4,
+        8,
+        9
+      ],
+      "score": 91.60000000000001,
+      "num_exact_ties": 3,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "DETECTED",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "C3",
+        "F1",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_9",
+      "method": "production",
+      "ranking_function": "combinedCoverageFunctionV3",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "score": 100,
+      "num_exact_ties": 240,
+      "total_combos_searched": 252,
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "NOT_DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "DETECTED",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    },
+    {
+      "pool_id": "p4_pool_9",
+      "method": "random",
+      "ranking_function": "random",
+      "indices": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "status_by_fault": {
+        "B1": "NOT_DETECTED",
+        "F1": "NOT_DETECTED",
+        "F6": "DETECTED",
+        "F2": "NOT_DETECTED",
+        "F5": "DETECTED",
+        "F3": "DETECTED",
+        "F4": "DETECTED",
+        "C1": "NOT_APPLICABLE",
+        "C3": "NOT_DETECTED",
+        "B2": "NOT_APPLICABLE"
+      },
+      "detected": [
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "applicable_evaluated": [
+        "B1",
+        "C3",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "notes": []
+    }
+  ]
+}

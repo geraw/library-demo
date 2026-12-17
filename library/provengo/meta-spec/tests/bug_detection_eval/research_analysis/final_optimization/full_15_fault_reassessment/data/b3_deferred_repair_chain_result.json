@@ -1,0 +1,426 @@
+{
+  "healthy": {
+    "log": [
+      {
+        "step": "create_user(SHIM)",
+        "result": 597926
+      },
+      {
+        "step": "create_book(BS)",
+        "result": 533701
+      },
+      {
+        "step": "hold(SHIM,BS)",
+        "result": [
+          201,
+          {
+            "bookId": 533701,
+            "id": 124630,
+            "userId": 597926
+          }
+        ]
+      },
+      {
+        "step": "create_user(U1)",
+        "result": 863537
+      },
+      {
+        "step": "create_book(B1)",
+        "result": 495773
+      },
+      {
+        "step": "create_book(B2)",
+        "result": 788892
+      },
+      {
+        "step": "loan(U1,B1)",
+        "result": [
+          201,
+          {
+            "bookId": 495773,
+            "id": 630805,
+            "userId": 863537
+          }
+        ]
+      },
+      {
+        "step": "hold(U1,B1)",
+        "result": [
+          201,
+          {
+            "bookId": 495773,
+            "id": 579563,
+            "userId": 863537
+          }
+        ]
+      },
+      {
+        "step": "hold(U1,B2)",
+        "result": [
+          201,
+          {
+            "bookId": 788892,
+            "id": 654018,
+            "userId": 863537
+          }
+        ]
+      },
+      {
+        "step": "create_user(U2)",
+        "result": 662258
+      },
+      {
+        "step": "create_book(B3)",
+        "result": 948476
+      },
+      {
+        "step": "create_book(B4)",
+        "result": 416033
+      },
+      {
+        "step": "create_book(B5)",
+        "result": 865195
+      },
+      {
+        "step": "loan(U2,B5)",
+        "result": [
+          201,
+          {
+            "bookId": 865195,
+            "id": 328634,
+            "userId": 662258
+          }
+        ]
+      },
+      {
+        "step": "hold(U2,B3)",
+        "result": [
+          201,
+          {
+            "bookId": 948476,
+            "id": 392364,
+            "userId": 662258
+          }
+        ]
+      },
+      {
+        "step": "hold(U2,B4)",
+        "result": [
+          201,
+          {
+            "bookId": 416033,
+            "id": 802212,
+            "userId": 662258
+          }
+        ]
+      },
+      {
+        "step": "delete_hold(SHIM)",
+        "result": [
+          200,
+          {
+            "message": "Hold deleted"
+          }
+        ]
+      },
+      {
+        "step": "delete_loan(U1,B1)",
+        "result": [
+          200,
+          {
+            "message": "Loan deleted"
+          }
+        ]
+      },
+      {
+        "step": "loan(U1,B2)",
+        "result": [
+          201,
+          {
+            "bookId": 788892,
+            "id": 187413,
+            "userId": 863537
+          }
+        ]
+      },
+      {
+        "step": "delete_loan(U2,B5)",
+        "result": [
+          200,
+          {
+            "message": "Loan deleted"
+          }
+        ]
+      },
+      {
+        "step": "delete_loan(U1,B2)",
+        "result": [
+          200,
+          {
+            "message": "Loan deleted"
+          }
+        ]
+      },
+      {
+        "step": "delete_hold(h1a)",
+        "result": [
+          200,
+          {
+            "message": "Hold deleted"
+          }
+        ]
+      },
+      {
+        "step": "get_holds()",
+        "result": [
+          200,
+          [
+            {
+              "bookId": 788892,
+              "id": 654018,
+              "userId": 863537
+            },
+            {
+              "bookId": 948476,
+              "id": 392364,
+              "userId": 662258
+            },
+            {
+              "bookId": 416033,
+              "id": 802212,
+              "userId": 662258
+            }
+          ]
+        ]
+      }
+    ],
+    "delete_status": 200,
+    "h1a_id": 579563,
+    "h1b_id": 654018,
+    "h2a_id": 392364,
+    "h2b_id": 802212,
+    "final_hold_ids": [
+      392364,
+      654018,
+      802212
+    ],
+    "h1a_survived": false,
+    "h1b_survived": true
+  },
+  "faulty_B3": {
+    "log": [
+      {
+        "step": "create_user(SHIM)",
+        "result": 972865
+      },
+      {
+        "step": "create_book(BS)",
+        "result": 316452
+      },
+      {
+        "step": "hold(SHIM,BS)",
+        "result": [
+          201,
+          {
+            "bookId": 316452,
+            "id": 257397,
+            "userId": 972865
+          }
+        ]
+      },
+      {
+        "step": "create_user(U1)",
+        "result": 601792
+      },
+      {
+        "step": "create_book(B1)",
+        "result": 782114
+      },
+      {
+        "step": "create_book(B2)",
+        "result": 857352
+      },
+      {
+        "step": "loan(U1,B1)",
+        "result": [
+          201,
+          {
+            "bookId": 782114,
+            "id": 308847,
+            "userId": 601792
+          }
+        ]
+      },
+      {
+        "step": "hold(U1,B1)",
+        "result": [
+          201,
+          {
+            "bookId": 782114,
+            "id": 968100,
+            "userId": 601792
+          }
+        ]
+      },
+      {
+        "step": "hold(U1,B2)",
+        "result": [
+          201,
+          {
+            "bookId": 857352,
+            "id": 891702,
+            "userId": 601792
+          }
+        ]
+      },
+      {
+        "step": "create_user(U2)",
+        "result": 566552
+      },
+      {
+        "step": "create_book(B3)",
+        "result": 714923
+      },
+      {
+        "step": "create_book(B4)",
+        "result": 825621
+      },
+      {
+        "step": "create_book(B5)",
+        "result": 522584
+      },
+      {
+        "step": "loan(U2,B5)",
+        "result": [
+          201,
+          {
+            "bookId": 522584,
+            "id": 487674,
+            "userId": 566552
+          }
+        ]
+      },
+      {
+        "step": "hold(U2,B3)",
+        "result": [
+          201,
+          {
+            "bookId": 714923,
+            "id": 640977,
+            "userId": 566552
+          }
+        ]
+      },
+      {
+        "step": "hold(U2,B4)",
+        "result": [
+          201,
+          {
+            "bookId": 825621,
+            "id": 357747,
+            "userId": 566552
+          }
+        ]
+      },
+      {
+        "step": "delete_hold(SHIM)",
+        "result": [
+          200,
+          {
+            "message": "Hold deleted"
+          }
+        ]
+      },
+      {
+        "step": "delete_loan(U1,B1)",
+        "result": [
+          200,
+          {
+            "message": "Loan deleted"
+          }
+        ]
+      },
+      {
+        "step": "loan(U1,B2)",
+        "result": [
+          201,
+          {
+            "bookId": 857352,
+            "id": 463091,
+            "userId": 601792
+          }
+        ]
+      },
+      {
+        "step": "delete_loan(U2,B5)",
+        "result": [
+          200,
+          {
+            "message": "Loan deleted"
+          }
+        ]
+      },
+      {
+        "step": "delete_loan(U1,B2)",
+        "result": [
+          200,
+          {
+            "message": "Loan deleted"
+          }
+        ]
+      },
+      {
+        "step": "delete_hold(h1a)",
+        "result": [
+          200,
+          {
+            "message": "Hold deleted"
+          }
+        ]
+      },
+      {
+        "step": "get_holds()",
+        "result": [
+          200,
+          [
+            {
+              "bookId": 782114,
+              "id": 968100,
+              "userId": 601792
+            },
+            {
+              "bookId": 714923,
+              "id": 640977,
+              "userId": 566552
+            },
+            {
+              "bookId": 825621,
+              "id": 357747,
+              "userId": 566552
+            }
+          ]
+        ]
+      }
+    ],
+    "delete_status": 200,
+    "h1a_id": 968100,
+    "h1b_id": 891702,
+    "h2a_id": 640977,
+    "h2b_id": 357747,
+    "final_hold_ids": [
+      357747,
+      640977,
+      968100
+    ],
+    "h1a_survived": true,
+    "h1b_survived": false
+  },
+  "comparison": {
+    "healthy_h1a_survived": false,
+    "healthy_h1b_survived": true,
+    "faulty_h1a_survived": true,
+    "faulty_h1b_survived": false,
+    "divergence_observed": true,
+    "matches_prediction": true
+  }
+}

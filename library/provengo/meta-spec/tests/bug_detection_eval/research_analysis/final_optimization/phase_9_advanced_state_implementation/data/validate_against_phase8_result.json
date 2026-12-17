@@ -1,0 +1,580 @@
+{
+  "files_in_phase8_corpus": 162,
+  "files_js_could_read": 156,
+  "files_js_could_not_read": [
+    {
+      "file": "ranking_pilot_3fault/pools\\track2_fault_relevant_raw\\size3_pool1_raw.json",
+      "error": "Cannot create a string longer than 0x1fffffe8 characters"
+    },
+    {
+      "file": "ranking_pilot_3fault/pools\\track2_fault_relevant_raw\\size3_pool2_raw.json",
+      "error": "Cannot create a string longer than 0x1fffffe8 characters"
+    },
+    {
+      "file": "ranking_pilot_3fault/pools\\track2_fault_relevant_raw\\size3_pool3_raw.json",
+      "error": "Cannot create a string longer than 0x1fffffe8 characters"
+    },
+    {
+      "file": "ranking_pilot_3fault/pools\\track2_fault_relevant_raw\\size5_pool1_raw.json",
+      "error": "Cannot create a string longer than 0x1fffffe8 characters"
+    },
+    {
+      "file": "ranking_pilot_3fault/pools\\track2_fault_relevant_raw\\size5_pool2_raw.json",
+      "error": "Cannot create a string longer than 0x1fffffe8 characters"
+    },
+    {
+      "file": "ranking_pilot_3fault/pools\\track2_fault_relevant_raw\\size5_pool3_raw.json",
+      "error": "Cannot create a string longer than 0x1fffffe8 characters"
+    }
+  ],
+  "traces_js_scanned": 865,
+  "traces_in_full_phase8_corpus": 955,
+  "known_platform_limitation": "Node fs.readFileSync utf8 string-length limit (~512MB) exceeded by the listed files; Python has no such limit. Not a feature-logic issue -- see comparison on the restricted identical corpus below for the real cross-implementation check.",
+  "comparison_on_IDENTICAL_corpus_both_tools_actually_processed": [
+    {
+      "feature": "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+      "js_result": {
+        "trace_hits": 567,
+        "distinct_pool_files": 155
+      },
+      "phase8_python_result_on_identical_corpus": {
+        "trace_hits": 567,
+        "distinct_pool_files": 155
+      },
+      "match": true
+    },
+    {
+      "feature": "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+      "js_result": {
+        "trace_hits": 379,
+        "distinct_pool_files": 150
+      },
+      "phase8_python_result_on_identical_corpus": {
+        "trace_hits": 379,
+        "distinct_pool_files": 150
+      },
+      "match": true
+    },
+    {
+      "feature": "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+      "js_result": {
+        "trace_hits": 183,
+        "distinct_pool_files": 62
+      },
+      "phase8_python_result_on_identical_corpus": {
+        "trace_hits": 183,
+        "distinct_pool_files": 62
+      },
+      "match": true
+    },
+    {
+      "feature": "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+      "js_result": {
+        "trace_hits": 266,
+        "distinct_pool_files": 131
+      },
+      "phase8_python_result_on_identical_corpus": {
+        "trace_hits": 266,
+        "distinct_pool_files": 131
+      },
+      "match": true
+    },
+    {
+      "feature": "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT",
+      "js_result": {
+        "trace_hits": 59,
+        "distinct_pool_files": 58
+      },
+      "phase8_python_result_on_identical_corpus": {
+        "trace_hits": 59,
+        "distinct_pool_files": 58
+      },
+      "match": true
+    },
+    {
+      "feature": "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_LOOSE",
+      "js_result": {
+        "trace_hits": 101,
+        "distinct_pool_files": 83
+      },
+      "phase8_python_result_on_identical_corpus": {
+        "trace_hits": 101,
+        "distinct_pool_files": 83
+      },
+      "match": true
+    }
+  ],
+  "all_match_on_identical_corpus": true,
+  "comparison_js_156_files_vs_phase8_full_162_files_for_reference_only": [
+    {
+      "feature": "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD",
+      "js_result_on_156_readable_files": {
+        "trace_hits": 567,
+        "distinct_pool_files": 155
+      },
+      "phase8_python_result_on_all_162_files": {
+        "trace_hits": 614,
+        "distinct_pool_files": 161,
+        "examples": [
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 1,
+            "evidence": [
+              [
+                "user",
+                1
+              ],
+              [
+                "user",
+                3
+              ],
+              [
+                "book",
+                1
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 2,
+            "evidence": [
+              [
+                "book",
+                2
+              ],
+              [
+                "user",
+                3
+              ],
+              [
+                "user",
+                3
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 3,
+            "evidence": [
+              [
+                "book",
+                2
+              ],
+              [
+                "book",
+                2
+              ],
+              [
+                "user",
+                1
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_1.json",
+            "trace_index": 2,
+            "evidence": [
+              [
+                "user",
+                2
+              ],
+              [
+                "book",
+                1
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_1.json",
+            "trace_index": 6,
+            "evidence": [
+              [
+                "user",
+                2
+              ],
+              [
+                "book",
+                1
+              ],
+              [
+                "book",
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "feature": "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS",
+      "js_result_on_156_readable_files": {
+        "trace_hits": 379,
+        "distinct_pool_files": 150
+      },
+      "phase8_python_result_on_all_162_files": {
+        "trace_hits": 412,
+        "distinct_pool_files": 156,
+        "examples": [
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 2,
+            "evidence": [
+              [
+                3,
+                [
+                  2,
+                  4
+                ]
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 3,
+            "evidence": [
+              [
+                1,
+                [
+                  2,
+                  4
+                ]
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 9,
+            "evidence": [
+              [
+                2,
+                [
+                  2,
+                  4
+                ]
+              ],
+              [
+                1,
+                [
+                  2,
+                  4
+                ]
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_1.json",
+            "trace_index": 2,
+            "evidence": [
+              [
+                1,
+                [
+                  1,
+                  2
+                ]
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_1.json",
+            "trace_index": 6,
+            "evidence": [
+              [
+                4,
+                [
+                  1,
+                  2
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "feature": "HOLD_CREATED_WHILE_BOOK_ON_LOAN",
+      "js_result_on_156_readable_files": {
+        "trace_hits": 183,
+        "distinct_pool_files": 62
+      },
+      "phase8_python_result_on_all_162_files": {
+        "trace_hits": 212,
+        "distinct_pool_files": 68,
+        "examples": [
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 1,
+            "evidence": [
+              [
+                4,
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 3,
+            "evidence": [
+              [
+                3,
+                2,
+                1
+              ],
+              [
+                4,
+                2,
+                1
+              ],
+              [
+                1,
+                4,
+                3
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 5,
+            "evidence": [
+              [
+                2,
+                3,
+                1
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 7,
+            "evidence": [
+              [
+                4,
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_1.json",
+            "trace_index": 6,
+            "evidence": [
+              [
+                4,
+                1,
+                2
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "feature": "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED",
+      "js_result_on_156_readable_files": {
+        "trace_hits": 266,
+        "distinct_pool_files": 131
+      },
+      "phase8_python_result_on_all_162_files": {
+        "trace_hits": 293,
+        "distinct_pool_files": 137,
+        "examples": [
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 1,
+            "evidence": [
+              [
+                1,
+                1,
+                3
+              ],
+              [
+                3,
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 5,
+            "evidence": [
+              [
+                1,
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 7,
+            "evidence": [
+              [
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_0.json",
+            "trace_index": 9,
+            "evidence": [
+              [
+                4,
+                1,
+                2
+              ],
+              [
+                1,
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_1.json",
+            "trace_index": 2,
+            "evidence": [
+              [
+                1,
+                1,
+                2
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "feature": "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT",
+      "js_result_on_156_readable_files": {
+        "trace_hits": 59,
+        "distinct_pool_files": 58
+      },
+      "phase8_python_result_on_all_162_files": {
+        "trace_hits": 61,
+        "distinct_pool_files": 59,
+        "examples": [
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_8.json",
+            "trace_index": 6,
+            "evidence": [
+              [
+                "user",
+                2
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_9.json",
+            "trace_index": 4,
+            "evidence": [
+              [
+                "book",
+                1
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_6_final_state_validation/data/pools_p6\\pool_11.json",
+            "trace_index": 1,
+            "evidence": [
+              [
+                "book",
+                3
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_6_final_state_validation/data/pools_p6\\pool_14.json",
+            "trace_index": 7,
+            "evidence": [
+              [
+                "book",
+                2
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_6_final_state_validation/data/pools_p6\\pool_3.json",
+            "trace_index": 5,
+            "evidence": [
+              [
+                "book",
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "feature": "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_LOOSE",
+      "js_result_on_156_readable_files": {
+        "trace_hits": 101,
+        "distinct_pool_files": 83
+      },
+      "phase8_python_result_on_all_162_files": {
+        "trace_hits": 108,
+        "distinct_pool_files": 86,
+        "examples": [
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_2.json",
+            "trace_index": 6,
+            "evidence": [
+              [
+                "user",
+                2
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_2.json",
+            "trace_index": 7,
+            "evidence": [
+              [
+                "user",
+                4
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_3.json",
+            "trace_index": 8,
+            "evidence": [
+              [
+                "book",
+                1
+              ],
+              [
+                "user",
+                1
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_4.json",
+            "trace_index": 1,
+            "evidence": [
+              [
+                "user",
+                1
+              ]
+            ]
+          },
+          {
+            "pool_file": "research_analysis/final_optimization/phase_4_final_validation/data/pools_p4\\pool_6.json",
+            "trace_index": 3,
+            "evidence": [
+              [
+                "book",
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

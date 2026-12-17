@@ -1,0 +1,35 @@
+{
+  "healthy": {
+    "hold1_id": 235215,
+    "hold2_id": 408078,
+    "delete_status": 200,
+    "get_status": 200,
+    "remaining": [
+      {
+        "bookId": 288101,
+        "id": 408078,
+        "userId": 542202
+      }
+    ],
+    "hold1_gone": true,
+    "hold2_gone": false,
+    "only_targeted_removed": true,
+    "both_removed": false
+  },
+  "faulty": {
+    "hold1_id": 602103,
+    "hold2_id": 514086,
+    "delete_status": 200,
+    "get_status": 200,
+    "remaining": [],
+    "hold1_gone": true,
+    "hold2_gone": true,
+    "only_targeted_removed": false,
+    "both_removed": true
+  },
+  "conclusion": {
+    "healthy_correct": true,
+    "faulty_wrong": true,
+    "real_divergence_observed": true
+  }
+}

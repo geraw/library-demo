@@ -1,0 +1,3088 @@
+[
+  {
+    "pool": "v4_pool_0",
+    "function": "combinedCoverageFunctionV3",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 193,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 6,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "NOT_DETECTED",
+      "F2": "NOT_APPLICABLE",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_0",
+    "function": "ws1BalancedRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 193,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 6,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "NOT_DETECTED",
+      "F2": "NOT_APPLICABLE",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_0",
+    "function": "mink2RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 173,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 6,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "NOT_DETECTED",
+      "F2": "NOT_APPLICABLE",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_0",
+    "function": "mink3RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "score": 100,
+    "num_exact_ties": 97,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "NOT_DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_0",
+    "function": "mink5RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      7,
+      8,
+      9
+    ],
+    "score": 100,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_0",
+    "function": "iw2ProfileBRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 193,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 6,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "NOT_DETECTED",
+      "F2": "NOT_APPLICABLE",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_0",
+    "function": "hy2ProfileBLinearRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      7,
+      8,
+      9
+    ],
+    "score": 100,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_0",
+    "function": "hy3ProfileALogRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      7,
+      8,
+      9
+    ],
+    "score": 100,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_1",
+    "function": "combinedCoverageFunctionV3",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 191,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_1",
+    "function": "ws1BalancedRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 191,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_1",
+    "function": "mink2RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      5
+    ],
+    "score": 100,
+    "num_exact_ties": 46,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_1",
+    "function": "mink3RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      5,
+      8
+    ],
+    "score": 96.66666666666666,
+    "num_exact_ties": 16,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_1",
+    "function": "mink5RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      5,
+      8,
+      9
+    ],
+    "score": 92,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_1",
+    "function": "iw2ProfileBRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 191,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_1",
+    "function": "hy2ProfileBLinearRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      5,
+      8,
+      9
+    ],
+    "score": 91.60000000000001,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_1",
+    "function": "hy3ProfileALogRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      5,
+      8,
+      9
+    ],
+    "score": 94.26220900000138,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_2",
+    "function": "combinedCoverageFunctionV3",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 196,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 5,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "REPLAY_ERROR",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_2",
+    "function": "ws1BalancedRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 196,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 5,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "REPLAY_ERROR",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_2",
+    "function": "mink2RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      9
+    ],
+    "score": 100,
+    "num_exact_ties": 54,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 5,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "DETECTED",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_2",
+    "function": "mink3RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      9
+    ],
+    "score": 96.66666666666666,
+    "num_exact_ties": 32,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 5,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "DETECTED",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_2",
+    "function": "mink5RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      5
+    ],
+    "score": 90,
+    "num_exact_ties": 6,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 5,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "REPLAY_ERROR",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_2",
+    "function": "iw2ProfileBRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 196,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 5,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "REPLAY_ERROR",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_2",
+    "function": "hy2ProfileBLinearRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      5
+    ],
+    "score": 92.80000000000001,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 5,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "REPLAY_ERROR",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v4_pool_2",
+    "function": "hy3ProfileALogRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      9
+    ],
+    "score": 92.8746326596004,
+    "num_exact_ties": 4,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 5,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "DETECTED",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_0",
+    "function": "combinedCoverageFunctionV3",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 116,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_0",
+    "function": "ws1BalancedRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 116,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_0",
+    "function": "mink2RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ],
+    "score": 95,
+    "num_exact_ties": 76,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_0",
+    "function": "mink3RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      3,
+      6,
+      7
+    ],
+    "score": 93.33333333333333,
+    "num_exact_ties": 19,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_0",
+    "function": "mink5RankingFunction",
+    "selected_indices": [
+      1,
+      2,
+      3,
+      6,
+      9
+    ],
+    "score": 88,
+    "num_exact_ties": 3,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_0",
+    "function": "iw2ProfileBRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 116,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_0",
+    "function": "hy2ProfileBLinearRankingFunction",
+    "selected_indices": [
+      1,
+      3,
+      6,
+      7,
+      9
+    ],
+    "score": 88,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_0",
+    "function": "hy3ProfileALogRankingFunction",
+    "selected_indices": [
+      1,
+      2,
+      3,
+      6,
+      9
+    ],
+    "score": 90.6102910735123,
+    "num_exact_ties": 2,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_1",
+    "function": "combinedCoverageFunctionV3",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 196,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_1",
+    "function": "ws1BalancedRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 196,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_1",
+    "function": "mink2RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "score": 100,
+    "num_exact_ties": 86,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_1",
+    "function": "mink3RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      8,
+      9
+    ],
+    "score": 100,
+    "num_exact_ties": 6,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_1",
+    "function": "mink5RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      7,
+      8,
+      9
+    ],
+    "score": 92,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "NOT_APPLICABLE",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_1",
+    "function": "iw2ProfileBRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 196,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_1",
+    "function": "hy2ProfileBLinearRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      7,
+      8,
+      9
+    ],
+    "score": 88,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "NOT_APPLICABLE",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_1",
+    "function": "hy3ProfileALogRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      7,
+      8,
+      9
+    ],
+    "score": 95.88555662671061,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "NOT_APPLICABLE",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_2",
+    "function": "combinedCoverageFunctionV3",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 244,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_2",
+    "function": "ws1BalancedRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 244,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_2",
+    "function": "mink2RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 184,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_2",
+    "function": "mink3RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "score": 100,
+    "num_exact_ties": 65,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_2",
+    "function": "mink5RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      4,
+      8,
+      9
+    ],
+    "score": 98,
+    "num_exact_ties": 3,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_2",
+    "function": "iw2ProfileBRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 244,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_2",
+    "function": "hy2ProfileBLinearRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      4,
+      8,
+      9
+    ],
+    "score": 98.80000000000001,
+    "num_exact_ties": 3,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_2",
+    "function": "hy3ProfileALogRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      4,
+      8,
+      9
+    ],
+    "score": 98.61242365959902,
+    "num_exact_ties": 3,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_3",
+    "function": "combinedCoverageFunctionV3",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 238,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 6,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_APPLICABLE",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_3",
+    "function": "ws1BalancedRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 238,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 6,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_APPLICABLE",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_3",
+    "function": "mink2RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 201,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 6,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_APPLICABLE",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_3",
+    "function": "mink3RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 84,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 6,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_APPLICABLE",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_3",
+    "function": "mink5RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      5,
+      7
+    ],
+    "score": 98,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 6,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "REPLAY_ERROR"
+    }
+  },
+  {
+    "pool": "v5_pool_3",
+    "function": "iw2ProfileBRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 238,
+    "status": "EVALUATED",
+    "detected": [
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 3,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 6,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_APPLICABLE",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "pool": "v5_pool_3",
+    "function": "hy2ProfileBLinearRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      5,
+      7
+    ],
+    "score": 98.80000000000001,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 6,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "REPLAY_ERROR"
+    }
+  },
+  {
+    "pool": "v5_pool_3",
+    "function": "hy3ProfileALogRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      5,
+      7
+    ],
+    "score": 98.61242365959902,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 6,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "REPLAY_ERROR"
+    }
+  },
+  {
+    "pool": "v5_pool_4",
+    "function": "combinedCoverageFunctionV3",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 225,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_4",
+    "function": "ws1BalancedRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 225,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_4",
+    "function": "mink2RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 102,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_4",
+    "function": "mink3RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "score": 100,
+    "num_exact_ties": 11,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_4",
+    "function": "mink5RankingFunction",
+    "selected_indices": [
+      1,
+      2,
+      3,
+      7,
+      9
+    ],
+    "score": 92,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F5",
+      "F6"
+    ],
+    "num_detected": 2,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "REPLAY_ERROR",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_4",
+    "function": "iw2ProfileBRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 225,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_4",
+    "function": "hy2ProfileBLinearRankingFunction",
+    "selected_indices": [
+      1,
+      2,
+      3,
+      7,
+      9
+    ],
+    "score": 90.39999999999999,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F5",
+      "F6"
+    ],
+    "num_detected": 2,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "REPLAY_ERROR",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_4",
+    "function": "hy3ProfileALogRankingFunction",
+    "selected_indices": [
+      1,
+      2,
+      3,
+      7,
+      9
+    ],
+    "score": 95.06406568283164,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "F5",
+      "F6"
+    ],
+    "num_detected": 2,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 7,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "NOT_DETECTED",
+      "F6": "DETECTED",
+      "F2": "REPLAY_ERROR",
+      "F5": "DETECTED",
+      "F3": "REPLAY_ERROR",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_5",
+    "function": "combinedCoverageFunctionV3",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 176,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_5",
+    "function": "ws1BalancedRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 176,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_5",
+    "function": "mink2RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      4,
+      9
+    ],
+    "score": 100,
+    "num_exact_ties": 36,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_5",
+    "function": "mink3RankingFunction",
+    "selected_indices": [
+      0,
+      2,
+      4,
+      8,
+      9
+    ],
+    "score": 96.66666666666667,
+    "num_exact_ties": 6,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_5",
+    "function": "mink5RankingFunction",
+    "selected_indices": [
+      1,
+      2,
+      4,
+      8,
+      9
+    ],
+    "score": 90,
+    "num_exact_ties": 2,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_APPLICABLE",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_5",
+    "function": "iw2ProfileBRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 176,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_5",
+    "function": "hy2ProfileBLinearRankingFunction",
+    "selected_indices": [
+      1,
+      2,
+      4,
+      8,
+      9
+    ],
+    "score": 83.2,
+    "num_exact_ties": 2,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_APPLICABLE",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_5",
+    "function": "hy3ProfileALogRankingFunction",
+    "selected_indices": [
+      1,
+      2,
+      4,
+      8,
+      9
+    ],
+    "score": 95.15574561896685,
+    "num_exact_ties": 2,
+    "status": "EVALUATED",
+    "detected": [
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_APPLICABLE",
+      "F5": "DETECTED",
+      "F3": "NOT_DETECTED",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "NOT_DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_6",
+    "function": "combinedCoverageFunctionV3",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 225,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_6",
+    "function": "ws1BalancedRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 225,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_6",
+    "function": "mink2RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 105,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_6",
+    "function": "mink3RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      3,
+      4,
+      7
+    ],
+    "score": 100,
+    "num_exact_ties": 11,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "REPLAY_ERROR",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_6",
+    "function": "mink5RankingFunction",
+    "selected_indices": [
+      0,
+      3,
+      4,
+      6,
+      7
+    ],
+    "score": 94,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "REPLAY_ERROR",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_6",
+    "function": "iw2ProfileBRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 225,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_6",
+    "function": "hy2ProfileBLinearRankingFunction",
+    "selected_indices": [
+      0,
+      3,
+      4,
+      6,
+      7
+    ],
+    "score": 92.80000000000001,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "REPLAY_ERROR",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_6",
+    "function": "hy3ProfileALogRankingFunction",
+    "selected_indices": [
+      0,
+      3,
+      4,
+      6,
+      7
+    ],
+    "score": 96.45164202323262,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 4,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "NOT_DETECTED",
+      "F5": "DETECTED",
+      "F3": "REPLAY_ERROR",
+      "F4": "NOT_DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_7",
+    "function": "combinedCoverageFunctionV3",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 244,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_7",
+    "function": "ws1BalancedRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 244,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_7",
+    "function": "mink2RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ],
+    "score": 100,
+    "num_exact_ties": 185,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_7",
+    "function": "mink3RankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      6,
+      8
+    ],
+    "score": 100,
+    "num_exact_ties": 66,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_7",
+    "function": "mink5RankingFunction",
+    "selected_indices": [
+      2,
+      6,
+      7,
+      8,
+      9
+    ],
+    "score": 98,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 6,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_7",
+    "function": "iw2ProfileBRankingFunction",
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "score": 100,
+    "num_exact_ties": 244,
+    "status": "NOT_EVALUATED",
+    "detected": null,
+    "num_detected": null
+  },
+  {
+    "pool": "v5_pool_7",
+    "function": "hy2ProfileBLinearRankingFunction",
+    "selected_indices": [
+      2,
+      6,
+      7,
+      8,
+      9
+    ],
+    "score": 98.80000000000001,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 6,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  },
+  {
+    "pool": "v5_pool_7",
+    "function": "hy3ProfileALogRankingFunction",
+    "selected_indices": [
+      2,
+      6,
+      7,
+      8,
+      9
+    ],
+    "score": 98.61242365959902,
+    "num_exact_ties": 1,
+    "status": "EVALUATED",
+    "detected": [
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_detected": 6,
+    "applicable_evaluated": [
+      "B1",
+      "B2",
+      "C3",
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "num_applicable": 8,
+    "status_by_fault": {
+      "B1": "NOT_DETECTED",
+      "F1": "DETECTED",
+      "F6": "DETECTED",
+      "F2": "DETECTED",
+      "F5": "DETECTED",
+      "F3": "NOT_APPLICABLE",
+      "F4": "DETECTED",
+      "C1": "NOT_APPLICABLE",
+      "C3": "DETECTED",
+      "B2": "NOT_DETECTED"
+    }
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "function": "combinedCoverageFunctionV3",
+    "score": 100,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ties": 146
+  },
+  {
+    "function": "ws1BalancedRankingFunction",
+    "score": 100,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ties": 146
+  },
+  {
+    "function": "mink2RankingFunction",
+    "score": 100,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      9
+    ],
+    "ties": 36
+  },
+  {
+    "function": "mink3RankingFunction",
+    "score": 93.33333333333333,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      9
+    ],
+    "ties": 36
+  },
+  {
+    "function": "mink5RankingFunction",
+    "score": 88,
+    "indices": [
+      0,
+      1,
+      7,
+      8,
+      9
+    ],
+    "ties": 1
+  },
+  {
+    "function": "iw2ProfileBRankingFunction",
+    "score": 100,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ties": 146
+  },
+  {
+    "function": "hy2ProfileBLinearRankingFunction",
+    "score": 82,
+    "indices": [
+      0,
+      1,
+      7,
+      8,
+      9
+    ],
+    "ties": 1
+  },
+  {
+    "function": "hy3ProfileALogRankingFunction",
+    "score": 92.9663125957356,
+    "indices": [
+      0,
+      1,
+      7,
+      8,
+      9
+    ],
+    "ties": 1
+  }
+]

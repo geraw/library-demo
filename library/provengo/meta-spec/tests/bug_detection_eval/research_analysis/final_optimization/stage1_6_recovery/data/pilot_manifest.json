@@ -1,0 +1,77 @@
+{
+  "version": "v4_14fault_plus_b3_diagnostic_2",
+  "cap": 8,
+  "representatives": [
+    {
+      "pool": 3,
+      "index": 5,
+      "origin": "natural",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_5_fresh_populations\\data\\pools_fresh\\pool_3.json",
+      "trace_hash": "0a153e00f6c9c18f",
+      "strata": [
+        "unbound USER"
+      ]
+    },
+    {
+      "pool": 7,
+      "index": 5,
+      "origin": "natural",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_5_fresh_populations\\data\\pools_fresh\\pool_7.json",
+      "trace_hash": "6331c8e92d137905",
+      "strata": [
+        "unbound BOOK"
+      ]
+    },
+    {
+      "pool": 6,
+      "index": 2,
+      "origin": "natural",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_5_fresh_populations\\data\\pools_fresh\\pool_6.json",
+      "trace_hash": "0613999637967818",
+      "strata": [
+        "faulty-only F1",
+        "faulty-only C3"
+      ]
+    },
+    {
+      "pool": 3,
+      "index": 6,
+      "origin": "natural",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_5_fresh_populations\\data\\pools_fresh\\pool_3.json",
+      "trace_hash": "0feba490f17d8caa",
+      "strata": [
+        "mixed F1"
+      ]
+    },
+    {
+      "pool": 6,
+      "index": 7,
+      "origin": "natural",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_5_fresh_populations\\data\\pools_fresh\\pool_6.json",
+      "trace_hash": "3f5070fee2c4df2d",
+      "strata": [
+        "F3 finder/guard gap"
+      ]
+    },
+    {
+      "pool": 7,
+      "index": 9,
+      "origin": "natural",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_5_fresh_populations\\data\\pools_fresh\\pool_7.json",
+      "trace_hash": "05f85eb4c6576dbd",
+      "strata": [
+        "clean natural"
+      ]
+    },
+    {
+      "pool": 6,
+      "index": 5,
+      "origin": "seeded_B2",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_5_fresh_populations\\data\\pools_fresh\\pool_6.json",
+      "trace_hash": "3336e6acfdb03253",
+      "strata": [
+        "clean enriched"
+      ]
+    }
+  ]
+}
