@@ -1,0 +1,1190 @@
+[
+  {
+    "candidate_id": "track1_size3_pool1_combinedCoverageFunctionV3",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 1,
+    "method": "combinedCoverageFunctionV3",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_combinedCoverageFunctionV3_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_combinedCoverageFunctionV3_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool1_hy2ProfileBLinearRankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 1,
+    "method": "hy2ProfileBLinearRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_hy2ProfileBLinearRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_hy2ProfileBLinearRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool1_hy3ProfileALogRankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 1,
+    "method": "hy3ProfileALogRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_hy3ProfileALogRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_hy3ProfileALogRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool1_iw2ProfileBRankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 1,
+    "method": "iw2ProfileBRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_iw2ProfileBRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_iw2ProfileBRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool1_mink2RankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 1,
+    "method": "mink2RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_mink2RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_mink2RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool1_mink3RankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 1,
+    "method": "mink3RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_mink3RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_mink3RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool1_mink5RankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 1,
+    "method": "mink5RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_mink5RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_mink5RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool1_randomSeed201",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 1,
+    "method": "randomSeed201",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_randomSeed201_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_randomSeed201_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool1_randomSeed202",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 1,
+    "method": "randomSeed202",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_randomSeed202_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_randomSeed202_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool1_randomSeed203",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 1,
+    "method": "randomSeed203",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_randomSeed203_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_randomSeed203_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool1_ws1BalancedRankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 1,
+    "method": "ws1BalancedRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_ws1BalancedRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool1_ws1BalancedRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool2_combinedCoverageFunctionV3",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 2,
+    "method": "combinedCoverageFunctionV3",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_combinedCoverageFunctionV3_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_combinedCoverageFunctionV3_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool2_hy2ProfileBLinearRankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 2,
+    "method": "hy2ProfileBLinearRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_hy2ProfileBLinearRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_hy2ProfileBLinearRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool2_hy3ProfileALogRankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 2,
+    "method": "hy3ProfileALogRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_hy3ProfileALogRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_hy3ProfileALogRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool2_iw2ProfileBRankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 2,
+    "method": "iw2ProfileBRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_iw2ProfileBRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_iw2ProfileBRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool2_mink2RankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 2,
+    "method": "mink2RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_mink2RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_mink2RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool2_mink3RankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 2,
+    "method": "mink3RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_mink3RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_mink3RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool2_mink5RankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 2,
+    "method": "mink5RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_mink5RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_mink5RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool2_randomSeed201",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 2,
+    "method": "randomSeed201",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_randomSeed201_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_randomSeed201_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool2_randomSeed202",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 2,
+    "method": "randomSeed202",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_randomSeed202_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_randomSeed202_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool2_randomSeed203",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 2,
+    "method": "randomSeed203",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_randomSeed203_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_randomSeed203_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool2_ws1BalancedRankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 2,
+    "method": "ws1BalancedRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_ws1BalancedRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool2_ws1BalancedRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool3_combinedCoverageFunctionV3",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 3,
+    "method": "combinedCoverageFunctionV3",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_combinedCoverageFunctionV3_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_combinedCoverageFunctionV3_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool3_hy2ProfileBLinearRankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 3,
+    "method": "hy2ProfileBLinearRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_hy2ProfileBLinearRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_hy2ProfileBLinearRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool3_hy3ProfileALogRankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 3,
+    "method": "hy3ProfileALogRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_hy3ProfileALogRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_hy3ProfileALogRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool3_iw2ProfileBRankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 3,
+    "method": "iw2ProfileBRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_iw2ProfileBRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_iw2ProfileBRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool3_mink2RankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 3,
+    "method": "mink2RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_mink2RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_mink2RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool3_mink3RankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 3,
+    "method": "mink3RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_mink3RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_mink3RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool3_mink5RankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 3,
+    "method": "mink5RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_mink5RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_mink5RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool3_randomSeed201",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 3,
+    "method": "randomSeed201",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_randomSeed201_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_randomSeed201_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool3_randomSeed202",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 3,
+    "method": "randomSeed202",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_randomSeed202_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_randomSeed202_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool3_randomSeed203",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 3,
+    "method": "randomSeed203",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_randomSeed203_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_randomSeed203_result.json"
+  },
+  {
+    "candidate_id": "track1_size3_pool3_ws1BalancedRankingFunction",
+    "track": "track1_natural",
+    "size": 3,
+    "pool_id": 3,
+    "method": "ws1BalancedRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_ws1BalancedRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size3_pool3_ws1BalancedRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool1_combinedCoverageFunctionV3",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 1,
+    "method": "combinedCoverageFunctionV3",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_combinedCoverageFunctionV3_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_combinedCoverageFunctionV3_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool1_hy2ProfileBLinearRankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 1,
+    "method": "hy2ProfileBLinearRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_hy2ProfileBLinearRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_hy2ProfileBLinearRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool1_hy3ProfileALogRankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 1,
+    "method": "hy3ProfileALogRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_hy3ProfileALogRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_hy3ProfileALogRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool1_iw2ProfileBRankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 1,
+    "method": "iw2ProfileBRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_iw2ProfileBRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_iw2ProfileBRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool1_mink2RankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 1,
+    "method": "mink2RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_mink2RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_mink2RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool1_mink3RankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 1,
+    "method": "mink3RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_mink3RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_mink3RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool1_mink5RankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 1,
+    "method": "mink5RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_mink5RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_mink5RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool1_randomSeed201",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 1,
+    "method": "randomSeed201",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_randomSeed201_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_randomSeed201_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool1_randomSeed202",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 1,
+    "method": "randomSeed202",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_randomSeed202_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_randomSeed202_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool1_randomSeed203",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 1,
+    "method": "randomSeed203",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_randomSeed203_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_randomSeed203_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool1_ws1BalancedRankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 1,
+    "method": "ws1BalancedRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_ws1BalancedRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool1_ws1BalancedRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool2_combinedCoverageFunctionV3",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 2,
+    "method": "combinedCoverageFunctionV3",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_combinedCoverageFunctionV3_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_combinedCoverageFunctionV3_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool2_hy2ProfileBLinearRankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 2,
+    "method": "hy2ProfileBLinearRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_hy2ProfileBLinearRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_hy2ProfileBLinearRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool2_hy3ProfileALogRankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 2,
+    "method": "hy3ProfileALogRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_hy3ProfileALogRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_hy3ProfileALogRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool2_iw2ProfileBRankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 2,
+    "method": "iw2ProfileBRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_iw2ProfileBRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_iw2ProfileBRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool2_mink2RankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 2,
+    "method": "mink2RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_mink2RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_mink2RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool2_mink3RankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 2,
+    "method": "mink3RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_mink3RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_mink3RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool2_mink5RankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 2,
+    "method": "mink5RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_mink5RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_mink5RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool2_randomSeed201",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 2,
+    "method": "randomSeed201",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_randomSeed201_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_randomSeed201_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool2_randomSeed202",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 2,
+    "method": "randomSeed202",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_randomSeed202_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_randomSeed202_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool2_randomSeed203",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 2,
+    "method": "randomSeed203",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_randomSeed203_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_randomSeed203_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool2_ws1BalancedRankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 2,
+    "method": "ws1BalancedRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_ws1BalancedRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool2_ws1BalancedRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool3_combinedCoverageFunctionV3",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 3,
+    "method": "combinedCoverageFunctionV3",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_combinedCoverageFunctionV3_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_combinedCoverageFunctionV3_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool3_hy2ProfileBLinearRankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 3,
+    "method": "hy2ProfileBLinearRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_hy2ProfileBLinearRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_hy2ProfileBLinearRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool3_hy3ProfileALogRankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 3,
+    "method": "hy3ProfileALogRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_hy3ProfileALogRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_hy3ProfileALogRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool3_iw2ProfileBRankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 3,
+    "method": "iw2ProfileBRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_iw2ProfileBRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_iw2ProfileBRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool3_mink2RankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 3,
+    "method": "mink2RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_mink2RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_mink2RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool3_mink3RankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 3,
+    "method": "mink3RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_mink3RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_mink3RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool3_mink5RankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 3,
+    "method": "mink5RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_mink5RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_mink5RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool3_randomSeed201",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 3,
+    "method": "randomSeed201",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_randomSeed201_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_randomSeed201_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool3_randomSeed202",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 3,
+    "method": "randomSeed202",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_randomSeed202_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_randomSeed202_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool3_randomSeed203",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 3,
+    "method": "randomSeed203",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_randomSeed203_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_randomSeed203_result.json"
+  },
+  {
+    "candidate_id": "track1_size5_pool3_ws1BalancedRankingFunction",
+    "track": "track1_natural",
+    "size": 5,
+    "pool_id": 3,
+    "method": "ws1BalancedRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_ws1BalancedRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track1_size5_pool3_ws1BalancedRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool1_combinedCoverageFunctionV3",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 1,
+    "method": "combinedCoverageFunctionV3",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_combinedCoverageFunctionV3_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_combinedCoverageFunctionV3_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool1_hy2ProfileBLinearRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 1,
+    "method": "hy2ProfileBLinearRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_hy2ProfileBLinearRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_hy2ProfileBLinearRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool1_hy3ProfileALogRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 1,
+    "method": "hy3ProfileALogRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_hy3ProfileALogRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_hy3ProfileALogRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool1_iw2ProfileBRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 1,
+    "method": "iw2ProfileBRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_iw2ProfileBRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_iw2ProfileBRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool1_mink2RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 1,
+    "method": "mink2RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_mink2RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_mink2RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool1_mink3RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 1,
+    "method": "mink3RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_mink3RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_mink3RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool1_mink5RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 1,
+    "method": "mink5RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_mink5RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_mink5RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool1_randomSeed201",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 1,
+    "method": "randomSeed201",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_randomSeed201_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_randomSeed201_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool1_randomSeed202",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 1,
+    "method": "randomSeed202",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_randomSeed202_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_randomSeed202_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool1_randomSeed203",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 1,
+    "method": "randomSeed203",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_randomSeed203_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_randomSeed203_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool1_ws1BalancedRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 1,
+    "method": "ws1BalancedRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_ws1BalancedRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool1_ws1BalancedRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool2_combinedCoverageFunctionV3",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 2,
+    "method": "combinedCoverageFunctionV3",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_combinedCoverageFunctionV3_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_combinedCoverageFunctionV3_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool2_hy2ProfileBLinearRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 2,
+    "method": "hy2ProfileBLinearRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_hy2ProfileBLinearRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_hy2ProfileBLinearRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool2_hy3ProfileALogRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 2,
+    "method": "hy3ProfileALogRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_hy3ProfileALogRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_hy3ProfileALogRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool2_iw2ProfileBRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 2,
+    "method": "iw2ProfileBRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_iw2ProfileBRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_iw2ProfileBRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool2_mink2RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 2,
+    "method": "mink2RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_mink2RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_mink2RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool2_mink3RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 2,
+    "method": "mink3RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_mink3RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_mink3RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool2_mink5RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 2,
+    "method": "mink5RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_mink5RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_mink5RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool2_randomSeed201",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 2,
+    "method": "randomSeed201",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_randomSeed201_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_randomSeed201_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool2_randomSeed202",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 2,
+    "method": "randomSeed202",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_randomSeed202_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_randomSeed202_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool2_randomSeed203",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 2,
+    "method": "randomSeed203",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_randomSeed203_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_randomSeed203_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool2_ws1BalancedRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 2,
+    "method": "ws1BalancedRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_ws1BalancedRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool2_ws1BalancedRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool3_combinedCoverageFunctionV3",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 3,
+    "method": "combinedCoverageFunctionV3",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_combinedCoverageFunctionV3_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_combinedCoverageFunctionV3_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool3_hy2ProfileBLinearRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 3,
+    "method": "hy2ProfileBLinearRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_hy2ProfileBLinearRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_hy2ProfileBLinearRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool3_hy3ProfileALogRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 3,
+    "method": "hy3ProfileALogRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_hy3ProfileALogRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_hy3ProfileALogRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool3_iw2ProfileBRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 3,
+    "method": "iw2ProfileBRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_iw2ProfileBRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_iw2ProfileBRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool3_mink2RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 3,
+    "method": "mink2RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_mink2RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_mink2RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool3_mink3RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 3,
+    "method": "mink3RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_mink3RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_mink3RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool3_mink5RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 3,
+    "method": "mink5RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_mink5RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_mink5RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool3_randomSeed201",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 3,
+    "method": "randomSeed201",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_randomSeed201_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_randomSeed201_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool3_randomSeed202",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 3,
+    "method": "randomSeed202",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_randomSeed202_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_randomSeed202_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool3_randomSeed203",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 3,
+    "method": "randomSeed203",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_randomSeed203_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_randomSeed203_result.json"
+  },
+  {
+    "candidate_id": "track2_size3_pool3_ws1BalancedRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 3,
+    "pool_id": 3,
+    "method": "ws1BalancedRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_ws1BalancedRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size3_pool3_ws1BalancedRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool1_combinedCoverageFunctionV3",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 1,
+    "method": "combinedCoverageFunctionV3",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_combinedCoverageFunctionV3_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_combinedCoverageFunctionV3_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool1_hy2ProfileBLinearRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 1,
+    "method": "hy2ProfileBLinearRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_hy2ProfileBLinearRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_hy2ProfileBLinearRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool1_hy3ProfileALogRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 1,
+    "method": "hy3ProfileALogRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_hy3ProfileALogRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_hy3ProfileALogRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool1_iw2ProfileBRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 1,
+    "method": "iw2ProfileBRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_iw2ProfileBRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_iw2ProfileBRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool1_mink2RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 1,
+    "method": "mink2RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_mink2RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_mink2RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool1_mink3RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 1,
+    "method": "mink3RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_mink3RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_mink3RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool1_mink5RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 1,
+    "method": "mink5RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_mink5RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_mink5RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool1_randomSeed201",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 1,
+    "method": "randomSeed201",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_randomSeed201_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_randomSeed201_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool1_randomSeed202",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 1,
+    "method": "randomSeed202",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_randomSeed202_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_randomSeed202_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool1_randomSeed203",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 1,
+    "method": "randomSeed203",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_randomSeed203_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_randomSeed203_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool1_ws1BalancedRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 1,
+    "method": "ws1BalancedRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_ws1BalancedRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool1_ws1BalancedRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool2_combinedCoverageFunctionV3",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 2,
+    "method": "combinedCoverageFunctionV3",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_combinedCoverageFunctionV3_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_combinedCoverageFunctionV3_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool2_hy2ProfileBLinearRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 2,
+    "method": "hy2ProfileBLinearRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_hy2ProfileBLinearRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_hy2ProfileBLinearRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool2_hy3ProfileALogRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 2,
+    "method": "hy3ProfileALogRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_hy3ProfileALogRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_hy3ProfileALogRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool2_iw2ProfileBRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 2,
+    "method": "iw2ProfileBRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_iw2ProfileBRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_iw2ProfileBRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool2_mink2RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 2,
+    "method": "mink2RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_mink2RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_mink2RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool2_mink3RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 2,
+    "method": "mink3RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_mink3RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_mink3RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool2_mink5RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 2,
+    "method": "mink5RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_mink5RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_mink5RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool2_randomSeed201",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 2,
+    "method": "randomSeed201",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_randomSeed201_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_randomSeed201_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool2_randomSeed202",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 2,
+    "method": "randomSeed202",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_randomSeed202_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_randomSeed202_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool2_randomSeed203",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 2,
+    "method": "randomSeed203",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_randomSeed203_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_randomSeed203_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool2_ws1BalancedRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 2,
+    "method": "ws1BalancedRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_ws1BalancedRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool2_ws1BalancedRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool3_combinedCoverageFunctionV3",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 3,
+    "method": "combinedCoverageFunctionV3",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_combinedCoverageFunctionV3_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_combinedCoverageFunctionV3_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool3_hy2ProfileBLinearRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 3,
+    "method": "hy2ProfileBLinearRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_hy2ProfileBLinearRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_hy2ProfileBLinearRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool3_hy3ProfileALogRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 3,
+    "method": "hy3ProfileALogRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_hy3ProfileALogRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_hy3ProfileALogRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool3_iw2ProfileBRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 3,
+    "method": "iw2ProfileBRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_iw2ProfileBRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_iw2ProfileBRankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool3_mink2RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 3,
+    "method": "mink2RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_mink2RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_mink2RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool3_mink3RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 3,
+    "method": "mink3RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_mink3RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_mink3RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool3_mink5RankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 3,
+    "method": "mink5RankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_mink5RankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_mink5RankingFunction_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool3_randomSeed201",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 3,
+    "method": "randomSeed201",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_randomSeed201_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_randomSeed201_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool3_randomSeed202",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 3,
+    "method": "randomSeed202",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_randomSeed202_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_randomSeed202_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool3_randomSeed203",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 3,
+    "method": "randomSeed203",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_randomSeed203_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_randomSeed203_result.json"
+  },
+  {
+    "candidate_id": "track2_size5_pool3_ws1BalancedRankingFunction",
+    "track": "track2_fault_relevant",
+    "size": 5,
+    "pool_id": 3,
+    "method": "ws1BalancedRankingFunction",
+    "score_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_ws1BalancedRankingFunction_score.json",
+    "result_file": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\ranking_pilot_3fault\\raw_results\\track2_size5_pool3_ws1BalancedRankingFunction_result.json"
+  }
+]

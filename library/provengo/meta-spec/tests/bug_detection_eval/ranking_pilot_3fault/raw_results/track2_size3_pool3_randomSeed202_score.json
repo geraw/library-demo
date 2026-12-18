@@ -1,0 +1,20 @@
+{
+  "poolIndices": [
+    6,
+    7,
+    9
+  ],
+  "size": 3,
+  "scores": {
+    "ws1BalancedRankingFunction": 58.07692307692308,
+    "mink2RankingFunction": 58.07692307692308,
+    "mink3RankingFunction": 54.74358974358975,
+    "mink5RankingFunction": 52.07692307692307,
+    "iw2ProfileBRankingFunction": 42.84615384615385,
+    "hy2ProfileBLinearRankingFunction": 46.46153846153847,
+    "hy3ProfileALogRankingFunction": 51.679110578562074,
+    "combinedCoverageFunctionV3": 58.07692307692308
+  },
+  "stateCoveragePct": 20,
+  "ctdCoveragePct": 96.15384615384616
+}

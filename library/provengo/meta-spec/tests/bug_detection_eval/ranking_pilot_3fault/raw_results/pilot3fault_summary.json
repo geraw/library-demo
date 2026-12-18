@@ -1,0 +1,242 @@
+{
+  "track1_natural_size3": {
+    "num_candidates": 33,
+    "per_function": {
+      "ws1BalancedRankingFunction": {
+        "spearman_rho": 0.15766130620924815,
+        "undefined_reason": null,
+        "mean_detected": 1.5151515151515151
+      },
+      "mink2RankingFunction": {
+        "spearman_rho": 0.32786942741700287,
+        "undefined_reason": null,
+        "mean_detected": 1.5151515151515151
+      },
+      "mink3RankingFunction": {
+        "spearman_rho": 0.4393343141169268,
+        "undefined_reason": null,
+        "mean_detected": 1.5151515151515151
+      },
+      "mink5RankingFunction": {
+        "spearman_rho": 0.44546402012297026,
+        "undefined_reason": null,
+        "mean_detected": 1.5151515151515151
+      },
+      "iw2ProfileBRankingFunction": {
+        "spearman_rho": 0.15766130620924815,
+        "undefined_reason": null,
+        "mean_detected": 1.5151515151515151
+      },
+      "hy2ProfileBLinearRankingFunction": {
+        "spearman_rho": 0.49455858535741404,
+        "undefined_reason": null,
+        "mean_detected": 1.5151515151515151
+      },
+      "hy3ProfileALogRankingFunction": {
+        "spearman_rho": 0.4165102625871652,
+        "undefined_reason": null,
+        "mean_detected": 1.5151515151515151
+      },
+      "combinedCoverageFunctionV3": {
+        "spearman_rho": 0.15766130620924815,
+        "undefined_reason": null,
+        "mean_detected": 1.5151515151515151
+      }
+    },
+    "per_fault_frequency": {
+      "B1": {
+        "detected_by_n": 0,
+        "of_total": 33
+      },
+      "F1": {
+        "detected_by_n": 29,
+        "of_total": 33
+      },
+      "F6": {
+        "detected_by_n": 21,
+        "of_total": 33
+      }
+    },
+    "total_infra_errors": 15
+  },
+  "track1_natural_size5": {
+    "num_candidates": 33,
+    "per_function": {
+      "ws1BalancedRankingFunction": {
+        "spearman_rho": 0.1965493162411926,
+        "undefined_reason": null,
+        "mean_detected": 1.6363636363636365
+      },
+      "mink2RankingFunction": {
+        "spearman_rho": 0.30843533144120183,
+        "undefined_reason": null,
+        "mean_detected": 1.6363636363636365
+      },
+      "mink3RankingFunction": {
+        "spearman_rho": 0.11467456061359749,
+        "undefined_reason": null,
+        "mean_detected": 1.6363636363636365
+      },
+      "mink5RankingFunction": {
+        "spearman_rho": 0.3268751195888298,
+        "undefined_reason": null,
+        "mean_detected": 1.6363636363636365
+      },
+      "iw2ProfileBRankingFunction": {
+        "spearman_rho": 0.1965493162411926,
+        "undefined_reason": null,
+        "mean_detected": 1.6363636363636365
+      },
+      "hy2ProfileBLinearRankingFunction": {
+        "spearman_rho": 0.3006267512729848,
+        "undefined_reason": null,
+        "mean_detected": 1.6363636363636365
+      },
+      "hy3ProfileALogRankingFunction": {
+        "spearman_rho": 0.30775483089889105,
+        "undefined_reason": null,
+        "mean_detected": 1.6363636363636365
+      },
+      "combinedCoverageFunctionV3": {
+        "spearman_rho": 0.1965493162411926,
+        "undefined_reason": null,
+        "mean_detected": 1.6363636363636365
+      }
+    },
+    "per_fault_frequency": {
+      "B1": {
+        "detected_by_n": 0,
+        "of_total": 33
+      },
+      "F1": {
+        "detected_by_n": 26,
+        "of_total": 33
+      },
+      "F6": {
+        "detected_by_n": 28,
+        "of_total": 33
+      }
+    },
+    "total_infra_errors": 51
+  },
+  "track2_fault_relevant_size3": {
+    "num_candidates": 33,
+    "per_function": {
+      "ws1BalancedRankingFunction": {
+        "spearman_rho": 0.41415996646535097,
+        "undefined_reason": null,
+        "mean_detected": 0.8181818181818182
+      },
+      "mink2RankingFunction": {
+        "spearman_rho": 0.3875325574268235,
+        "undefined_reason": null,
+        "mean_detected": 0.8181818181818182
+      },
+      "mink3RankingFunction": {
+        "spearman_rho": 0.55431049001839,
+        "undefined_reason": null,
+        "mean_detected": 0.8181818181818182
+      },
+      "mink5RankingFunction": {
+        "spearman_rho": 0.5492766403063277,
+        "undefined_reason": null,
+        "mean_detected": 0.8181818181818182
+      },
+      "iw2ProfileBRankingFunction": {
+        "spearman_rho": 0.41415996646535097,
+        "undefined_reason": null,
+        "mean_detected": 0.8181818181818182
+      },
+      "hy2ProfileBLinearRankingFunction": {
+        "spearman_rho": 0.5594230207977348,
+        "undefined_reason": null,
+        "mean_detected": 0.8181818181818182
+      },
+      "hy3ProfileALogRankingFunction": {
+        "spearman_rho": 0.45222651901630745,
+        "undefined_reason": null,
+        "mean_detected": 0.8181818181818182
+      },
+      "combinedCoverageFunctionV3": {
+        "spearman_rho": 0.41415996646535097,
+        "undefined_reason": null,
+        "mean_detected": 0.8181818181818182
+      }
+    },
+    "per_fault_frequency": {
+      "B1": {
+        "detected_by_n": 0,
+        "of_total": 33
+      },
+      "F1": {
+        "detected_by_n": 11,
+        "of_total": 33
+      },
+      "F6": {
+        "detected_by_n": 16,
+        "of_total": 33
+      }
+    },
+    "total_infra_errors": 67
+  },
+  "track2_fault_relevant_size5": {
+    "num_candidates": 33,
+    "per_function": {
+      "ws1BalancedRankingFunction": {
+        "spearman_rho": null,
+        "undefined_reason": "ranking scores are constant across all candidates",
+        "mean_detected": 1.7575757575757576
+      },
+      "mink2RankingFunction": {
+        "spearman_rho": 0.28867513459481287,
+        "undefined_reason": null,
+        "mean_detected": 1.7575757575757576
+      },
+      "mink3RankingFunction": {
+        "spearman_rho": 0.4185495204661347,
+        "undefined_reason": null,
+        "mean_detected": 1.7575757575757576
+      },
+      "mink5RankingFunction": {
+        "spearman_rho": 0.5629333461044338,
+        "undefined_reason": null,
+        "mean_detected": 1.7575757575757576
+      },
+      "iw2ProfileBRankingFunction": {
+        "spearman_rho": null,
+        "undefined_reason": "ranking scores are constant across all candidates",
+        "mean_detected": 1.7575757575757576
+      },
+      "hy2ProfileBLinearRankingFunction": {
+        "spearman_rho": 0.4838302101597873,
+        "undefined_reason": null,
+        "mean_detected": 1.7575757575757576
+      },
+      "hy3ProfileALogRankingFunction": {
+        "spearman_rho": 0.5390687881133318,
+        "undefined_reason": null,
+        "mean_detected": 1.7575757575757576
+      },
+      "combinedCoverageFunctionV3": {
+        "spearman_rho": null,
+        "undefined_reason": "ranking scores are constant across all candidates",
+        "mean_detected": 1.7575757575757576
+      }
+    },
+    "per_fault_frequency": {
+      "B1": {
+        "detected_by_n": 0,
+        "of_total": 33
+      },
+      "F1": {
+        "detected_by_n": 32,
+        "of_total": 33
+      },
+      "F6": {
+        "detected_by_n": 26,
+        "of_total": 33
+      }
+    },
+    "total_infra_errors": 52
+  }
+}

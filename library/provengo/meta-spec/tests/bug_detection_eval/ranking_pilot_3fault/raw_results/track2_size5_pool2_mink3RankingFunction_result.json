@@ -1,0 +1,482 @@
+{
+  "ensemble_path": "raw_ensembles/track2_size5_pool2_mink3RankingFunction.json",
+  "num_traces": 5,
+  "fault_detected": {
+    "B1": false,
+    "F1": true,
+    "F6": true
+  },
+  "fault_trace_hits": {
+    "B1": [],
+    "F1": [
+      0
+    ],
+    "F6": [
+      0
+    ]
+  },
+  "num_detected_of_3": 2,
+  "per_trace": [
+    {
+      "trace_index": 0,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 24920,
+            "startup_s": 1.17,
+            "requested": 75,
+            "completed": 75,
+            "elapsed_s": 2.15,
+            "mismatch_indices": [],
+            "lines_drained": 108,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 24852,
+            "startup_s": 1.13,
+            "requested": 75,
+            "completed": 75,
+            "elapsed_s": 2.19,
+            "mismatch_indices": [],
+            "lines_drained": 108,
+            "infra_error": null
+          }
+        },
+        "F1": {
+          "classification": "DETECTED",
+          "new_mismatch_indices": [
+            26
+          ],
+          "healthy": {
+            "ok": true,
+            "pid": 24812,
+            "startup_s": 1.11,
+            "requested": 75,
+            "completed": 75,
+            "elapsed_s": 2.09,
+            "mismatch_indices": [],
+            "lines_drained": 108,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 23092,
+            "startup_s": 1.14,
+            "requested": 75,
+            "completed": 75,
+            "elapsed_s": 2.01,
+            "mismatch_indices": [
+              26
+            ],
+            "lines_drained": 107,
+            "infra_error": null
+          }
+        },
+        "F6": {
+          "classification": "DETECTED",
+          "new_mismatch_indices": [
+            67
+          ],
+          "healthy": {
+            "ok": true,
+            "pid": 14888,
+            "startup_s": 1.11,
+            "requested": 75,
+            "completed": 75,
+            "elapsed_s": 2.1,
+            "mismatch_indices": [],
+            "lines_drained": 108,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 21896,
+            "startup_s": 1.12,
+            "requested": 75,
+            "completed": 75,
+            "elapsed_s": 1.9,
+            "mismatch_indices": [
+              67
+            ],
+            "lines_drained": 108,
+            "infra_error": null
+          }
+        }
+      }
+    },
+    {
+      "trace_index": 1,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 1396,
+            "startup_s": 1.12,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 2.18,
+            "mismatch_indices": [],
+            "lines_drained": 103,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 16684,
+            "startup_s": 1.14,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 2.01,
+            "mismatch_indices": [],
+            "lines_drained": 103,
+            "infra_error": null
+          }
+        },
+        "F1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 6412,
+            "startup_s": 1.14,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 2.19,
+            "mismatch_indices": [],
+            "lines_drained": 103,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 25548,
+            "startup_s": 1.12,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 2.08,
+            "mismatch_indices": [],
+            "lines_drained": 103,
+            "infra_error": null
+          }
+        },
+        "F6": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 13816,
+            "startup_s": 1.1,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 2.13,
+            "mismatch_indices": [],
+            "lines_drained": 103,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 21056,
+            "startup_s": 1.14,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 2.07,
+            "mismatch_indices": [],
+            "lines_drained": 103,
+            "infra_error": null
+          }
+        }
+      }
+    },
+    {
+      "trace_index": 2,
+      "faults": {
+        "B1": {
+          "classification": "REPLAY_INCOMPLETE",
+          "healthy_infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3",
+          "faulty_infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3"
+        },
+        "F1": {
+          "classification": "REPLAY_INCOMPLETE",
+          "healthy_infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3",
+          "faulty_infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3"
+        },
+        "F6": {
+          "classification": "REPLAY_INCOMPLETE",
+          "healthy_infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3",
+          "faulty_infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3"
+        }
+      }
+    },
+    {
+      "trace_index": 3,
+      "faults": {
+        "B1": {
+          "classification": "REPLAY_INCOMPLETE",
+          "healthy_infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER3",
+          "faulty_infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER3"
+        },
+        "F1": {
+          "classification": "REPLAY_INCOMPLETE",
+          "healthy_infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER3",
+          "faulty_infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER3"
+        },
+        "F6": {
+          "classification": "REPLAY_INCOMPLETE",
+          "healthy_infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER3",
+          "faulty_infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER3"
+        }
+      }
+    },
+    {
+      "trace_index": 4,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 18380,
+            "startup_s": 1.14,
+            "requested": 80,
+            "completed": 80,
+            "elapsed_s": 2.06,
+            "mismatch_indices": [],
+            "lines_drained": 105,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 9720,
+            "startup_s": 1.11,
+            "requested": 80,
+            "completed": 80,
+            "elapsed_s": 2.14,
+            "mismatch_indices": [],
+            "lines_drained": 105,
+            "infra_error": null
+          }
+        },
+        "F1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 25448,
+            "startup_s": 1.11,
+            "requested": 80,
+            "completed": 80,
+            "elapsed_s": 2.2,
+            "mismatch_indices": [],
+            "lines_drained": 105,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 25148,
+            "startup_s": 1.12,
+            "requested": 80,
+            "completed": 80,
+            "elapsed_s": 2.08,
+            "mismatch_indices": [],
+            "lines_drained": 105,
+            "infra_error": null
+          }
+        },
+        "F6": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 21996,
+            "startup_s": 1.11,
+            "requested": 80,
+            "completed": 80,
+            "elapsed_s": 2.11,
+            "mismatch_indices": [],
+            "lines_drained": 105,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 13056,
+            "startup_s": 1.11,
+            "requested": 80,
+            "completed": 80,
+            "elapsed_s": 2.15,
+            "mismatch_indices": [],
+            "lines_drained": 105,
+            "infra_error": null
+          }
+        }
+      }
+    }
+  ],
+  "infra_errors": [
+    {
+      "fault": "B1",
+      "trace": 2,
+      "healthy": {
+        "ok": false,
+        "pid": 21168,
+        "startup_s": 0.51,
+        "requested": 76,
+        "completed": 41,
+        "elapsed_s": 0.97,
+        "mismatch_indices": [],
+        "lines_drained": 63,
+        "infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3"
+      },
+      "faulty": {
+        "ok": false,
+        "pid": 24196,
+        "startup_s": 0.52,
+        "requested": 76,
+        "completed": 41,
+        "elapsed_s": 1.08,
+        "mismatch_indices": [],
+        "lines_drained": 63,
+        "infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3"
+      }
+    },
+    {
+      "fault": "F1",
+      "trace": 2,
+      "healthy": {
+        "ok": false,
+        "pid": 21300,
+        "startup_s": 0.52,
+        "requested": 76,
+        "completed": 41,
+        "elapsed_s": 1.1,
+        "mismatch_indices": [],
+        "lines_drained": 63,
+        "infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3"
+      },
+      "faulty": {
+        "ok": false,
+        "pid": 24316,
+        "startup_s": 1.13,
+        "requested": 76,
+        "completed": 41,
+        "elapsed_s": 1.76,
+        "mismatch_indices": [
+          32,
+          36,
+          38,
+          40
+        ],
+        "lines_drained": 63,
+        "infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3"
+      }
+    },
+    {
+      "fault": "F6",
+      "trace": 2,
+      "healthy": {
+        "ok": false,
+        "pid": 19364,
+        "startup_s": 1.11,
+        "requested": 76,
+        "completed": 41,
+        "elapsed_s": 1.74,
+        "mismatch_indices": [],
+        "lines_drained": 63,
+        "infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3"
+      },
+      "faulty": {
+        "ok": false,
+        "pid": 3488,
+        "startup_s": 0.51,
+        "requested": 76,
+        "completed": 41,
+        "elapsed_s": 1.08,
+        "mismatch_indices": [],
+        "lines_drained": 63,
+        "infra_error": "UnmappedIdError: Unmapped placeholder referenced: BOOK3"
+      }
+    },
+    {
+      "fault": "B1",
+      "trace": 3,
+      "healthy": {
+        "ok": false,
+        "pid": 18996,
+        "startup_s": 1.12,
+        "requested": 76,
+        "completed": 44,
+        "elapsed_s": 1.74,
+        "mismatch_indices": [],
+        "lines_drained": 63,
+        "infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER3"
+      },
+      "faulty": {
+        "ok": false,
+        "pid": 7960,
+        "startup_s": 0.52,
+        "requested": 76,
+        "completed": 44,
+        "elapsed_s": 1.07,
+        "mismatch_indices": [],
+        "lines_drained": 63,
+        "infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER3"
+      }
+    },
+    {
+      "fault": "F1",
+      "trace": 3,
+      "healthy": {
+        "ok": false,
+        "pid": 12720,
+        "startup_s": 0.52,
+        "requested": 76,
+        "completed": 44,
+        "elapsed_s": 1.12,
+        "mismatch_indices": [],
+        "lines_drained": 63,
+        "infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER3"
+      },
+      "faulty": {
+        "ok": false,
+        "pid": 5052,
+        "startup_s": 0.53,
+        "requested": 76,
+        "completed": 44,
+        "elapsed_s": 1.14,
+        "mismatch_indices": [],
+        "lines_drained": 63,
+        "infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER3"
+      }
+    },
+    {
+      "fault": "F6",
+      "trace": 3,
+      "healthy": {
+        "ok": false,
+        "pid": 24192,
+        "startup_s": 1.11,
+        "requested": 76,
+        "completed": 44,
+        "elapsed_s": 1.75,
+        "mismatch_indices": [],
+        "lines_drained": 63,
+        "infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER3"
+      },
+      "faulty": {
+        "ok": false,
+        "pid": 2576,
+        "startup_s": 1.12,
+        "requested": 76,
+        "completed": 44,
+        "elapsed_s": 1.73,
+        "mismatch_indices": [],
+        "lines_drained": 63,
+        "infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER3"
+      }
+    }
+  ],
+  "total_replay_duration_s": 54.12
+}

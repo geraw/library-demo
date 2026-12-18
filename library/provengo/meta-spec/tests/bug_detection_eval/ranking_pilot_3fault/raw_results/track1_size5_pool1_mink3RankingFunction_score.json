@@ -1,0 +1,22 @@
+{
+  "poolIndices": [
+    3,
+    9,
+    8,
+    1,
+    7
+  ],
+  "size": 5,
+  "scores": {
+    "ws1BalancedRankingFunction": 100,
+    "mink2RankingFunction": 100,
+    "mink3RankingFunction": 100,
+    "mink5RankingFunction": 94,
+    "iw2ProfileBRankingFunction": 100,
+    "hy2ProfileBLinearRankingFunction": 92.80000000000001,
+    "hy3ProfileALogRankingFunction": 96.45164202323262,
+    "combinedCoverageFunctionV3": 100
+  },
+  "stateCoveragePct": 100,
+  "ctdCoveragePct": 100
+}
