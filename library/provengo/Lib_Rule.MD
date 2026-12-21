@@ -18,8 +18,9 @@ interface layer uses late-bound `@{...}` expressions wherever a service id goes 
 or query parameter. Ids that are deliberately never created (1000000001 and up) are sent as
 plain values; they cannot collide with a service id.
 
-Every event, rejection checks included, carries its logical ids in the REST `parameters` (`id`,
-or `userId`/`bookId`) together with a `description` that is the trace line. Ids are derived,
+Mutation events, including rejection checks, expose their logical ids in the REST `parameters`
+(`id`, or `userId`/`bookId`) together with a `description` used as the trace line. Read actions
+may instead carry late-bound SUT-id references in their actual query filters. Ids are derived,
 never counted: readers and books are numbered by the single b-thread that creates them, a hold's
 id is derived from its reader/book pair and from how many holds that pair created before (so it
 never repeats), a loan has no id of its own, and a never-created id is 1000000000 plus the id of
@@ -122,8 +123,8 @@ The DAL updates the context only after events that are expected to succeed:
 
 ## Interface Layer Contract
 
-Every function in `interfaces.library.js` sends exactly one REST request: one call in a story
-is one event in the trace. Rejection checks (`tryTo*AndExpectError`,
+Each public REST action in `interfaces.library.js` sends exactly one REST request: one call in a
+story is one event in the trace. Rejection checks (`tryTo*AndExpectError`,
 `verifyMissingEntityReadIsRejected`) cover business-rule rejections only: deletes blocked by a
 loan or hold, loans the rules forbid, and entities that do not exist or were deleted. The model
 never sends a malformed request (missing fields, wrong types, nulls, zero or negative ids) and
@@ -132,12 +133,13 @@ references inside JSON strings (`"userId":"@{USER2}"`), so the service receives 
 (never-created ids are plain JSON numbers); a body must be valid JSON before substitution or the
 sampler ends the scenario there.
 
-Every read checks the response contents with a REST callback that runs at actuation time and
+Successful reads check the response contents with a REST callback that runs at actuation time and
 compares the response with the service ids recorded at creation (`pvg.rtv.get`): a list read
 after a create must contain the entity (`Verify: Book 3 is listed in books`), a list read after
 a delete must not (`Verify: Book 3 is absent from loans`), a loan read must return exactly the
 loan of that pair, and the book detail read must return that book (`Verify: Book 3 exists (book
-detail)`). A failed check fails the scenario the same way an unexpected status code does.
+detail)`). A failed check fails the scenario the same way an unexpected status code does. The expected-404 detail read is checked by
+its HTTP status; the sampled event's expected code is not an observed HTTP response.
 
 ## Stories
 

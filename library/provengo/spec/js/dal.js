@@ -6,8 +6,15 @@
 // how interface events are encoded. The interface layer classifies concrete
 // events with EventSets such as AnyBookAdded and converts them to semantic
 // event data with extractEventData(). The DAL only consumes those abstractions.
+// This is the model's expected state, not a mirror read directly from the SUT.
+// Entities represent business objects, relationship records represent meaningful
+// combinations, effects apply expected transitions, and queries expose operation
+// preconditions. The pattern is reusable; the entities and rules below are Library-specific.
 //////////////////////////////////////////////////////////////////////////
 
+// Context keys are type-qualified logical identities, not SUT-issued ids.
+// Choose a key matching each domain entity's identity (here loans use a user/book
+// pair, holds have their own id). Keep keys and foreign-key fields consistent.
 function bookId(id) {
 	return "book:" + id;
 }
@@ -51,6 +58,10 @@ function entityExists(queryName, id) {
 	return false;
 }
 
+// UserBook is a derived relationship: one candidate pair for each existing user
+// and book. It is not a REST resource or evidence of an active loan/hold.
+// It lets Context queries spawn stories for eligible pairs. Other domains may
+// need different relationships rather than a Cartesian product of their entities.
 function createUserBook(userIdValue, bookIdValue) {
 	if (entityExists('UserBook.All', userBookId(userIdValue, bookIdValue))) return;
 	ctx.insertEntity(ctx.Entity(userBookId(userIdValue, bookIdValue), 'user-book', {
@@ -179,6 +190,9 @@ function deleteHoldEntity(data) {
 // the DAL that mentions transport event names. The body of each effect
 // immediately delegates to the interface abstractions: an EventSet determines
 // what happened, and eventData provides the transport-independent fields.
+// POST and DELETE are the mutation verbs in this model; systems that use PUT,
+// PATCH or other actions for state transitions need corresponding effects.
+// Rejection events never update Context because their EventSets do not match.
 ctx.registerEffect("POST", function (data) {
 	var event = bp.Event("POST", data);
 	handleInterfaceEffect(event, extractEventData(event));
@@ -208,7 +222,10 @@ function handleInterfaceEffect(event, eventData) {
 // Query API exposed to stories.
 //
 // Stories should ask these queries what domain states are currently valid.
-// They should not inspect entities directly or recreate the domain rules.
+// Queries centralize the domain predicates that govern action eligibility.
+// A Can* query represents an allowed action; a Cannot* query can expose a valid
+// negative-test context. Keep these aligned with the documented business rules.
+// Query results also determine the lifetime of Context-managed b-threads.
 //////////////////////////////////////////////////////////////////////////
 
 ctx.registerQuery('Book.All', function (e) {
