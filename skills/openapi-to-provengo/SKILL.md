@@ -1,0 +1,348 @@
+---
+name: openapi-to-provengo
+description: Generate a stateful Provengo REST API testing model from an OpenAPI specification, using the Library model as a reference for domain analysis, interfaces, the Context/DAL, behavioral stories, and model validation. Use before coverage-guided-ranking when building a model for a new system. Do not select ensembles or implement ranking here.
+---
+
+# OpenAPI to Provengo
+
+## Objective and scope
+
+Given a target OpenAPI contract, build a runnable, stateful Provengo model
+that explores valid interactions and specification-grounded rejection
+conditions, and independently checks the system's responses. Use the Library
+project as a worked example of separation of concerns, not as a domain to
+copy.
+
+This is phase 1. Freeze and validate its outputs before phase 2
+(`coverage-guided-ranking`), which designs snapshot states, temporal
+motifs, CTD, and ensemble ranking over the generated traces.
+
+## Inputs and research boundaries
+
+Read the target OpenAPI document, its exact version, referenced schemas
+and explicitly authorized business-rule documentation. Read the following
+Library reference files in the supplied reference bundle or repository.
+The reviewed reference is `geraw/library-demo` at commit
+`7f07502049c1f0ee439d0c41b1a1847e05b0d390` (after the model-documentation merge).
+Use a supplied immutable equivalent if available; record its revision:
+
+- `library/provengo/README.md`
+- `library/provengo/Lib_Rule.MD`
+- `library/sut/library_openapi_issta.json`
+- `library/provengo/lib/utils.js`
+- `library/provengo/spec/js/interfaces.library.js`
+- `library/provengo/spec/js/dal.js`
+- `library/provengo/spec/js/lib_stories.js`
+- `library/provengo/config/provengo.yml`
+
+Use the Library files to understand Provengo conventions and the division
+between transport, context state, and behavior. Do not assume every Library
+choice applies to the target. The reference has multiple API contract
+versions; match the contract explicitly rather than copying status codes.
+For example, an OpenAPI DELETE response may be 204 while a reference
+interface expects 200. Resolve the authorized target version and evidence;
+never silently treat implementation conventions as the target contract.
+
+For an OpenAPI-only experiment, derive the target model from its contract
+and permitted reference material only. Do not read the target implementation,
+mutants, seeded fault definitions, hidden evaluation oracles, prior target
+experiment outputs, or fault-detection results. Interact with the clean target
+only if authorized, within the prespecified validation budget. If the experiment
+also permits clean-system documentation or probing, record that separately.
+Stop if access to withheld information cannot be isolated.
+
+## Execution setup
+
+Work in a new target project directory, separate from the Library reference
+and any evaluation/mutant directories. Before reading target material,
+record the authorized input paths and the source revision for each reference.
+Do not search the broader research tree for examples involving the target.
+If only an OpenAPI contract is authorized, do not infer a business rule from
+implementation code, an evaluator, or a hidden test.
+
+Use the reference model as an architectural example:
+
+    OpenAPI + allowed domain documentation
+        -> operation / entity mapping
+        -> interfaces.<system>.js
+        -> dal.js
+        -> lib_stories.js
+        -> model validation and immutable handoff
+
+This is a dependency order, not a one-pass recipe. Interfaces and DAL
+co-define the semantic event contract; domain analysis is refined when a
+contract ambiguity or validation gap is discovered. Route each failure back
+to its owning layer, rerun affected checks, then freeze the corrected model.
+
+Inspect the actual reference configuration before copying helpers. Do not
+copy network endpoints, credentials, scenario-metadata function overrides,
+entity counts, or coverage requirements unless they are needed and justified
+in the target project.
+
+## 1. Domain analysis
+
+Resolve OpenAPI references, request and response schemas, path/query/header
+parameters, body media types, required fields, constraints, and documented
+status codes. Identify:
+
+- Resources/entities, their stable logical identities and actual SUT ids.
+- Creation, retrieval, modification, deletion and other business transitions.
+- Dependencies between operations and resources (e.g., one operation needs
+  an identifier returned by another).
+- Lifecycle and relationship semantics, including cardinality, ownership,
+  status changes, and deletion consequences when supported by the contract.
+- Positive cases, documented rejections, and observable postconditions.
+- Initial state, reset requirements, and environment configuration.
+
+Construct an operation-to-model mapping. Use the following schema for each
+operation (one row per distinct modeled action/outcome, not just endpoint):
+
+| Operation | Inputs and identity | Preconditions | Expected outcome | Context effect | Independent check | Evidence |
+|---|---|---|---|---|---|---|
+| Method + path | Schema and parameter classes | Rule or unknown | Status/body or uncertainty | Expected transition or none | Observable postcondition or limitation | Contract location |
+
+Identify unsupported operations and explain why.
+
+Separate explicitly documented rules from justified hypotheses and unknowns.
+An integer field named `customerId` suggests a possible relationship but is
+not by itself proof of a foreign-key rule or cardinality constraint. A listed
+400 response alone does not specify its triggering business condition.
+Do not invent a condition or exact expected status unsupported by the
+contract. If multiple documented outcomes are genuinely possible and the
+available model state cannot distinguish them, document this oracle
+limitation rather than claiming a precise invariant.
+
+Choose small configurable entity populations and finite input domains that
+permit multi-entity interactions. Do not copy the Library's entity counts
+or assume every API is CRUD. Record the scope and input-domain choices.
+
+## 2. Build the interface layer
+
+Identity management is cross-cutting: settle identity keys, wire values,
+reference resolution, and re-creation rules together with DAL and stories.
+A logical id, a server-generated id, and an RTV key are not interchangeable.
+
+Create `spec/js/interfaces.<system>.js` as the only layer responsible for
+concrete REST transport. Follow the target project's naming/load conventions.
+
+- Configure a RESTSession using the target base URL, protocol, port and
+  authorized authentication. Do not hardcode secrets.
+- Provide action functions for each modeled operation. Use the exact HTTP
+  method/path, body format, parameters, and documented expected outcomes.
+  One action call should produce one REST request/event. Keep verification
+  requests explicit and separately selectable by stories.
+- Attach semantic parameters and a readable description to every relevant
+  event, including rejection checks. Keep stable logical identifiers
+  available for the DAL and subsequent ranking. In the updated Library
+  reference, mutation events expose logical ids but GET filters may contain
+  late-bound SUT ids. Document this distinction and ensure consumers can
+  resolve the relevant semantic identity; do not equate raw filter values
+  with logical ids. Retain enough information
+  to distinguish parameter classes and lifecycle intent.
+- The Library uses REST `parameters` both as event metadata and as query
+  parameters. Ensure the target accepts the actual query string sent;
+  do not introduce unsupported query parameters. If necessary adapt the
+  event-metadata convention consistently and document the real event shape.
+- Handle SUT-assigned identifiers with RTV (run-time variables) or the
+  target harness's equivalent late-binding mechanism. Capture ids from the
+  documented create response (body/header/other contract-defined source).
+  Keep logical ids independent of SUT ids, and handle composite identities,
+  deletion, and re-creation explicitly. Avoid RTV lookup for deliberately
+  never-created ids; choose nonexistent values only when that is justified.
+- Ensure the request body is valid JSON while sampling and has the correct
+  declared types after runtime substitution. The Library's acceptance of
+  numeric-string ids is domain-specific, not a general assumption.
+- Implement event sets that distinguish intended successful mutations,
+  expected rejections, and read events. Match method, route, semantic identity,
+  and expected response conditions as needed; avoid ambiguous substring
+  matching of overlapping routes.
+- Expose `extractEventData(event)` (or an equivalent boundary adapter) to
+  translate REST events to semantic data consumed by the model.
+- Implement response checks using callbacks: validate status, expected
+  response schema, identity, membership/absence, or field values when
+  justified. A correct status alone is not sufficient for a contract that
+  also specifies response contents. A 204 response has no body to parse.
+  Callbacks run at actuation time and must use only the supported runtime
+  facilities, self-contained code and serializable captured values.
+
+The actual observed response must be checked independently of the planned
+expectation; a mutant response must not define its own oracle.
+
+## 3. Build the Context model (DAL)
+
+Create `spec/js/dal.js`. Keep the DAL transport-independent except for
+registering effects on concrete event names where required by Provengo.
+
+- Define Context entities and stable logical identifiers. Represent relevant
+  attributes, relationships, lifecycle states, and incarnation history.
+- Register effects for all modeled mutation event types (POST, DELETE,
+  PUT/PATCH or other relevant actions). Use interface EventSets and extracted
+  semantic data to recognize effects. Apply only the modeled expected
+  successful transitions; expected rejection checks must not mutate state.
+- The Context represents intended state during model sampling, not
+  authoritative runtime SUT state. Maintain it without relying on live
+  response data that is unavailable during sampling. Let interface callbacks
+  independently detect discrepancies at actuation.
+- Update related entities and Context relationships according to documented
+  effects, including cascades, invalidations, or soft-deleted statuses when
+  applicable. Do not assume every delete is a cascade or every POST creates
+  a new resource.
+- Register pure queries for current entities and valid/invalid operation
+  preconditions. Keep domain rules in this query/effect layer so stories
+  do not reimplement the same predicates.
+- Derive logical identifiers deterministically from the selected events
+  and modeled entities. Avoid shared counters or mutable globals whose
+  value depends on concurrent b-thread scheduling.
+- Check that entity/query identities and the interface metadata agree,
+  including composite keys and repeated lifecycles.
+
+The Library's `UserBook.CanCreateLoan` query illustrates how a derived
+relationship and its preconditions enable a story. Its user/book pair is a
+candidate relation, not necessarily an active loan. It is not a rule
+to copy into a different target.
+
+## 4. Build behavioral stories
+
+Create `spec/js/lib_stories.js` (or the target project's stories file).
+The stories control what is requested, waited for, or blocked. Use DAL
+queries and public interface functions; do not parse REST paths, mutate
+Context directly, or duplicate domain rules within stories.
+
+- Generate independent resources using bounded creation b-threads.
+- Use context-managed b-threads for operations enabled by existing entities,
+  relationships, or lifecycle conditions.
+- Offer valid creates/updates/deletes and other business operations according
+  to their preconditions. Keep independent actions independently selectable;
+  do not force a single fixed valid sequence when the contract permits
+  several interleavings.
+- Add meaningful positive and negative checks based on documented semantics:
+  read-after-create/update, absence-after-delete, invalid references,
+  documented conflict/rejection conditions, and surviving relationships
+  after another relationship changes, where applicable.
+- Negative cases must exercise the intended class, not accidentally fail
+  for another reason (e.g., ensure that the other required reference is
+  valid). Exercise malformed/null/missing/wrong-type or boundary inputs only
+  when included in the experimental scope and supported by a defensible
+  contract oracle; do not automatically inherit the Library's choice to
+  restrict negative tests to business-rule rejections.
+- Use independent verification b-threads where appropriate, so a second
+  verification is not reachable only after an unrelated first one.
+  Re-evaluate a persistent rule after relevant changes if it remains valid.
+- Guard pending verification events when their entity is deleted, replaced,
+  or changes identity/incarnation. Use context-managed lifetime or suitable
+  waits/guards. Prevent stale checks, self-triggered loops, unbounded
+  duplicate pending b-threads, and unjustified blocking.
+- Keep the sampler free to choose among valid model events. Do not add
+  priority/weighting or forced sequences simply to target known faults
+  or improve a later ranking score.
+
+Where a behavior assumed from the clean contract is uncertain, flag it
+as a hypothesis or keep its oracle conservative. Do not silently weaken a
+documented check to make a particular SUT or mutant pass.
+
+## 5. Model validation
+
+Separate two questions: (A) does the Provengo model load, sample, and
+maintain the intended Context? (B) do live requests and assertions match the
+authorized clean SUT contract? A successful sample proves neither HTTP
+execution nor oracle correctness. Before handing the model to ranking:
+
+1. Audit operation mappings against the OpenAPI version. Check required
+   fields, parameter placement and types, status codes, and response schemas.
+   Verify that EventSets, effect registrations, query names, argument order,
+   identities and RTV references agree across all layers. Include asymmetric
+   identity fixtures (different ids for each entity type) to expose swapped
+   argument order that equal ids could mask. Do not copy a source call site
+   merely because it occurs in the reference.
+2. Check the project layout, JavaScript syntax, Provengo load order and
+   compatibility with the available engine (including Rhino limitations
+   if relevant). Preserve supported syntax, serialization and load order;
+   a Node-only check does not establish Provengo/Rhino compatibility. Use a bounded model analysis if needed; a timeout or
+   incomplete state-space exploration is not proof of full reachability.
+3. Test representative state transitions, query preconditions and guards,
+   including successful and rejected requests, repeated lifecycles and
+   independent checks where applicable. Verify that rejected mutations
+   do not change Context.
+4. Run a small Provengo sample without actuation. Check that sampled traces
+   contain the intended operations and interactions, that event bodies
+   parse, and that logical identities/expected response codes are correct.
+   Record reached and unreached operation/behavior candidates; do not claim
+   complete coverage based on a limited sample.
+5. If authorized, run bounded live smoke tests against the clean SUT only.
+   Use isolated/reset state between scenarios according to the contract.
+   Confirm actual status and content assertions, identifier substitution,
+   absence/presence checks, and execution of sampled traces. If a check
+   fails, distinguish model defects, unclear contract assumptions, SUT
+   behavior, and infrastructure failures; do not relabel failures silently.
+6. Record model version, allowed inputs, CLI version, configuration, sample
+   budget, available seed information, runtime results, and skipped tests.
+   Do not infer target fault-detection effectiveness from successful
+   validation.
+
+## Validation commands and completion criteria
+
+From the target Provengo project directory, inspect the installed CLI version
+and supported options before running. The Library README demonstrates the
+following workflows (adapt the budget and use the available CLI):
+
+    provengo sample --size 10 .
+    provengo analyze -f pdf .
+    provengo run .
+
+Run sample without live execution; analysis is optional/bounded because
+state-space exploration can be expensive. Run only against the explicitly
+authorized clean SUT, with reset/isolation and budget specified in advance.
+Do not assume a successful CLI exit means all behavior is covered. Record
+actual commands, exit codes, sample counts and limitations. If Provengo or
+the clean service is unavailable, report which validation steps remain
+unexecuted; do not label the model as runtime validated.
+
+## Deliverables and handoff
+
+Deliver a target Provengo project with:
+
+- `spec/js/interfaces.<system>.js`
+- `spec/js/dal.js`
+- `spec/js/lib_stories.js`
+- `lib/utils.js`, if needed, and the minimal justified project configuration
+- A concise operation/domain mapping and event-schema contract
+- Validation results, supported/unsupported behavior, assumptions and
+  remaining limitations
+
+Reuse generic helpers only where their assumptions apply. Do not copy
+Library-specific REST paths, business predicates, ids, or hardcoded status
+codes into the new project.
+
+### Required handoff record
+
+Write `model-handoff.md` in the generated target project root. Keep this
+record concise but concrete, so the ranking phase can operate without
+reinterpreting the interface or discovering hidden target artifacts.
+
+| Field | Required information |
+|---|---|
+| Authorized inputs | Exact paths, OpenAPI version/hash, Library reference revision, and permitted clean documentation |
+| Operation mapping | Each supported method/path, input fields, entity identity, preconditions, expected outcomes, expected effects, independent checks; unsupported operations and reasons |
+| Identity contract | Logical keys, runtime ID mapping, identity reuse and composite keys |
+| Trace event schema | Concrete JSON field locations for method, path, semantic parameters, body, expected outcomes, and at least one actual sampled event if available |
+| Model files | Interface, DAL, stories, config, helper files; file hashes or immutable model revision |
+| Validation | Syntax, sample, state-transition and live-smoke results separately; include evidence, skipped steps, and unresolved assumptions |
+| Boundary | No target fault information used; model and generation configuration frozen before ranking |
+
+Do not represent a sample event as observed if it is a constructed fixture.
+Mark a handoff `READY_FOR_RANKING` only after model load/sampling,
+representative transition and query checks, and actual sampled event-schema
+verification succeed with no unresolved issue affecting the ranking inputs.
+Report live-SUT validation separately (PASSED, FAILED, or NOT AUTHORIZED /
+UNAVAILABLE); do not claim live correctness without evidence. An authorized
+failed live check that undermines model semantics blocks the handoff. If the
+gate is not met, use `PROVISIONAL` and name the missing verification.
+
+Freeze the validated model and its tests before invoking
+`coverage-guided-ranking`. The ranking phase may read this model and its
+contract, but must not tune the underlying generator using hidden target
+faults. Leave rank implementation, trace selection, and independent mutant
+evaluation to their respective phases.
+
+Do not modify the Library reference, commit, push, or merge without
+authorization.
