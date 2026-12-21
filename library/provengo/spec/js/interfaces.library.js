@@ -15,17 +15,22 @@
 // EventSets plus extractEventData() to update the Context model without parsing
 // URLs, bodies, or transport parameters itself.
 //
-// Every function below sends exactly one REST request: one call, one event.
+// Each public REST action sends exactly one request: one call, one event.
+// This is the event contract shared with the DAL and ensemble-code.js. The reusable
+// boundary pattern is an action wrapper, a semantic event classifier and an event
+// data adapter. Any new domain supplies its own routes, schemas and expected outcomes.
 // Negative checks (tryTo*AndExpectError) likewise send one request, with the
 // rejecting response code as the expected one. They cover business-rule
 // rejections only (a delete blocked by a loan or hold, a loan the rules forbid,
 // an entity that does not exist or no longer exists); the model sends no
 // malformed request and never calls a route the service does not expose.
 //
-// Every event, rejection checks included, carries the logical ids it is about in
-// `parameters` (id, or userId/bookId), so stories, matchers and external checkers
-// bind identity without parsing descriptions or URLs. Provengo also sends
-// `parameters` as the query string; the service ignores the keys it does not use.
+// Mutation events, including rejection checks, expose logical ids in `parameters`
+// (id, or userId/bookId); rejected creations need not have an entity id. Read
+// actions may instead use late-bound SUT ids in their actual filter parameters.
+// Consumers must distinguish these representations rather than assume every
+// parameter is a logical id. Provengo also sends `parameters` as query parameters;
+// this service ignores unused keys. That is a Library contract, not a general API guarantee.
 //
 // Argument order: an entity's own id first, then userId, then bookId. A loan has
 // no id of its own (the service and the model both address it by its reader/book
@@ -76,6 +81,11 @@ function extractEventData(e) {
 // key ("USER1", "BOOK1", "HOLD1", ...). Every wire-level use is a late-bound
 // `@{...}` expression; parameters retain the logical id for the DAL. Loans need
 // no entry: the SUT addresses a loan by its user/book pair.
+// These are three different identities: the logical model id, the SUT-issued id,
+// and the RTV key used to bind them during execution. The mapping is needed only
+// when the target API assigns ids; client-assigned or composite identities may
+// require a different strategy. The non-existent-id range and numeric-string
+// acceptance below depend on the Library service contract.
 //////////////////////////////////////////////////////////////////////////
 
 function rtvKey(entityType, id) {
@@ -195,9 +205,12 @@ function expectBookDetail(id) {
 // Broad event classifiers.
 //
 // These EventSets describe meaningful domain events in interface terms:
-// "a book was successfully added", "a loan was successfully deleted", etc.
-// Their predicates may inspect REST details, but callers should treat the
-// EventSet names as the public contract.
+// "a book creation expected to succeed", "a loan deletion expected to succeed", etc.
+// These predicates classify planned model events by declared expected response
+// codes, not observed HTTP outcomes. Sampling does not execute REST callbacks;
+// actual status and content checks happen at actuation. Negative actions must
+// not be classified as successful state changes. Callers use the EventSets as
+// the public semantic contract, independent of the concrete REST representation.
 //////////////////////////////////////////////////////////////////////////
 
 var AnyBookAdded = bp.EventSet("Any Books Added", function (e) {
@@ -286,8 +299,9 @@ function matchLoanAdded(userId, bookId) {
 //////////////////////////////////////////////////////////////////////////
 
 // The SUT assigns the book's id itself (title is the only client-supplied field). The id
-// parameter below is this story's own bookkeeping handle: it never goes on the wire, only into
-// `parameters` for the DAL/matchers, and into the BOOK<n> RTV once the SUT id comes back.
+// parameter below is the logical bookkeeping handle, not the SUT id in the JSON
+// body. It is carried in `parameters` (also sent as a query parameter) for the
+// DAL/matchers, and identifies the BOOK<n> RTV key for the returned SUT id.
 function createBook(id, title) {
   id = asInteger(id);
   return svc.post("/books", {

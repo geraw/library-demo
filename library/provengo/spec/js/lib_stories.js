@@ -42,6 +42,11 @@ function bookTitle(id) { return "Book title " + id; }
 // - interfaces.library.js owns REST calls, EventSets, and event-data extraction.
 // - dal.js owns Context entities, effects, and queries over the model.
 // - lib_stories.js owns behavioral scenarios and verification timing.
+// The reusable pattern is to offer independent actions, dependent actions, rule
+// rejections and postcondition checks through b-threads. A story describes when
+// an action becomes available; it is not a fixed end-to-end test sequence.
+// The domain-specific queries, operations and expected outcomes come from the
+// modeled service contract. Event selection is separate from ensemble ranking.
 //
 // Two structural rules keep every check reachable on its own:
 // - Independent checks are independent b-threads. A b-thread that chains two
@@ -254,6 +259,8 @@ forEachEvent("verifyDeletedHoldCannotBeDeletedAgain", AnyHoldDeleted, function (
 // Bthreads that create the stand-alone objects: users and books.
 // These objects can be created without preconditions and are then used by
 // other bthreads to create more complex objects such as loans and holds.
+// The counts (4 users and 4 books) bound this model's workload; they are
+// experiment settings, not universal business cardinalities.
 /////////////////////////////////////////////////////////////////////////
 
 bthread("createUsers", function () {
@@ -271,8 +278,9 @@ bthread("createBooks", function () {
 //////////////////////////////////////////////////////////////////////////
 // Bthreads that create more complex objects, such as loans and holds,
 // based on the existence of simpler objects like users and books.
-// These bthreads are triggered by user and book creation and then create
-// loans and holds from those existing objects.
+// These bthreads become eligible through DAL queries, which encode the required
+// entities and business preconditions. Context manages their lifetime as query
+// membership changes; do not hard-code a fixed create/delete sequence.
 //////////////////////////////////////////////////////////////////////////
 
 ctx.bthread("createLoan", "UserBook.CanCreateLoan", function (userbook) {
@@ -291,9 +299,9 @@ ctx.bthread("createHold", "UserBook.CanCreateHold", function (userbook) {
 //
 // The sampler is eager to delete: a deletion is offered as soon as an entity
 // exists, so many samples delete readers and books before any loan or hold was
-// created (measured in campaign-v013's sampling coverage). Lowering the weight
-// of the deletion events in the sampler is the remedy; the model itself does
-// not need to change.
+// created (measured in campaign-v013's sampling coverage). Changing sampler
+// weights would be a separate generation experiment, not part of the current
+// G2 coverage-guided selection approach.
 /////////////////////////////////////////////////////////////////////////
 
 ctx.bthread("deleteUser", "User.CanDelete", function (user) {
@@ -363,15 +371,16 @@ bthread("tryToDeleteNonexistingHold", function () {
 });
 
 //////////////////////////////////////////////////////////////////////////
-// Coverage markers for ensemble ranking (state coverage).
+// Native coverage markers (historical instrumentation).
 //
-// These bthreads don't drive any behavior - they emit a marker event whenever
-// a hand-picked domain state becomes true, reusing the DAL's own queries so
-// the detection logic isn't duplicated here. meta-spec/ensemble-code.js reads
-// these markers back out of sampled traces to score ensembles by how many
-// distinct features (STATE_FEATURES there) they exercise. Ctrl.doMark is used
-// instead of a plain event offer so markers reliably win selection at busy
-// synchronization points.
+// These bthreads emit observations of selected domain states through Ctrl.doMark;
+// they do not issue REST requests. They remain part of the model's trace format.
+// The current G2 ranking in meta-spec/ensemble-code.js reconstructs its three
+// snapshot states and two temporal motifs from REST events, not these markers.
+// The native marker reader remains available for legacy callers. Do not treat
+// this marker list as the current G2 feature list or as required instrumentation
+// for transferring G2. Ctrl.doMark is used instead of a plain event offer so
+// markers reliably win selection at busy synchronization points.
 //////////////////////////////////////////////////////////////////////////
 
 // Guards against two bthreads racing to mark the same feature (e.g. reachable via either a loan
@@ -489,8 +498,9 @@ function hasUserLoanPlusHoldDifferentBooks(userIdValue) {
 // verifyMissingEntityReadIsRejected). One call in a story is one event in the
 // trace. Negative stories only exercise business rules (blocked deletes,
 // forbidden loans, nonexistent or deleted entities); the model never sends a
-// malformed request or calls a route the service does not expose. Every read
-// checks the response contents against the SUT ids recorded at creation.
+// malformed request or calls a route the service does not expose. Successful
+// reads check response contents against SUT ids recorded at creation; the
+// expected-404 detail read checks its status.
 
 // =========================================================================
 // Coverage
@@ -503,7 +513,8 @@ function hasUserLoanPlusHoldDifferentBooks(userIdValue) {
 // 2) Rule coverage: every business-rule rejection exercised at least once.
 // 3) Sequence coverage: the orders of events that lead to the same state.
 //
-// For CRUD, state coverage combined with rule coverage is what matters; the
-// order of events matters less than the states and the rules exercised in them.
 // campaign-v013 measures all three (guided reachability, trigger reachability,
-// abstract-state saturation).
+// abstract-state saturation). Current G2 uses snapshot states, temporal motifs
+// (ordered relationship lifecycles) and CTD parameter coverage: both the state
+// reached and the order of operations can matter. It ranks already-generated
+// ensembles; it does not change the sampler's event-selection policy.
