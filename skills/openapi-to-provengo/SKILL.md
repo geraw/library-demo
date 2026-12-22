@@ -1,6 +1,6 @@
 ---
 name: openapi-to-provengo
-description: Generate a contract-grounded stateful Provengo REST API testing model using only the target OpenAPI contract for target behavior and the Library model as an architectural reference for domain analysis, interfaces, the Context/DAL, behavioral stories, and model validation. Use before coverage-guided-ranking when building a model for a new system. Do not select ensembles or implement ranking here.
+description: Generate a contract-grounded stateful Provengo REST API testing model using only the active target OpenAPI contract for target behavior, with optional human-approved contract enrichment, and the Library model as an architectural reference for domain analysis, interfaces, the Context/DAL, behavioral stories, and model validation. Use before coverage-guided-ranking when building a model for a new system. Do not select ensembles or implement ranking here.
 ---
 
 # OpenAPI to Provengo
@@ -19,12 +19,14 @@ motifs, CTD, and ensemble ranking over the generated traces.
 
 ## Inputs and research boundaries
 
-Read the target OpenAPI document, its exact version, and its referenced schemas
-and contract components. The target contract is the sole source of target
-business semantics: use only rules explicitly stated in it or necessarily
-entailed by its formal constraints. Never fill gaps with plausible domain
-knowledge, hypotheses, or behavior borrowed from the Library. An incomplete
-contract limits the model; it is not permission to invent rules.
+Read the original target OpenAPI document, its exact version, and its referenced
+schemas and contract components. The active OpenAPI contract is the sole source
+of target business semantics: use only rules explicitly stated in it or
+necessarily entailed by its formal constraints. The active contract is either
+the original or a separately approved enriched version (see below). Never
+implement an unapproved assumption or behavior borrowed from the Library. An
+incomplete contract limits the model; it is not permission to invent rules.
+
 Read the following
 Library reference files in the supplied reference bundle or repository.
 The reviewed reference is `geraw/library-demo` at commit
@@ -48,7 +50,7 @@ For example, an OpenAPI DELETE response may be 204 while a reference
 interface expects 200. Resolve the authorized target version and evidence;
 never silently treat implementation conventions as the target contract.
 
-Derive the target model strictly from the supplied OpenAPI contract. The Library
+Derive the target model strictly from the frozen active OpenAPI contract. The Library
 is a reference for modeling techniques only, not evidence of target behavior.
 Do not read additional target business-rule documentation, target implementation,
 mutants, seeded fault definitions, hidden evaluation oracles, prior target
@@ -64,13 +66,18 @@ Work in a new target project directory, separate from the Library reference
 and any evaluation/mutant directories. Before reading target material,
 record the authorized input paths and the source revision for each reference.
 Do not search the broader research tree for examples involving the target.
-Do not use implementation code, an evaluator, a hidden test, general domain
-knowledge, or the clean SUT's observed behavior to supplement the target contract.
+Do not use implementation code, an evaluator, a hidden test, or clean SUT
+observations to supplement the target contract. General domain knowledge may
+inform questions only in the explicitly authorized interactive mode; it is
+never evidence for an implemented rule.
 
 Use the reference model as an architectural example:
 
-    Target OpenAPI contract (sole source of target semantics)
-        -> operation / entity mapping
+    Original target OpenAPI contract
+        -> preliminary operation / entity mapping
+        -> optional human-approved contract enrichment
+        -> frozen active OpenAPI contract (sole source of target semantics)
+        -> final operation / entity mapping
         -> interfaces.<system>.js
         -> dal.js
         -> lib_stories.js
@@ -79,15 +86,36 @@ Use the reference model as an architectural example:
 This is a dependency order, not a one-pass recipe. Interfaces and DAL
 co-define the semantic event contract. When validation exposes a modeling error,
 return to the relevant layer and correct it using the same OpenAPI evidence.
-If the contract itself is ambiguous or incomplete, record the limitation and
-omit or defer that behavior; do not resolve it by guessing.
+If the active contract is ambiguous or incomplete, record the limitation and
+omit or defer that behavior; do not resolve it by guessing. In interactive mode,
+clarify gaps through the approval process below before freezing the contract.
 
 Inspect the actual reference configuration before copying helpers. Do not
 copy network endpoints, credentials, scenario-metadata function overrides,
 entity counts, or coverage requirements unless they are needed and justified
 in the target project.
 
-## 1. Domain analysis
+## 1. Domain analysis and optional contract enrichment
+
+### Select the contract mode
+
+Before generating executable model code, establish which mode is authorized:
+
+- **OpenAPI Only (default):** Use the supplied OpenAPI as-is, even if incomplete.
+  Record gaps and model only supported behavior. Do not infer missing rules.
+- **Interactive Contract Enrichment (opt-in):** After the preliminary domain
+  analysis, discuss potentially missing business rules with the contract owner
+  or authorized researcher. Ask for explicit approval of exact additions before
+  writing an enriched OpenAPI. If no mode is specified, continue in OpenAPI
+  Only mode unless the user authorizes enrichment.
+
+Both modes prohibit access to target implementation, mutants, seeded faults,
+hidden tests, and evaluation results. Apply the same restriction to the human
+conversation: ask about intended contract semantics, never about hidden faults
+or how to expose them. If withheld fault information is disclosed, stop and
+report a research-boundary violation rather than using it.
+
+### Analyze the contract
 
 Resolve OpenAPI references, request and response schemas, path/query/header
 parameters, body media types, required fields, constraints, and documented
@@ -114,8 +142,10 @@ For every implemented business predicate, transition, expected outcome and
 verification, record the exact OpenAPI evidence (path, operation, schema,
 constraint or description). Identify unsupported operations and explain why.
 
-Classify each item as CONTRACT-SUPPORTED or UNKNOWN/UNSPECIFIED. Do not create
-hypotheses to fill unknowns. An integer field named `customerId` is not proof
+Classify each item as CONTRACT-SUPPORTED or UNKNOWN/UNSPECIFIED. In OpenAPI
+Only mode, stop at this distinction. In interactive mode, an unknown may lead
+to a question, but remains unsupported until approved and documented in the
+active contract. An integer field named `customerId` is not proof
 of a foreign-key rule or cardinality constraint. A listed 400 response alone
 does not specify its triggering business condition. A DELETE endpoint alone
 does not establish cascading deletion or a subsequent 404. If multiple
@@ -129,6 +159,53 @@ Choose small configurable entity populations and finite input domains within
 the contract's constraints. These are test-generation settings, not claims
 about the system's business limits. Do not copy the Library's entity counts
 or assume every API is CRUD. Record the scope and input-domain choices.
+
+### Interactive contract review (only when authorized)
+
+Before writing Interfaces, DAL, or Stories:
+
+1. Identify gaps using the supplied contract's entities, operation dependencies,
+   lifecycle descriptions and relationships. Propose focused clarification
+   questions, not inferred requirements. Separate existing evidence from the
+   suggested rule and explain why clarification matters for testing.
+2. Present each proposed rule to the user, with its affected operations, exact
+   precondition, intended state effect, and observable response or postcondition
+   where applicable. Ask whether to approve, reject, amend, or defer it. Do
+   not invent a status code, cardinality, cascade, or rollback guarantee.
+   For example (illustrative only): "The contract defines creation and deletion
+   of a parent and a related child, but does not say what happens when deleting
+   a parent with active children. Should deletion be allowed or rejected?
+   If rejected, which response and state effects should the contract specify?"
+3. Wait for explicit approval of the precise rule. A partial or ambiguous
+   response requires clarification; silence, rejection, or deferral is not
+   approval. Do not treat a proposal as a business rule or executable oracle.
+   If a proposed addition contradicts the original contract, flag the conflict
+   and request an explicitly corrected source contract; do not silently
+   override an existing constraint.
+4. Preserve the supplied original document byte-for-byte (e.g.
+   `openapi-original.json`). Create a separate `openapi-enriched.json` from it
+   (use YAML equivalents if the supplied format is YAML). Preserve referenced
+   components and reference resolution. Add only explicitly approved rules to
+   relevant operation descriptions, schemas, or response descriptions, as
+   appropriate. For cross-operation or temporal business rules, use explicit
+   descriptions or a documented `x-business-rules` extension when needed.
+   Do not imply that an extension alone automatically enforces the rule.
+5. Write `contract-enrichment.md` recording each question, original evidence
+   or gap, the user's response and approval status, exact approved text, and
+   affected OpenAPI locations (e.g. JSON Pointers). Record the original and
+   enriched document versions/hashes, and retain unresolved gaps.
+6. Validate the enriched OpenAPI structure and reference resolution. Review
+   its diff against the original to ensure every semantic addition has an
+   explicit approval and no unrelated change was introduced. Freeze the
+   resulting active contract, then revise the operation mapping with evidence
+   pointing to it. If no rules were approved, use the original contract.
+
+Continue using only the frozen active contract for all executable predicates,
+effects, requests, expected outcomes and verification. Unapproved proposals
+must not affect the model or later ranking. If approval is unavailable, omit
+unsupported behavior; if the gap blocks meaningful model validation, report
+the limitation and mark the handoff provisional as appropriate. Do not claim
+that enrichment establishes completeness of the entire API contract.
 
 ## 2. Build the interface layer
 
@@ -266,7 +343,8 @@ maintain the intended Context? (B) do live requests and assertions match the
 authorized clean SUT contract? A successful sample proves neither HTTP
 execution nor oracle correctness. Before handing the model to ranking:
 
-1. Audit operation mappings against the OpenAPI version. Check required
+1. Audit operation mappings against the frozen active OpenAPI version. In
+   interactive mode, also verify the approval log and original-to-enriched diff. Check required
    fields, parameter placement and types, status codes, and response schemas.
    Verify that EventSets, effect registrations, query names, argument order,
    identities and RTV references agree across all layers. Include asymmetric
@@ -326,7 +404,10 @@ Deliver a target Provengo project with:
 - `spec/js/dal.js`
 - `spec/js/lib_stories.js`
 - `lib/utils.js`, if needed, and the minimal justified project configuration
-- A concise operation/domain mapping and event-schema contract
+- The frozen active OpenAPI contract and a concise operation/domain mapping
+  and event-schema contract
+- In interactive mode: the preserved original OpenAPI, the enriched OpenAPI
+  if additions were approved, and `contract-enrichment.md`
 - Validation results, supported/unsupported behavior, contract gaps and
   remaining limitations
 
@@ -342,18 +423,20 @@ reinterpreting the interface or discovering hidden target artifacts.
 
 | Field | Required information |
 |---|---|
-| Authorized inputs | Exact paths, OpenAPI version/hash, Library reference revision, and referenced OpenAPI components |
+| Authorized inputs | Exact paths, original OpenAPI version/hash, Library reference revision, and referenced OpenAPI components |
+| Contract mode | OpenAPI Only or Interactive Contract Enrichment; exact active OpenAPI path/version/hash; approval log path and original-to-enriched diff if applicable |
 | Operation mapping | Each supported method/path, input fields, entity identity, preconditions, expected outcomes, expected effects, independent checks; unsupported operations and reasons |
 | Identity contract | Logical keys, runtime ID mapping, identity reuse and composite keys |
 | Trace event schema | Concrete JSON field locations for method, path, semantic parameters, body, expected outcomes, and at least one actual sampled event if available |
 | Model files | Interface, DAL, stories, config, helper files; file hashes or immutable model revision |
 | Validation | Syntax, sample, state-transition and live-smoke results separately; include evidence, skipped steps, and unresolved contract gaps |
-| Boundary | No external target semantics, invented business rules, or target fault information used; model and generation configuration frozen before ranking |
+| Boundary | No unapproved target semantics, invented business rules, or target fault information used; active contract, model and generation configuration frozen before ranking |
 
 Do not represent a sample event as observed if it is a constructed fixture.
 Audit the evidence mapping before handoff: remove any implemented rule,
-assertion or transition without contract evidence. Unknowns may remain only
-as limitations, not executable assumptions.
+assertion or transition without evidence in the frozen active contract.
+Ensure any enrichment has explicit approval. Unknowns may remain only as
+limitations, not executable assumptions.
 Mark a handoff `READY_FOR_RANKING` only after model load/sampling,
 representative transition and query checks, and actual sampled event-schema
 verification succeed with no unresolved issue affecting the ranking inputs.
@@ -364,7 +447,8 @@ gate is not met, use `PROVISIONAL` and name the missing verification.
 
 Freeze the validated model and its tests before invoking
 `coverage-guided-ranking`. The ranking phase may read this model and its
-contract, but must not tune the underlying generator using hidden target
+exact frozen active OpenAPI contract (not the original if enrichment was
+approved), but must not tune the underlying generator using hidden target
 faults. Leave rank implementation, trace selection, and independent mutant
 evaluation to their respective phases.
 
