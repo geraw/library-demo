@@ -138,8 +138,10 @@ operation (one row per distinct modeled action/outcome, not just endpoint):
 |---|---|---|---|---|---|---|
 | Method + path | Schema and parameter classes | Rule or unknown | Status/body or uncertainty | Expected transition or none | Observable postcondition or limitation | Contract location |
 
-For every implemented business predicate, transition, expected outcome and
-verification, record the exact OpenAPI evidence (path, operation, schema,
+For each operation, map its supported positive and negative test cases
+separately, including the conditions selecting each expected response. Record
+missing or ambiguous cases instead of inventing them. For every implemented
+business predicate, transition, expected outcome and verification, record the exact OpenAPI evidence (path, operation, schema,
 constraint or description). Identify unsupported operations and explain why.
 
 Classify each item as CONTRACT-SUPPORTED or UNKNOWN/UNSPECIFIED. In OpenAPI
@@ -218,10 +220,32 @@ concrete REST transport. Follow the target project's naming/load conventions.
 
 - Configure a RESTSession using the target base URL, protocol, port and
   authorized authentication. Do not hardcode secrets.
-- Provide action functions for each modeled operation. Use the exact HTTP
-  method/path, body format, parameters, and documented expected outcomes.
-  One action call should produce one REST request/event. Keep verification
-  requests explicit and separately selectable by stories.
+- Design public interface functions around **test intent and expected
+  behavior**, not a one-function-per-OpenAPI-operation mapping. For each
+  operation, examine its contract-supported positive (valid/success) and
+  negative (invalid/rejected) cases. Provide distinct, clearly named actions
+  for those cases wherever specified, including multiple rejection variants
+  when their preconditions, request data, expected responses, or independent
+  checks differ. Shared private transport helpers may avoid duplication.
+  Do not accept success and rejection interchangeably merely because both
+  response codes are listed in OpenAPI; each action must check the outcome
+  justified by its particular precondition. If the contract has no defined
+  negative case or no defined positive case, record the gap and do not invent
+  one. A documented set of allowable outcomes may be checked as a set only
+  when the contract genuinely permits all of them for that test intent.
+- Follow the Library's separation of test intents as an architectural example:
+  `deleteBook` expects 200, `tryToDeleteBookAndExpectError` expects 400,
+  and `tryToDeleteDeletedBookAndExpectError` and
+  `tryToDeleteNonexistingBookAndExpectError` both expect 404 but exercise
+  different entity histories and identifier handling. These are reference
+  examples, not required target operations or universal response codes.
+- Use the exact contract-defined HTTP method/path, body, parameters, expected
+  status and response assertions for each test intent. The single-event rule
+  applies to each individual action call, not to how many functions may
+  represent an endpoint: one call produces one REST request/event. Keep
+  independent verification requests explicit and separately selectable by
+  stories; distinguish even same-status checks with different expected content
+  (e.g. membership versus absence).
 - Attach semantic parameters and a readable description to every relevant
   event, including rejection checks. Keep stable logical identifiers
   available for the DAL and subsequent ranking. In the updated Library
@@ -346,6 +370,9 @@ execution nor oracle correctness. Before handing the model to ranking:
 1. Audit operation mappings against the frozen active OpenAPI version. In
    interactive mode, also verify the approval log and original-to-enriched diff. Check required
    fields, parameter placement and types, status codes, and response schemas.
+   Verify that each supported positive and negative test intent has an appropriate
+   interface action and independent expectation; report unsupported cases and
+   ensure no action accepts arbitrary success/rejection alternatives.
    Verify that EventSets, effect registrations, query names, argument order,
    identities and RTV references agree across all layers. Include asymmetric
    identity fixtures (different ids for each entity type) to expose swapped
