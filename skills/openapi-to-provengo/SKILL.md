@@ -448,7 +448,10 @@ Freeze the catalog and scope before execution; do not delete failed cases or
 change expectations to match the model. Record any justified contract or scope
 corrections as revisions.
 
-**Execute the actual model with strict ESS.** Reference the Library's
+**Execute the actual model with strict ESS.** Read the companion guide
+`library/ess-experiment/src/StrictGuidedRun.md` from the supplied annotated
+reference revision (if available); the historical Java source is hash-pinned
+and must remain unchanged. Reference the Library's
 `library/ess-experiment/src/StrictGuidedRun.java` (Step/Scenario representation,
 identity binding and strict selection in runScenario), and the single-event
 adapter in `library/ess-experiment/campaign-v013/V013Match.java` and isolation/
