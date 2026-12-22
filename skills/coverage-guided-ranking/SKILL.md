@@ -1,9 +1,9 @@
 ---
 name: coverage-guided-ranking
-description: Design and implement coverage-guided ensemble ranking for a new REST API's existing Provengo model, using the Library G2 implementation as a reference. Use when adapting snapshot states, temporal motifs, combinatorial parameter coverage (CTD), logarithmic aggregation, or the default ensemble ranking function. Do not use to generate the underlying behavioral model.
+description: Design and optionally calibrate adaptive coverage-guided ensemble ranking for a new REST API's existing Provengo model, using Library G2 as a fixed transfer baseline rather than a universal winner. Build snapshot states, temporal motifs, CTD and logarithmic aggregation; compare candidate weights using only authorized independent synthetic faults, then freeze the selected ranking. Do not generate the underlying behavioral model or inspect hidden evaluation faults.
 ---
 
-# Coverage-guided ensemble ranking
+# Adaptive coverage-guided ensemble ranking
 
 ## Objective
 
@@ -13,7 +13,10 @@ coverage-based proxies for fault-detection potential. The score is not a bug
 count, an oracle, or a guarantee of fault detection.
 
 The Library is a worked example. Transfer its methodology, not its entity
-names, detector definitions, parameter classes, or fixed universe size.
+names, detector definitions, parameter classes, fixed universe size, or an
+assumed universally optimal weighting. Retain G2 at 50/50 as a fixed transfer
+baseline; learn a target-specific configuration only through a separate,
+controlled calibration experiment.
 
 ## Inputs and boundaries
 
@@ -22,14 +25,21 @@ names, detector definitions, parameter classes, or fixed universe size.
   `7f07502049c1f0ee439d0c41b1a1847e05b0d390`, or a supplied immutable equivalent.
   Consult its corresponding interfaces, DAL, stories and business rules only
   when necessary to understand the reference event contract and design.
-- Read the target OpenAPI specification and the target's already-created
-  interface layer, DAL, stories, and configuration. Identify the exact versions
-  and event schema. Treat OpenAPI and documentation as evidence; distinguish
-  documented rules, justified inferences, and assumptions.
-- Do not inspect target mutants, seeded fault definitions, fault-detection
-  results, hidden evaluation oracles, or other experiment outputs that reveal
-  the target faults. If access cannot be isolated, stop and request a clean
-  input bundle.
+- Read the exact frozen active OpenAPI from Skill 1 (the approved enriched
+  version if used), interface layer, DAL, stories, and configuration. Identify
+  versions and the actual event schema. Derive semantic rules only from the
+  active contract; record unsupported/unknown semantics without implementing
+  assumptions.
+- If supplied, read an authorized general bug-family taxonomy as design
+  inspiration. It must not contain the target's withheld fault descriptions,
+  locations, reproductions, or labels. A family is not evidence of a target
+  bug or an undocumented business rule.
+- Do not inspect the independent evaluation variants, seeded evaluation fault
+  definitions, their detection results, hidden oracles, or other artifacts that
+  reveal withheld target faults. The only fault-bearing systems allowed in
+  calibration are newly generated, separately authorized synthetic development
+  variants described below. If access cannot be isolated, stop and request a
+  clean input bundle.
 - Do not alter the target's behavioral stories, generator, oracles, sampling
   probabilities, or test budget to improve ranking. If coverage is unreachable
   because the model is incomplete, report that separately; do not silently
@@ -38,8 +48,9 @@ names, detector definitions, parameter classes, or fixed universe size.
 ## Execution setup and handoff gate
 
 Read the target model's `model-handoff.md` produced by openapi-to-provengo.
-Verify the frozen model revision, authorized input set, trace event schema,
-supported operations and validation status. If the handoff is provisional,
+Verify the frozen active contract and model revision, authorized input set,
+trace event schema, supported operations and validation status (including the
+Guided ESS gate). If the handoff is provisional,
 do not silently claim the model is validated; use only explicitly identified
 fixtures for preliminary work, and defer a production-ready ranking claim
 until the real sampled event shape has been checked.
@@ -48,19 +59,27 @@ Keep model files and sampling configuration unchanged. Use a separate
 ranking work area or edit only the target meta-spec and ranking tests. Record
 the model and candidate-pool identity before comparing selection methods.
 
-The work is structured as two independent coverage branches that converge
-at G2; CTD does not depend on completion of the state/motif design:
+Choose the experimental mode before running any calibration:
+- **Fixed transfer:** use G2-style 50/50 on the target-derived coverage
+  definitions. No synthetic faults or target-specific weight search required.
+- **Adaptive calibration:** if explicitly authorized, compare predeclared
+  ranking candidates using independently created synthetic faults only.
 
-    model event schema + domain semantics
-        |-- snapshot states + temporal motifs -> logarithmic business score --|
-        |-- feasible parameter combinations   -> normalized CTD score ---------|
-                                                                             v
-                                                                    weighted G2
-                                                                             |
-                                                                      validation
+Keep the fixed G2 and random selection baselines in both modes for later
+independent evaluation. Never claim the adaptive mode is better without results.
 
-Freeze features, CTD universe, aggregation, and weights before evaluating
-fault-detection potential.
+    frozen active contract + model event schema + optional family taxonomy
+        |-- snapshot states + temporal motifs -> logarithmic business score
+        |-- feasible parameter combinations   -> normalized CTD score
+        -> fixed G2 baseline + predeclared candidate rankings
+        -> correctness validation
+        -> optional synthetic calibration and separate confirmation
+        -> freeze selected ranking and baselines
+        -> independent evaluation (outside this skill)
+
+Freeze the initial feature set, CTD universe, candidate formulas, data splits
+and budgets before calibration. Freeze the selected configuration before any
+withheld evaluation.
 
 ## 1. Establish the event and domain contracts
 
@@ -114,7 +133,8 @@ constraints rather than basic CRUD alone.
 
 Screen redundant, trivial, impossible, or saturated candidates using
 semantics and, if permitted, a fixed clean development sample independent
-of target fault detection. Preserve rare meaningful features rather than
+of all fault-detection outcomes. Use the authorized family taxonomy only to
+motivate contract-supported candidates, not to prescribe detectors or weights. Preserve rare meaningful features rather than
 discarding them solely for low reachability. Document selection decisions
 and missing coverage rather than manipulating the generator.
 
@@ -204,20 +224,42 @@ that supports the target's arbitrary feature names; do not hardcode the
 Library motif names. Require a fixed nonempty feature set. Report feature
 hits and per-feature trace counts.
 
-## 6. Implement final G2 ranking
+## 6. Implement candidate ranking functions
 
-Use the source-validated 50/50 split as the initial transfer configuration:
+Use the source-validated 50/50 split as a named fixed transfer baseline,
+not as a predetermined winner. For the same target feature definitions and
+CTD universe, implement the candidate family:
 
-    G2(E) = 100 * (0.5 * BusinessCoverage(E) + 0.5 * CTD(E))
+    R_w(E) = 100 * (w * BusinessCoverage(E) + (1-w) * CTD(E))
+    G2(E)  = R_0.5(E)
 
 Both components are normalized to [0,1] before combining. If the CTD
-implementation returns a percentage, normalize it exactly once. Treat
-different feature weights, ablation, or target-specific tuning as separate
-experiments; do not optimize against target faults or assume 50/50 is
-universally optimal.
+implementation returns a percentage, normalize it exactly once. An initial
+predeclared grid for adaptive calibration is:
+
+| Candidate | Business weight | CTD weight |
+|---|---:|---:|
+| CTD only | 0 | 1 |
+| R20 | 0.20 | 0.80 |
+| R35 | 0.35 | 0.65 |
+| G2 baseline | 0.50 | 0.50 |
+| R65 | 0.65 | 0.35 |
+| R80 | 0.80 | 0.20 |
+| Business only | 1 | 0 |
+
+An optional, separately predeclared ablation may compare states-only business
+coverage, motifs-only business coverage, and their equal-feature aggregate,
+with the same weighting scheme and CTD universe. Do not introduce new
+features, weight grids or ablations after seeing confirmation results.
+Avoid empty feature groups: report unavailable candidates rather than
+inventing scores. The grid is a recommended starting design, not a universal
+parameter search.
 
 Expose `rankingFunction(ensemble)` as the default Provengo entry point,
-following the target project's convention. Keep event processing, the
+following the target project's convention. For fixed transfer use G2; for
+adaptive calibration the entry point delegates to the selected frozen
+configuration. Keep experimental variants and score breakdowns in the
+separate comparison harness or clearly isolated experiment code. Keep event processing, the
 target-specific feature and CTD definitions, aggregation, and final formula
 clearly separated. Preserve the reference's Rhino compatibility constraints
 when applicable: use single-pass local state and avoid per-event snapshot
@@ -226,12 +268,12 @@ state isolation, supported syntax and actual Provengo execution. Make ranking
 deterministic and side-effect free: no file writes, SUT calls, random choices,
 or generator changes during scoring.
 
-## 7. Validate and deliver
+## 7. Validate ranking correctness
 
-Separate ranking correctness (detectors, coverage math, actual CLI execution)
-from predictive validity (whether higher-ranked ensembles detect more faults
-than a comparator). Only the first belongs to this skill. Independent
-evaluation on held-out faults must follow a frozen protocol.
+Separate ranking correctness (detectors, coverage math, actual CLI execution),
+synthetic development calibration (optional, section 8), and independent
+predictive evaluation on the withheld target faults (outside this skill).
+Validate all predeclared candidates before calibration.
 
 Use explicit fixtures with independently calculated expected detector
 results and scores. Example for a hypothetical two-feature set, a 4-unit CTD
@@ -255,17 +297,106 @@ SUT while scoring.
   confirm unique coverage, expected rejections, and diagnostics.
 - Test aggregation and score for an empty ensemble, no hits, partial hits,
   full coverage, repeated hits, multiple traces, and equal feature weights.
+  Test the candidate weight endpoints (CTD-only and business-only), the
+  50/50 baseline, and intermediate weights against hand-calculated scores.
   With fixed nonempty feature/universe definitions, verify scores in [0,100].
 - Verify state isolation between traces and repeatable results for the same
   ensemble. Check that the model's real sampled event schema matches the
   detector assumptions.
 - Run syntax/unit tests and a small Provengo sample/ensemble smoke test using
-  the authorized clean model only. Do not use target fault-detection outcomes
-  for validation or feature selection. Report any skipped tests honestly.
-- Deliver the target `meta-spec/ensemble-code.js`, its tests, and a concise
-  feature/CTD design record containing predicate definitions, universe,
-  assumptions, reachability, selection reasons, and validation results.
-  Do not commit, push, or merge unless requested.
+  the authorized clean model only. Do not use withheld evaluation fault outcomes
+  for correctness validation, feature selection, or calibration. Report any skipped tests honestly.
+## 8. Optional adaptive calibration using synthetic development faults
+
+The objective is to estimate which coverage ranking is useful for this
+domain without learning from the actual hidden evaluation faults. Synthetic
+fault performance is a development proxy, not evidence of real target
+fault-detection effectiveness.
+
+### Build the independent synthetic benchmark
+
+Use only an authorized general taxonomy and the frozen active target contract.
+Select applicable families, e.g. parameter/validation, relationship and
+cardinality constraints, incorrect lifecycle transitions, collateral state
+changes, or incorrect response content. These are example families, not
+mandatory faults or proof of actual bugs. Map families to the supported
+operations and expected behaviors. CTD may help cover input-class faults;
+snapshot states may expose relationship constraints; motifs may expose
+lifecycle/order-dependent faults. Treat such associations as hypotheses to
+test, not prescribed weights.
+
+With explicit authorization, create a separate clean development copy or
+a contract-faithful executable mock with the same externally observable API.
+A mock must implement enough of the contract's state and response semantics
+for the unchanged model and oracles to run; validate the healthy version
+first. Do not inspect withheld target mutants to construct it. If no clean
+development copy or adequate mock is available, use the fixed-transfer mode
+and report why adaptation could not be performed.
+
+Create independently specified synthetic variants, preferably one meaningful
+fault per variant. Derive fault operators from the applicable families and
+contract-supported effects (e.g. omit a documented validation, allow a
+forbidden relationship, incorrectly preserve or remove state). Document fault
+id, family, contract evidence, intended semantic deviation, creation seed or
+revision, and whether the variant builds and starts. Keep code and artifacts
+separate from the clean and evaluation SUTs; never change the frozen model
+or its oracles to make a synthetic fault detectable. Exclude only proven
+invalid/equivalent variants or infrastructure failures under a predeclared
+rule; retain undetected, viable variants in the denominator. Avoid constructing
+faults expressly from the ranking detectors or known trace hits.
+
+Before any ranking run, partition synthetic variants into tuning and
+confirmation sets, separating near-duplicate operators and scenarios
+(and families when feasible). Use multiple independent candidate-pool
+replicates; keep confirmation pools separate from development pools when
+possible. Record the split, pool revisions, and permissions. Do not expose
+confirmation outcomes during tuning or repeatedly reuse them to select
+features. If the available synthetic benchmark is too small for a credible
+split, report the limitation and retain G2 as the default.
+
+### Compare, select, and confirm
+
+- Fix the common random trace pools generated by the unchanged Skill 1 model,
+  ensemble size, candidate-selection algorithm and search budget, replay
+  budget, clean reset/isolation protocol, and fault oracle. Compare all
+  candidates and random selection on identical pools and equivalent budgets;
+  repeat stochastic selection with prespecified seeds/replicates. Do not
+  insert Guided ESS sequences into the random candidate pools.
+- Replay selected ensembles on the healthy development copy first; verify
+  that contract-derived checks pass. Then replay unchanged ensembles on
+  synthetic variants, resetting each run. Use the same independent runtime
+  oracles for all candidates. A variant detection is a contract violation
+  observed at runtime with a passing clean control, not merely a high coverage
+  score or an arbitrary HTTP error. Separate failed infrastructure/replays
+  from genuine undetected faults; document exclusions.
+- Predeclare the primary metric (e.g. mean distinct eligible synthetic
+  faults detected per ensemble, with the denominator and replication count)
+  and tie-breakers (prefer the simpler G2 baseline for ties). Record per-family
+  counts, variance across replicates, incomplete runs and uncertainty.
+  Select weights using tuning outcomes only; selection must not depend on
+  confirmation or hidden evaluation outcomes.
+- Freeze the candidate selected on tuning; evaluate it, G2, and random
+  selection once on the separate synthetic confirmation partition using
+  the prespecified protocol. Before running, define a conservative acceptance
+  rule, e.g. retain the adaptive candidate only if its confirmation result
+  improves the primary metric over G2 and the data support the conclusion;
+  otherwise retain G2 and report uncertainty. Do not use confirmation to
+  search for a second winner. Retain the tuning-selected configuration and
+  all results for audit regardless of final acceptance.
+- Record the final ranking, exact weights, chosen feature set, CTD universe,
+  code/version, development and confirmation results, and unchanged model
+  and candidate-pool revisions. Freeze before independent evaluation. If
+  calibration is not authorized, incomplete, or unreliable, explicitly
+  report fixed G2 transfer rather than claiming a target-specific winner.
+
+## 9. Deliver and hand off
+
+Deliver the target `meta-spec/ensemble-code.js`, its tests, a concise
+feature/CTD design record, and when applicable the isolated synthetic
+calibration harness, fault manifest, frozen split, comparison metrics and
+selection decision. Keep the production entry point clean and deterministic;
+do not include mutant code or replay procedures in scoring. Do not commit,
+push, or merge unless requested.
 
 ### Required ranking-design record
 
@@ -277,9 +408,10 @@ Write `ranking-design.md` with the following information before evaluation:
 | Snapshot features | Name, domain predicate, relevant event transitions, logical keys, rationale, reachable example, rejection/negative example |
 | Temporal motifs | Name, ordered events, identity constraints, expected-outcome requirements, valid and invalid examples |
 | CTD | For each operation: factors, classes, feasible combinations, classifier key, excluded/unknown combinations and rationale; fixed universe size |
-| Aggregation | Feature set, counts per trace, normalization, equal feature weights, 50/50 starting weights and empty-ensemble behavior |
+| Aggregation | Feature set, counts per trace, normalization, equal feature weights, fixed 50/50 baseline, selected weights and empty-ensemble behavior |
+| Calibration | Fixed transfer or adaptive; authorized taxonomy, synthetic manifest, healthy-control checks, tuning/confirmation split, candidate grid, budgets, metrics, selection/acceptance rule, results and limitations |
 | Validation | Unit and CLI results, sampled-event evidence, repeatability, skipped checks and known limitations |
-| Boundary | Verification of unchanged model/generator; no target mutants or detection results used in feature selection or weight tuning |
+| Boundary | Verification of unchanged model/generator and oracles; synthetic development isolated from withheld evaluation variants, no hidden fault information used; freeze ranking before evaluation |
 
 Report real execution results separately from fixture-only checks. If the
 CLI is unavailable, return a provisional implementation and identify the
@@ -291,6 +423,7 @@ seeded variants and measure detected faults. Freeze the ranking design
 before that evaluation; record the version, model, pool, and test budget.
 For a fair ranking comparison, use the same frozen candidate pools, ensemble
 size, replay/oracle protocol and comparable selection budget; keep random
-selection as an independent baseline when the experiment specifies it.
-No fault labels may flow back into feature design or tuning in this transfer
-experiment.
+selection and fixed G2 as independent baselines alongside the selected adaptive
+ranking. No withheld evaluation fault labels or results may flow back into
+feature design, tuning, synthetic fault creation, or selection. Report whether
+adaptation improves independent fault detection only after that evaluation.
