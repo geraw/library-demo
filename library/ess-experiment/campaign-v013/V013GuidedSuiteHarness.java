@@ -33,6 +33,21 @@ import java.util.concurrent.TimeoutException;
  *     --list                                             print the selection and exit
  *     --smoke                                            run only the transport self-check
  */
+/*
+ * Adaptation guide (Skill 1 - suite execution and evidence):
+ * GENERIC: enumerate a frozen catalog, run each case against a fresh real
+ * model runtime, enforce isolation, collect step-level reachability and
+ * execution errors independently, and apply bounded timeouts.
+ * LIBRARY-SPECIFIC: catalog sets, observer/reset endpoints, Java reflection
+ * into the historical runner, and native log strings monitored below.
+ * NEW API: supply the independently derived catalog and target matcher;
+ * use an authorized clean SUT and a verified isolation mechanism only if
+ * actuation is needed. Keep the guided harness separate from sampling and
+ * ranking. Never direct the normal generator with this scenario catalog.
+ * This adapter has historical reporting limitations documented at the
+ * pass calculation below; preserve historical behavior here and enforce
+ * the stronger Skill 1 acceptance gate when adapting it.
+ */
 public class V013GuidedSuiteHarness {
 
     static String quote(Object value) {
@@ -131,6 +146,10 @@ public class V013GuidedSuiteHarness {
                 index++;
                 final int caseIndex = index;
                 StrictGuidedRun.Scenario scenario = item.scenario;
+                // A clean boundary is required before each case; HTTP 200
+                // confirms this historical reset request's status only.
+                // For another API verify the intended initial state, or
+                // use a fresh isolated instance if reset is unavailable.
                 String body = boundary.equals("direct") ? "{}" : "{\"case\":" + index + "}";
                 HttpResponse<String> reset = client.send(HttpRequest.newBuilder(URI.create(resetUrl))
                         .timeout(java.time.Duration.ofSeconds(20)).header("Content-Type", "application/json")
@@ -139,6 +158,8 @@ public class V013GuidedSuiteHarness {
 
                 actuatorErrors = 0; listenerErrors = 0;
                 long start = System.nanoTime();
+                // Each runScenario invocation constructs a fresh program.
+                // A timeout is inconclusive, not evidence of a model block.
                 FutureTask<Object> task = new FutureTask<>(() -> run.invoke(null, model, scenario));
                 Thread thread = new Thread(task, "scenario-" + caseIndex);
                 thread.setDaemon(true);
@@ -154,6 +175,15 @@ public class V013GuidedSuiteHarness {
                     f = result.getClass().getDeclaredField("reachedSteps"); f.setAccessible(true); reachedSteps = (int) f.get(result);
                     f = result.getClass().getDeclaredField("failedAction"); f.setAccessible(true); failedAction = f.get(result);
                 }
+                // Historical native_pass compares only the final reached
+                // flag and errors; for expected-blocked cases it does not
+                // require the full legal prefix to have reached. A model
+                // that stalls too early can therefore appear to pass.
+                // In an adapted validator explicitly require reachedSteps
+                // to equal the declared blocked-step index minus one and
+                // verify the exact absent action. Treat errors/timeouts as
+                // inconclusive; distinguish event reachability from actual
+                // HTTP status/content checks and fault detection.
                 boolean pass = result != null && reached == scenario.expectReached && actuatorErrors == 0 && listenerErrors == 0;
                 results.println("{\"case\":" + index + ",\"set\":" + quote(item.set) + ",\"name\":" + quote(scenario.name)
                         + ",\"steps\":" + scenario.steps.size() + ",\"expectReached\":" + scenario.expectReached
