@@ -362,10 +362,12 @@ behavior. Never weaken a documented check to make a particular SUT pass.
 
 ## 5. Model validation
 
-Separate two questions: (A) does the Provengo model load, sample, and
-maintain the intended Context? (B) do live requests and assertions match the
-authorized clean SUT contract? A successful sample proves neither HTTP
-execution nor oracle correctness. Before handing the model to ranking:
+Separate three questions: (A) does the model load, sample, and maintain the
+intended Context? (B) can the model actually produce diverse contract-supported
+sequences without unjustified blocking? (C) do live requests and assertions
+match the authorized clean SUT contract? A successful sample proves neither
+sequence reachability, HTTP execution, nor oracle correctness. Before handing
+the model to ranking:
 
 1. Audit operation mappings against the frozen active OpenAPI version. In
    interactive mode, also verify the approval log and original-to-enriched diff. Check required
@@ -393,17 +395,112 @@ execution nor oracle correctness. Before handing the model to ranking:
    parse, and that logical identities/expected response codes are correct.
    Record reached and unreached operation/behavior candidates; do not claim
    complete coverage based on a limited sample.
-5. If authorized, run bounded live smoke tests against the clean SUT only.
+5. Run the independent Guided ESS reachability suite described below. Do not
+   substitute random sampling for this check.
+6. If authorized, run bounded live smoke tests against the clean SUT only.
    Use isolated/reset state between scenarios according to the contract.
    Confirm contract-derived status and content assertions, identifier substitution,
    supported absence/presence checks, and execution of sampled traces. If a check
    fails, distinguish model defects, contract gaps, SUT behavior, and infrastructure
    failures. Do not use live observations to invent rules, change documented
    expectations, or silently relabel failures.
-6. Record model version, allowed inputs, CLI version, configuration, sample
+7. Record model version, allowed inputs, CLI version, configuration, sample
    budget, available seed information, runtime results, and skipped tests.
    Do not infer target fault-detection effectiveness from successful
    validation.
+
+### Guided ESS: reachability and overconstraint validation
+
+A syntactically correct model can still be degenerate: stories or Context
+queries may accidentally prohibit legal sequences, prevent independent actions,
+or terminate the workload too early. Validate the model's expressive capacity
+before ranking, using a separate Guided Event Selection Strategy (ESS).
+
+**Build an independent scenario catalog from the frozen active OpenAPI.**
+Before inspecting which sequences the generated model offers, enumerate
+reasonable contract-supported interactions and their expected reachability.
+Aim for several hundred distinct scenarios (a starting budget of 300-600,
+adjusted to the domain and agreed execution budget). For a small contract,
+report why fewer meaningful cases suffice. Do not inflate the count by merely
+renaming identifiers, copy Library scenarios, use target fault knowledge, or
+derive the entire catalog from traces already reachable in the model.
+Cover each supported operation and outcome, and where the contract permits:
+
+- Legal creation, read, update, deletion, and other lifecycle sequences.
+- Different operation orders and independent entity interleavings.
+- Multiple relationships, shared resources, independent resources, and
+  distinct identities; relevant boundary cardinalities within the test scope.
+- Repeated actions, release and reuse, deletion/re-creation, and recovery
+  when applicable.
+- Independent follow-up reads and content checks; valid operations following
+  an expected rejection or a relevant state change.
+- Contract-defined forbidden successful transitions, paired with reachable
+  rejection-test actions when the contract specifies the rejection.
+  Do not confuse an expected HTTP error with an event that should be blocked
+  by the model.
+
+Write a versioned `guided-scenarios.json` or equivalent executable catalog.
+For each case record the ID, ordered actions with logical identity bindings
+and expected outcome, contract evidence, test bounds, and expected reachability
+(REACHABLE or BLOCKED at a specified step after a reachable prefix).
+Unknown semantics are not labeled legal or forbidden; record them as gaps.
+Freeze the catalog and scope before execution; do not delete failed cases or
+change expectations to match the model. Record any justified contract or scope
+corrections as revisions.
+
+**Execute the actual model with strict ESS.** Reference the Library's
+`library/ess-experiment/src/StrictGuidedRun.java` (Step/Scenario representation,
+identity binding and strict selection in runScenario), and the single-event
+adapter in `library/ess-experiment/campaign-v013/V013Match.java` and isolation/
+result handling in `V013GuidedSuiteHarness.java`, from the authorized
+reference bundle or an immutable revision. Reuse only mechanisms, not
+Library's action catalog, rule profiles, mutant or evaluation machinery.
+Adapt the matcher to the actual target event schema and installed Provengo
+runtime; the historical base runner's event format is not universal.
+
+- Start a fresh instance of the real generated model for each scenario. Obtain
+  the selectable events from the model's underlying selection strategy at
+  each step (requested and not blocked). Restrict selection to events matching
+  the required action, outcome and bound identities; select only among those.
+  Do not inject events, bypass blocks, modify stories/queries, change the
+  generation policy, or select unrelated fallback actions to make a case pass.
+- Bind and reuse semantic identities consistently, including distinct ids
+  where required. Match success separately from expected rejection; an
+  expected-4xx action must not count as a successful mutation. For a multi-stage
+  action, count it only after the actual modeled action is selected, not a
+  preliminary chooser. Log the selectable event set when the required step is
+  absent, completed prefix, and first missing action.
+- Prefer reachability without external actuation when the runtime supports it.
+  If the harness needs live actuation, use only the explicitly authorized clean
+  SUT with verified isolation/reset between cases and a prespecified budget.
+  Record HTTP/assertion failures separately from event reachability. Do not
+  use a mutant or infer undocumented business rules from its responses.
+- Report REACHED, STUCK (expected legal sequence cannot continue),
+  BLOCKED_AS_EXPECTED (the whole required prefix reached and the precise
+  forbidden action is not selectable), UNEXPECTEDLY_REACHED, or
+  INCONCLUSIVE (timeout, reset/runtime/matcher failure, insufficient scope).
+  A block at an earlier step cannot pass a negative reachability test.
+  A strict failure establishes that the prescribed sequence did not reach
+  under the tested configuration, not that no longer alternative path exists.
+  Include essential contract-supported prerequisites explicitly.
+
+**Fix and revalidate.** Investigate every STUCK legal case and unexpected
+reachability; check DAL predicates/effects, stale b-threads, unintended blocks,
+forced ordering, identity matching, and configured entity/trace bounds.
+Correct the model or validation harness using contract evidence, then rerun
+the entire frozen catalog and unguided sample. Do not remove legitimate guards
+just to make a scenario pass. Report reachability counts and rates separately
+for legal and expected-blocked cases, inconclusive cases and reasons. Require
+all in-scope legal cases to reach and all expected blocks to occur at their
+specified step for this validation gate; unresolved failures or an unexecuted
+suite make the handoff PROVISIONAL. Passing a finite catalog is evidence of
+non-degeneracy within the tested scope, not proof of complete state-space
+coverage. Unguided sampling remains independently necessary to assess whether
+legal interactions occur naturally and with useful diversity.
+
+Guided ESS is a validation-only harness; it must not replace or influence
+the random trace generation used by Skill 2 or become part of the G2 ranking
+function. Do not claim fault-detection performance from reachability.
 
 ## Validation commands and completion criteria
 
@@ -435,6 +532,8 @@ Deliver a target Provengo project with:
   and event-schema contract
 - In interactive mode: the preserved original OpenAPI, the enriched OpenAPI
   if additions were approved, and `contract-enrichment.md`
+- Independent guided reachability catalog, adapted ESS harness, per-scenario
+  results and a summary of unresolved reachability gaps
 - Validation results, supported/unsupported behavior, contract gaps and
   remaining limitations
 
@@ -456,7 +555,8 @@ reinterpreting the interface or discovering hidden target artifacts.
 | Identity contract | Logical keys, runtime ID mapping, identity reuse and composite keys |
 | Trace event schema | Concrete JSON field locations for method, path, semantic parameters, body, expected outcomes, and at least one actual sampled event if available |
 | Model files | Interface, DAL, stories, config, helper files; file hashes or immutable model revision |
-| Validation | Syntax, sample, state-transition and live-smoke results separately; include evidence, skipped steps, and unresolved contract gaps |
+| Validation | Syntax, sample, state-transition, guided ESS and live-smoke results separately; include evidence, skipped steps, and unresolved contract gaps |
+| Guided reachability | Catalog/harness revisions, scope and case counts, per-case results, legal reached/stuck, expected blocks and their step, unexpected reaches, inconclusive cases, fixes and regression rerun |
 | Boundary | No unapproved target semantics, invented business rules, or target fault information used; active contract, model and generation configuration frozen before ranking |
 
 Do not represent a sample event as observed if it is a constructed fixture.
@@ -465,8 +565,9 @@ assertion or transition without evidence in the frozen active contract.
 Ensure any enrichment has explicit approval. Unknowns may remain only as
 limitations, not executable assumptions.
 Mark a handoff `READY_FOR_RANKING` only after model load/sampling,
-representative transition and query checks, and actual sampled event-schema
-verification succeed with no unresolved issue affecting the ranking inputs.
+representative transition and query checks, actual sampled event-schema
+verification, and the Guided ESS reachability gate succeed with no unresolved
+issue affecting the ranking inputs.
 Report live-SUT validation separately (PASSED, FAILED, or NOT AUTHORIZED /
 UNAVAILABLE); do not claim live correctness without evidence. An authorized
 failed live check that undermines model semantics blocks the handoff. If the
