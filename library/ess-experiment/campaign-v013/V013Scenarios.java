@@ -15,6 +15,22 @@ import java.util.List;
  * Read steps carry no identity constraint on list reads (the list query parameters are
  * late-bound SUT ids, not logical ids); readBookDetail is constrained by its logical book id.
  */
+/*
+ * Adaptation guide (Skill 1 - model validation):
+ * GENERIC: a catalog is an independently specified set of ordered action
+ * intents, each with expected reachability and explicit identity constraints.
+ * A legitimate HTTP rejection can itself be a REACHABLE action; it is not
+ * the same thing as a successful action being unselectable.
+ * LIBRARY-SPECIFIC: the entities, helpers, status codes, capability profiles,
+ * and every case in these lists are examples of this domain only.
+ * NEW API: derive several hundred meaningful cases, if justified, from the
+ * frozen active contract before checking which sequences the model offers.
+ * Vary operation order, independent entities, shared relationships, boundaries,
+ * reads, lifecycle reuse, and rejection/recovery. Do not copy the old catalog,
+ * infer missing business rules, or obtain cases from hidden evaluation faults.
+ * Record each contract reference, expected outcome and expected blocked step
+ * where relevant. Version the catalog and preserve failures for regression.
+ */
 public final class V013Scenarios {
 
     private V013Scenarios() {}
@@ -24,6 +40,11 @@ public final class V013Scenarios {
         return new StrictGuidedRun.Scenario(name, List.of(steps));
     }
 
+    // Scenario helpers are a domain adapter, not a separate implementation
+    // of DAL or Stories. A bind names a logical entity for use by later
+    // require calls; distinct bindings distinguish independent entities.
+    // Adapt keys and constraints to the target event schema (including
+    // composite/string identities if needed); the base runner uses numbers.
     private static StrictGuidedRun.Step user(String var) { return step("createUser").bind(var, "id"); }
     private static StrictGuidedRun.Step user(String var, String... distinct) { return step("createUser").bindDistinctFrom(var, "id", distinct); }
     private static StrictGuidedRun.Step book(String var) { return step("createBook").bind(var, "id"); }
@@ -41,6 +62,9 @@ public final class V013Scenarios {
     private static StrictGuidedRun.Step readBooks() { return step("readBooks"); }
     private static StrictGuidedRun.Step readUsers() { return step("readUsers"); }
 
+    // Legal cases include independent checks and alternative interleavings.
+    // The guided runner must obtain each action from the real selectable set;
+    // none of these helper calls submits a REST request directly.
     public static final List<StrictGuidedRun.Scenario> COMMON = List.of(
             reach("v013-ISSTA-4 Create a book, then read its detail (an existing book reads 200)",
                     book("b"), readBook("b")),
@@ -87,6 +111,9 @@ public final class V013Scenarios {
                     book("b"), deleteBook("b"), readLoans(), readHolds())
     );
 
+    // Contract/profile dependence matters: the same sequence may be legal
+    // under one contract and forbidden under another. Never transfer these
+    // assumptions about concurrent loans to a different API.
     public static final List<StrictGuidedRun.Scenario> CONTRACT = List.of(
             reach("v013-ISSTA-1-ladder Second distinct active loan for one reader",
                     user("u"), book("b1"), book("b2", "b1"), loan("u", "b1"), loan("u", "b2"), readLoans()),
@@ -128,6 +155,10 @@ public final class V013Scenarios {
     private static StrictGuidedRun.Step rejectReadBook(String var) { return step("rejectReadBookDetail404").require(var, "id"); }
 
     /** Rejection sequences legal under both profiles (bug-mapping chapters 2-3). */
+    // These negative HTTP tests deliberately use reach(): the model should
+    // offer an expected-rejection action and its runtime oracle should check
+    // the documented response. A success-intended action being blocked is
+    // tested separately with an expected-blocked scenario.
     public static final List<StrictGuidedRun.Scenario> NEGATIVE = List.of(
             reach("v013-N-2.4.2 Reader with a hold: delete must be rejected",
                     user("u"), book("b"), hold("h", "u", "b"), rejectDeleteUser("u", "400")),
