@@ -319,6 +319,14 @@ relationship and its preconditions enable a story. Its user/book pair is a
 candidate relation, not necessarily an active loan. It is not a rule
 to copy into a different target.
 
+Before implementing stories, map the dependencies of each action and predicate:
+its subject, referenced identities, relevant fields and lifecycle conditions,
+and the events/effects that can invalidate them. Audit the actual field-level
+write surface (including creates, updates, deletes and cascades); do not add
+a watch for a hypothesized field change that no modeled action can produce.
+If a contract-supported change is missing from the model, treat it as a scope
+or coverage gap rather than silently assuming it cannot occur.
+
 ## 4. Build behavioral stories
 
 Create `spec/js/lib_stories.js` (or the target project's stories file).
@@ -354,6 +362,87 @@ Context directly, or duplicate domain rules within stories.
 - Keep the sampler free to choose among valid model events. Do not add
   priority/weighting or forced sequences simply to target known faults
   or improve a later ranking score.
+
+### Pending-event validity and b-thread lifecycle
+
+In behavioral programming, a request can be constructed from current Context
+and remain pending while other events are selected. Eligibility at offer
+time does not establish eligibility at selection time. Audit both positive
+and negative actions against the following rules, adapting the mechanisms
+to the actual Provengo/COBP runtime and the approved contract.
+
+1. **Guard all dependencies, not only the gating entity.** COBP's automatic
+   termination applies to the context-managed live copy when its own query
+   membership ends. It does not, by itself, protect references to other
+   entities or prove that captured fields and predicates are still valid.
+   For a create, update, recreation, verification or transition, identify
+   every subject and referenced entity, its required existence/incarnation,
+   and the relevant relationship or field conditions. For negative tests,
+   guard the intended invalidity (e.g. absence of a deliberately missing
+   reference), not a requirement that every reference exists. Race the
+   pending request against any modeled event that invalidates its premise.
+   Re-resolve references from current Context when necessary; do not assume
+   all targets use foreign keys, deletion or reusable identifiers.
+
+2. **Protect checks across identity reuse.** When the contract permits
+   deleting and recreating the same identity, a post-delete absence check
+   and recreation may be independently selectable. Race absence checks,
+   expected rejected reads and expected rejected repeat deletions against
+   recreation of that identity. Withdraw a check if its premise is no
+   longer true; do not assert absence of the new incarnation. Keep legal
+   recreation and independent verification reachable. Apply the analogous
+   protection to presence/field checks when a relevant change invalidates
+   their premise. Do not impose a global fixed ordering merely to avoid a race.
+
+3. **Guard the offer itself against predicate changes.** A cross-entity
+   eligibility or rejection predicate may change while an action is pending.
+   Where appropriate, track the directly managed entity or blocking relation
+   and re-evaluate the full contract-derived predicate after relevant
+   changes. Race the actual offered action against those changes, including
+   relevant creation, deletion, update, transition and cascade effects.
+   A precondition check followed by an unguarded request and a separate wait
+   does not close this window. Account for multiple independent reasons for
+   the same rejection: recompute all relevant conditions, including when
+   one blocker disappears but another remains.
+
+4. **Retry preempted coverage-producing actions when still applicable.**
+   When an invalidation event wins the race before a positive action is
+   selected, withdraw the old offer, re-derive its arguments and preconditions
+   from fresh Context, and offer the action again once enabled, if it remains
+   part of the intended workload. If currently disabled, wait for a relevant
+   change or end the work when its lifecycle truly ends. Avoid busy loops,
+   duplicate success, and retry after the intended action was already
+   selected. The selected modeled mutation updates intended Context; actual
+   HTTP success is checked separately at actuation. For a negative check,
+   abandon the stale expectation; if the negative test intent becomes valid
+   again, regenerate it rather than retaining the old request. A single-shot
+   guard that silently abandons required positive work can underapproximate
+   the contract.
+
+5. **Own each pending work item explicitly.** A plain `bthread()` spawned
+   inside a `ctx.bthread(...)` callback does not inherit the parent's
+   auto-kill lifecycle. Audit nested and inline creation paths alike for
+   orphaned offers, duplicate workers and conflicting offers for the same
+   logical identity. Guard a child's own subject and dependencies, including
+   the parent's gating identity if referenced. Establish an explicit
+   ownership/cancellation policy per logical work key so a respawned parent
+   cannot introduce a second live worker for the same intended action.
+   A once-per-run spawn flag is appropriate only when a persistent worker
+   retains responsibility for all applicable future lifecycles and retries;
+   alternatively use incarnation-aware ownership or cancellation. Never
+   interpret such a flag as a general one-create-per-identity rule. For a
+   contract that allows reuse, verify repeated create-delete-recreate cycles
+   and separately exercise documented duplicate-create rejections. Even
+   inline context-managed stories may retain stale offers: test them rather
+   than assuming they are safe.
+
+Use the Library's wait/event-matching and context idioms as implementation
+examples. Verify the installed runtime's actual synchronization semantics
+(including any callback overload of `waitFor`) before relying on them;
+syntax or a successful dry run alone does not establish withdrawal, retry
+or cancellation. Keep matching and domain predicates consistent with DAL
+and Interfaces. Do not introduce a guard that suppresses an otherwise legal
+contract-supported interaction just to make replay pass.
 
 If the contract does not establish a behavior or its expected result, leave
 it unspecified; do not implement a hypothesis, guessed rule, or arbitrary
@@ -397,13 +486,13 @@ the model to ranking:
    complete coverage based on a limited sample.
 5. Run the independent Guided ESS reachability suite described below. Do not
    substitute random sampling for this check.
-6. If authorized, run bounded live smoke tests against the clean SUT only.
-   Use isolated/reset state between scenarios according to the contract.
-   Confirm contract-derived status and content assertions, identifier substitution,
-   supported absence/presence checks, and execution of sampled traces. If a check
-   fails, distinguish model defects, contract gaps, SUT behavior, and infrastructure
-   failures. Do not use live observations to invent rules, change documented
-   expectations, or silently relabel failures.
+6. If authorized, validate against the clean SUT only, including bounded
+   smoke tests and unguided trace replay at several relevant depths (see
+   below). Confirm both status and contract-derived content assertions,
+   identity substitution, and state-dependent expectations. Distinguish model
+   defects, contract gaps, SUT behavior, and infrastructure failures. Do not
+   use live observations to invent rules, change documented expectations,
+   or silently relabel failures.
 7. Record model version, allowed inputs, CLI version, configuration, sample
    budget, available seed information, runtime results, and skipped tests.
    Do not infer target fault-detection effectiveness from successful
@@ -487,6 +576,45 @@ runtime; the historical base runner's event format is not universal.
   under the tested configuration, not that no longer alternative path exists.
   Include essential contract-supported prerequisites explicitly.
 
+**Targeted concurrency and lifecycle regression cases.** When supported by
+the contract and the model's declared scope, include the following in the
+independent catalog. Use concrete identities and a reachable setup prefix;
+pair forbidden stale actions with reachable legal alternatives.
+
+- A pending positive create/update/recreate whose referenced entity becomes
+  invalid before selection: the stale offer must not be selectable; after
+  a valid dependency is available, the intended positive action must be
+  reachable again.
+- A deletion followed by a same-id recreation before a pending absence or
+  rejected-operation check: the obsolete check must not be selectable.
+  Also check the valid absence case before recreation and repeated legal
+  recreation after deletion.
+- A pending rejection or success offer whose cross-entity condition changes:
+  the obsolete action must withdraw, and the newly justified outcome must
+  be reachable. Isolate each independent blocking condition and test cases
+  with multiple blockers when supported.
+- A context-managed parent disappearing and re-entering its query, where it
+  owns or spawns work: no stale reference or duplicate unintended positive
+  offer; a legal subsequent lifecycle remains reachable. Include equivalent
+  duplicate-offer checks for inline stories.
+
+Confirm that the intended prerequisite combination can actually be constructed
+by the model. Do not confuse a schema-legal combination omitted by a story
+with a contract-forbidden one. If a legitimate in-scope combination is
+missing, investigate the model's expressive capacity; do not drop that case
+because the current stories cannot produce it. When isolating a blocker,
+explicitly establish that no independent alternative blocker explains the
+result.
+
+Disambiguate every scenario binding where multiple offers could match an
+action: constrain semantic identity and distinguishing fields/relationships
+using the harness's supported matching mechanism (e.g. a `require`
+constraint where available). Inspect actual bound values and selectable
+events, or force the prescribed prefix and inspect the available next
+events. Do not rely on the harness's iteration order or step reordering to
+choose the intended instance. A wrong binding can produce a false pass or
+failure. Diagnose catalog/matcher errors independently of model defects.
+
 **Fix and revalidate.** Investigate every STUCK legal case and unexpected
 reachability; check DAL predicates/effects, stale b-threads, unintended blocks,
 forced ordering, identity matching, and configured entity/trace bounds.
@@ -501,9 +629,78 @@ non-degeneracy within the tested scope, not proof of complete state-space
 coverage. Unguided sampling remains independently necessary to assess whether
 legal interactions occur naturally and with useful diversity.
 
+For a reproduced model defect, add a minimal regression scenario with a
+reachable prefix and precise expected verdict. Where practical, run the
+same case against the pre-fix and corrected models to demonstrate failure
+before and success after. Retain both outcomes and the original catalog;
+revision is allowed only for a documented, justified scenario/matcher or
+contract/scope error, not to hide a model failure. Check that the fix does
+not merely block the entire action family. A dry-run SUCCESS establishes
+only that the tested execution completed without a reported engine failure;
+it does not prove guard semantics, absence of livelock on all paths, or
+agreement with the clean SUT.
+
 Guided ESS is a validation-only harness; it must not replace or influence
 the random trace generation used by Skill 2 or become part of the G2 ranking
 function. Do not claim fault-detection performance from reachability.
+
+### Clean-SUT replay: semantic consistency and correction loop
+
+Guided ESS tests what the model can select. It does not establish that
+the generated requests and expected outcomes agree with the actual clean
+system. When clean-SUT access is authorized, agree on an isolated replay
+budget and use unguided pools at short and longer trace depths relevant to
+the target's lifecycle and relationship complexity. Longer traces are
+important because stale offers and cascading errors may accumulate. Do not
+take a short successful sample as evidence of long-trace consistency.
+Preserve original pools, model/configuration revisions, exact commands and
+trace hashes. Record seeds only when the runtime supports them; do not claim
+regenerated unseeded samples are identical or that frequency changes alone
+prove improved reachability. Use multiple independent pools where feasible.
+
+- Start each trace from the required isolated initial state (verified reset
+  or equivalent setup when supported). Replay in order using the real
+  transport/identity substitution and the same contract-derived assertions
+  as the model. Check expected status and content/invariants where specified;
+  normalize only genuinely nondeterministic fields as justified by the
+  contract. Do not silently replace expected values with observed ones.
+  If an external replay harness cannot preserve callbacks or assertion
+  semantics, document what it actually checks and what remains unverified.
+- Report attempted/executed events, checkable events, matched and mismatched
+  events and the mismatch rate per pool/depth (mismatched / checkable
+  executed events), assertion failures and missing checks; report
+  infrastructure/reset/replay failures and skipped events separately.
+  Record the first divergence in each affected trace, with the modeled
+  precondition, intended effect, expected response, actual response and
+  relevant prefix. Keep primary causes distinct from downstream cascades.
+- Diagnose systematically: check event shape and matcher, DAL effects,
+  actual field-writing events, stale pending offers, expired dependencies,
+  identity reuse and orphaned/duplicate workers. A later missing-entity
+  failure may be a cascade from an earlier unexpected response, not a new
+  root cause. Fix the earliest independently reproduced model defect.
+  If the discrepancy is an unspecified rule or a conflict with the active
+  contract, report it and refer it to the contract owner; do not learn an
+  oracle from the clean SUT. If a rule changes, use the authorized contract
+  enrichment process and create a new versioned run.
+- Re-run targeted regressions, the entire frozen Guided ESS catalog,
+  unguided sampling and authorized clean replay after corrections. Compare
+  coverage of supported action/intent categories, including positive
+  operations, valid rejections, postconditions, dependency changes and reuse
+  where applicable. Use targeted reachability evidence as well as frequencies
+  to check that a lower mismatch rate was not bought by suppressing legal
+  behaviors. Preserve before/after artifacts and document residual issues.
+- Repeat within the agreed budget until the completion gate is satisfied.
+  Set any quantitative acceptance criteria before observing results; do not
+  adopt a universal mismatch tolerance. If an unresolved model inconsistency
+  affects the ranking inputs, mark the handoff PROVISIONAL even if the rate
+  is small. If the budget expires, report the limitation and stop the
+  correction loop. A user may authorize a separate exploratory ranking run
+  with a clearly provisional model, but this is not a successful validation
+  or a final freeze for fault-detection evaluation.
+
+Clean replay is contract verification, not business-rule discovery or
+mutant evaluation. No clean access is implied by this section. If not
+authorized or unavailable, record that live agreement was not tested.
 
 ## Validation commands and completion criteria
 
@@ -539,6 +736,9 @@ Deliver a target Provengo project with:
   results and a summary of unresolved reachability gaps
 - Validation results, supported/unsupported behavior, contract gaps and
   remaining limitations
+- When authorized and executed: clean-replay pool manifests, per-depth
+  mismatch and infrastructure statistics, representative first-divergence
+  evidence, and correction/regression history
 
 Reuse generic helpers only where their assumptions apply. Do not copy
 Library-specific REST paths, business predicates, ids, or hardcoded status
@@ -558,7 +758,9 @@ reinterpreting the interface or discovering hidden target artifacts.
 | Identity contract | Logical keys, runtime ID mapping, identity reuse and composite keys |
 | Trace event schema | Concrete JSON field locations for method, path, semantic parameters, body, expected outcomes, and at least one actual sampled event if available |
 | Model files | Interface, DAL, stories, config, helper files; file hashes or immutable model revision |
-| Validation | Syntax, sample, state-transition, guided ESS and live-smoke results separately; include evidence, skipped steps, and unresolved contract gaps |
+| Validation | Syntax, sample, state-transition, Guided ESS, live smoke and multi-depth clean replay separately; include commands, pool hashes, depth, actual assertions checked, counts, mismatch rates, replay failures, skipped steps, and unresolved contract gaps |
+| Pending-event audit | Subject/reference dependencies and invalidating effects, offer withdrawal and retry policy, identity reuse and worker ownership; targeted before/after regressions and remaining limitations |
+| Correction history | First-divergence root causes vs. cascades, versioned fixes, frozen-catalog reruns, supporting coverage comparisons, and unresolved mismatches |
 | Guided reachability | Catalog/harness revisions, scope and case counts, per-case results, legal reached/stuck, expected blocks and their step, unexpected reaches, inconclusive cases, fixes and regression rerun |
 | Boundary | No unapproved target semantics, invented business rules, or target fault information used; active contract, model and generation configuration frozen before ranking |
 
@@ -571,10 +773,16 @@ Mark a handoff `READY_FOR_RANKING` only after model load/sampling,
 representative transition and query checks, actual sampled event-schema
 verification, and the Guided ESS reachability gate succeed with no unresolved
 issue affecting the ranking inputs.
-Report live-SUT validation separately (PASSED, FAILED, or NOT AUTHORIZED /
+Report live-SUT validation separately (PASSED, FAILED, NOT AUTHORIZED, or
 UNAVAILABLE); do not claim live correctness without evidence. An authorized
-failed live check that undermines model semantics blocks the handoff. If the
-gate is not met, use `PROVISIONAL` and name the missing verification.
+failed live check or unresolved systematic mismatch that undermines model
+semantics blocks the handoff, even if Guided ESS passes. Do not erase errors
+or change thresholds to pass. When live validation is unavailable or not
+authorized, any model-only readiness must explicitly identify that limitation;
+it is not evidence of live correctness. If the gate is not met, use
+`PROVISIONAL` and name the missing verification. A separately authorized
+exploratory ranking run must preserve that status and distinguish its results
+from a validated model's results.
 
 Freeze the validated model and its tests before invoking
 `coverage-guided-ranking`. The ranking phase may read this model and its
