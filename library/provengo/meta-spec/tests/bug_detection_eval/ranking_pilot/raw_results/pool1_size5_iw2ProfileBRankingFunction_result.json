@@ -1,0 +1,301 @@
+{
+  "ensemble_path": "raw_ensembles/pool1_size5_iw2ProfileBRankingFunction.json",
+  "num_traces": 5,
+  "fault_detected": {
+    "B1": false,
+    "F1": false,
+    "F6": false,
+    "B4": false,
+    "B5": false,
+    "B6": false,
+    "F2": false,
+    "F3": false,
+    "F4": false,
+    "F5": false,
+    "C1": false,
+    "C3": false
+  },
+  "fault_trace_hits": {
+    "B1": [],
+    "F1": [],
+    "F6": [],
+    "B4": [],
+    "B5": [],
+    "B6": [],
+    "F2": [],
+    "F3": [],
+    "F4": [],
+    "F5": [],
+    "C1": [],
+    "C3": []
+  },
+  "num_detected_of_3_evaluable": 0,
+  "per_trace": [
+    {
+      "trace_index": 0,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.2
+        },
+        "F1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.24
+        },
+        "F6": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.65
+        },
+        "B4": {
+          "classification": "NOT_EVALUATED"
+        },
+        "B5": {
+          "classification": "NOT_EVALUATED"
+        },
+        "B6": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F2": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F3": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F4": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F5": {
+          "classification": "NOT_EVALUATED"
+        },
+        "C1": {
+          "classification": "NOT_EVALUATED"
+        },
+        "C3": {
+          "classification": "NOT_EVALUATED"
+        }
+      }
+    },
+    {
+      "trace_index": 1,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.2
+        },
+        "F1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.2
+        },
+        "F6": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.25
+        },
+        "B4": {
+          "classification": "NOT_EVALUATED"
+        },
+        "B5": {
+          "classification": "NOT_EVALUATED"
+        },
+        "B6": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F2": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F3": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F4": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F5": {
+          "classification": "NOT_EVALUATED"
+        },
+        "C1": {
+          "classification": "NOT_EVALUATED"
+        },
+        "C3": {
+          "classification": "NOT_EVALUATED"
+        }
+      }
+    },
+    {
+      "trace_index": 2,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.21
+        },
+        "F1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.21
+        },
+        "F6": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.14
+        },
+        "B4": {
+          "classification": "NOT_EVALUATED"
+        },
+        "B5": {
+          "classification": "NOT_EVALUATED"
+        },
+        "B6": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F2": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F3": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F4": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F5": {
+          "classification": "NOT_EVALUATED"
+        },
+        "C1": {
+          "classification": "NOT_EVALUATED"
+        },
+        "C3": {
+          "classification": "NOT_EVALUATED"
+        }
+      }
+    },
+    {
+      "trace_index": 3,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.23
+        },
+        "F1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.19
+        },
+        "F6": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.12
+        },
+        "B4": {
+          "classification": "NOT_EVALUATED"
+        },
+        "B5": {
+          "classification": "NOT_EVALUATED"
+        },
+        "B6": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F2": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F3": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F4": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F5": {
+          "classification": "NOT_EVALUATED"
+        },
+        "C1": {
+          "classification": "NOT_EVALUATED"
+        },
+        "C3": {
+          "classification": "NOT_EVALUATED"
+        }
+      }
+    },
+    {
+      "trace_index": 4,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.2
+        },
+        "F1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.27
+        },
+        "F6": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy_mismatches": [],
+          "faulty_mismatches": [],
+          "elapsed": 4.18
+        },
+        "B4": {
+          "classification": "NOT_EVALUATED"
+        },
+        "B5": {
+          "classification": "NOT_EVALUATED"
+        },
+        "B6": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F2": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F3": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F4": {
+          "classification": "NOT_EVALUATED"
+        },
+        "F5": {
+          "classification": "NOT_EVALUATED"
+        },
+        "C1": {
+          "classification": "NOT_EVALUATED"
+        },
+        "C3": {
+          "classification": "NOT_EVALUATED"
+        }
+      }
+    }
+  ],
+  "infra_errors": []
+}

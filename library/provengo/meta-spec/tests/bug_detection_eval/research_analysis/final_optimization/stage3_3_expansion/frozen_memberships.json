@@ -1,0 +1,9871 @@
+{
+  "historical_seed": 3305,
+  "pools": [
+    {
+      "id": "stage1_6_13_natural_pool_00",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_6_13\\data\\pools\\stage1_6_13_natural_pool_00.json",
+      "sha256": "94cfd111a19a6fce507e2cea28fd2aaadfa4c24f6397ae0be3ab31830a473b2b",
+      "provenance": [
+        {
+          "batch": "batch_00",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "499909619f67af9b",
+          "semantic_sha256": "fe37676b5f8ca62272000ee1218c578f049636dca48dff215f92ad3f523b250c",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_00",
+          "batch_slot": 1,
+          "origin": "natural",
+          "trace_hash": "0e8b145d9f664b6f",
+          "semantic_sha256": "5b20c61f160e29b86b259710d736ca090a2f00d0b51c0635debacd40aaeb6505",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_00",
+          "batch_slot": 2,
+          "origin": "natural",
+          "trace_hash": "2314465d776dc710",
+          "semantic_sha256": "5da0b3b4b0672a19134a577e2c51d965e06938328918badf8cf411cf87058f36",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_00",
+          "batch_slot": 3,
+          "origin": "natural",
+          "trace_hash": "ed9d6e165a461421",
+          "semantic_sha256": "aa00fe92e6b3b811363c98bc3112aa210edcc63e4cc260f16a64e19f06f07c63",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_00",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "32058d66e505c2bd",
+          "semantic_sha256": "0d5cca7f4145aa1de7a71a3d6121e3da2a04408db9ea74ad91151bd359068905",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_00",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "03ad0a129d4ac305",
+          "semantic_sha256": "16837e5bf394f89860938d47bb82fa8c4550a380445778e6249e9c8d55a61ede",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_00",
+          "batch_slot": 6,
+          "origin": "natural",
+          "trace_hash": "7b7eea58ceefd14a",
+          "semantic_sha256": "8c126376663e0978e91dd6bb93135c9343a64e47dcb2ced2a558baddedc0f7e9",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_00",
+          "batch_slot": 7,
+          "origin": "natural",
+          "trace_hash": "06ee1a8b8d549242",
+          "semantic_sha256": "59e60848b86d5e96dbc518ce0539fb78d7a90c651a77cfa6b6c17c76ea274ad8",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_00",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "682849898512567d",
+          "semantic_sha256": "de5007e14c58491ea06f05784cec0a4db40e14b52a1466ad5f2ae6a67e8d807d",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_00",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "2e55d978dcfa41a5",
+          "semantic_sha256": "e6534a60d7fff77737526316f0bc2f77a85c4c2d42bdef72974e6db43f70b07a",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          4,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          4,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          1,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          6,
+          7,
+          9
+        ],
+        [
+          0,
+          1,
+          6,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          8
+        ],
+        [
+          0,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          3,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          9
+        ],
+        [
+          0,
+          2,
+          5,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          8
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          5,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          7,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          9
+        ],
+        [
+          2,
+          3,
+          5,
+          7,
+          9
+        ],
+        [
+          2,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          2,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          5,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          8,
+          9
+        ],
+        [
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          4,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "cohort": "stage1_6_13",
+      "eligible": 10
+    },
+    {
+      "id": "stage1_6_13_natural_pool_01",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_6_13\\data\\pools\\stage1_6_13_natural_pool_01.json",
+      "sha256": "f67070efbe3fc5f2906e4876342b813293ff61ce1cbbc91806fb4cb99988f787",
+      "provenance": [
+        {
+          "batch": "batch_01",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "32059ddcf0b6a5bf",
+          "semantic_sha256": "f973a1e900290bbb8fb40b6bb7b63dc1a681a5d2fee61dd4f785f26e17ce81ab",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_01",
+          "batch_slot": 3,
+          "origin": "natural",
+          "trace_hash": "15dace2990426051",
+          "semantic_sha256": "f47beaedf6f399e8fa0eb05d984413acf4535d1d9015ae2efc0a60b8011a175b",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_01",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "cf1f26ba3dd70aab",
+          "semantic_sha256": "522ad50d9f6225a99069db8a565e0ba526b1d7e53b45c6856b1466699d9a1020",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_01",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "9b9b3b77121c9286",
+          "semantic_sha256": "11fcb4c93874a7cc51447868e6007bfc1fd9989923913c7a408fb8f23f083d39",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_01",
+          "batch_slot": 7,
+          "origin": "natural",
+          "trace_hash": "9d9537433d4afbb2",
+          "semantic_sha256": "228401e0bd262f24d790062f08d2e9b838e471889e8f924d51d6486dbfac6524",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_01",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "0b790c7229305be9",
+          "semantic_sha256": "2726f70b66a0826cdbe5041c445dcf19ebf4ea4a9c3255b893f702d1c2df2dac",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_01",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "cdc46e50493c3891",
+          "semantic_sha256": "4d1c8775aaba6f4f8b2ab4261cebd3a531630ce81c5da6913fe4c59f77ffb3dc",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_03",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "d15fb30a3debc623",
+          "semantic_sha256": "868273a8aa51aa808bbd809c37fcf148c98043bf4cf771b93eedfd38c6bca963",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_03",
+          "batch_slot": 1,
+          "origin": "natural",
+          "trace_hash": "a65c7dc07dda61e5",
+          "semantic_sha256": "fe0a0bc526c95410965a1d4ac6e0ea365045c4a162bb1b42137bddf63cab1bba",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_03",
+          "batch_slot": 2,
+          "origin": "natural",
+          "trace_hash": "3fdf30c72c4d23ef",
+          "semantic_sha256": "cb1d845beea321ac5bc7689fa2190b9436ef19e917cf3bccc5cf02ca7dd96bd0",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          1,
+          5,
+          7,
+          9
+        ],
+        [
+          0,
+          1,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          6,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          9
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          0,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          8
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          8
+        ],
+        [
+          1,
+          2,
+          5,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          7,
+          8
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          5,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          1,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          1,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          5,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          2,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          5,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          3,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          3,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          3,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          3,
+          5,
+          7,
+          8,
+          9
+        ],
+        [
+          3,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "cohort": "stage1_6_13",
+      "eligible": 10
+    },
+    {
+      "id": "stage1_6_13_natural_pool_02",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_6_13\\data\\pools\\stage1_6_13_natural_pool_02.json",
+      "sha256": "66cacddfc12a7b8143e2055b86cbf333e34e9f1ff5b261c042d55571b186b537",
+      "provenance": [
+        {
+          "batch": "batch_03",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "3148339611a7fa40",
+          "semantic_sha256": "12683024f4b2d9890b1f288bf24cf87c3121cabd297f3cd8acfec2476697a8d9",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_03",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "c7e800f90c480b0c",
+          "semantic_sha256": "8d32121147145d622b9042f02405a1307c819b13482d93fc94b7a3db96a49eb3",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_03",
+          "batch_slot": 6,
+          "origin": "natural",
+          "trace_hash": "0e7d9e63c004402c",
+          "semantic_sha256": "ac5a793765a574e1b96197247624b1a9f263a79bc914a3b1036eff7dd9a40094",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_03",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "9ccc27d4ac435b1c",
+          "semantic_sha256": "e753e62af216f88d507b9b7ee472cfbf267de62c6b70236ede34075455323489",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_03",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "24308284c216050a",
+          "semantic_sha256": "434187ea3620706eb101730f94437538bebdb2e4402f4e9f85733748fe078995",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_04",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "8e28f542b5a78342",
+          "semantic_sha256": "1c8e4e68a5bdfef8691de7f3dc59503d85ae986363adc8652d451ba19c34fe2c",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_04",
+          "batch_slot": 1,
+          "origin": "natural",
+          "trace_hash": "bf6d5d9ade9a7273",
+          "semantic_sha256": "6ba6c7dae8a91f4b76777c0efc21b39b501add0a9bfced1ff6c05af0e6d6bc28",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_04",
+          "batch_slot": 3,
+          "origin": "natural",
+          "trace_hash": "88e96087d13317f3",
+          "semantic_sha256": "783f572b35e698ee334399ca26c661ecca5380a21a1f209c5ab8afe9079531dd",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_04",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "7193fef5abcd930a",
+          "semantic_sha256": "abdc50376348ae3a78e378b4b7e92c5e9e8f8d4693ba60fb7e4ef2e11a83d0d4",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_04",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "211611d30b5f3bb1",
+          "semantic_sha256": "3e5fff4862ca2a08de8933f89a7a97e7c0088c2c13dc146f652698d8be612e14",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          5,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          8
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          6,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          0,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          0,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          8
+        ],
+        [
+          1,
+          2,
+          5,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          8
+        ],
+        [
+          1,
+          3,
+          4,
+          7,
+          9
+        ],
+        [
+          1,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          3,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          8
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          2,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          8,
+          9
+        ],
+        [
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          3,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          3,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          3,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "cohort": "stage1_6_13",
+      "eligible": 10
+    },
+    {
+      "id": "stage1_6_13_natural_pool_03",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_6_13\\data\\pools\\stage1_6_13_natural_pool_03.json",
+      "sha256": "6bd8f9c2a824b654f57f53d7e647e8f47477e0d6f4ea0e6ac1567ed4db7d4f9b",
+      "provenance": [
+        {
+          "batch": "batch_04",
+          "batch_slot": 7,
+          "origin": "natural",
+          "trace_hash": "f7daff7802e949b2",
+          "semantic_sha256": "629065d925532d6cdd2894af0b895c6d3be11f55685c990603c882623bbc20d8",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_04",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "472e03ceb660f7bb",
+          "semantic_sha256": "b7d4ff4e539bfbad0dd87015991542b4abb713ca0fab21db76d7dbb89ba2e2a1",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_04",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "939fac5f3823fcdb",
+          "semantic_sha256": "175e1a740e5c40f1c945a4b5745ad638b10af4fe370937463b3a9dbd54c8e1fc",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_05",
+          "batch_slot": 1,
+          "origin": "natural",
+          "trace_hash": "8795b07c2ecc6a19",
+          "semantic_sha256": "95f327746880598ae01977c7ececee41be578867b1b2dd3243294b7981270110",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_05",
+          "batch_slot": 3,
+          "origin": "natural",
+          "trace_hash": "3e3db60b8a341200",
+          "semantic_sha256": "62e8b36be64e0fa15a92bea95f8727242a789f655de823663c711baaa44786e3",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_05",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "ae6caecf6992d8e7",
+          "semantic_sha256": "62c0035bb05a0852fd88f9b64b7a3827ea5de87e7c50c535ea369350583003a9",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_05",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "fd7dec1068a879ca",
+          "semantic_sha256": "958c0a463ded715e8012d8280cec96d886cf54476d2e14f7341983ddb2c43f97",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_05",
+          "batch_slot": 7,
+          "origin": "natural",
+          "trace_hash": "dfc16bf95dc72b08",
+          "semantic_sha256": "8b0b9c3c4b92978b0a52afc1d6c248467a2b2f023be74727adb0878444fa92c0",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_05",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "ffee1b3641740706",
+          "semantic_sha256": "550e0b8a42505d4c42de625503caec20d6300e13aae12836f5bdcbae033760b6",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_06",
+          "batch_slot": 1,
+          "origin": "natural",
+          "trace_hash": "31964ae4fc27865e",
+          "semantic_sha256": "82abe45858d64fe2925a01330dd70295b88053d2f55ee51866233e89ad8d21a3",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          4,
+          7,
+          9
+        ],
+        [
+          0,
+          1,
+          5,
+          7,
+          9
+        ],
+        [
+          0,
+          1,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          9
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          5,
+          7,
+          9
+        ],
+        [
+          0,
+          2,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          9
+        ],
+        [
+          0,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          0,
+          3,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          5,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          8
+        ],
+        [
+          1,
+          2,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          8
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          8
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          9
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        [
+          2,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          3,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          2,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          3,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          3,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          4,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          4,
+          5,
+          7,
+          8,
+          9
+        ]
+      ],
+      "cohort": "stage1_6_13",
+      "eligible": 10
+    },
+    {
+      "id": "stage1_6_13_natural_pool_04",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_6_13\\data\\pools\\stage1_6_13_natural_pool_04.json",
+      "sha256": "a503938cdd2994e4cdad60e6615cff98dd4aa74559199bec52c54c20cc6bec06",
+      "provenance": [
+        {
+          "batch": "batch_06",
+          "batch_slot": 2,
+          "origin": "natural",
+          "trace_hash": "e520e47268470ec9",
+          "semantic_sha256": "09206a1f34cef45fee7f8aa91f9e69739c0d2a9710d10feacbb644110888eda3",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_06",
+          "batch_slot": 3,
+          "origin": "natural",
+          "trace_hash": "1a9b929f08784cc1",
+          "semantic_sha256": "45a611953a3dba47d5646e6a86505874462a68812a4c1c671e882cbbd95811c1",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_06",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "65985b007c639550",
+          "semantic_sha256": "75589588ba7d017a7b0cc4182503ab675be2e33b9fc49cc2d9f074d547e452b0",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_06",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "1f38ceb87c9790d9",
+          "semantic_sha256": "34180d159dd50fd5a882ba7bfae66d8d16aba1e158b863c71d39122a3291e0aa",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_06",
+          "batch_slot": 7,
+          "origin": "natural",
+          "trace_hash": "54807d920f3492f3",
+          "semantic_sha256": "ecfbbf3f9d371b7048bf0f3e40a6555de4ffad0f5259650273afdf5d943cc692",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_06",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "737a1922e8c79d4c",
+          "semantic_sha256": "370f072a7a879e14732ec01a297a0f263e2293c68622ecc845e40629f6060bc9",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_07",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "31fcfab6ceac8656",
+          "semantic_sha256": "73b6327d028c6f2df0b43afe17bfea328b2d6c5cb1db0ffc73ada02b60f4edbe",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_07",
+          "batch_slot": 1,
+          "origin": "natural",
+          "trace_hash": "58251559f3d4c980",
+          "semantic_sha256": "e915d0eb957e31a7b2f039309872ddb8b2755120bce5265e9a79e982b149a1a3",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_07",
+          "batch_slot": 3,
+          "origin": "natural",
+          "trace_hash": "d55ff3ccdb034973",
+          "semantic_sha256": "7cfe37f65c10ca89efdffbd2591a9e04ca67ae4c8cffea4aed9b8de0c5f4ed23",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_07",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "ad78a72f0d93afad",
+          "semantic_sha256": "72eda4dbd1f2c9a13d29eb616f6a9adfb7598643a9a51215985ba3f114fece1e",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          8
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          9
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          1,
+          5,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          7,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          9
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          4,
+          7,
+          9
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          3,
+          5,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          5,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          7,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          5,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          8
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          7,
+          9
+        ],
+        [
+          1,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          3,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          1,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          9
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          8
+        ],
+        [
+          2,
+          3,
+          5,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          5,
+          7,
+          9
+        ],
+        [
+          2,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          8,
+          9
+        ],
+        [
+          2,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          3,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          3,
+          5,
+          6,
+          7,
+          9
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          4,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          4,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "cohort": "stage1_6_13",
+      "eligible": 10
+    },
+    {
+      "id": "stage1_6_13_natural_pool_05",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_6_13\\data\\pools\\stage1_6_13_natural_pool_05.json",
+      "sha256": "4bd86caf56824d3a36bb34c380b358b33759c548fb046ceeec61ee2aba7969ea",
+      "provenance": [
+        {
+          "batch": "batch_07",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "37a985fc80a39086",
+          "semantic_sha256": "00c0f4dd40e6a2c5155378ef2383f0a3023c42e3fe23c0d0ee45637a7303d57e",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_07",
+          "batch_slot": 6,
+          "origin": "natural",
+          "trace_hash": "b2222375d40dd7d3",
+          "semantic_sha256": "d3c1548973f5859aa7c5e98c937549df473b159e1bc3dcde7ef5a4600552b965",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_07",
+          "batch_slot": 7,
+          "origin": "natural",
+          "trace_hash": "8f4a67dc204652af",
+          "semantic_sha256": "2ab36795827d95294e15883c51ae5650a66b5bde29f8c179fa506c46e4f25255",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_07",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "c25e7a65b2648ff0",
+          "semantic_sha256": "99a1d85c4471baf2ca973b2106076060ed89a966eccd07dce994bbc0fb99b560",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_07",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "16f215233f78d78a",
+          "semantic_sha256": "959cb72a2656f850b66d4c7fbc085a4657ed594f961e1964110fc797b2217b34",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_08",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "c26358a8be1c205b",
+          "semantic_sha256": "176431ac2e30507fe4e76edbdc650b0a02b55a5159aa9ca306ca811235bc003c",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_08",
+          "batch_slot": 1,
+          "origin": "natural",
+          "trace_hash": "51d4e58561f08ffe",
+          "semantic_sha256": "d92898fa4dc0ad99b15035f74e380c188bddad39f46592cca0e2beefaea5eb28",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_08",
+          "batch_slot": 2,
+          "origin": "natural",
+          "trace_hash": "d8707009fe66fe0d",
+          "semantic_sha256": "1e0d25ddf34dea4d897bf606240da685df9e09bde71cca2468e9bcbbd6129209",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_08",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "788f468644181c82",
+          "semantic_sha256": "b509f3134135edbe2645e214cc5eb0309602a26afc9cb62ac5d46e324d9a951f",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_08",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "56a70ed67a54ee0e",
+          "semantic_sha256": "c3572d31e24fb0f9959c37bb49128875d12bc5494230da37fc541b4535e9549f",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          8
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          8
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          9
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          4,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          3,
+          5,
+          7,
+          9
+        ],
+        [
+          0,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          8
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          8
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          5,
+          7,
+          8
+        ],
+        [
+          1,
+          3,
+          5,
+          7,
+          9
+        ],
+        [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          3,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          1,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          1,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          9
+        ],
+        [
+          2,
+          3,
+          5,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          2,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          3,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          3,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          4,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "cohort": "stage1_6_13",
+      "eligible": 10
+    },
+    {
+      "id": "stage1_6_13_natural_pool_06",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_6_13\\data\\pools\\stage1_6_13_natural_pool_06.json",
+      "sha256": "5c6d34f161cbee8671299b39f04dcd8a3bc8cb2ce8f0cd6bc6ab4c533b7db490",
+      "provenance": [
+        {
+          "batch": "batch_08",
+          "batch_slot": 6,
+          "origin": "natural",
+          "trace_hash": "480ce2ce73416d6f",
+          "semantic_sha256": "7807f592d6de97157c3722ba685b21bf7ee3f1187b00faad58f10564d4ab2874",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_08",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "271e5dfad563a3c9",
+          "semantic_sha256": "bf0293273a42d1b14ff90f783bc663a0ae738a1b5797303b34dcbd89c8753566",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_08",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "1e32e3e4366a1339",
+          "semantic_sha256": "4b2d01015ba5c9c1ed8580d3f003da6936effaf55ae7eeaa6bcae556b4dd2ffd",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_09",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "20368777418ebc58",
+          "semantic_sha256": "52830d8915110957032b33b14ef9f84032735342d659f87c9277a9560d90e436",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_09",
+          "batch_slot": 2,
+          "origin": "natural",
+          "trace_hash": "14520a2ab94d490c",
+          "semantic_sha256": "c07cae804048180236df048cbd52bbbde53059562747cc9d3dcccba31fb56ad8",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_09",
+          "batch_slot": 3,
+          "origin": "natural",
+          "trace_hash": "8ee8db218a921900",
+          "semantic_sha256": "1de7a695f7b587a08601fdb9fb02673338c6e466bf3453eb483181c119fdb251",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_09",
+          "batch_slot": 6,
+          "origin": "natural",
+          "trace_hash": "7ec7c0d3859cfae0",
+          "semantic_sha256": "e490406850f842914c684f3e6a72f91daa72fd26ec8b04213a9138b33214acbf",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_09",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "ba98b9d92ce52f59",
+          "semantic_sha256": "5758a58ec08b52ec710243acb2f83ccc0ab3dc35bea860985b90ef57d3ffef18",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_09",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "902850ef33b279eb",
+          "semantic_sha256": "e37a4ce9ae28a84a477f98edd94e7e986e2c30985e293f943ff4a456a80a969c",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_10",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "48411f39a9f8480a",
+          "semantic_sha256": "849ea60b0e350b37f28ddefe7cfa02962ebb9601e7fb3981c1b3661d49e0cd2f",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          8
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          3,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          9
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          5,
+          7,
+          9
+        ],
+        [
+          0,
+          2,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          8
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          3,
+          5,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          0,
+          3,
+          6,
+          8,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          7,
+          9
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          1,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          8
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          2,
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          5,
+          7,
+          8,
+          9
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          3,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          9
+        ],
+        [
+          4,
+          5,
+          6,
+          8,
+          9
+        ]
+      ],
+      "cohort": "stage1_6_13",
+      "eligible": 10
+    },
+    {
+      "id": "stage1_6_13_natural_pool_07",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_6_13\\data\\pools\\stage1_6_13_natural_pool_07.json",
+      "sha256": "df84037efc5ad4f4d3b3e58cdf262280aa3b7e29d7a88c62e61d417130c4d898",
+      "provenance": [
+        {
+          "batch": "batch_10",
+          "batch_slot": 1,
+          "origin": "natural",
+          "trace_hash": "29a94665df047d31",
+          "semantic_sha256": "9b198c92a1daeeac1a32cf2cb736d667c0230bbd63475f588c2c6545b8851bb7",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_10",
+          "batch_slot": 2,
+          "origin": "natural",
+          "trace_hash": "ef042a8b66d1d0f1",
+          "semantic_sha256": "4360302c586d2525c71de7ac9feb4a94bc911a76c7c8644bedda9f3860d1adbb",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_10",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "f6abe694f07a60e2",
+          "semantic_sha256": "09bd62937a2fea739d22cc37555380f99db93de40db26947ad5cd70a0613597c",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_10",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "1dff5cdac48d6933",
+          "semantic_sha256": "5561d5bdc800735f6af0d6fd1a8de41d66e7ca736fdd02e2e75cabc937be2956",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_10",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "c18b6f0efeb914d0",
+          "semantic_sha256": "b606ba29e7212c02fe7b9fb0806995aba9a7d2c79bc7e9c30aff8152ed38e402",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_10",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "78d70cf6ae4b03c0",
+          "semantic_sha256": "aa281807a9abebd0ef02f7491ede2e6efdedf559f78ff106704c69b01563e7f0",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_11",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "f99723c6e9e0400c",
+          "semantic_sha256": "464563544cdf1c854768810e485827d328030fe88e473db703f378d146bd6886",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_11",
+          "batch_slot": 1,
+          "origin": "natural",
+          "trace_hash": "e74badb0a1560a27",
+          "semantic_sha256": "d84c3ac864b472bd78619011d7494082576f10b0424cec4d7125c54e7e53001c",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_11",
+          "batch_slot": 3,
+          "origin": "natural",
+          "trace_hash": "47b49e0cbc9c0ada",
+          "semantic_sha256": "db78780646c1c3a0d74e2bb417dd45df626c6ed18dc5ece56de3b891e26addd9",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_11",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "ddde96955a152300",
+          "semantic_sha256": "36d6d898139e9a727aaca1d7c8d74f13743881664916aa541319f8cb456c00df",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          2,
+          5,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          6,
+          7,
+          9
+        ],
+        [
+          0,
+          2,
+          6,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          8
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          0,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          0,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          9
+        ],
+        [
+          1,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          1,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        [
+          2,
+          3,
+          4,
+          7,
+          9
+        ],
+        [
+          2,
+          3,
+          5,
+          7,
+          9
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          2,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          8,
+          9
+        ],
+        [
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          3,
+          5,
+          7,
+          8,
+          9
+        ],
+        [
+          4,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          4,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "cohort": "stage1_6_13",
+      "eligible": 10
+    },
+    {
+      "id": "stage1_6_13_natural_pool_08",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_6_13\\data\\pools\\stage1_6_13_natural_pool_08.json",
+      "sha256": "800788a46609f0d31473ab510ffdae2927cde4462f43f1a15e4d653ffd61c750",
+      "provenance": [
+        {
+          "batch": "batch_11",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "18b26c9f894009f2",
+          "semantic_sha256": "95f24567985ef6831ab54141c418ef63343678bbc8cdbf2d1deb70562b3c7e69",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_11",
+          "batch_slot": 6,
+          "origin": "natural",
+          "trace_hash": "70b1e7e8954bc78b",
+          "semantic_sha256": "a2cf5207eae9d45ab063f87dedfe0f42d6930f3f55358defdd639d46d4b06dae",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_11",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "9a15b7f6c135dd0c",
+          "semantic_sha256": "1a9b3e3b3d4da8083fc0b83c0d2371fff5f2be60cf94b947bb428a17576c9ff7",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_12",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "635a41cb82ed9851",
+          "semantic_sha256": "226643f8ca9141ff0a15bf3bbb339c0d3d0e1d0f74e960e1744081a0960c614e",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_12",
+          "batch_slot": 1,
+          "origin": "natural",
+          "trace_hash": "4c3468c60c986994",
+          "semantic_sha256": "afff1a47f4cc75b53fdde867594a8ae0eb0cd5fe7cc84363f51d2579b8b5eb1f",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_12",
+          "batch_slot": 2,
+          "origin": "natural",
+          "trace_hash": "68d1ec83c52f5d51",
+          "semantic_sha256": "a0fd889ddc0810fb749d7425315e1b76a353fd95bf3df63351072f83b3ac36a3",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_12",
+          "batch_slot": 3,
+          "origin": "natural",
+          "trace_hash": "f7b1960762a3047a",
+          "semantic_sha256": "5624d486de450da0fbf44701b05c500452e5ea50a0be7dc49b6a2cb642a3e904",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_12",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "7c6c47a5a2cbd64f",
+          "semantic_sha256": "758b40cdc607d50154c82b8bff4ba4d3a586100a025d8d958b70ea0dc0c4c187",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_12",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "9ef83a513afab99b",
+          "semantic_sha256": "4b82bf4a0089b2c065497aecc4a3cacf9348649a5b7b0a142f53149f2cb6db8f",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_12",
+          "batch_slot": 7,
+          "origin": "natural",
+          "trace_hash": "09eef1627f42cd9d",
+          "semantic_sha256": "ecdf376c8f5354f5206ed6414db5ddea6bf85e2178e0f9b37345c7b9de85e181",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          7,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          7,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          8
+        ],
+        [
+          0,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          3,
+          7,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          9
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          2,
+          5,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          9
+        ],
+        [
+          0,
+          3,
+          4,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          0,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          5,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          8
+        ],
+        [
+          1,
+          2,
+          3,
+          7,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          8
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          1,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          4,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          2,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          5,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          5,
+          7,
+          8,
+          9
+        ],
+        [
+          3,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          3,
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "cohort": "stage1_6_13",
+      "eligible": 10
+    },
+    {
+      "id": "stage1_6_13_natural_pool_09",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_6_13\\data\\pools\\stage1_6_13_natural_pool_09.json",
+      "sha256": "eb1b856b9623ca032f3e98801e6e7032a9e47c9c3b312eed1f9793a672791153",
+      "provenance": [
+        {
+          "batch": "batch_12",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "46ff358f2a9d44d9",
+          "semantic_sha256": "2b8cd4878126dfdd48de1a5e724c533735692662e3f0d45b513aaf9159fef5dd",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_13",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "a4a75c2db42debcb",
+          "semantic_sha256": "9eba8fafdc1ba0997fc6607d61f7ccc48bd3c15c7f0b931c73ec116af87c1fc2",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_13",
+          "batch_slot": 2,
+          "origin": "natural",
+          "trace_hash": "3718ea5d4151386f",
+          "semantic_sha256": "81a3a867cc44df3dde3d5827e1ab529ff5388af97904c631d75abd265da25f95",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_13",
+          "batch_slot": 3,
+          "origin": "natural",
+          "trace_hash": "c423bcbb254597d0",
+          "semantic_sha256": "d18c60f6df94e87a99c85447eb507e49df3726f2439234bb9d4dfaa370bb5486",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_13",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "05923cc69e572653",
+          "semantic_sha256": "b58c713812ddaac9cfe01e9588e5d16465bea608ada958fdf53b53f3d9820a5f",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_13",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "0009dd76b3942a24",
+          "semantic_sha256": "c83b2c6b8dff0a15acd9023abaea21acf1747483716c3914557a90457aa5a4d1",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_13",
+          "batch_slot": 6,
+          "origin": "natural",
+          "trace_hash": "07dccb0be8c8912d",
+          "semantic_sha256": "4d94aebdfa4d5146ac986c49b3bdca6d5f1f6c37cbcc3bc1d23b283b0c7de388",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_13",
+          "batch_slot": 7,
+          "origin": "natural",
+          "trace_hash": "3203f59e95f669a3",
+          "semantic_sha256": "39be3b02d66cf4abc4840b2e67f5aa541767eb88ef921d24f53d264ceec96c36",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_13",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "35bcc525d3ea2f84",
+          "semantic_sha256": "cdf4fb1186d342fcd752a64c66c782f6825c811da50bd237f63c620396484f9c",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_13",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "d63f909e5f7518ab",
+          "semantic_sha256": "58c49a165b3dd10b1276441a3d40eaa9756f622d4bcb49468d9bb54a381aa414",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          7,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          7,
+          9
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          9
+        ],
+        [
+          0,
+          1,
+          6,
+          7,
+          9
+        ],
+        [
+          0,
+          1,
+          6,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          0,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          8
+        ],
+        [
+          1,
+          2,
+          5,
+          7,
+          9
+        ],
+        [
+          1,
+          2,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          7,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          8
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          9
+        ],
+        [
+          1,
+          3,
+          5,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          5,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          4,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          3,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          4,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "cohort": "stage1_6_13",
+      "eligible": 10
+    },
+    {
+      "id": "stage1_6_13_natural_pool_10",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_6_13\\data\\pools\\stage1_6_13_natural_pool_10.json",
+      "sha256": "5b67ac27844abce397852e55ea6a89b71bc62d5c880df5dfbdcdc09789071529",
+      "provenance": [
+        {
+          "batch": "batch_14",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "5802ecc2df2579c3",
+          "semantic_sha256": "fe4ce28f49d558fb93f7fb5ea8b75cc9cca875873a28f21d3b6f9940a009ba97",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_14",
+          "batch_slot": 3,
+          "origin": "natural",
+          "trace_hash": "98f9be0cc5e59af0",
+          "semantic_sha256": "ea7eb511f721b7af77849596613fcb3a5b34280222337bc39ec463464b5aaaaa",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_14",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "d86046d865bc0315",
+          "semantic_sha256": "d6b5e1ac7c032969ac87d9e13c86632429b36cc8c6215cd602622bf7eba8e1de",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_14",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "2b598ab090d91cef",
+          "semantic_sha256": "62a0d7b623f84bd00f81be1c20af8a91e6d9729d8ed27d65bfd32d72bef860c5",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_14",
+          "batch_slot": 6,
+          "origin": "natural",
+          "trace_hash": "27c82e9ef8f8ee07",
+          "semantic_sha256": "ed125638b0a834bd9eb2fd8adfc5e42e7b9b5629ff6870b61d772e4e5f36f66e",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_14",
+          "batch_slot": 7,
+          "origin": "natural",
+          "trace_hash": "a41e626081290591",
+          "semantic_sha256": "4be4a4751889841fcb2705d1b0d58af2309ccf713da02e583341cb7fd0d08929",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_14",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "930a8c9d83405b62",
+          "semantic_sha256": "4ff842ee98a95de9ad0d25affbb74d39793a89c09adc4670aaf10c5107f68590",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_14",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "34eefbb98ad67dfe",
+          "semantic_sha256": "e79cfcf3bca92b45d281fd3d7d5c6805486576e3319b71477f1542c0b1a50680",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_15",
+          "batch_slot": 1,
+          "origin": "natural",
+          "trace_hash": "ba10632d84c060f1",
+          "semantic_sha256": "805b1876b94fcc652d3e835ccb36695d423cffb6fefe8943f93b4eedf4be623b",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_15",
+          "batch_slot": 2,
+          "origin": "natural",
+          "trace_hash": "783bc4a25ba937e3",
+          "semantic_sha256": "39e46350a7a5e9b3c22643c0b9cc993e041c1b4f109e50e7e7be18bd163c961a",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          9
+        ],
+        [
+          0,
+          1,
+          4,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          8
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          6,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          9
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          0,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          7,
+          9
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          8
+        ],
+        [
+          1,
+          2,
+          5,
+          7,
+          9
+        ],
+        [
+          1,
+          2,
+          5,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          9
+        ],
+        [
+          1,
+          3,
+          5,
+          7,
+          9
+        ],
+        [
+          1,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          3,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        [
+          1,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          5,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          5,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          2,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          5,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          3,
+          4,
+          5,
+          7,
+          9
+        ],
+        [
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          3,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          3,
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          3,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "cohort": "stage1_6_13",
+      "eligible": 10
+    },
+    {
+      "id": "stage1_6_13_natural_pool_11",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage1_6_13\\data\\pools\\stage1_6_13_natural_pool_11.json",
+      "sha256": "92dc9955e939c956ead7664d940690c5a7c58079eca93ad868c49487cd0ad06a",
+      "provenance": [
+        {
+          "batch": "batch_15",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "539a66543e09fbdd",
+          "semantic_sha256": "629d40f7ed7d2582795e47a889ab1d6068ea8b53caaac89d02e966203b9df022",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_15",
+          "batch_slot": 6,
+          "origin": "natural",
+          "trace_hash": "18bee594cec736c1",
+          "semantic_sha256": "2af1c20e389e7c8fe12e679d1db68f0f1c33f705a36ce17297cd27910d011b91",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_15",
+          "batch_slot": 7,
+          "origin": "natural",
+          "trace_hash": "b8179dbe03281f38",
+          "semantic_sha256": "49e415f0d4ea82b0eb4b13db32faeea4281258b4f2db3390800f81423878dc9e",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_15",
+          "batch_slot": 8,
+          "origin": "natural",
+          "trace_hash": "f9aabb819e59a449",
+          "semantic_sha256": "6ffb6a96c96b165e9830a66ef175498ec971f9284ee2472d15b1d599199f625f",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_15",
+          "batch_slot": 9,
+          "origin": "natural",
+          "trace_hash": "c8ad6444aa5f33be",
+          "semantic_sha256": "fc4cd2bbcf01c636588068abc168bc5e2ef3cb2be982f848da3778d83575fdce",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_16",
+          "batch_slot": 0,
+          "origin": "natural",
+          "trace_hash": "9188560924dc7fac",
+          "semantic_sha256": "4565eae7a47457702505a1533e894ed19ab1b9c1154dfc881be2ac3e8ffc0d06",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_16",
+          "batch_slot": 2,
+          "origin": "natural",
+          "trace_hash": "a203f0bbcc99a6b8",
+          "semantic_sha256": "22f24754183122277fa8d9f5c3fe6cadd4c967f1f275cf132d85b3c618a5264f",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_16",
+          "batch_slot": 3,
+          "origin": "natural",
+          "trace_hash": "6e0940d826319b8a",
+          "semantic_sha256": "68ee123a2a5e00740cb48f2f041ba79bb72948ac6299e518b4328fa9eeef1485",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_16",
+          "batch_slot": 4,
+          "origin": "natural",
+          "trace_hash": "876b43ee0b1cfd72",
+          "semantic_sha256": "3e9e9cc13da721dcaa270d4aea8b0de3cacda0ad890ca9efbb5622a66c9c7368",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        },
+        {
+          "batch": "batch_16",
+          "batch_slot": 5,
+          "origin": "natural",
+          "trace_hash": "5f9c42e483a829c4",
+          "semantic_sha256": "8245b9e52d0e0df99cf0e5c94c9eaa61147c4521a5d747b67728be0ac7aae3ee",
+          "reasons": [],
+          "eligibility_flags": {},
+          "historical_match": null,
+          "earlier_proposal": null
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          7,
+          9
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          7,
+          9
+        ],
+        [
+          0,
+          1,
+          6,
+          7,
+          9
+        ],
+        [
+          0,
+          1,
+          6,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          8
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          7,
+          8
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          0,
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          0,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          5,
+          6,
+          7,
+          9
+        ],
+        [
+          0,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          8
+        ],
+        [
+          1,
+          2,
+          3,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          4,
+          7,
+          9
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          5,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          5,
+          7,
+          9
+        ],
+        [
+          1,
+          2,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          8
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          9
+        ],
+        [
+          1,
+          3,
+          5,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          8
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          8
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          5,
+          6,
+          7,
+          9
+        ],
+        [
+          3,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          9
+        ],
+        [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "cohort": "stage1_6_13",
+      "eligible": 10
+    },
+    {
+      "id": "stage2_9_batch_01_d80",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage2_9\\data\\stage2_9_batch_01_d80.json",
+      "sha256": "3fffaa01da48b29870798e080679c6d10e444eaee4068d1f4ed24bb327831160",
+      "eligible": 8,
+      "provenance": [
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 0,
+          "depth": 80,
+          "trace_hash": "92da4981232fd83c",
+          "semantic_sha256": "163cd2b9b422b3803d1af2ffa45807a4e0fa37cb75b5cf1d23d09e33e3ba9f9b",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 2,
+          "depth": 80,
+          "trace_hash": "81062e99b313d081",
+          "semantic_sha256": "e6d1f4ac2f5f7ee4a9305cce7e2fad9f95b30f834dbf4399241d70630d7794dd",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 69
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 4,
+          "depth": 80,
+          "trace_hash": "60788275fc7aab14",
+          "semantic_sha256": "76be6dbb301accceda4b56cbc0ad5bd4edb229e33450faa66224533e1f09dd8b",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 5,
+          "depth": 80,
+          "trace_hash": "ffd2232cd4cd67f9",
+          "semantic_sha256": "61592f6b387fb1458bf64f08344145740cb5c8b44eace2e15ba58d58ba42b5ab",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 6,
+          "depth": 80,
+          "trace_hash": "76412cb23eb43ed2",
+          "semantic_sha256": "d3806aeb60fa6bcf5149d9ca3ade49823945a80b375cfb335715fe607816cd55",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 7,
+          "depth": 80,
+          "trace_hash": "781b96a7661fedfd",
+          "semantic_sha256": "b7a28dbbad6dd45b66614b92ea1fa732c60608ea9ba57cb93ece2638156cb469",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 8,
+          "depth": 80,
+          "trace_hash": "737d33052be2e6ed",
+          "semantic_sha256": "2122fb00d11b3ad66d3c6a96671b89e5aeb26ef8345e26c140963956b828ed5f",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 9,
+          "depth": 80,
+          "trace_hash": "5df220e8e7eea263",
+          "semantic_sha256": "19e5c1a9fa16ed5735be7cf282d6deed57aa0a466642e8887634fbedace18a93",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "total_memberships": 56,
+      "cohort": "stage2_9"
+    },
+    {
+      "id": "stage2_9_batch_02_d120",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage2_9\\data\\stage2_9_batch_02_d120.json",
+      "sha256": "62c0c4e55716225a436f542b776cef1eaa23eb1c707a738b587fe0c51d3a185b",
+      "eligible": 8,
+      "provenance": [
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 0,
+          "depth": 120,
+          "trace_hash": "5129b7818a560e9f",
+          "semantic_sha256": "c12de521390ce6ef5f2b0bfc752ac65eb12e73cea869664d54ea2c97f340e3d4",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 78
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 1,
+          "depth": 120,
+          "trace_hash": "ebc164bb76b962de",
+          "semantic_sha256": "1d2b2f727cd23880131da3a0513fefc59a6510ede9b0187f59f1ac2a9f240a0f",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 66
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 2,
+          "depth": 120,
+          "trace_hash": "0d17bee7d0fb1234",
+          "semantic_sha256": "b4f939827087b13b2d5cbcc2b7da84f549a2616098485a7730353e92a4fe4c62",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 93
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 3,
+          "depth": 120,
+          "trace_hash": "d1fb96a7ad47c61d",
+          "semantic_sha256": "c360f12308a03695bf225a596b0bdc3283cde4b7c093b611918475ff8fa63ab0",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 99
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 6,
+          "depth": 120,
+          "trace_hash": "c66ba0529ec4c179",
+          "semantic_sha256": "bbeddfc04430409d7d4026948c0b66123c3134a94e410d6ebbfc131cc915e1fc",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 120
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 7,
+          "depth": 120,
+          "trace_hash": "5c5b470fb7ee709c",
+          "semantic_sha256": "8f556e9e2be44580309b59db0abe3bdfd711ff403460e7eeb031984a16038fce",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 84
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 8,
+          "depth": 120,
+          "trace_hash": "5964099fd514bec6",
+          "semantic_sha256": "42733be5672dae47895b1d1ae87d404809ea6e898b1e58f64dda2a00c6437752",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 118
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 9,
+          "depth": 120,
+          "trace_hash": "72a8b063e301667e",
+          "semantic_sha256": "cef8c76f726a3c494eecd2c7a3646ec51aa3b3ced6ad287163378c82f52b8471",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 79
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "total_memberships": 56,
+      "cohort": "stage2_9"
+    },
+    {
+      "id": "stage2_9_batch_03_d120",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage2_9\\data\\stage2_9_batch_03_d120.json",
+      "sha256": "5bc1b5065ab4c3f459b2672c1d0278982dfd7f37f53b2c62971fe1a648fa2fc4",
+      "eligible": 5,
+      "provenance": [
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 0,
+          "depth": 120,
+          "trace_hash": "c4aa084e20f2a3be",
+          "semantic_sha256": "85167a3dd7d29feaba18dd3f07480397f86544e65866ef6c4e8cbe30c00f648a",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 93
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 3,
+          "depth": 120,
+          "trace_hash": "54c1c6484228b659",
+          "semantic_sha256": "3abfdf5e006919bbcb68f73a6aaa16c775974058e198fe8082864af54c1030e8",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 85
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 4,
+          "depth": 120,
+          "trace_hash": "78203d85265920c1",
+          "semantic_sha256": "7210827092230c2bd3d7f64b1441883fd0aa8303974d5fdd021db51f9495ae34",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 120
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 5,
+          "depth": 120,
+          "trace_hash": "2d3cb35eb0c6f8b6",
+          "semantic_sha256": "9150aea4dd7ae08afa510034e10fbc0f5bacb0d26eca26e8c5e77fcfa69e3d75",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 120
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 9,
+          "depth": 120,
+          "trace_hash": "c9a5267b4f5fa3ec",
+          "semantic_sha256": "ebd282f01d6a255407eff9f9677cf597e671b1bf9a4c0f8e9d0ae010c376f6fc",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 120
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "total_memberships": 1,
+      "cohort": "stage2_9"
+    },
+    {
+      "id": "stage2_9_batch_04_d80",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage2_9\\data\\stage2_9_batch_04_d80.json",
+      "sha256": "7385480721f000a488bebe6c3c4e07f51c97b599a41c7125cbfa872608cef04b",
+      "eligible": 7,
+      "provenance": [
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 0,
+          "depth": 80,
+          "trace_hash": "d65b5bb406efc080",
+          "semantic_sha256": "218e19749954e0749696fce6d9bc7773aa78bf0e4ebbb59b25c74beac8c7fd83",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 1,
+          "depth": 80,
+          "trace_hash": "2e1b9e643f501d61",
+          "semantic_sha256": "7c2935bce25778c2b10bc3e61c912d7447855584c610608029a1d3fcb0189511",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 2,
+          "depth": 80,
+          "trace_hash": "a1fc24f64961ff23",
+          "semantic_sha256": "38fa58f2ccb3e8e48eb4b6f893c2ee826807a82cf619466ffa575f0cb1bd57a3",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 6,
+          "depth": 80,
+          "trace_hash": "cc604d6065a0d451",
+          "semantic_sha256": "15dc4de2baf8978760ab2de55c158b4f4fb1f560f647a1832d729cf769ae6321",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 7,
+          "depth": 80,
+          "trace_hash": "6af510360dbed8b8",
+          "semantic_sha256": "26cecf798709630126b5c9e73a0870cecf75adbb8984b26eb36f509ab0a10ea8",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 67
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 8,
+          "depth": 80,
+          "trace_hash": "b91e2dd1cbcfe168",
+          "semantic_sha256": "c0b92013d2a81cfa701a58b1dc009dcfafb450615bc5e12bcc8e2c3f8e295e18",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 9,
+          "depth": 80,
+          "trace_hash": "b7845e5337b33843",
+          "semantic_sha256": "045286fe258b7ddab1afbc884b25ec2605b8a049b39d3c65f59a5564dc39f9c3",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "total_memberships": 21,
+      "cohort": "stage2_9"
+    },
+    {
+      "id": "stage3_0_batch_01_d80",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage3_0_replication\\data\\stage3_0_batch_01_d80.json",
+      "sha256": "b54c0343d8bb98d8be177c7ee108635fa68ba1e12978aba58f8583120b4db1c4",
+      "eligible": 5,
+      "provenance": [
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 0,
+          "depth": 80,
+          "trace_hash": "382283cc862aa708",
+          "semantic_sha256": "722b4a258085f2469d331c57c43acefeabae84f726552f16937837792a2d8d22",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 1,
+          "depth": 80,
+          "trace_hash": "c25b7cee88b98a50",
+          "semantic_sha256": "59e6b218939105d371c4855d5ff52f3fb0392d81780d2c686d857c0586593edd",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 75
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 3,
+          "depth": 80,
+          "trace_hash": "f812d94cdb6d33a0",
+          "semantic_sha256": "44cf92e7d1c7835233c9d3c157ae514e75129301fc97f3d02db0893e4e7d7ba2",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 4,
+          "depth": 80,
+          "trace_hash": "fc64cc62d9fabedc",
+          "semantic_sha256": "de62c742bbf2a1b373210cfe5f700cfcabdac256b8bbfc1a7df4204cd52c9e70",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_01_d80",
+          "batch_slot": 6,
+          "depth": 80,
+          "trace_hash": "1f24c85c1629de18",
+          "semantic_sha256": "028271c85893689ea249e632e86392968de951ec2bbcf29cf4e3f464c702cdd3",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "total_memberships": 1,
+      "cohort": "stage3_0_replication"
+    },
+    {
+      "id": "stage3_0_batch_02_d120",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage3_0_replication\\data\\stage3_0_batch_02_d120.json",
+      "sha256": "8508f7044e9d1c30c9f9beab382b45539b34e24bb201b11324429650987913ee",
+      "eligible": 5,
+      "provenance": [
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 0,
+          "depth": 120,
+          "trace_hash": "c5de9878bdb3c399",
+          "semantic_sha256": "7acc63c89eed23716bfe96f8d6773538d87a0e1f308d51e63bbd762db04a0996",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 78
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 1,
+          "depth": 120,
+          "trace_hash": "eaa4ae6492a514c4",
+          "semantic_sha256": "090290e5855456da597610f16e0a7c0fd92ad5a06a662edfd5ca164c80f77df2",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 75
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 2,
+          "depth": 120,
+          "trace_hash": "0e9b1e2629561abe",
+          "semantic_sha256": "80b871581f5ffb8ef59636f98007ac4464ca16b9d2274253c82a8f10d0e23d3a",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 110
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 4,
+          "depth": 120,
+          "trace_hash": "b61a0e5ef242661e",
+          "semantic_sha256": "de13b3948ad95e208917b4f3513a73dddaff05801922c95fd37c6bc199338ac8",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 99
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_02_d120",
+          "batch_slot": 6,
+          "depth": 120,
+          "trace_hash": "d5d98b752c2afcdf",
+          "semantic_sha256": "e16fa1c83e4959d69925781468914497d20ba71f0b12cc84907fab62389ca685",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 120
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "total_memberships": 1,
+      "cohort": "stage3_0_replication"
+    },
+    {
+      "id": "stage3_0_batch_03_d120",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage3_0_replication\\data\\stage3_0_batch_03_d120.json",
+      "sha256": "cdf8d9ac1f4ac5dd75c9431d41cf53b3951ed3a7b3bf3c18eb7fdd92df58a64d",
+      "eligible": 8,
+      "provenance": [
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 0,
+          "depth": 120,
+          "trace_hash": "054758af14803e03",
+          "semantic_sha256": "7b5609b45ffdd7366fa81bc78e90d22ab5c767c2fdf646dad1071e1e4e6e9730",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 120
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 1,
+          "depth": 120,
+          "trace_hash": "86510cccfc3e76bf",
+          "semantic_sha256": "c7b8dfe123e40fc0fbcd2681051e1a5abd2fe71d23e7637d3bd95f82af3f33cc",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 75
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 2,
+          "depth": 120,
+          "trace_hash": "f2fcf40840078cff",
+          "semantic_sha256": "a3f6e86039b5d276984505f7adc9d92ab4b99100c279d2ed4d81678db4c11e84",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 76
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 3,
+          "depth": 120,
+          "trace_hash": "139a6b18fcf77592",
+          "semantic_sha256": "6778e3d8857bef0d8004b72d2e3c8c047b5f28366980cf7063de7d0b2b1338f4",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 120
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 5,
+          "depth": 120,
+          "trace_hash": "de34dcd71a2aa18e",
+          "semantic_sha256": "146d5e8b83b2637db4b62f6cd401b9017b56c85d0abc3293da7be1b795c141d7",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 99
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 6,
+          "depth": 120,
+          "trace_hash": "4398dda908f72f7a",
+          "semantic_sha256": "e0b890b8c097d402de9b5ead8c323ad618ef74098407b4d7639d33a053da5ee4",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 100
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 7,
+          "depth": 120,
+          "trace_hash": "cc483aff9730de40",
+          "semantic_sha256": "a3af1af00533529e576ebe63eb45047aa0fc129e9abe36b7a9c6bc911187afde",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 95
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_03_d120",
+          "batch_slot": 9,
+          "depth": 120,
+          "trace_hash": "5c1712936df19e9f",
+          "semantic_sha256": "6fd59aacc2e79ad54bfc2f378fe043f13a8d8176fc6ff2bc1f7b524c29e73397",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 105
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "total_memberships": 56,
+      "cohort": "stage3_0_replication"
+    },
+    {
+      "id": "stage3_0_batch_04_d80",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage3_0_replication\\data\\stage3_0_batch_04_d80.json",
+      "sha256": "92c1acc62a43f48b91cba3d6cf3443dc38c781a6214d81562caf41a3a14cc907",
+      "eligible": 8,
+      "provenance": [
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 1,
+          "depth": 80,
+          "trace_hash": "efa2165c98dbaf8b",
+          "semantic_sha256": "9b87827b4718e7709b8b4fb31c299b31810c7c585d53f7aff71386df7906b144",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 2,
+          "depth": 80,
+          "trace_hash": "ddd72ffe6fb12f35",
+          "semantic_sha256": "62542cf16504b053b2c5549cce14ea1260c587e5fad2843cbd36be68287a6efe",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 68
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 3,
+          "depth": 80,
+          "trace_hash": "d78049f013fc566a",
+          "semantic_sha256": "73977ae36f99f7a44a01a2abee3495bce8575144bdffd5f6fa8b99b32ec94d35",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 4,
+          "depth": 80,
+          "trace_hash": "6dd805ddb1f9989b",
+          "semantic_sha256": "98bf9477d2483b918b38b6c3416a91dd986cedb4e7c738812ec1af7b6282923f",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 75
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 6,
+          "depth": 80,
+          "trace_hash": "54262f9f85dff6cf",
+          "semantic_sha256": "a704cb30e2b1ce1d2efe174ab00c73262f945cb2b10deca89f6f7fe79cc9430a",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 7,
+          "depth": 80,
+          "trace_hash": "0d0602085d758077",
+          "semantic_sha256": "07e86495222e49db96ba069d497d1f8a55167b8ceb5e5e293e5f786105caa284",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 78
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 8,
+          "depth": 80,
+          "trace_hash": "4d12b74806efe9cf",
+          "semantic_sha256": "0562f47e5eb33f2d85f588fd11bf91f8db7335747fcd53d71c1520c23d675d47",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_04_d80",
+          "batch_slot": 9,
+          "depth": 80,
+          "trace_hash": "7132b4e55d8d217c",
+          "semantic_sha256": "ecaed05305b253cb24b5307b3c6d55f0439f7e152cef2b5c806dde46a30b38d7",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "total_memberships": 56,
+      "cohort": "stage3_0_replication"
+    },
+    {
+      "id": "stage3_0_batch_05_d80",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage3_0_replication\\data\\stage3_0_batch_05_d80.json",
+      "sha256": "c35acda392d0644061afaf7838f64fb420b32cc5565ede74a1c594efa9cf644f",
+      "eligible": 8,
+      "provenance": [
+        {
+          "origin": "natural",
+          "batch": "batch_05_d80",
+          "batch_slot": 0,
+          "depth": 80,
+          "trace_hash": "eb98a86d29ad228b",
+          "semantic_sha256": "1427cd0ca0cf169ba9ad50a0c7cc08a398a78e81363e029226383c08628ef930",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_05_d80",
+          "batch_slot": 1,
+          "depth": 80,
+          "trace_hash": "c10e73bc81489bd2",
+          "semantic_sha256": "c331c7870f79c4b43434b96d8296e1ac5ebc2678c8cc468a5e111664256e9bb6",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_05_d80",
+          "batch_slot": 2,
+          "depth": 80,
+          "trace_hash": "a1d4629187eadf57",
+          "semantic_sha256": "d36e988e65ef521a2c91d63ef016c45ac6e23d10c1ed4e866437fbaf0ac97b30",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_05_d80",
+          "batch_slot": 4,
+          "depth": 80,
+          "trace_hash": "5accea87914a3114",
+          "semantic_sha256": "a79864c2a2bd20bb7e24c744416d2a5ece2218a8aec05f6ce6fdddf06977bcb0",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_05_d80",
+          "batch_slot": 5,
+          "depth": 80,
+          "trace_hash": "29422f84e8e2db43",
+          "semantic_sha256": "c89ef265e01ac5d451f0a1c437a5f02e260086a5f22c84c06180e0085ba23b5f",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_05_d80",
+          "batch_slot": 6,
+          "depth": 80,
+          "trace_hash": "a76bd85c69b8f82b",
+          "semantic_sha256": "f01ffe91cba4629f6ac1caced66ac3796ba913ae9e80bfc114585dd038cea2b2",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 79
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_05_d80",
+          "batch_slot": 8,
+          "depth": 80,
+          "trace_hash": "de249ceefabc0f2c",
+          "semantic_sha256": "933b10a1b45018a5ca6c5690cc0651ab573e8d07f33c4dcdab2821c43e257380",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_05_d80",
+          "batch_slot": 9,
+          "depth": 80,
+          "trace_hash": "5f2da6d2302c5d9b",
+          "semantic_sha256": "7fae05fb8450d4ee6a768118c4ef2100743091677153923d7bf78114e95fcfe6",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 80
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "total_memberships": 56,
+      "cohort": "stage3_0_replication"
+    },
+    {
+      "id": "stage3_0_batch_06_d120",
+      "path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\research_analysis\\final_optimization\\stage3_0_replication\\data\\stage3_0_batch_06_d120.json",
+      "sha256": "82503164edec96c6c1bffb7117e1f4d5d6914bb470ed2d72d486be521078b6b3",
+      "eligible": 6,
+      "provenance": [
+        {
+          "origin": "natural",
+          "batch": "batch_06_d120",
+          "batch_slot": 0,
+          "depth": 120,
+          "trace_hash": "50a7aadb1691541f",
+          "semantic_sha256": "2f954ab7e38f5ecbb7dff2ab0a6450c666babc35935f47685f703410217f87c3",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 79
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_06_d120",
+          "batch_slot": 2,
+          "depth": 120,
+          "trace_hash": "d725f2a8672b81bf",
+          "semantic_sha256": "d87be022473357c5016b033c85f957159266ceef6a3ee1121cd8c3099857ef9c",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 120
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_06_d120",
+          "batch_slot": 3,
+          "depth": 120,
+          "trace_hash": "aea7bcfc225d56b9",
+          "semantic_sha256": "7b5c304b56efeb2fcf09766ad1cf7f69838c1ec97f2ac4cacc874336a266f6c8",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 88
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_06_d120",
+          "batch_slot": 5,
+          "depth": 120,
+          "trace_hash": "c6ecad5350c5fede",
+          "semantic_sha256": "be624bd935ae65d3a0da148c3dc36a939272d3fb21f6f0b20456a7c6e143615c",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 89
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_06_d120",
+          "batch_slot": 7,
+          "depth": 120,
+          "trace_hash": "0160f5b9c1c7dad6",
+          "semantic_sha256": "b5bb2d6e5b5dca165a2172107e81f6ee9a4a4916285859071223778dffaf870d",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 75
+        },
+        {
+          "origin": "natural",
+          "batch": "batch_06_d120",
+          "batch_slot": 8,
+          "depth": 120,
+          "trace_hash": "ad967a622b837083",
+          "semantic_sha256": "2640391efffa4e2906cdbbfff869012300d3fe2435ac7c50690175b64c115687",
+          "reasons": [],
+          "eligibility_flags": {},
+          "length": 114
+        }
+      ],
+      "candidate_memberships": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "total_memberships": 6,
+      "cohort": "stage3_0_replication"
+    }
+  ]
+}

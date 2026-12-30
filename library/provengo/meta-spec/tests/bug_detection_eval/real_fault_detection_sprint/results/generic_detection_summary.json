@@ -1,0 +1,327 @@
+{
+  "files_evaluated": 22,
+  "elapsed_s": 812.72,
+  "summary": [
+    {
+      "file": "ens_combinedCoverageFunctionV3_size3.json",
+      "num_detected_of_3": 1,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": false
+      },
+      "infra_errors": [],
+      "total_replay_duration_s": 78.61
+    },
+    {
+      "file": "ens_combinedCoverageFunctionV3_size5.json",
+      "num_detected_of_3": 1,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": false
+      },
+      "infra_errors": [
+        {
+          "fault": "B1",
+          "trace": 1,
+          "healthy": {
+            "ok": false,
+            "pid": 23492,
+            "startup_s": 1.61,
+            "requested": 77,
+            "completed": 52,
+            "elapsed_s": 2.27,
+            "mismatch_indices": [],
+            "lines_drained": 75,
+            "infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER4"
+          },
+          "faulty": {
+            "ok": false,
+            "pid": 17204,
+            "startup_s": 1.62,
+            "requested": 77,
+            "completed": 52,
+            "elapsed_s": 2.21,
+            "mismatch_indices": [],
+            "lines_drained": 75,
+            "infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER4"
+          }
+        },
+        {
+          "fault": "F1",
+          "trace": 1,
+          "healthy": {
+            "ok": false,
+            "pid": 17236,
+            "startup_s": 1.14,
+            "requested": 77,
+            "completed": 52,
+            "elapsed_s": 1.79,
+            "mismatch_indices": [],
+            "lines_drained": 75,
+            "infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER4"
+          },
+          "faulty": {
+            "ok": false,
+            "pid": 6340,
+            "startup_s": 1.12,
+            "requested": 77,
+            "completed": 52,
+            "elapsed_s": 1.86,
+            "mismatch_indices": [],
+            "lines_drained": 75,
+            "infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER4"
+          }
+        },
+        {
+          "fault": "F6",
+          "trace": 1,
+          "healthy": {
+            "ok": false,
+            "pid": 16064,
+            "startup_s": 2.23,
+            "requested": 77,
+            "completed": 52,
+            "elapsed_s": 2.73,
+            "mismatch_indices": [],
+            "lines_drained": 75,
+            "infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER4"
+          },
+          "faulty": {
+            "ok": false,
+            "pid": 9548,
+            "startup_s": 2.22,
+            "requested": 77,
+            "completed": 52,
+            "elapsed_s": 3.1,
+            "mismatch_indices": [],
+            "lines_drained": 75,
+            "infra_error": "UnmappedIdError: Unmapped placeholder referenced: USER4"
+          }
+        }
+      ],
+      "total_replay_duration_s": 104.55
+    },
+    {
+      "file": "ens_hy2ProfileBLinearRankingFunction_size3.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": [],
+      "total_replay_duration_s": 37.44
+    },
+    {
+      "file": "ens_hy2ProfileBLinearRankingFunction_size5.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": [],
+      "total_replay_duration_s": 56.85
+    },
+    {
+      "file": "ens_hy3ProfileALogRankingFunction_size3.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 39.28
+    },
+    {
+      "file": "ens_hy3ProfileALogRankingFunction_size5.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 83.88
+    },
+    {
+      "file": "ens_iw2ProfileBRankingFunction_size3.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 28.66
+    },
+    {
+      "file": "ens_iw2ProfileBRankingFunction_size5.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 52.73
+    },
+    {
+      "file": "ens_mink2RankingFunction_size3.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 28.44
+    },
+    {
+      "file": "ens_mink2RankingFunction_size5.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 48.92
+    },
+    {
+      "file": "ens_mink3RankingFunction_size3.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 29.21
+    },
+    {
+      "file": "ens_mink3RankingFunction_size5.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 53.67
+    },
+    {
+      "file": "ens_mink5RankingFunction_size3.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 26.99
+    },
+    {
+      "file": "ens_mink5RankingFunction_size5.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 70.71
+    },
+    {
+      "file": "ens_random_seed101_size3.json",
+      "num_detected_of_3": 0,
+      "fault_detected": {
+        "B1": false,
+        "F1": false,
+        "F6": false
+      },
+      "infra_errors": 3,
+      "total_replay_duration_s": 28.87
+    },
+    {
+      "file": "ens_random_seed101_size5.json",
+      "num_detected_of_3": 0,
+      "fault_detected": {
+        "B1": false,
+        "F1": false,
+        "F6": false
+      },
+      "infra_errors": 3,
+      "total_replay_duration_s": 49.18
+    },
+    {
+      "file": "ens_random_seed202_size3.json",
+      "num_detected_of_3": 1,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": false
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 32.55
+    },
+    {
+      "file": "ens_random_seed202_size5.json",
+      "num_detected_of_3": 1,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": false
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 54.12
+    },
+    {
+      "file": "ens_random_seed303_size3.json",
+      "num_detected_of_3": 0,
+      "fault_detected": {
+        "B1": false,
+        "F1": false,
+        "F6": false
+      },
+      "infra_errors": 3,
+      "total_replay_duration_s": 32.18
+    },
+    {
+      "file": "ens_random_seed303_size5.json",
+      "num_detected_of_3": 0,
+      "fault_detected": {
+        "B1": false,
+        "F1": false,
+        "F6": false
+      },
+      "infra_errors": 3,
+      "total_replay_duration_s": 52.32
+    },
+    {
+      "file": "ens_ws1BalancedRankingFunction_size3.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 31.35
+    },
+    {
+      "file": "ens_ws1BalancedRankingFunction_size5.json",
+      "num_detected_of_3": 2,
+      "fault_detected": {
+        "B1": false,
+        "F1": true,
+        "F6": true
+      },
+      "infra_errors": 0,
+      "total_replay_duration_s": 53.36
+    }
+  ]
+}

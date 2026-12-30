@@ -1,0 +1,452 @@
+{
+  "ensemble_path": "C:\\Users\\layan\\library-demo\\library\\provengo\\meta-spec\\tests\\bug_detection_eval\\real_fault_detection_sprint\\data\\ens_ws1BalancedRankingFunction_size5.json",
+  "num_traces": 5,
+  "fault_detected": {
+    "B1": false,
+    "F1": true,
+    "F6": true
+  },
+  "fault_trace_hits": {
+    "B1": [],
+    "F1": [
+      2
+    ],
+    "F6": [
+      2
+    ]
+  },
+  "num_detected_of_3": 2,
+  "per_trace": [
+    {
+      "trace_index": 0,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 22020,
+            "startup_s": 0.54,
+            "requested": 78,
+            "completed": 78,
+            "elapsed_s": 1.29,
+            "mismatch_indices": [],
+            "lines_drained": 105,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 23296,
+            "startup_s": 1.11,
+            "requested": 78,
+            "completed": 78,
+            "elapsed_s": 2.3,
+            "mismatch_indices": [],
+            "lines_drained": 105,
+            "infra_error": null
+          }
+        },
+        "F1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 21508,
+            "startup_s": 1.12,
+            "requested": 78,
+            "completed": 78,
+            "elapsed_s": 2.18,
+            "mismatch_indices": [],
+            "lines_drained": 105,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 20820,
+            "startup_s": 1.11,
+            "requested": 78,
+            "completed": 78,
+            "elapsed_s": 2.12,
+            "mismatch_indices": [],
+            "lines_drained": 105,
+            "infra_error": null
+          }
+        },
+        "F6": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 15084,
+            "startup_s": 1.12,
+            "requested": 78,
+            "completed": 78,
+            "elapsed_s": 2.09,
+            "mismatch_indices": [],
+            "lines_drained": 105,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 4880,
+            "startup_s": 1.12,
+            "requested": 78,
+            "completed": 78,
+            "elapsed_s": 1.68,
+            "mismatch_indices": [],
+            "lines_drained": 105,
+            "infra_error": null
+          }
+        }
+      }
+    },
+    {
+      "trace_index": 1,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 5168,
+            "startup_s": 1.11,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 2.15,
+            "mismatch_indices": [],
+            "lines_drained": 108,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 16140,
+            "startup_s": 1.13,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 2.25,
+            "mismatch_indices": [],
+            "lines_drained": 108,
+            "infra_error": null
+          }
+        },
+        "F1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 17396,
+            "startup_s": 1.12,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 2.23,
+            "mismatch_indices": [],
+            "lines_drained": 108,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 10952,
+            "startup_s": 0.51,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 1.67,
+            "mismatch_indices": [],
+            "lines_drained": 108,
+            "infra_error": null
+          }
+        },
+        "F6": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 22040,
+            "startup_s": 0.51,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 1.54,
+            "mismatch_indices": [],
+            "lines_drained": 108,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 15772,
+            "startup_s": 0.52,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 1.61,
+            "mismatch_indices": [],
+            "lines_drained": 108,
+            "infra_error": null
+          }
+        }
+      }
+    },
+    {
+      "trace_index": 2,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 21840,
+            "startup_s": 1.13,
+            "requested": 75,
+            "completed": 75,
+            "elapsed_s": 1.69,
+            "mismatch_indices": [],
+            "lines_drained": 107,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 18288,
+            "startup_s": 1.12,
+            "requested": 75,
+            "completed": 75,
+            "elapsed_s": 2.05,
+            "mismatch_indices": [],
+            "lines_drained": 107,
+            "infra_error": null
+          }
+        },
+        "F1": {
+          "classification": "DETECTED",
+          "new_mismatch_indices": [
+            49,
+            61,
+            63,
+            68
+          ],
+          "healthy": {
+            "ok": true,
+            "pid": 9060,
+            "startup_s": 0.51,
+            "requested": 75,
+            "completed": 75,
+            "elapsed_s": 1.59,
+            "mismatch_indices": [],
+            "lines_drained": 107,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 3680,
+            "startup_s": 1.12,
+            "requested": 75,
+            "completed": 75,
+            "elapsed_s": 1.63,
+            "mismatch_indices": [
+              49,
+              61,
+              63,
+              68
+            ],
+            "lines_drained": 103,
+            "infra_error": null
+          }
+        },
+        "F6": {
+          "classification": "DETECTED",
+          "new_mismatch_indices": [
+            71
+          ],
+          "healthy": {
+            "ok": true,
+            "pid": 23396,
+            "startup_s": 1.14,
+            "requested": 75,
+            "completed": 75,
+            "elapsed_s": 2.19,
+            "mismatch_indices": [],
+            "lines_drained": 107,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 18412,
+            "startup_s": 0.51,
+            "requested": 75,
+            "completed": 75,
+            "elapsed_s": 1.44,
+            "mismatch_indices": [
+              71
+            ],
+            "lines_drained": 107,
+            "infra_error": null
+          }
+        }
+      }
+    },
+    {
+      "trace_index": 3,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 23416,
+            "startup_s": 0.51,
+            "requested": 70,
+            "completed": 70,
+            "elapsed_s": 1.29,
+            "mismatch_indices": [],
+            "lines_drained": 94,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 4560,
+            "startup_s": 0.52,
+            "requested": 70,
+            "completed": 70,
+            "elapsed_s": 1.59,
+            "mismatch_indices": [],
+            "lines_drained": 94,
+            "infra_error": null
+          }
+        },
+        "F1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 20520,
+            "startup_s": 0.53,
+            "requested": 70,
+            "completed": 70,
+            "elapsed_s": 1.42,
+            "mismatch_indices": [],
+            "lines_drained": 94,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 22556,
+            "startup_s": 0.51,
+            "requested": 70,
+            "completed": 70,
+            "elapsed_s": 1.63,
+            "mismatch_indices": [],
+            "lines_drained": 94,
+            "infra_error": null
+          }
+        },
+        "F6": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 16984,
+            "startup_s": 0.51,
+            "requested": 70,
+            "completed": 70,
+            "elapsed_s": 1.6,
+            "mismatch_indices": [],
+            "lines_drained": 94,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 23404,
+            "startup_s": 0.52,
+            "requested": 70,
+            "completed": 70,
+            "elapsed_s": 1.49,
+            "mismatch_indices": [],
+            "lines_drained": 94,
+            "infra_error": null
+          }
+        }
+      }
+    },
+    {
+      "trace_index": 4,
+      "faults": {
+        "B1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 15384,
+            "startup_s": 0.53,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 1.71,
+            "mismatch_indices": [],
+            "lines_drained": 103,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 10488,
+            "startup_s": 0.52,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 1.66,
+            "mismatch_indices": [],
+            "lines_drained": 103,
+            "infra_error": null
+          }
+        },
+        "F1": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 16680,
+            "startup_s": 0.52,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 1.72,
+            "mismatch_indices": [],
+            "lines_drained": 103,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 3900,
+            "startup_s": 0.51,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 1.63,
+            "mismatch_indices": [],
+            "lines_drained": 103,
+            "infra_error": null
+          }
+        },
+        "F6": {
+          "classification": "NOT_DETECTED",
+          "new_mismatch_indices": [],
+          "healthy": {
+            "ok": true,
+            "pid": 21220,
+            "startup_s": 1.14,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 1.74,
+            "mismatch_indices": [],
+            "lines_drained": 103,
+            "infra_error": null
+          },
+          "faulty": {
+            "ok": true,
+            "pid": 3820,
+            "startup_s": 1.12,
+            "requested": 76,
+            "completed": 76,
+            "elapsed_s": 2.18,
+            "mismatch_indices": [],
+            "lines_drained": 103,
+            "infra_error": null
+          }
+        }
+      }
+    }
+  ],
+  "infra_errors": [],
+  "total_replay_duration_s": 53.36
+}

@@ -1,0 +1,18 @@
+{
+  "campaign": "final_state_feature_selection",
+  "decision_document": "FINAL_STATE_SELECTION_DECISION.md",
+  "keep_core": [
+    {"feature": "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS", "reason": "only feature with a clean, replay-confirmed real loss (-1 fault) when removed, in two independent experimental contexts"},
+    {"feature": "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS", "reason": "individually necessary in the currently-deployed 2-feature production context (Phase 6, real replay)"}
+  ],
+  "keep_conditional": [
+    {"feature": "HOLD_CREATED_WHILE_BOOK_ON_LOAN", "reason": "real, replay-confirmed B3-detection interaction (n=2); not yet strong enough to act on, needs a larger-sample follow-up before any configuration change", "condition_for_promotion": "a larger-sample (10+ pool) development replication confirming its removal reliably improves B3 detection without losing other faults"}
+  ],
+  "active_production_configuration_unchanged": {
+    "ranking_function": "hy3ProfileALogRankingFunction",
+    "state_features_in_fault_evaluation_adapter": ["BOOK_WITH_MULTIPLE_ACTIVE_HOLDS", "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"],
+    "ctd_units": 26,
+    "state_ctd_weight": "50/50",
+    "ensemble_size": 5
+  }
+}

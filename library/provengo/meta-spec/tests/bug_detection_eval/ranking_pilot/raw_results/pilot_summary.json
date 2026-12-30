@@ -1,0 +1,180 @@
+{
+  "num_candidates": 20,
+  "status_faults_evaluated": [
+    "B1",
+    "F1",
+    "F6"
+  ],
+  "body_state_faults_not_evaluated": [
+    "B4",
+    "B5",
+    "B6",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "C1",
+    "C3"
+  ],
+  "per_function_spearman": {
+    "ws1BalancedRankingFunction": {
+      "B1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F6": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "total_of_3": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      }
+    },
+    "mink2RankingFunction": {
+      "B1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F6": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "total_of_3": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      }
+    },
+    "mink3RankingFunction": {
+      "B1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F6": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "total_of_3": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      }
+    },
+    "mink5RankingFunction": {
+      "B1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F6": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "total_of_3": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      }
+    },
+    "iw2ProfileBRankingFunction": {
+      "B1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F6": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "total_of_3": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      }
+    },
+    "hy2ProfileBLinearRankingFunction": {
+      "B1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F6": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "total_of_3": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      }
+    },
+    "hy3ProfileALogRankingFunction": {
+      "B1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F6": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "total_of_3": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      }
+    },
+    "combinedCoverageFunctionV3": {
+      "B1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F1": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "F6": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      },
+      "total_of_3": {
+        "spearman_rho": null,
+        "undefined_reason": "detection counts are constant across all candidates (no variance to correlate)"
+      }
+    }
+  },
+  "per_fault_detection_frequency": {
+    "B1": {
+      "detected_by_n_candidates": 0,
+      "of_total": 20
+    },
+    "F1": {
+      "detected_by_n_candidates": 0,
+      "of_total": 20
+    },
+    "F6": {
+      "detected_by_n_candidates": 0,
+      "of_total": 20
+    }
+  },
+  "total_infra_errors": 0
+}

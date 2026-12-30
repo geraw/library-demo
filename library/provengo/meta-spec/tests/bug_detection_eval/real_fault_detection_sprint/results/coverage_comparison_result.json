@@ -1,0 +1,1504 @@
+{
+  "pool": {
+    "n": 10,
+    "frequency": {
+      "LOAN_BLOCKED": {
+        "count": 7,
+        "of": 10
+      },
+      "BOOK_LOANED_WITH_ACTIVE_HOLD": {
+        "count": 8,
+        "of": 10
+      },
+      "LOAN_AND_HOLD_SAME_PAIR": {
+        "count": 8,
+        "of": 10
+      },
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": {
+        "count": 4,
+        "of": 10
+      },
+      "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": {
+        "count": 2,
+        "of": 10
+      },
+      "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": {
+        "count": 0,
+        "of": 10
+      },
+      "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": {
+        "count": 2,
+        "of": 10
+      }
+    },
+    "varianceByFeature": {
+      "LOAN_BLOCKED": 0.21000000000000002,
+      "BOOK_LOANED_WITH_ACTIVE_HOLD": 0.16000000000000006,
+      "LOAN_AND_HOLD_SAME_PAIR": 0.16000000000000006,
+      "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS": 0.24000000000000005,
+      "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS": 0.16000000000000006,
+      "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS": 0,
+      "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK": 0.16000000000000006
+    },
+    "pairwiseCorrelation": [
+      {
+        "a": "LOAN_BLOCKED",
+        "b": "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "phi": 0.7637626158259734
+      },
+      {
+        "a": "LOAN_BLOCKED",
+        "b": "LOAN_AND_HOLD_SAME_PAIR",
+        "phi": 0.7637626158259734
+      },
+      {
+        "a": "LOAN_BLOCKED",
+        "b": "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "phi": 0.5345224838248488
+      },
+      {
+        "a": "LOAN_BLOCKED",
+        "b": "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+        "phi": 0.3273268353539886
+      },
+      {
+        "a": "LOAN_BLOCKED",
+        "b": "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+        "phi": null
+      },
+      {
+        "a": "LOAN_BLOCKED",
+        "b": "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK",
+        "phi": 0.3273268353539886
+      },
+      {
+        "a": "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "b": "LOAN_AND_HOLD_SAME_PAIR",
+        "phi": 1
+      },
+      {
+        "a": "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "b": "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "phi": 0.4082482904638631
+      },
+      {
+        "a": "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "b": "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+        "phi": 0.25
+      },
+      {
+        "a": "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "b": "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+        "phi": null
+      },
+      {
+        "a": "BOOK_LOANED_WITH_ACTIVE_HOLD",
+        "b": "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK",
+        "phi": 0.25
+      },
+      {
+        "a": "LOAN_AND_HOLD_SAME_PAIR",
+        "b": "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "phi": 0.4082482904638631
+      },
+      {
+        "a": "LOAN_AND_HOLD_SAME_PAIR",
+        "b": "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+        "phi": 0.25
+      },
+      {
+        "a": "LOAN_AND_HOLD_SAME_PAIR",
+        "b": "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+        "phi": null
+      },
+      {
+        "a": "LOAN_AND_HOLD_SAME_PAIR",
+        "b": "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK",
+        "phi": 0.25
+      },
+      {
+        "a": "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "b": "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+        "phi": 0.10206207261596577
+      },
+      {
+        "a": "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "b": "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+        "phi": null
+      },
+      {
+        "a": "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+        "b": "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK",
+        "phi": 0.10206207261596577
+      },
+      {
+        "a": "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+        "b": "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+        "phi": null
+      },
+      {
+        "a": "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+        "b": "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK",
+        "phi": 1
+      },
+      {
+        "a": "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+        "b": "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK",
+        "phi": null
+      }
+    ]
+  },
+  "ensembles": [
+    {
+      "file": "ens_combinedCoverageFunctionV3_size3.json",
+      "numTraces": 3,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_combinedCoverageFunctionV3_size5.json",
+      "numTraces": 5,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_hy2ProfileBLinearRankingFunction_size3.json",
+      "numTraces": 3,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_hy2ProfileBLinearRankingFunction_size5.json",
+      "numTraces": 5,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_hy3ProfileALogRankingFunction_size3.json",
+      "numTraces": 3,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_hy3ProfileALogRankingFunction_size5.json",
+      "numTraces": 5,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_iw2ProfileBRankingFunction_size3.json",
+      "numTraces": 3,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_iw2ProfileBRankingFunction_size5.json",
+      "numTraces": 5,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_mink2RankingFunction_size3.json",
+      "numTraces": 3,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_mink2RankingFunction_size5.json",
+      "numTraces": 5,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_mink3RankingFunction_size3.json",
+      "numTraces": 3,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_mink3RankingFunction_size5.json",
+      "numTraces": 5,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_mink5RankingFunction_size3.json",
+      "numTraces": 3,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_mink5RankingFunction_size5.json",
+      "numTraces": 5,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_random_seed101_size3.json",
+      "numTraces": 3,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 3,
+        "total": 5,
+        "fraction": 0.6
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 3,
+        "total": 6,
+        "fraction": 0.5
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 3,
+        "total": 6,
+        "fraction": 0.5
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 3,
+        "total": 7,
+        "fraction": 0.42857142857142855
+      }
+    },
+    {
+      "file": "ens_random_seed101_size5.json",
+      "numTraces": 5,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 4,
+        "total": 5,
+        "fraction": 0.8
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 4,
+        "total": 6,
+        "fraction": 0.6666666666666666
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 4,
+        "total": 6,
+        "fraction": 0.6666666666666666
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 4,
+        "total": 7,
+        "fraction": 0.5714285714285714
+      }
+    },
+    {
+      "file": "ens_random_seed202_size3.json",
+      "numTraces": 3,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_random_seed202_size5.json",
+      "numTraces": 5,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_random_seed303_size3.json",
+      "numTraces": 3,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 4,
+        "total": 5,
+        "fraction": 0.8
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 4,
+        "total": 6,
+        "fraction": 0.6666666666666666
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 4,
+        "total": 6,
+        "fraction": 0.6666666666666666
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 4,
+        "total": 7,
+        "fraction": 0.5714285714285714
+      }
+    },
+    {
+      "file": "ens_random_seed303_size5.json",
+      "numTraces": 5,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 4,
+        "total": 5,
+        "fraction": 0.8
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 4,
+        "total": 6,
+        "fraction": 0.6666666666666666
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 4,
+        "total": 6,
+        "fraction": 0.6666666666666666
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 4,
+        "total": 7,
+        "fraction": 0.5714285714285714
+      }
+    },
+    {
+      "file": "ens_ws1BalancedRankingFunction_size3.json",
+      "numTraces": 3,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    },
+    {
+      "file": "ens_ws1BalancedRankingFunction_size5.json",
+      "numTraces": 5,
+      "config_A": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 5,
+        "fraction": 1
+      },
+      "config_B": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS"
+        ],
+        "hitCount": 5,
+        "total": 6,
+        "fraction": 0.8333333333333334
+      },
+      "config_C": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 6,
+        "fraction": 1
+      },
+      "config_D": {
+        "features": [
+          "LOAN_BLOCKED",
+          "BOOK_LOANED_WITH_ACTIVE_HOLD",
+          "LOAN_AND_HOLD_SAME_PAIR",
+          "BOOK_WITH_MULTIPLE_ACTIVE_HOLDS",
+          "USER_LOAN_PLUS_HOLD_DIFFERENT_BOOKS",
+          "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS",
+          "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK"
+        ],
+        "hitCount": 6,
+        "total": 7,
+        "fraction": 0.8571428571428571
+      }
+    }
+  ],
+  "discrimination": {
+    "A": {
+      "fractions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.6,
+        0.8,
+        1,
+        1,
+        0.8,
+        0.8,
+        1,
+        1
+      ],
+      "variance": 0.010661157024793387,
+      "min": 0.6,
+      "max": 1
+    },
+    "B": {
+      "fractions": [
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.6666666666666666,
+        0.6666666666666666,
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "variance": 0.007403581267217633,
+      "min": 0.5,
+      "max": 0.8333333333333334
+    },
+    "C": {
+      "fractions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.5,
+        0.6666666666666666,
+        1,
+        1,
+        0.6666666666666666,
+        0.6666666666666666,
+        1,
+        1
+      ],
+      "variance": 0.021866391184573012,
+      "min": 0.5,
+      "max": 1
+    },
+    "D": {
+      "fractions": [
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.42857142857142855,
+        0.5714285714285714,
+        0.8571428571428571,
+        0.8571428571428571,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.8571428571428571,
+        0.8571428571428571
+      ],
+      "variance": 0.016065103727441386,
+      "min": 0.42857142857142855,
+      "max": 0.8571428571428571
+    }
+  },
+  "numEnsemblesAvailableAtRunTime": 22
+}

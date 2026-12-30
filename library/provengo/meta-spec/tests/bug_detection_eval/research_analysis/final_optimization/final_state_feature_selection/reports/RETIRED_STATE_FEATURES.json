@@ -1,0 +1,18 @@
+{
+  "campaign": "final_state_feature_selection",
+  "decision_document": "FINAL_STATE_SELECTION_DECISION.md",
+  "retired_redundant": [
+    {"feature": "LOAN_BLOCKED", "reason": "0/11 pools (Phase 5 real replay) and 0-1/12 (this campaign, real-replay-confirmed neutral) when removed"},
+    {"feature": "BOOK_LOANED_WITH_ACTIVE_HOLD", "reason": "0/11 pools (Phase 5); this campaign's one sensitive case is a real GAIN when removed"},
+    {"feature": "LOAN_AND_HOLD_SAME_PAIR", "reason": "same evidence as BOOK_LOANED_WITH_ACTIVE_HOLD (co-occurring LOO case)"},
+    {"feature": "CROSSED_LOAN_HOLD_TWO_USERS_TWO_BOOKS", "reason": "zero measurable fault-detection value in a dedicated real-replay experiment (Phase 6); 0/12 LOO sensitivity in this campaign"},
+    {"feature": "HOLD_CREATED_WHILE_BOOK_AVAILABLE_THEN_LATER_LOANED", "reason": "0/12 LOO sensitivity under both architectures; logically a special case of BOOK_LOANED_WITH_ACTIVE_HOLD's underlying state"}
+  ],
+  "unresolved_not_retired": [
+    {"feature": "USER_RELOANS_AFTER_RETURN_DIFFERENT_BOOK", "reason": "0/12 LOO null is the ONLY fault-detection evidence that has ever existed for this feature -- insufficient to retire"},
+    {"feature": "DELETE_BLOCKED_BY_BOTH_LOAN_AND_HOLD", "reason": "prior positive claim did not survive re-integration; this campaign's one real case was a neutral tie, not a confirmed null"},
+    {"feature": "USER_WITH_MULTIPLE_ACTIVE_HOLDS_DIFFERENT_BOOKS", "reason": "real but ambiguous evidence -- a trade (B3<->B2), not a clean gain or loss"},
+    {"feature": "ENTITY_DELETE_SUCCEEDS_IMMEDIATELY_AFTER_LAST_BLOCKING_RELATION_REMOVED_STRICT", "reason": "0/12 null fully explained by being the rarest feature on this population (3.3%), not by demonstrated unimportance -- strongest source-grounded novelty case in the inventory"}
+  ],
+  "note": "Per the brief's own instruction, features in unresolved_not_retired should NOT be reconsidered for elimination without new evidence, but should also not be assumed valuable without it. See FINAL_STATE_SELECTION_DECISION.md."
+}

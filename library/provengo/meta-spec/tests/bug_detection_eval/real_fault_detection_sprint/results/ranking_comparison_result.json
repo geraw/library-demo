@@ -1,0 +1,706 @@
+[
+  {
+    "method": "combinedCoverageFunctionV3",
+    "stem": "combinedCoverageFunctionV3_size3",
+    "size": 3,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      6,
+      4,
+      8
+    ],
+    "productionOrResearchRankScore": 100,
+    "generationDurationSeconds": 85,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 57.14285714285714,
+      "minKSevenFeatureCoverage": 64.28571428571429,
+      "interactionAwareCoverage": 61.904761904761905
+    },
+    "uniqueEnsembleComposition": [
+      4,
+      6,
+      8
+    ]
+  },
+  {
+    "method": "hy2ProfileBLinearRankingFunction",
+    "stem": "hy2ProfileBLinearRankingFunction_size3",
+    "size": 3,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      6,
+      0,
+      2
+    ],
+    "productionOrResearchRankScore": 90,
+    "generationDurationSeconds": 92,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 71.42857142857143,
+      "minKSevenFeatureCoverage": 85.71428571428571,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      0,
+      2,
+      6
+    ]
+  },
+  {
+    "method": "hy3ProfileALogRankingFunction",
+    "stem": "hy3ProfileALogRankingFunction_size3",
+    "size": 3,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      2,
+      7,
+      8
+    ],
+    "productionOrResearchRankScore": 97.727,
+    "generationDurationSeconds": 85,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 66.66666666666666,
+      "minKSevenFeatureCoverage": 71.42857142857143,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      2,
+      7,
+      8
+    ]
+  },
+  {
+    "method": "iw2ProfileBRankingFunction",
+    "stem": "iw2ProfileBRankingFunction_size3",
+    "size": 3,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      4,
+      2,
+      9
+    ],
+    "productionOrResearchRankScore": 100,
+    "generationDurationSeconds": 90,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 52.38095238095239,
+      "minKSevenFeatureCoverage": 64.28571428571429,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      2,
+      4,
+      9
+    ]
+  },
+  {
+    "method": "mink2RankingFunction",
+    "stem": "mink2RankingFunction_size3",
+    "size": 3,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      6,
+      2,
+      8
+    ],
+    "productionOrResearchRankScore": 100,
+    "generationDurationSeconds": 73,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 71.42857142857143,
+      "minKSevenFeatureCoverage": 85.71428571428571,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      2,
+      6,
+      8
+    ]
+  },
+  {
+    "method": "mink3RankingFunction",
+    "stem": "mink3RankingFunction_size3",
+    "size": 3,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      0,
+      2,
+      7
+    ],
+    "productionOrResearchRankScore": 93.333,
+    "generationDurationSeconds": 77,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 66.66666666666666,
+      "minKSevenFeatureCoverage": 71.42857142857143,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      0,
+      2,
+      7
+    ]
+  },
+  {
+    "method": "mink5RankingFunction",
+    "stem": "mink5RankingFunction_size3",
+    "size": 3,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      0,
+      2,
+      7
+    ],
+    "productionOrResearchRankScore": 76,
+    "generationDurationSeconds": 90,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 66.66666666666666,
+      "minKSevenFeatureCoverage": 71.42857142857143,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      0,
+      2,
+      7
+    ]
+  },
+  {
+    "method": "random_seed101",
+    "stem": "random_seed101_size3",
+    "size": 3,
+    "isRandomBaseline": true,
+    "selectedPoolIndices": [
+      3,
+      5,
+      9
+    ],
+    "productionOrResearchRankScore": null,
+    "generationDurationSeconds": null,
+    "sevenFeatureCoverageByConfig": {
+      "A": 0.6,
+      "B": 0.5,
+      "C": 0.5,
+      "D": 0.42857142857142855
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 42.857142857142854,
+      "repetitionSensitiveCoverage": 23.809523809523807,
+      "minKSevenFeatureCoverage": 35.714285714285715,
+      "interactionAwareCoverage": 14.285714285714285
+    },
+    "uniqueEnsembleComposition": [
+      3,
+      5,
+      9
+    ]
+  },
+  {
+    "method": "random_seed202",
+    "stem": "random_seed202_size3",
+    "size": 3,
+    "isRandomBaseline": true,
+    "selectedPoolIndices": [
+      6,
+      7,
+      9
+    ],
+    "productionOrResearchRankScore": null,
+    "generationDurationSeconds": null,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 52.38095238095239,
+      "minKSevenFeatureCoverage": 64.28571428571429,
+      "interactionAwareCoverage": 61.904761904761905
+    },
+    "uniqueEnsembleComposition": [
+      6,
+      7,
+      9
+    ]
+  },
+  {
+    "method": "random_seed303",
+    "stem": "random_seed303_size3",
+    "size": 3,
+    "isRandomBaseline": true,
+    "selectedPoolIndices": [
+      0,
+      3,
+      8
+    ],
+    "productionOrResearchRankScore": null,
+    "generationDurationSeconds": null,
+    "sevenFeatureCoverageByConfig": {
+      "A": 0.8,
+      "B": 0.6666666666666666,
+      "C": 0.6666666666666666,
+      "D": 0.5714285714285714
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 57.14285714285714,
+      "repetitionSensitiveCoverage": 52.38095238095239,
+      "minKSevenFeatureCoverage": 57.14285714285714,
+      "interactionAwareCoverage": 28.57142857142857
+    },
+    "uniqueEnsembleComposition": [
+      0,
+      3,
+      8
+    ]
+  },
+  {
+    "method": "ws1BalancedRankingFunction",
+    "stem": "ws1BalancedRankingFunction_size3",
+    "size": 3,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      6,
+      2,
+      7
+    ],
+    "productionOrResearchRankScore": 100,
+    "generationDurationSeconds": 67,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 71.42857142857143,
+      "minKSevenFeatureCoverage": 85.71428571428571,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      2,
+      6,
+      7
+    ]
+  },
+  {
+    "method": "combinedCoverageFunctionV3",
+    "stem": "combinedCoverageFunctionV3_size5",
+    "size": 5,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      6,
+      3,
+      5,
+      9,
+      8
+    ],
+    "productionOrResearchRankScore": 100,
+    "generationDurationSeconds": 103,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 40.00000000000001,
+      "minKSevenFeatureCoverage": 64.28571428571429,
+      "interactionAwareCoverage": 61.904761904761905
+    },
+    "uniqueEnsembleComposition": [
+      3,
+      5,
+      6,
+      8,
+      9
+    ]
+  },
+  {
+    "method": "hy2ProfileBLinearRankingFunction",
+    "stem": "hy2ProfileBLinearRankingFunction_size5",
+    "size": 5,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      6,
+      0,
+      2,
+      7,
+      8
+    ],
+    "productionOrResearchRankScore": 84.4,
+    "generationDurationSeconds": 105,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 65.71428571428572,
+      "minKSevenFeatureCoverage": 85.71428571428571,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      0,
+      2,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "method": "hy3ProfileALogRankingFunction",
+    "stem": "hy3ProfileALogRankingFunction_size5",
+    "size": 5,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      6,
+      0,
+      2,
+      7,
+      8
+    ],
+    "productionOrResearchRankScore": 96.854,
+    "generationDurationSeconds": 121,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 65.71428571428572,
+      "minKSevenFeatureCoverage": 85.71428571428571,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      0,
+      2,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "method": "iw2ProfileBRankingFunction",
+    "stem": "iw2ProfileBRankingFunction_size5",
+    "size": 5,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      6,
+      2,
+      5,
+      9,
+      1
+    ],
+    "productionOrResearchRankScore": 100,
+    "generationDurationSeconds": 144,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 37.142857142857146,
+      "minKSevenFeatureCoverage": 78.57142857142857,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      1,
+      2,
+      5,
+      6,
+      9
+    ]
+  },
+  {
+    "method": "mink2RankingFunction",
+    "stem": "mink2RankingFunction_size5",
+    "size": 5,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      6,
+      2,
+      7,
+      9,
+      8
+    ],
+    "productionOrResearchRankScore": 100,
+    "generationDurationSeconds": 79,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 60,
+      "minKSevenFeatureCoverage": 85.71428571428571,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      2,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "method": "mink3RankingFunction",
+    "stem": "mink3RankingFunction_size5",
+    "size": 5,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      6,
+      0,
+      2,
+      5,
+      7
+    ],
+    "productionOrResearchRankScore": 96.667,
+    "generationDurationSeconds": 72,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 54.28571428571429,
+      "minKSevenFeatureCoverage": 85.71428571428571,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      0,
+      2,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "method": "mink5RankingFunction",
+    "stem": "mink5RankingFunction_size5",
+    "size": 5,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      6,
+      0,
+      2,
+      7,
+      8
+    ],
+    "productionOrResearchRankScore": 92,
+    "generationDurationSeconds": 72,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 65.71428571428572,
+      "minKSevenFeatureCoverage": 85.71428571428571,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      0,
+      2,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "method": "random_seed101",
+    "stem": "random_seed101_size5",
+    "size": 5,
+    "isRandomBaseline": true,
+    "selectedPoolIndices": [
+      0,
+      3,
+      5,
+      8,
+      9
+    ],
+    "productionOrResearchRankScore": null,
+    "generationDurationSeconds": null,
+    "sevenFeatureCoverageByConfig": {
+      "A": 0.8,
+      "B": 0.6666666666666666,
+      "C": 0.6666666666666666,
+      "D": 0.5714285714285714
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 57.14285714285714,
+      "repetitionSensitiveCoverage": 37.142857142857146,
+      "minKSevenFeatureCoverage": 57.14285714285714,
+      "interactionAwareCoverage": 28.57142857142857
+    },
+    "uniqueEnsembleComposition": [
+      0,
+      3,
+      5,
+      8,
+      9
+    ]
+  },
+  {
+    "method": "random_seed202",
+    "stem": "random_seed202_size5",
+    "size": 5,
+    "isRandomBaseline": true,
+    "selectedPoolIndices": [
+      1,
+      6,
+      7,
+      8,
+      9
+    ],
+    "productionOrResearchRankScore": null,
+    "generationDurationSeconds": null,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 42.85714285714287,
+      "minKSevenFeatureCoverage": 71.42857142857143,
+      "interactionAwareCoverage": 61.904761904761905
+    },
+    "uniqueEnsembleComposition": [
+      1,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "method": "random_seed303",
+    "stem": "random_seed303_size5",
+    "size": 5,
+    "isRandomBaseline": true,
+    "selectedPoolIndices": [
+      0,
+      3,
+      4,
+      8,
+      9
+    ],
+    "productionOrResearchRankScore": null,
+    "generationDurationSeconds": null,
+    "sevenFeatureCoverageByConfig": {
+      "A": 0.8,
+      "B": 0.6666666666666666,
+      "C": 0.6666666666666666,
+      "D": 0.5714285714285714
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 57.14285714285714,
+      "repetitionSensitiveCoverage": 45.714285714285715,
+      "minKSevenFeatureCoverage": 57.14285714285714,
+      "interactionAwareCoverage": 28.57142857142857
+    },
+    "uniqueEnsembleComposition": [
+      0,
+      3,
+      4,
+      8,
+      9
+    ]
+  },
+  {
+    "method": "ws1BalancedRankingFunction",
+    "stem": "ws1BalancedRankingFunction_size5",
+    "size": 5,
+    "isRandomBaseline": false,
+    "selectedPoolIndices": [
+      4,
+      0,
+      2,
+      5,
+      8
+    ],
+    "productionOrResearchRankScore": 100,
+    "generationDurationSeconds": 90,
+    "sevenFeatureCoverageByConfig": {
+      "A": 1,
+      "B": 0.8333333333333334,
+      "C": 1,
+      "D": 0.8571428571428571
+    },
+    "experimentalScores": {
+      "sevenFeatureBinaryCoverage": 85.71428571428571,
+      "repetitionSensitiveCoverage": 48.571428571428584,
+      "minKSevenFeatureCoverage": 71.42857142857143,
+      "interactionAwareCoverage": 71.42857142857143
+    },
+    "uniqueEnsembleComposition": [
+      0,
+      2,
+      4,
+      5,
+      8
+    ]
+  }
+]
