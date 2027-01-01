@@ -1,6 +1,6 @@
 ---
 name: openapi-to-provengo
-description: Generate a contract-grounded stateful Provengo REST API testing model using only the active target OpenAPI contract for target behavior, with optional human-approved contract enrichment, and the Library model as an architectural reference for domain analysis, interfaces, the Context/DAL, behavioral stories, and model validation. Use before coverage-guided-ranking when building a model for a new system. Do not select ensembles or implement ranking here.
+description: Generate a contract-grounded stateful Provengo REST API testing model using only the active target OpenAPI contract for target behavior, with optional human-approved contract enrichment, and the Library model as an architectural reference for domain analysis, interfaces, the Context/DAL, behavioral stories, and model validation. Derive an explicit Coverage Objective Model with mandatory and optional obligations, resolve it through a bounded self-correcting Generate-Measure-Diagnose-Correct-Revalidate loop, and pass a mandatory multi-axis Quality Gate, including oracle sensitivity validation, before handoff. Use before coverage-guided-ranking when building a model for a new system. Do not select ensembles or implement ranking here.
 ---
 
 # OpenAPI to Provengo
@@ -12,6 +12,20 @@ that explores valid interactions and specification-grounded rejection
 conditions, and independently checks the system's responses. Use the Library
 project as a worked example of separation of concerns, not as a domain to
 copy.
+
+This phase is quality-gated and self-correcting. Before writing executable
+model code, derive an explicit Coverage Objective Model (COM) from the
+active contract, classifying obligations by coverage dimension and by
+mandatory/optional status (Section 1). Track each obligation through a
+four-stage Coverage Ledger — declared, generated, executed, successfully
+verified (Section 5) — and close any gap through a bounded
+Generate-Measure-Diagnose-Correct-Revalidate loop (Section 5) within an
+agreed budget, never by narrowing the COM or relabeling an unresolved
+obligation. Handoff requires passing a mandatory, multi-axis Quality Gate
+(semantic correctness, COM-relative behavioral coverage, scenario diversity
+and complexity, reachability, and oracle observability and sensitivity,
+Deliverables and handoff below); an unresolved mandatory obligation blocks
+the gate regardless of how many obligations overall are covered.
 
 This is phase 1. Freeze and validate its outputs before phase 2
 (`coverage-guided-ranking`), which designs snapshot states, temporal
@@ -144,10 +158,17 @@ missing or ambiguous cases instead of inventing them. For every implemented
 business predicate, transition, expected outcome and verification, record the exact OpenAPI evidence (path, operation, schema,
 constraint or description). Identify unsupported operations and explain why.
 
-Classify each item as CONTRACT-SUPPORTED or UNKNOWN/UNSPECIFIED. In OpenAPI
-Only mode, stop at this distinction. In interactive mode, an unknown may lead
-to a question, but remains unsupported until approved and documented in the
-active contract. An integer field named `customerId` is not proof
+Classify each item as CONTRACT-SUPPORTED (the contract explicitly establishes
+it), CONTRACT-EXCLUDED (the contract explicitly states it is not supported or
+not applicable), or UNKNOWN-UNDOCUMENTED (the contract is silent). Contract
+silence is evidence of an incomplete contract, never evidence that the
+behavior does not exist; never fold UNKNOWN-UNDOCUMENTED into
+CONTRACT-EXCLUDED. In OpenAPI Only mode, stop at this distinction and model
+only CONTRACT-SUPPORTED items, recording the rest as gaps. In interactive
+mode, an UNKNOWN-UNDOCUMENTED item may lead to a clarification question or,
+where separately authorized, a bounded healthy-SUT exploration probe (see
+Interactive contract review below), but it remains unsupported until
+approved and documented in the active contract. An integer field named `customerId` is not proof
 of a foreign-key rule or cardinality constraint. A listed 400 response alone
 does not specify its triggering business condition. A DELETE endpoint alone
 does not establish cascading deletion or a subsequent 404. If multiple
@@ -156,6 +177,57 @@ one based on a guessed rule. Check only what the contract actually guarantees;
 if no defensible expected transition or assertion can be defined, omit or defer
 that part and record the gap. The goal is a faithful model of the available
 contract, not a complete model of undocumented system behavior.
+
+### Coverage Objective Model
+
+Before writing Interfaces, DAL, or Stories, assemble the above analysis into
+an explicit **Coverage Objective Model (COM)**: the complete set of
+obligations this model will be measured against, fixed before generation
+begins. Derive COM obligations from the active contract across six
+dimensions, reusing the analysis already performed rather than duplicating
+it:
+
+1. **Operation coverage** — one obligation per row of the operation-to-model
+   mapping table above.
+2. **Entity lifecycle and relationship coverage** — one obligation per
+   documented state, transition, and relationship identified above
+   (cardinality, ownership, status change, deletion consequence).
+3. **Business-rule precondition/postcondition coverage** — one obligation
+   per documented precondition and one per documented postcondition, each
+   exercised both satisfied and violated where the contract defines the
+   violated case.
+4. **Cross-resource dependency coverage** — one obligation per documented
+   dependency between operations or resources identified above.
+5. **Negative-scenario and recovery-path coverage** — one obligation per
+   documented rejection (as already tracked), plus, where the contract
+   supports a subsequent corrective or repeat action, a paired recovery-path
+   obligation; a rejection obligation without a contract-supported recovery
+   path stays rejection-only, not a gap.
+6. **Multi-step temporal behavior coverage** — one obligation per documented
+   sequence whose correctness depends on accumulated state or ordering
+   across more than an immediately adjacent pair of steps.
+
+A dimension with no qualifying contract content yields an empty obligation
+set for this system; record that fact, do not pad it to appear non-empty.
+
+Classify every obligation **MANDATORY** or **OPTIONAL** before generation
+starts. An obligation grounded in a documented precondition, postcondition,
+required field, or declared lifecycle/relationship transition defaults
+MANDATORY: failing to exercise it means the model does not reflect
+contract-mandated behavior. An obligation in a dimension the contract does
+not mark as required (for example, an undeclared multi-step motif) defaults
+OPTIONAL unless the contract states otherwise. Record the rationale whenever
+an obligation is classified against its dimension's default.
+
+Together with the complexity and diversity objectives declared under Guided
+ESS (below), the COM is locked for this generation run once assembled: do
+not narrow its scope, reclassify a mandatory obligation as optional, or
+delete an obligation to make later coverage figures look better. Any change
+to a locked COM is a logged, justified amendment, not a silent edit.
+Mandatory/optional classification governs only the behavioral-coverage axis
+of the Quality Gate (Section 5); it never lowers the semantic-correctness
+requirement, which applies uniformly to every exported trace regardless of
+which obligation, mandatory or optional, it targets.
 
 Choose small configurable entity populations and finite input domains within
 the contract's constraints. These are test-generation settings, not claims
@@ -169,10 +241,23 @@ Before writing Interfaces, DAL, or Stories:
 1. Identify gaps using the supplied contract's entities, operation dependencies,
    lifecycle descriptions and relationships. Propose focused clarification
    questions, not inferred requirements. Separate existing evidence from the
-   suggested rule and explain why clarification matters for testing.
+   suggested rule and explain why clarification matters for testing. Where a
+   gap is UNKNOWN-UNDOCUMENTED and healthy-SUT exploration has been
+   separately authorized for this purpose, a bounded, contract-derived probe
+   against the clean target may also surface a candidate rule; treat an
+   exploration-sourced candidate exactly as a clarification question's
+   candidate — it is a proposal, never an adopted rule, until approved below.
+   This authorization is distinct from, and does not expand, the
+   validation-only clean-SUT access governed under Execution setup and
+   Model validation.
 2. Present each proposed rule to the user, with its affected operations, exact
    precondition, intended state effect, and observable response or postcondition
-   where applicable. Ask whether to approve, reject, amend, or defer it. Do
+   where applicable. Ask whether to approve, reject, amend, or defer it. For
+   an exploration-sourced candidate, present also its discovery provenance
+   (the exact probe, the clean SUT state it was run against, and when) and an
+   explicit uncertainty marker (e.g. observed once vs. confirmed by
+   repetition); do not present it with the evidentiary weight of an
+   explicitly documented contract rule. Do
    not invent a status code, cardinality, cascade, or rollback guarantee.
    For example (illustrative only): "The contract defines creation and deletion
    of a parent and a related child, but does not say what happens when deleting
@@ -194,8 +279,14 @@ Before writing Interfaces, DAL, or Stories:
    Do not imply that an extension alone automatically enforces the rule.
 5. Write `contract-enrichment.md` recording each question, original evidence
    or gap, the user's response and approval status, exact approved text, and
-   affected OpenAPI locations (e.g. JSON Pointers). Record the original and
-   enriched document versions/hashes, and retain unresolved gaps.
+   affected OpenAPI locations (e.g. JSON Pointers). For an exploration-sourced
+   entry, also record its provenance and uncertainty marker alongside the
+   approval status; an approved exploration-sourced rule is written into the
+   enriched contract exactly like any other approved rule, and its
+   uncertainty marker is retained in the record even after approval, since
+   approval authorizes using it as a model rule, not a claim of contractual
+   certainty. Record the original and enriched document versions/hashes, and
+   retain unresolved gaps.
 6. Validate the enriched OpenAPI structure and reference resolution. Review
    its diff against the original to ensure every semantic addition has an
    explicit approval and no unrelated change was introduced. Freeze the
@@ -278,6 +369,20 @@ concrete REST transport. Follow the target project's naming/load conventions.
   response schema, identity, membership/absence, or field values only when
   the assertion is supported by the target OpenAPI contract. A correct status alone is not sufficient for a contract that
   also specifies response contents. A 204 response has no body to parse.
+  Where the contract supports it, also implement: cross-entity consistency
+  checks (a change to one entity reflected in a related entity's exposed
+  state, checked via a further API call, never via internal inspection);
+  follow-up observations of persistent state (a later, separate read
+  confirming a mutation actually persisted, not only that the immediate
+  response looked right); contract-grounded metamorphic properties (a
+  relation that must hold between two operations' results without needing a
+  fully specified expected value, e.g. a count relationship, an idempotency
+  relationship, an order-independence relationship); and normalized
+  differential response comparisons (body/header comparison with genuinely
+  nondeterministic fields masked, as a signal alongside status matching,
+  never replacing it). Every assertion implemented this way is subject to
+  Oracle Sensitivity Validation before it is trusted as a coverage signal
+  (Section 5).
   Callbacks run at actuation time and must use only the supported runtime
   facilities, self-contained code and serializable captured values.
 
@@ -449,6 +554,16 @@ it unspecified; do not implement a hypothesis, guessed rule, or arbitrary
 expectation. Document the missing information and continue with supported
 behavior. Never weaken a documented check to make a particular SUT pass.
 
+When an assertion must change, its direction matters: narrowing the set of
+outcomes it accepts generally strengthens it and needs no special
+justification beyond remaining contract-grounded (a narrowed assertion that
+rejects behavior the contract actually permits is a correctness bug, not a
+strengthening); widening the set of outcomes it accepts generally weakens it
+and is treated as a regression unless logged with an explicit,
+contract-grounded justification for why the wider set is correct. Evaluate
+either direction against the Quality Gate's oracle axes (Section 5); never
+assume either is automatically safe.
+
 ## 5. Model validation
 
 Separate three questions: (A) does the model load, sample, and maintain the
@@ -457,6 +572,26 @@ sequences without unjustified blocking? (C) do live requests and assertions
 match the authorized clean SUT contract? A successful sample proves neither
 sequence reachability, HTTP execution, nor oracle correctness. Before handing
 the model to ranking:
+
+### Coverage Ledger
+
+Track every COM obligation (Section 1) through four distinct stages; never
+collapse them into a single coverage percentage:
+
+- **Declared** — the obligation exists in the locked COM.
+- **Generated** — at least one sampled trace (step 4 below) attempts it.
+- **Executed** — a Guided ESS run or an authorized clean-replay run actually
+  exercised it to a definitive outcome (REACHED/BLOCKED_AS_EXPECTED, or an
+  executed/checkable replay event), not lost to a reset, matcher, or
+  infrastructure failure before reaching it.
+- **Successfully verified** — execution produced a signal that passed Oracle
+  Sensitivity Validation for this obligation (below), i.e. an assertion
+  actually capable of distinguishing correct from incorrect behavior here,
+  not merely a status match.
+
+Record all four counts per obligation and per dimension in the handoff
+record; an aggregate "covered" figure that conflates these stages is not
+acceptable reporting.
 
 1. Audit operation mappings against the frozen active OpenAPI version. In
    interactive mode, also verify the approval log and original-to-enriched diff. Check required
@@ -504,6 +639,20 @@ A syntactically correct model can still be degenerate: stories or Context
 queries may accidentally prohibit legal sequences, prevent independent actions,
 or terminate the workload too early. Validate the model's expressive capacity
 before ranking, using a separate Guided Event Selection Strategy (ESS).
+
+Declare measurable complexity and diversity objectives for this system
+before building the catalog, derived from the COM and the contract's own
+structure — for example the size of the documented lifecycle-transition
+graph, the branching factor among documented business rules, or the size of
+the cross-resource dependency graph identified above — rather than adopting
+a fixed figure unrelated to this contract. Treat depth (how many steps a
+scenario chains), breadth (how many distinct obligations are covered), and
+diversity (how structurally distinct the scenarios are from one another) as
+independently adjustable when building the catalog; do not assume that
+adjusting one necessarily moves the others independently, and report any
+interaction you observe between them (e.g. that deepening scenarios
+incidentally increased or decreased their structural diversity) rather than
+discarding the observation.
 
 **Build an independent scenario catalog from the frozen active OpenAPI.**
 Before inspecting which sequences the generated model offers, enumerate
@@ -574,12 +723,22 @@ runtime; the historical base runner's event format is not universal.
   A block at an earlier step cannot pass a negative reachability test.
   A strict failure establishes that the prescribed sequence did not reach
   under the tested configuration, not that no longer alternative path exists.
-  Include essential contract-supported prerequisites explicitly.
+  Include essential contract-supported prerequisites explicitly. Neither
+  STUCK nor INCONCLUSIVE by itself supports classifying the underlying COM
+  obligation as an unreachable contract obligation (Section 5); that
+  classification requires a positive showing that no available call sequence
+  can reach or observe it, not merely that this generation attempt did not.
+  Absent that showing, carry the obligation as unresolved and continue the
+  correction loop within budget.
 
-**Targeted concurrency and lifecycle regression cases.** When supported by
-the contract and the model's declared scope, include the following in the
-independent catalog. Use concrete identities and a reachable setup prefix;
-pair forbidden stale actions with reachable legal alternatives.
+**Targeted concurrency and lifecycle regression cases.** Include the
+following in the independent catalog only when the contract declares or
+necessarily entails the relevant capability and it falls within the model's
+declared scope; contract silence here is UNKNOWN-UNDOCUMENTED, not a basis
+for inclusion, and not a basis for silently excluding an otherwise-mandatory
+lifecycle obligation elsewhere in the COM. Use concrete identities and a
+reachable setup prefix; pair forbidden stale actions with reachable legal
+alternatives.
 
 - A pending positive create/update/recreate whose referenced entity becomes
   invalid before selection: the stale offer must not be selectable; after
@@ -644,7 +803,71 @@ Guided ESS is a validation-only harness; it must not replace or influence
 the random trace generation used by Skill 2 or become part of the G2 ranking
 function. Do not claim fault-detection performance from reachability.
 
+### Oracle Sensitivity Validation
+
+Guided ESS and a successful sample show the model can select and reach
+sequences; they do not show its assertions can actually tell correct
+behavior from incorrect behavior. Before relying on any implemented
+assertion as a coverage signal (Section 2), validate it independently:
+
+- For each implemented assertion, construct a **contract-derived synthetic
+  violation**: a deliberate mutation of the exact precondition,
+  postcondition, field constraint, or status expectation that assertion
+  checks (e.g. if an assertion checks that a deletion yields 404 on a
+  following read, construct a synthetic expectation that the entity still
+  exists). Derive the mutation from the active contract alone; never from
+  the target's actual implementation, mutants, seeded faults, hidden tests,
+  or evaluation results, which remain out of scope throughout this skill.
+- Where a targeted mutation cannot be constructed for a given assertion, use
+  a suitable generic negative control (a malformed, boundary, or wrong-type
+  input) only as a supplementary check, and record explicitly that a generic
+  negative input passing or failing does not by itself establish that an
+  unrelated semantic assertion is sensitive. A generic negative control is
+  never a substitute for the targeted, assertion-specific check above; it
+  only supplements it where a targeted mutation is impractical, and this
+  substitution must be recorded as a limitation, not presented as equivalent
+  coverage.
+- Run both the unmutated (clean) case and the mutated/negative-control case
+  through the same assertion, using the same authorized clean-SUT access
+  already governed under Execution setup and the Clean-SUT replay budget
+  below (this is not an additional access mode). Confirm the assertion
+  accepts the clean case and rejects the mutated case. An assertion that
+  accepts both, or rejects both, fails sensitivity validation for that
+  obligation and is an **oracle gap** (Clean-SUT replay, below), regardless
+  of whether it happened to pass during ordinary sample or replay execution.
+- This end-to-end question — whether a specific synthetic or negative-control
+  run is actually detected — is distinct from, and does not substitute for,
+  assertion-level sensitivity: passing one generic negative-input run does
+  not establish that every other, semantically unrelated assertion in the
+  model is sensitive. Validate each assertion against a violation that
+  targets what that specific assertion checks.
+- Record, per assertion: the targeted mutation or negative control used,
+  clean-case outcome, mutated-case outcome, and the resulting sensitivity
+  verdict. An obligation is not Successfully verified in the Coverage Ledger
+  until its assertion has passed the **targeted**, assertion-specific check
+  above. A verdict resting only on a generic negative control, with no
+  targeted mutation attempted or recorded, never promotes the obligation to
+  Successfully verified, however the clean/mutated outcomes came out; record
+  it as an oracle gap with the limitation disclosed (above), and name it
+  explicitly in the handoff rather than counting it toward coverage.
+
+Oracle Sensitivity Validation is a validation-only procedure, like Guided
+ESS; it must not influence trace generation, become part of the G2 ranking
+function, or be confused with target fault-detection evaluation, which
+remains out of scope for this skill.
+
 ### Clean-SUT replay: semantic consistency and correction loop
+
+This is one instance of the general bounded correction loop this skill uses
+for every COM obligation, not only clean-replay mismatches: **Generate**
+(produce or extend traces targeting currently unresolved obligations) →
+**Measure** (run Guided ESS, clean replay, and Oracle Sensitivity
+Validation as applicable) → **Diagnose** (classify each unresolved
+obligation, below) → **Correct** (apply the fix matching the diagnosis) →
+**Revalidate** (re-run the relevant checks). Checkpoint the Coverage Ledger
+and this section's diagnosis/correction history after every iteration of
+the loop, so no completed work is lost and the trajectory remains
+inspectable if the run is interrupted or resumed.
 
 Guided ESS tests what the model can select. It does not establish that
 the generated requests and expected outcomes agree with the actual clean
@@ -673,15 +896,28 @@ prove improved reachability. Use multiple independent pools where feasible.
   Record the first divergence in each affected trace, with the modeled
   precondition, intended effect, expected response, actual response and
   relevant prefix. Keep primary causes distinct from downstream cascades.
-- Diagnose systematically: check event shape and matcher, DAL effects,
-  actual field-writing events, stale pending offers, expired dependencies,
-  identity reuse and orphaned/duplicate workers. A later missing-entity
-  failure may be a cascade from an earlier unexpected response, not a new
-  root cause. Fix the earliest independently reproduced model defect.
-  If the discrepancy is an unspecified rule or a conflict with the active
-  contract, report it and refer it to the contract owner; do not learn an
-  oracle from the clean SUT. If a rule changes, use the authorized contract
-  enrichment process and create a new versioned run.
+- Diagnose systematically, assigning each unresolved obligation to exactly
+  one category: **generator limitation** (story/DAL/interface logic failed
+  to produce or reach a trace attempting the obligation — check event shape
+  and matcher, DAL effects, actual field-writing events, stale pending
+  offers, expired dependencies, identity reuse and orphaned/duplicate
+  workers); **fixture or clean-control problem** (the isolated initial state
+  or reset did not establish what the obligation needs, independent of
+  model logic); **oracle gap** (the obligation is reached and exercised but
+  its assertion failed or has not passed Oracle Sensitivity Validation,
+  above); or **unreachable contract obligation**, assigned only on a
+  positive showing that no available call sequence can reach or observe it —
+  never merely because repeated attempts have not yet succeeded (see Guided
+  ESS, above). A later missing-entity failure may be a cascade from an
+  earlier unexpected response, not a new root cause; fix the earliest
+  independently reproduced root cause first. If the discrepancy instead
+  reflects an unspecified rule or a conflict with the active contract,
+  report it and refer it to the contract owner; do not learn an oracle from
+  the clean SUT. If a rule changes, use the authorized contract enrichment
+  process (Section 1) and create a new versioned run. When the available
+  evidence does not yet support any of the four categories, leave the
+  obligation **unresolved-unknown** rather than forcing a classification;
+  continue the loop within budget.
 - Re-run targeted regressions, the entire frozen Guided ESS catalog,
   unguided sampling and authorized clean replay after corrections. Compare
   coverage of supported action/intent categories, including positive
@@ -689,14 +925,22 @@ prove improved reachability. Use multiple independent pools where feasible.
   where applicable. Use targeted reachability evidence as well as frequencies
   to check that a lower mismatch rate was not bought by suppressing legal
   behaviors. Preserve before/after artifacts and document residual issues.
-- Repeat within the agreed budget until the completion gate is satisfied.
-  Set any quantitative acceptance criteria before observing results; do not
-  adopt a universal mismatch tolerance. If an unresolved model inconsistency
-  affects the ranking inputs, mark the handoff PROVISIONAL even if the rate
-  is small. If the budget expires, report the limitation and stop the
-  correction loop. A user may authorize a separate exploratory ranking run
-  with a clearly provisional model, but this is not a successful validation
-  or a final freeze for fault-detection evaluation.
+- Repeat within the agreed budget until the completion gate (Deliverables
+  and handoff, below) is satisfied. Set any quantitative acceptance criteria
+  before observing results; do not adopt a universal mismatch tolerance. A
+  mandatory obligation left deferred or unresolved-unknown when the budget
+  expires keeps the handoff below the completion gate regardless of the
+  aggregate mismatch rate or how many obligations overall are covered; mark
+  the handoff PROVISIONAL and name every such obligation explicitly, rather
+  than closing the loop by relabeling it. If the budget expires with the
+  gate unmet, report the limitation and stop the correction loop; this is an
+  honest INCOMPLETE-WITHIN-BUDGET outcome, not a failure to document. A
+  structural problem that prevents the loop from proceeding at all (for
+  example, clean-SUT access becoming unavailable mid-run) is reported as
+  BLOCKED, distinct from an ordinary budget expiry. A user may authorize a
+  separate exploratory ranking run with a clearly provisional model, but
+  this is not a successful validation or a final freeze for fault-detection
+  evaluation.
 
 Clean replay is contract verification, not business-rule discovery or
 mutant evaluation. No clean access is implied by this section. If not
@@ -739,6 +983,16 @@ Deliver a target Provengo project with:
 - When authorized and executed: clean-replay pool manifests, per-depth
   mismatch and infrastructure statistics, representative first-divergence
   evidence, and correction/regression history
+- The Coverage Objective Model: obligations by dimension, mandatory/optional
+  classification and rationale, and declared complexity/diversity objectives
+- The Coverage Ledger: per-obligation stage status (declared/generated/
+  executed/successfully verified) and, for any not successfully verified,
+  its diagnosis category or unresolved-unknown status
+- Oracle Sensitivity Validation results: per-assertion targeted mutation or
+  negative control used, clean/mutated outcomes, and sensitivity verdict
+- Correction-loop history: iteration checkpoints, diagnosis/correction
+  actions taken, and the final loop status (`COMPLETE`,
+  `INCOMPLETE-WITHIN-BUDGET`, or `BLOCKED`)
 
 Reuse generic helpers only where their assumptions apply. Do not copy
 Library-specific REST paths, business predicates, ids, or hardcoded status
@@ -760,29 +1014,56 @@ reinterpreting the interface or discovering hidden target artifacts.
 | Model files | Interface, DAL, stories, config, helper files; file hashes or immutable model revision |
 | Validation | Syntax, sample, state-transition, Guided ESS, live smoke and multi-depth clean replay separately; include commands, pool hashes, depth, actual assertions checked, counts, mismatch rates, replay failures, skipped steps, and unresolved contract gaps |
 | Pending-event audit | Subject/reference dependencies and invalidating effects, offer withdrawal and retry policy, identity reuse and worker ownership; targeted before/after regressions and remaining limitations |
-| Correction history | First-divergence root causes vs. cascades, versioned fixes, frozen-catalog reruns, supporting coverage comparisons, and unresolved mismatches |
+| Correction history | First-divergence root causes vs. cascades, versioned fixes, frozen-catalog reruns, supporting coverage comparisons, unresolved mismatches, iteration checkpoints, and the final loop status (COMPLETE, INCOMPLETE-WITHIN-BUDGET, or BLOCKED) |
 | Guided reachability | Catalog/harness revisions, scope and case counts, per-case results, legal reached/stuck, expected blocks and their step, unexpected reaches, inconclusive cases, fixes and regression rerun |
-| Boundary | No unapproved target semantics, invented business rules, or target fault information used; active contract, model and generation configuration frozen before ranking |
+| Coverage Objective Model | Obligations per dimension, mandatory/optional classification and rationale, declared complexity/diversity objectives, lock timestamp and any logged amendment |
+| Coverage Ledger | Per-obligation stage (declared/generated/executed/successfully verified); for each not successfully verified, its diagnosis category (generator limitation, fixture/clean-control problem, oracle gap, unreachable-via-interface) or unresolved-unknown status, with supporting evidence |
+| Oracle sensitivity validation | Per-assertion targeted mutation or negative control, clean/mutated outcomes, sensitivity verdict, and any assertion relying solely on a generic negative control rather than a targeted mutation |
+| Boundary | No unapproved target semantics, invented business rules, or target fault information used; active contract, model and generation configuration frozen before ranking; the Coverage Objective Model locked before generation, with any amendment logged and justified |
 
 Do not represent a sample event as observed if it is a constructed fixture.
 Audit the evidence mapping before handoff: remove any implemented rule,
 assertion or transition without evidence in the frozen active contract.
 Ensure any enrichment has explicit approval. Unknowns may remain only as
 limitations, not executable assumptions.
-Mark a handoff `READY_FOR_RANKING` only after model load/sampling,
-representative transition and query checks, actual sampled event-schema
-verification, and the Guided ESS reachability gate succeed with no unresolved
-issue affecting the ranking inputs.
-Report live-SUT validation separately (PASSED, FAILED, NOT AUTHORIZED, or
-UNAVAILABLE); do not claim live correctness without evidence. An authorized
-failed live check or unresolved systematic mismatch that undermines model
-semantics blocks the handoff, even if Guided ESS passes. Do not erase errors
+Mark a handoff `READY_FOR_RANKING` only after all of the following pass;
+none may be skipped by counting obligations or by relabeling a missing one:
+
+1. **Semantic correctness** — model load/sampling, representative transition
+   and query checks, and actual sampled event-schema verification, uniformly
+   across every exported trace regardless of which COM obligation it
+   targets.
+2. **Behavioral coverage against the locked COM** — every MANDATORY
+   obligation (Section 1) has reached Successfully verified,
+   Contract-excluded, or Unreachable-via-interface in the Coverage Ledger
+   (Section 5); none remains Deferred or Unresolved-unknown. OPTIONAL
+   obligations may remain Deferred, but must be disclosed, not omitted.
+3. **Scenario diversity and complexity** against the objectives declared
+   before generation (Guided ESS, above).
+4. **Reachability** — the Guided ESS gate (above) succeeds with no
+   unresolved issue affecting the ranking inputs.
+5. **Oracle observability and sensitivity** — every assertion backing a
+   Successfully-verified obligation has passed Oracle Sensitivity
+   Validation (above).
+6. **Live-SUT agreement**, reported separately as `PASSED`, `FAILED`,
+   `NOT AUTHORIZED`, or `UNAVAILABLE`; do not claim live correctness without
+   evidence.
+
+A high aggregate coverage count does not substitute for any one of these six
+passing individually, and none of the six is satisfied by narrowing the COM,
+deleting a difficult trace, or weakening an assertion after the fact
+(Section 4) rather than genuinely resolving the obligation. An authorized
+failed live check, an unresolved systematic mismatch that undermines model
+semantics, or any unresolved mandatory obligation blocks the handoff, even
+if the other axes pass. Do not erase errors
 or change thresholds to pass. When live validation is unavailable or not
 authorized, any model-only readiness must explicitly identify that limitation;
-it is not evidence of live correctness. If the gate is not met, use
-`PROVISIONAL` and name the missing verification. A separately authorized
-exploratory ranking run must preserve that status and distinguish its results
-from a validated model's results.
+it is not evidence of live correctness. If any axis is not met, use
+`PROVISIONAL` and name every missing verification and every unresolved
+mandatory obligation, together with the correction-loop status
+(`INCOMPLETE-WITHIN-BUDGET` or `BLOCKED`, above) that produced it. A
+separately authorized exploratory ranking run must preserve that status and
+distinguish its results from a validated model's results.
 
 Freeze the validated model and its tests before invoking
 `coverage-guided-ranking`. The ranking phase may read this model and its
